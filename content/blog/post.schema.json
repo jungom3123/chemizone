@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chemizone technical blog post",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "draft",
+    "title",
+    "description",
+    "keywords",
+    "publishedAt",
+    "category",
+    "excerpt",
+    "homeExcerpt",
+    "bodyHtml",
+    "citationsHtml",
+    "relatedProducts"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^blog-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "publishedAt": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "excerpt": {
+      "type": "string"
+    },
+    "homeExcerpt": {
+      "type": "string"
+    },
+    "bodyHtml": {
+      "type": "string"
+    },
+    "citationsHtml": {
+      "type": "string"
+    },
+    "relatedProducts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "href"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "href": {
+            "type": "string",
+            "pattern": "^products\\.html\\?category="
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Public search crawling is allowed. This file does not guarantee indexing.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: http://www.chemizone.co.kr/sitemap.xml

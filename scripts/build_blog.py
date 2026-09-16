@@ -1,0 +1,170 @@
+"""Authorless technical-blog publishing. Sources: content/blog/*.json.
+Create a draft: python scripts/build_blog.py new blog-your-topic --title "Title"
+Publish sources: python scripts/build_blog.py build
+"""
+from pathlib import Path
+from string import Template
+from datetime import datetime,date
+from urllib.parse import urljoin, quote
+from html import escape
+from bs4 import BeautifulSoup
+import argparse,json,re
+import xml.etree.ElementTree as ET
+
+ROOT=Path(__file__).resolve().parents[1]
+WEB=ROOT/'web_build'
+CONTENT=ROOT/'content/blog'
+SCHEMA=CONTENT/'post.schema.json'
+TEMPLATE=ROOT/'templates/blog-post.html'
+
+
+def validate_post(post):
+    schema=json.loads(SCHEMA.read_text(encoding='utf-8'))
+    if not isinstance(post,dict): raise ValueError('Post must be an object')
+    extra=set(post)-set(schema['properties'])
+    missing=set(schema['required'])-set(post)
+    if extra or missing: raise ValueError(f'Unsupported fields: {sorted(extra)}; missing fields: {sorted(missing)}')
+    for key,rule in schema['properties'].items():
+        expected={'string':str,'boolean':bool,'array':list}[rule['type']]
+        if not isinstance(post[key],expected):raise ValueError(f'{key}: expected {rule["type"]}')
+    if not re.fullmatch(r'blog-[a-z0-9]+(?:-[a-z0-9]+)*',post['slug']):raise ValueError('Invalid blog slug')
+    datetime.fromisoformat(post['publishedAt'])
+    if re.search(r'(?:background_catalog|production_artifacts|web_build)[/\\]|file://|[A-Za-z]:[/\\]',post['citationsHtml']):
+        raise ValueError('Citations must use public source names or URLs, not internal file locations')
+    if not all(isinstance(x,str) for x in post['keywords']):raise ValueError('Keywords must be strings')
+    for related in post['relatedProducts']:
+        if not isinstance(related,dict) or set(related)!={'label','href'}:raise ValueError('Related product allows label and href only')
+        if not all(isinstance(v,str) and v.strip() for v in related.values()):raise ValueError('Empty related product')
+        if not related['href'].startswith('products.html?category='):raise ValueError('Related link must point to the local catalog')
+    if not post['draft']:
+        for key in ['title','description','category','excerpt','bodyHtml']:
+            if not post[key].strip():raise ValueError(f'{key} is required before publishing')
+    return post
+
+
+def save_draft(slug,title,published_at):
+    post={
+        'slug':slug,'draft':True,'title':title,'description':'','keywords':[],
+        'publishedAt':published_at,'category':'','excerpt':'','homeExcerpt':'',
+        'bodyHtml':'','citationsHtml':'','relatedProducts':[]
+    }
+    validate_post(post)
+    path=CONTENT/(slug+'.json')
+    with path.open('x',encoding='utf-8') as stream:
+        stream.write(json.dumps(post,ensure_ascii=False,indent=2)+'\n')
+    return path
+
+
+def render_post(post,origin):
+    url=urljoin(origin+'/',post['slug']+'.html')
+    structured={
+        '@context':'https://schema.org','@type':'BlogPosting',
+        'headline':post['title'],'description':post['description'],
+        'datePublished':post['publishedAt'],'articleSection':post['category'],'inLanguage':'ko',
+        'mainEntityOfPage':{'@type':'WebPage','@id':url}
+    }
+    related=''.join('<li class="widget-post-item"><a href="'+escape(item['href'],quote=True)+'"><span class="widget-post-title">'+escape(item['label'])+'</span></a></li>' for item in post['relatedProducts'])
+    rendered=Template(TEMPLATE.read_text(encoding='utf-8')).substitute(
+        title=escape(post['title']),description=escape(post['description'],quote=True),
+        keywords=escape(', '.join(post['keywords']),quote=True),canonical=escape(url,quote=True),
+        slug=post['slug'],category=escape(post['category']),published_at=escape(post['publishedAt'],quote=True),
+        date_label=post['publishedAt'][:10],body_html=post['bodyHtml'],citations_html=post['citationsHtml'],
+        related_products=related,structured_data=json.dumps(structured,ensure_ascii=False,indent=2).replace('<','\\u003c')
+    )
+    soup=BeautifulSoup(rendered,'html.parser')
+    soup.select_one('.post-header').append(BeautifulSoup(tag_links(post),'html.parser'))
+    if not post['citationsHtml'].strip():soup.select_one('.post-citations').decompose()
+    if not related:soup.select_one('.sidebar-widget').decompose()
+    return str(soup).strip()+'\n'
+
+
+def tag_links(post):
+    return '<div class="content-tags" aria-label="글 태그">'+''.join('<a class="content-tag" href="blog.html?tag='+quote(tag,safe='')+'">#'+escape(tag)+'</a>' for tag in post['keywords'])+'</div>'
+
+
+def card(post,home=False):
+    tag='h3' if home else 'h2'
+    href=post['slug']+'.html'
+    summary=(post['homeExcerpt'] or post['excerpt']) if home else post['excerpt']
+    button_class='category-link' if home else 'btn btn-secondary'
+    label='자세히 읽기 →' if home else '기사 전체 보기 →'
+    return f'''<article class="blog-card" data-tags="{escape(json.dumps(post['keywords'],ensure_ascii=False),quote=True)}" data-category="{escape(post['category'],quote=True)}"><div class="blog-card-body">
+<div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{post['publishedAt'][:10]}</time><span>{escape(post['category'])}</span></div>
+<{tag} class="blog-title"><a href="{href}">{escape(post['title'])}</a></{tag}>
+<p class="blog-excerpt">{escape(summary)}</p>{tag_links(post)}<a class="{button_class}" href="{href}">{label}</a>
+</div></article>'''
+
+
+def build():
+    import build_llm_resources as llm
+    posts=[]
+    for path in sorted(CONTENT.glob('blog-*.json')):
+        post=validate_post(json.loads(path.read_text(encoding='utf-8')))
+        if path.stem!=post['slug']:raise ValueError(f'{path.name}: filename does not match slug')
+        if post['draft']:continue
+        posts.append(post)
+    posts.sort(key=lambda item:(item['publishedAt'][:10],item['slug']),reverse=True)
+    origin=llm.configured_origin()
+    # Validate and render all records before writing any output.
+    rendered={post['slug']:render_post(post,origin) for post in posts}
+    # Remove obsolete generated pages for deleted or unpublished sources.
+    for path in WEB.glob('blog-*.html'):
+        if path.stem not in rendered:
+            path.unlink()
+            path.with_suffix('.html.md').unlink(missing_ok=True)
+    changed=[]
+    for slug,html in rendered.items():
+        path=WEB/(slug+'.html')
+        if not path.exists() or path.read_text(encoding='utf-8').strip()!=html.strip():changed.append(path.name)
+        path.write_text(html,encoding='utf-8')
+    for filename,selector,home in [('blog.html','.blog-grid',False),('index.html','.home-blog-grid',True)]:
+        path=WEB/filename
+        old=path.read_text(encoding='utf-8')
+        soup=BeautifulSoup(old,'html.parser')
+        container=soup.select_one(selector);container.clear()
+        for post in (posts[:3] if home else posts):
+            container.append(BeautifulSoup(card(post,home),'html.parser'))
+        if not posts:
+            container.append(BeautifulSoup('<p class="blog-empty">등록된 글이 없습니다.</p>','html.parser'))
+        if not home:
+            recent=soup.select_one('.widget-posts-list');recent.clear()
+            for post in posts[:3]:
+                recent.append(BeautifulSoup(f'<li class="widget-post-item"><a href="{post["slug"]}.html"><span class="widget-post-title">{escape(post["title"])}</span><time class="widget-post-date" datetime="{escape(post["publishedAt"])}">{post["publishedAt"][:10].replace("-",".")}</time></a></li>','html.parser'))
+        html=str(soup).strip()+'\n'
+        if old.strip()!=html.strip():changed.append(filename)
+        path.write_text(html,encoding='utf-8')
+    ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+    ET.register_namespace('',ns)
+    sitemap=ET.parse(WEB/'sitemap.xml')
+    for node in list(sitemap.getroot()):
+        filename=node.find('{'+ns+'}loc').text.rsplit('/',1)[-1]
+        if filename.startswith('blog-') and filename.removesuffix('.html') not in rendered:
+            sitemap.getroot().remove(node)
+    existing={node.find('{'+ns+'}loc').text.rsplit('/',1)[-1]:node for node in sitemap.getroot()}
+    for post in posts:
+        filename=post['slug']+'.html'
+        if filename not in existing:
+            node=ET.SubElement(sitemap.getroot(),'{'+ns+'}url')
+            ET.SubElement(node,'{'+ns+'}loc').text=origin+'/'+filename
+            ET.SubElement(node,'{'+ns+'}lastmod').text=date.today().isoformat()
+            existing[filename]=node
+    for filename in changed:
+        existing[filename].find('{'+ns+'}lastmod').text=date.today().isoformat()
+    ET.indent(sitemap,space='  ')
+    sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    llm.build(origin)
+    print(f'Published {len(posts)} posts; rebuilt home, blog list, sitemap and LLM documents.')
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    commands=parser.add_subparsers(dest='command',required=True)
+    new=commands.add_parser('new',help='Create a draft using the approved content fields only')
+    new.add_argument('slug');new.add_argument('--title',required=True)
+    new.add_argument('--date',default=date.today().isoformat())
+    commands.add_parser('build',help='Validate and publish all completed records')
+    args=parser.parse_args()
+    try:
+        if args.command=='new':print(save_draft(args.slug,args.title,args.date))
+        else:build()
+    except (ValueError,FileExistsError) as error:parser.error(str(error))

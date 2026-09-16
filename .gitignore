@@ -1,0 +1,21 @@
+# Local logs and environment files
+*.log
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated QA, backup, and packaging outputs
+production_artifacts/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+

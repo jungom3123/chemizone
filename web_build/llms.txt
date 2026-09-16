@@ -1,0 +1,34 @@
+# 주식회사 케미존 (Chemizone)
+
+> 케미존은 산업용 세척제·방청제, 비철금속 내식·친수 도료, 난연제·방염제, 무기안료·유기안료 및 염료를 취급하는 화학 제품 기업입니다.
+
+주요 언어는 한국어입니다. 아래 문서는 공개 웹페이지와 제품 카탈로그의 텍스트 버전입니다. 제품별 가격·재고·납기 및 최신 기술자료는 회사에 문의해 주세요.
+
+본사: 경기도 수원시 영통구 신원로 283번길 42 (매탄동). 전화: 031-211-8550. 이메일: cz@chemizone.co.kr.
+
+## 회사 및 문의
+
+- [홈](http://www.chemizone.co.kr/index.html.md): 회사 개요와 주요 사업.
+- [회사 소개](http://www.chemizone.co.kr/about.html.md): 회사 소개, 본사와 공장·연구소 위치.
+- [고객 문의](http://www.chemizone.co.kr/contact.html.md): 제품 견적·샘플·기술 문의 연락처.
+
+## 제품 카탈로그
+
+- [전체 제품 안내](http://www.chemizone.co.kr/products.html.md): 6개 제품군의 공개 자료 목록.
+- [산업용 세척제 및 방청제](http://www.chemizone.co.kr/catalog/cleaner.md): 17개 제품의 등급명, 설명 및 공개 사양.
+- [비철금속 내식·친수 도료](http://www.chemizone.co.kr/catalog/coating.md): 5개 제품의 등급명, 설명 및 공개 사양.
+- [난연제 및 방염제](http://www.chemizone.co.kr/catalog/flame.md): 17개 제품의 등급명, 설명 및 공개 사양.
+- [무기안료](http://www.chemizone.co.kr/catalog/inorganic.md): 153개 제품의 등급명, 설명 및 공개 사양.
+- [유기안료](http://www.chemizone.co.kr/catalog/organic.md): 102개 제품의 등급명, 설명 및 공개 사양.
+- [염료](http://www.chemizone.co.kr/catalog/dye.md): 128개 제품의 등급명, 설명 및 공개 사양.
+
+## 기술 블로그
+
+- [기술 블로그 목록](http://www.chemizone.co.kr/blog.html.md): 게시된 기술 글 목록.
+- [친환경 비브롬계 난연제(Non-Br)의 소화 원리와 특징 비교](http://www.chemizone.co.kr/blog-flame-retardants.html.md): 해당 기술 글의 본문과 비교표.
+- [금속 부품 세척 공정에서 유기 알카리 세척제 선택 가이드](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
+- [울트라마린 블루 안료(PB29)의 결정 구조와 응용 특성](http://www.chemizone.co.kr/blog-ultramarine-pigments.html.md): 해당 기술 글의 본문과 비교표.
+
+## Optional
+
+- [사이트맵](http://www.chemizone.co.kr/sitemap.xml): 공개 HTML 페이지 목록.

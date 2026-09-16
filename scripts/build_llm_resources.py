@@ -1,0 +1,266 @@
+"""Generate public crawler resources from the same pages and catalog used by the UI.
+Run from any directory: python scripts/build_llm_resources.py
+Requires Python and beautifulsoup4. Output belongs in the deployed web root.
+"""
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, quote
+from bs4 import BeautifulSoup, NavigableString, Comment
+import argparse
+import hashlib
+import json
+import re
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+WEB = ROOT / 'web_build'
+CATEGORIES = {
+    'cleaner': '산업용 세척제 및 방청제',
+    'coating': '비철금속 내식·친수 도료',
+    'flame': '난연제 및 방염제',
+    'inorganic': '무기안료',
+    'organic': '유기안료',
+    'dye': '염료',
+}
+def public_pages():
+    return ['index.html','about.html','products.html','blog.html',
+            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
+
+
+def plain(html):
+    return BeautifulSoup(html or '', 'html.parser').get_text(' ', strip=True)
+
+
+def markdown(node, base):
+    if isinstance(node, Comment):
+        return ''
+    if isinstance(node, NavigableString):
+        return re.sub(r'\s+', ' ', str(node))
+    if node.name in ['script','style','form','iframe','button','noscript']:
+        return ''
+    if node.name == 'table':
+        rows = []
+        for row in node.select('tr'):
+            cells = [plain(str(cell)).replace('|', '\\|') for cell in row.find_all(['th','td'], recursive=False)]
+            if cells:
+                rows.append(cells)
+        if not rows:
+            return ''
+        width = max(map(len, rows))
+        rows = [row + [''] * (width-len(row)) for row in rows]
+        lines = ['| '+' | '.join(row)+' |' for row in rows]
+        lines.insert(1, '| '+' | '.join(['---']*width)+' |')
+        return '\n\n'+'\n'.join(lines)+'\n\n'
+    text = ''.join(markdown(child,base) for child in node.children).strip()
+    if re.fullmatch(r'h[1-6]', node.name or ''):
+        return '\n\n'+'#'*int(node.name[1])+' '+text+'\n\n'
+    if node.name == 'a':
+        href=node.get('href','')
+        return '['+text+']('+urljoin(base,href)+')' if href and text else text
+    if node.name == 'img':
+        return '!['+node.get('alt','')+']('+urljoin(base,node.get('src',''))+')'
+    if node.name == 'br': return '\n'
+    if node.name == 'strong': return '**'+text+'**'
+    if node.name in ['em','i']: return '*'+text+'*'
+    if node.name == 'li': return '\n- '+text+'\n'
+    if node.name == 'blockquote': return '\n\n> '+text.replace('\n','\n> ')+'\n\n'
+    if node.name in ['p','div','section','article','header','footer','ul','ol','nav','aside','main']:
+        return '\n\n'+text+'\n\n'
+    return text+' '
+
+
+def clean_markdown(html, base):
+    soup=BeautifulSoup(html,'html.parser')
+    result=markdown(soup,base)
+    result=re.sub(r'\n[ \t]+','\n',result)
+    return re.sub(r'\n{3,}','\n\n',result).strip()
+
+
+def configured_origin():
+    location=ET.parse(WEB/'sitemap.xml').find('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text
+    url=urlsplit(location)
+    return url.scheme+'://'+url.netloc
+
+
+def build(origin):
+    PAGES=public_pages()
+    previous_origin=configured_origin()
+    origin=origin.rstrip('/')+'/'
+    from build_product_catalog import build as build_products
+    products=build_products()
+    assert all(p['category'] in CATEGORIES for p in products)
+    (WEB/'catalog').mkdir(exist_ok=True)
+    titles={}
+
+    for filename in PAGES:
+        path=WEB/filename
+        soup=BeautifulSoup(path.read_text(encoding='utf-8-sig'),'html.parser')
+        # Version public assets so returning visitors receive edited catalog data.
+        for tag,attr in [(tag,'src') for tag in soup.select('script[src]')] + [(tag,'href') for tag in soup.select('link[rel="stylesheet"]')]:
+            asset=urlsplit(tag[attr]).path
+            if asset in {'js/app.js','js/products_data.js','css/style.css'}:
+                digest=hashlib.sha256((WEB/asset).read_bytes()).hexdigest()[:12]
+                tag[attr]=asset+'?v='+digest
+        canonical=urljoin(origin,filename)
+        titles[filename]=soup.h1.get_text(' ',strip=True)
+        for attrs in [
+            {'rel':'canonical','href':canonical},
+            {'rel':'describedby','href':'/llms.txt','type':'text/markdown'},
+            {'rel':'alternate','type':'text/markdown','href':'/'+filename+'.md','title':'Markdown'},
+        ]:
+            existing=soup.head.find('link',rel=attrs['rel'])
+            if existing is None:
+                existing=soup.new_tag('link')
+                soup.head.append(existing)
+            existing.attrs.update(attrs)
+        robots=soup.head.find('meta',attrs={'name':'robots'})
+        if robots is None:
+            robots=soup.new_tag('meta',attrs={'name':'robots'})
+            soup.head.append(robots)
+        robots['content']='index, follow, max-image-preview:large'
+
+        # All public URLs derive from a single deployment origin.
+        for tag in soup.select('meta[property="og:url"]'):
+            tag['content']=canonical
+        for tag in soup.select('meta[property="og:image"]'):
+            tag['content']=urljoin(origin,'assets/chemizone_logo.png')
+        def replace_origin(value):
+            if isinstance(value, dict): return {k:replace_origin(v) for k,v in value.items()}
+            if isinstance(value, list): return [replace_origin(v) for v in value]
+            if isinstance(value, str):
+                for old_origin in [previous_origin,'http://www.chemizone.co.kr','https://www.chemizone.co.kr']:
+                    if value==old_origin or value.startswith(old_origin+'/'):
+                        return origin.rstrip('/')+value[len(old_origin):]
+            return value
+        for tag in soup.select('script[type="application/ld+json"]'):
+            tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
+
+        if filename=='products.html':
+            grid=soup.select_one('#products-grid')
+            grid.clear()
+            for product in products:
+                card=soup.new_tag('article',attrs={'class':'product-card','data-id':product['id']})
+                for tag_name,css,text in [
+                    ('div','product-header',CATEGORIES[product['category']]),
+                    ('h3','product-grade',product['grade']),
+                ]:
+                    tag=soup.new_tag(tag_name,attrs={'class':css})
+                    tag.string=text
+                    card.append(tag)
+                summary=plain(product.get('description',''))
+                name=product.get('name','')
+                if name and not summary.startswith(name):
+                    tag=soup.new_tag('div',attrs={'class':'product-name'})
+                    tag.string=name
+                    card.append(tag)
+                if summary:
+                    tag=soup.new_tag('p',attrs={'class':'product-summary'})
+                    tag.string=summary[:100]+('...' if len(summary)>100 else '')
+                    card.append(tag)
+                if product.get('casNo'):
+                    tag=soup.new_tag('div',attrs={'class':'product-meta-row'})
+                    tag.string='CAS No: '+product['casNo']
+                    card.append(tag)
+                # Without JS this remains a working contact link. The interactive renderer
+                # replaces the initial cards with detail buttons on DOMContentLoaded.
+                link=soup.new_tag('a',href='contact.html?product='+quote(product['grade']),attrs={'class':'product-detail-btn'})
+                link.string='제품 견적/기술 문의 →'
+                card.append(link)
+                grid.append(card)
+            soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
+            for button in soup.select('.filter-btn'):
+                category=button['data-category']
+                button.select_one('.filter-count').string=str(sum(category=='all' or p['category']==category for p in products))
+            if not soup.select_one('#catalog-noscript'):
+                notice=soup.new_tag('noscript',id='catalog-noscript')
+                notice.append(BeautifulSoup('<p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p>','html.parser'))
+                grid.insert_before(notice)
+        path.write_text(str(BeautifulSoup(str(soup),'html.parser')).strip()+'\n',encoding='utf-8')
+
+        if filename!='products.html':
+            content=BeautifulSoup(str(soup.select_one('main')),'html.parser')
+            for node in content.select('.contact-form-card, .post-back-link'):
+                node.decompose()
+            text=clean_markdown(str(content),canonical)
+            # Home's eyebrow precedes H1 visually; put the document title first for agents.
+            title=titles[filename]
+            text=re.sub(r'^# '+re.escape(title)+r'\s*$', '', text, count=1, flags=re.M).strip()
+            preamble=f'# {title}\n\n원문: [{title}]({canonical})\n\n'
+            (WEB/(filename+'.md')).write_text(preamble+text+'\n',encoding='utf-8')
+
+    category_links=[]
+    for category,label in CATEGORIES.items():
+        group=[p for p in products if p['category']==category]
+        human=urljoin(origin,'products.html?category='+category)
+        lines=[f'# 케미존 {label}', '', f'> 케미존 공개 제품 카탈로그의 {label} {len(group)}개 품목.', '',
+               f'원문: [제품 카탈로그]({human})', '',
+               '아래 정보는 웹사이트에 게시된 제품 데이터입니다. 가격·재고·납기 및 최신 기술자료는 케미존에 문의해 주세요.', '']
+        for product in group:
+            lines += ['## '+product['grade'], '', '제품 ID: '+product['id'], '']
+            if product.get('name'): lines += [product['name'], '']
+            if product.get('tags'): lines += ['태그: '+', '.join(product['tags']), '']
+            description=clean_markdown(product.get('description',''),urljoin(origin,'products.html'))
+            if description: lines += [description,'']
+            props=[(label,product[key]) for key,label in [('chemicalName','Chemical Name'),('casNo','CAS No.'),('formula','분자식'),('molWeight','분자량')] if product.get(key)]
+            props += [(key,str(val)) for key,val in product.get('specs',{}).items() if str(val).strip()]
+            if props:
+                lines += ['### 제품 정보 및 사양','','| 항목 | 내용 |','| --- | --- |']
+                for key,value in props:
+                    lines.append('| '+plain(key).replace('|','\\|')+' | '+plain(value).replace('|','\\|')+' |')
+                lines += ['']
+            if product.get('hasStructure'):
+                image=product.get('image') or product['id']+'.png'
+                if (WEB/'assets/catalog_image'/image).is_file():
+                    lines += ['[제품 참고 이미지]('+urljoin(origin,'assets/catalog_image/'+quote(image))+')','']
+            lines += ['[이 제품 문의]('+urljoin(origin,'contact.html?product='+quote(product['grade']))+')','']
+        (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8')
+        category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
+
+    index=['# 케미존 제품 카탈로그','',f'> 6개 제품군, {len(products)}개 공개 제품의 사양 자료.','',
+           f'원문: [제품 소개]({urljoin(origin,"products.html")})','',
+           '## 제품군별 전체 자료','',*category_links,'',
+           '## 문의','',f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 본사·공장 연락처와 제품 문의 안내.','']
+    (WEB/'products.html.md').write_text('\n'.join(index),encoding='utf-8')
+    overview=['# 주식회사 케미존 (Chemizone)','',
+        '> 케미존은 산업용 세척제·방청제, 비철금속 내식·친수 도료, 난연제·방염제, 무기안료·유기안료 및 염료를 취급하는 화학 제품 기업입니다.','',
+        '주요 언어는 한국어입니다. 아래 문서는 공개 웹페이지와 제품 카탈로그의 텍스트 버전입니다. 제품별 가격·재고·납기 및 최신 기술자료는 회사에 문의해 주세요.','',
+        '본사: 경기도 수원시 영통구 신원로 283번길 42 (매탄동). 전화: 031-211-8550. 이메일: cz@chemizone.co.kr.','',
+        '## 회사 및 문의','',
+        f'- [홈]({urljoin(origin,"index.html.md")}): 회사 개요와 주요 사업.',
+        f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
+        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 연락처.','',
+        '## 제품 카탈로그','',
+        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 6개 제품군의 공개 자료 목록.',
+        *category_links,'', '## 기술 블로그','',
+        f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',
+    ]
+    for name in PAGES:
+        if name.startswith('blog-'):
+            overview.append(f'- [{titles[name]}]({urljoin(origin,name+".md")}): 해당 기술 글의 본문과 비교표.')
+    overview += ['', '## Optional','',f'- [사이트맵]({urljoin(origin,"sitemap.xml")}): 공개 HTML 페이지 목록.','']
+    (WEB/'llms.txt').write_text('\n'.join(overview),encoding='utf-8')
+    (WEB/'robots.txt').write_text(
+        '# Public search crawling is allowed. This file does not guarantee indexing.\n'
+        'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: *\nAllow: /\n\n'
+        'Sitemap: '+urljoin(origin,'sitemap.xml')+'\n',encoding='utf-8')
+
+    # Preserve honest source modification dates; merely generating this file is not a content change.
+    ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+    ET.register_namespace('',ns)
+    sitemap=ET.parse(WEB/'sitemap.xml')
+    for entry in sitemap.getroot():
+        loc=entry.find('{'+ns+'}loc')
+        filename=urlsplit(loc.text).path.rsplit('/',1)[-1]
+        loc.text=urljoin(origin,filename)
+    ET.indent(sitemap,space='  ')
+    sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    print(json.dumps({'origin':origin,'pages':len(PAGES),'products':len(products),'category_documents':len(CATEGORIES),'markdown_documents':len(PAGES)+len(CATEGORIES)},ensure_ascii=False))
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--site-url',default=configured_origin(),help='Public origin; defaults to the existing sitemap origin so deployment settings persist.')
+    args=parser.parse_args()
+    url=urlsplit(args.site_url)
+    if url.scheme not in ['http','https'] or not url.netloc or url.path not in ['', '/'] or url.query or url.fragment:
+        parser.error('--site-url must be an HTTP(S) origin without a path, query or fragment')
+    build(args.site_url)

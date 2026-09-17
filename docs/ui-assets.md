@@ -4,6 +4,15 @@
 
 ## 홈 대표 사진
 
+- 출처: 사용자가 홈 사진 교체용으로 제공한 `codex-clipboard-19b2e768-1f00-47c6-acdf-d656dbe1d882.png`.
+- 피사체: 케미존 로고가 부착된 건물 외관. 건물의 구체적인 용도나 위치는 추가로 추정하지 않음.
+- 배포 파일: `web_build/assets/chemizone-building-640.webp`, `chemizone-building-1200.webp`.
+- 처리: 원본 1672×941 구도를 유지하고 640×360, 1200×675 WebP로 축소·압축. 색상 변경, 합성, 크롭 없음.
+- 홈페이지 대체 텍스트: 케미존 로고가 부착된 건물 외관.
+- 이전 안료 사진의 출처 문구는 홈에서 제거함.
+
+## 이전 참고 사진 (현재 홈에서 사용하지 않음)
+
 - 작품: [Indian pigments](https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg)
 - 사진가: Dan Brady
 - 피사체: 인도 고아 시장에 진열된 여러 색상의 안료 분말

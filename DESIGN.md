@@ -4,7 +4,7 @@
 
 The reference below describes the original visual source. Chemizone now uses its own logo red `#C4312D` for primary actions, active categories and selected inquiry types, with `#A52825` hover and `#FFF3F2` selected surfaces. White and gray remain the page backgrounds. Black outlines, borders, check icons and explicit error text supplement colour. The original reference yellow is not used.
 
-Public categories are defined in `content/catalog/categories.json`: 표면처리제 (Biocle / Biocoat), 난연제 / 방염제, 무기안료, 유기안료, 염료. Original product IDs and stored leaf categories remain unchanged. Homepage photography is a credited real pigment reference, documented in `docs/ui-assets.md`, and does not depict Chemizone facilities or products.
+Public categories are defined in `content/catalog/categories.json`: 표면처리제 (Biocle / Biocoat), 난연제 / 방염제, 무기안료, 유기안료, 염료. Original product IDs and stored leaf categories remain unchanged. The homepage uses the user-provided Chemizone building image, documented in `docs/ui-assets.md`, with its complete framing preserved. Shared page spacing uses 32px top / 28px bottom for desktop introductions and 24px on mobile; the following content starts after 32px / 24px respectively.
 
 <!-- design-md:section experience -->
 ## 1. Experience

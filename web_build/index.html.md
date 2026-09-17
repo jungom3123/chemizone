@@ -9,8 +9,7 @@
 
 [제품 카탈로그 보기](http://www.chemizone.co.kr/products.html) [기술 문의하기](http://www.chemizone.co.kr/contact.html)
 
-![상자에 담긴 파랑, 보라, 노랑 등 여러 색의 안료 분말](http://www.chemizone.co.kr/assets/pigments-1200.webp) 안료 참고 사진 · 인도 고아 시장
-[Dan Brady](https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 크기 조정
+![케미존 로고가 부착된 건물 외관](http://www.chemizone.co.kr/assets/chemizone-building-1200.webp)
 
 [표면처리제](http://www.chemizone.co.kr/products.html?category=surface)[난연제 / 방염제](http://www.chemizone.co.kr/products.html?category=flame)[무기안료](http://www.chemizone.co.kr/products.html?category=inorganic)[유기안료](http://www.chemizone.co.kr/products.html?category=organic)[염료](http://www.chemizone.co.kr/products.html?category=dye)
 

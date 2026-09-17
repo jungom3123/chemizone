@@ -283,6 +283,28 @@ function initContactForm() {
     const contactForm = document.getElementById("chem-inquiry-form");
     if (!contactForm) return;
 
+    const typeSelect = document.getElementById("inquiry-type");
+    const privacyConsent = document.getElementById("inquiry-privacy-consent");
+    const messageInput = document.getElementById("inquiry-message");
+    const typeFields = contactForm.querySelectorAll("[data-inquiry-type]");
+    const messagePlaceholders = {
+        quote: "포장 단위, 반복 발주 여부 등 견적 검토에 필요한 추가 내용을 입력해 주세요.",
+        sample: "필요한 샘플량, 시험 방법, 희망 일정 등 추가 요청 사항을 입력해 주세요.",
+        technical: "현재 발생하는 문제, 목표 성능, 검토한 제품 등을 입력해 주세요."
+    };
+    const updateTypeFields = () => {
+        typeFields.forEach(fields => {
+            const active = fields.dataset.inquiryType === typeSelect.value;
+            fields.hidden = !active;
+            // Inactive fields retain drafts but cannot block validation or enter the preview.
+            fields.disabled = !active;
+        });
+        messageInput.placeholder = messagePlaceholders[typeSelect.value]
+            || "추가 요청 사항이나 확인이 필요한 내용을 입력해 주세요.";
+    };
+    typeSelect.addEventListener("change", updateTypeFields);
+    updateTypeFields();
+
     // Fill query parameters into product name input automatically
     const urlParams = new URLSearchParams(window.location.search);
     const selectedProduct = urlParams.get("product");
@@ -291,56 +313,64 @@ function initContactForm() {
         productInput.value = selectedProduct;
     }
 
-    contactForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-
-        // Retrieve field values
-        const company = document.getElementById("inquiry-company").value.trim();
-        const name = document.getElementById("inquiry-name").value.trim();
-        const email = document.getElementById("inquiry-email").value.trim();
-        const phone = document.getElementById("inquiry-phone").value.trim();
-        const product = document.getElementById("inquiry-product").value.trim();
-        const message = document.getElementById("inquiry-message").value.trim();
-
-        if (!name || !email || !message) {
-            alert("이름, 이메일, 문의 내용은 필수 입력 항목입니다.");
+    // Check consent before native field validation so both button and Enter show the notice.
+    contactForm.noValidate = true;
+    contactForm.addEventListener("input", (event) => {
+        if (typeof event.target.setCustomValidity === "function") event.target.setCustomValidity("");
+    });
+    privacyConsent.addEventListener("change", () => privacyConsent.removeAttribute("aria-invalid"));
+    contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!privacyConsent.checked) {
+            privacyConsent.setAttribute("aria-invalid", "true");
+            alert("개인정보 수집·이용 동의에 체크해야 문의를 진행할 수 있습니다.");
+            privacyConsent.focus();
             return;
         }
 
+        const activeFields = [...contactForm.elements].filter(field =>
+            field.matches('input:not([type="checkbox"]), select, textarea') && !field.matches(":disabled")
+        );
+        activeFields.forEach(field => {
+            field.setCustomValidity(field.required && !field.value.trim() ? "필수 항목을 입력해 주세요. 공백만 입력할 수 없습니다." : "");
+        });
+        if (!contactForm.reportValidity()) return;
+
+        const summary = activeFields.map(field => ({
+            label: field.labels[0].textContent.replace(/\s*\*\s*$/, "").trim(),
+            value: (field.tagName === "SELECT" ? field.selectedOptions[0].textContent : field.value).trim() || "미입력"
+        }));
+        summary.push({ label: "개인정보 수집·이용 동의", value: "동의함" });
         // This static website has no delivery endpoint. Keep user input and state this clearly.
-        showInquirySuccessModal(company, name, product);
+        showInquiryPreviewModal(summary);
     });
+    document.getElementById("inquiry-submit-btn").disabled = false;
 }
 
-function showInquirySuccessModal(company, name, product) {
-    let successOverlay = document.getElementById("success-modal");
-    if (!successOverlay) {
-        successOverlay = document.createElement("div");
-        successOverlay.id = "success-modal";
-        successOverlay.className = "modal-overlay";
-        document.body.appendChild(successOverlay);
+function showInquiryPreviewModal(summary) {
+    let previewOverlay = document.getElementById("inquiry-preview-modal");
+    if (!previewOverlay) {
+        previewOverlay = document.createElement("div");
+        previewOverlay.id = "inquiry-preview-modal";
+        previewOverlay.className = "modal-overlay";
+        document.body.appendChild(previewOverlay);
     }
 
-    const escapedCompany = escapeHTML(company);
-    const escapedName = escapeHTML(name);
-    const escapedProduct = escapeHTML(product);
-
-    const companyStr = escapedCompany ? `${escapedCompany} ` : "";
-    const productStr = escapedProduct ? `[${escapedProduct}]` : "요청하신 화학 품목";
-
-    successOverlay.innerHTML = `
-        <div class="modal-container success-dialog" role="dialog" aria-modal="true" aria-labelledby="inquiry-preview-title" tabindex="-1">
-            <h3 id="inquiry-preview-title">문의 내용 확인</h3>
+    previewOverlay.innerHTML = `
+        <div class="modal-container inquiry-preview-dialog" role="dialog" aria-modal="true" aria-labelledby="inquiry-preview-title" tabindex="-1">
+            <h3 id="inquiry-preview-title" tabindex="-1" data-initial-focus>문의 내용 확인</h3>
             <p>
-                ${companyStr}<strong>${escapedName}</strong> 담당자님, ${productStr}에 대한 내용을 확인했습니다.<br>
                 이 양식은 실제로 전송되지 않습니다. 문의 접수는 대표 이메일 또는 전화로 연락해 주세요.
             </p>
+            <dl class="inquiry-summary">${summary.map(field => `
+                <div><dt>${escapeHTML(field.label)}</dt><dd>${escapeHTML(field.value)}</dd></div>
+            `).join("")}</dl>
             <p><a href="mailto:cz@chemizone.co.kr">cz@chemizone.co.kr</a><br><a href="tel:0312118550">031-211-8550</a></p>
-            <button class="btn btn-primary form-submit" id="success-close-btn" data-close-modal>작성 내용으로 돌아가기</button>
+            <button class="btn btn-primary form-submit" type="button" data-close-modal>작성 내용으로 돌아가기</button>
         </div>
     `;
 
-    showDialog(successOverlay);
+    showDialog(previewOverlay);
 }
 
 // Shared focus management for product details and inquiry preview.
@@ -354,13 +384,14 @@ function showDialog(overlay) {
     overlay.classList.add("active");
     const dialog = overlay.querySelector('[role="dialog"]');
     const controls = () => [...dialog.querySelectorAll('a[href], button:not([disabled]), input, textarea, [tabindex="0"]')];
-    (dialog.querySelector('[data-close-modal]') || dialog).focus();
+    (dialog.querySelector('[data-initial-focus]') || dialog.querySelector('[data-close-modal]') || dialog).focus();
     const onKey = (event) => {
         if (event.key === "Escape") { event.preventDefault(); close(); }
         if (event.key !== "Tab") return;
         const elements = controls();
         const first = elements[0], last = elements[elements.length - 1];
         if (!first) { event.preventDefault(); dialog.focus(); }
+        else if (!elements.includes(document.activeElement)) { event.preventDefault(); (event.shiftKey ? last : first).focus(); }
         else if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     };

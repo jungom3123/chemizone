@@ -2,10 +2,11 @@
 from pathlib import Path
 from bs4 import BeautifulSoup
 import json
+from catalog_categories import TREE, LEAVES
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'content/catalog/products.json'
 OUTPUT=ROOT/'web_build/js/products_data.js'
-CATEGORIES={'cleaner','coating','flame','inorganic','organic','dye'}
+CATEGORIES=set(LEAVES)
 
 
 def load_products():
@@ -29,7 +30,7 @@ def load_products():
 
 def build():
     products=load_products()
-    OUTPUT.write_text('// Generated from content/catalog/products.json. Individual products only.\nconst PRODUCTS_DATA = '+json.dumps(products,ensure_ascii=False,indent=4)+';\n',encoding='utf-8')
+    OUTPUT.write_text('// Generated from content/catalog/categories.json and products.json.\nconst PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,indent=4)+';\nconst PRODUCTS_DATA = '+json.dumps(products,ensure_ascii=False,indent=4)+';\n',encoding='utf-8')
     return products
 
 

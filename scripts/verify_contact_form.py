@@ -39,7 +39,6 @@ def verify(browser, origin):
     page.goto(origin + "/contact.html?product=" + quote(product))
     submit = page.locator("#inquiry-submit-btn")
     consent = page.locator("#inquiry-privacy-consent")
-    inquiry_type = page.locator("#inquiry-type")
     preview = page.locator("#inquiry-preview-modal")
 
     expect(submit).to_be_enabled()
@@ -47,19 +46,27 @@ def verify(browser, origin):
     expect(page.locator(".inquiry-fields:visible")).to_have_count(0)
     expect(page.locator("#inquiry-product")).to_have_value(product)
 
+    def check_consent_notice():
+        notice = page.locator('#privacy-consent-modal')
+        expect(notice).to_be_visible()
+        expect(notice).to_contain_text('동의에 체크해야')
+        notice.locator('[data-close-modal]').click()
+        expect(consent).to_be_focused()
+
     # Consent notice takes priority even when other required fields are empty.
     submit.click()
-    assert len(alerts) == 1 and "동의에 체크해야" in alerts[-1]
+    check_consent_notice()
     expect(consent).to_be_focused()
     expect(preview).to_have_count(0)
     page.locator("#inquiry-email").press("Enter")
-    assert len(alerts) == 2
+    check_consent_notice()
     expect(consent).to_be_focused()
 
     consent.check()
     submit.click()
-    expect(inquiry_type).to_be_focused()
-    inquiry_type.select_option("quote")
+    expect(page.locator("#inquiry-type-quote")).to_be_focused()
+    expect(page.locator("#inquiry-type-error")).to_be_visible()
+    page.locator("#inquiry-type-quote").check()
     expect(page.locator('[data-inquiry-type="quote"]')).to_be_visible()
     expect(page.locator("#inquiry-sample-material")).to_be_disabled()
     expect(page.locator("#inquiry-technical-material")).to_be_disabled()
@@ -99,7 +106,7 @@ def verify(browser, origin):
     expect(page.locator("#inquiry-quantity")).to_have_value("100 kg")
 
     # Switching types must not submit old values or validate hidden required fields.
-    inquiry_type.select_option("sample")
+    page.locator("#inquiry-type-sample").check()
     expect(page.locator("#inquiry-quantity")).to_be_disabled()
     submit.click()
     expect(page.locator("#inquiry-sample-material")).to_be_focused()
@@ -115,7 +122,7 @@ def verify(browser, origin):
     expect(preview).not_to_contain_text("희망 납기")
     preview.locator("[data-close-modal]").click()
 
-    inquiry_type.select_option("technical")
+    page.locator("#inquiry-type-technical").check()
     submit.click()
     expect(page.locator("#inquiry-technical-material")).to_be_focused()
     page.locator("#inquiry-technical-material").fill("ABS 수지")
@@ -134,10 +141,10 @@ def verify(browser, origin):
     # Revoking consent must block subsequent previews as well.
     consent.uncheck()
     submit.click()
-    assert len(alerts) == 3
+    check_consent_notice()
     expect(preview).not_to_be_visible()
     consent.check()
-    inquiry_type.select_option("quote")
+    page.locator("#inquiry-type-quote").check()
     expect(page.locator("#inquiry-quantity")).to_have_value("100 kg")
     expect(page.locator("#inquiry-delivery")).to_have_value("2026년 10월 중")
     page.locator("#inquiry-message").fill("  ")
@@ -150,7 +157,7 @@ def verify(browser, origin):
     for width in [1440, 390, 320]:
         page.set_viewport_size({"width": width, "height": 1000})
         for kind in ["quote", "sample", "technical"]:
-            inquiry_type.select_option(kind)
+            page.locator(f"#inquiry-type-{kind}").check()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             expect(page.locator(".inquiry-fields:visible")).to_have_count(1)
             page.evaluate("window.scrollTo(0, 0)")
@@ -165,7 +172,7 @@ def verify(browser, origin):
 
     assert not errors, errors
     assert not submissions, submissions
-    assert len(alerts) == 3, "User input must be escaped, never executed"
+    assert not alerts, "User input must be escaped, never executed"
     page.close()
 
     context = browser.new_context(java_script_enabled=False)

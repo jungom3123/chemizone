@@ -1,14 +1,27 @@
 // --- Chemizone Web Interaction & Product Catalog Engine ---
 
-// Product Categories Mapping
-const CATEGORY_NAMES = {
-    cleaner: "산업용 세척제 방청제",
-    coating: "비철금속 내식 친수 도료",
-    flame: "난연제 & 방염제",
-    inorganic: "무기안료 (Inorganic Pigments)",
-    organic: "유기안료 (Organic Pigments)",
-    dye: "염료 (Dyes)"
-};
+// Generated hierarchy preserves the original product category IDs and deep links.
+const catalogCategories = typeof PRODUCT_CATEGORIES !== 'undefined' ? PRODUCT_CATEGORIES : [];
+const CATEGORY_NAMES = Object.fromEntries(catalogCategories.flatMap(parent => [
+    [parent.id, parent.label],
+    ...(parent.children || []).map(child => [child.id, `${parent.label} / ${child.label}`])
+]));
+
+function matchesCategory(product, category) {
+    if (category === 'all') return true;
+    const parent = catalogCategories.find(item => item.id === category);
+    return parent?.children ? parent.children.some(child => child.id === product.category) : product.category === category;
+}
+
+function resolveCategory(params) {
+    const requested = params.get('category');
+    const parent = catalogCategories.find(item => item.id === requested);
+    if (parent?.children) {
+        const child = parent.children.find(item => item.slug === params.get('subcategory'));
+        return child?.id || parent.id;
+    }
+    return Object.hasOwn(CATEGORY_NAMES, requested) ? requested : 'all';
+}
 
 // Fallback check to avoid ReferenceErrors on pages without product lists
 const productsList = typeof PRODUCTS_DATA !== 'undefined'
@@ -58,8 +71,33 @@ function initProductCatalog() {
     
     if (!productsGrid) return; // Not on the catalog page
 
-    const requestedCategory = new URLSearchParams(window.location.search).get("category");
-    let currentCategory = Object.hasOwn(CATEGORY_NAMES, requestedCategory) ? requestedCategory : "all";
+    let currentCategory = resolveCategory(new URLSearchParams(window.location.search));
+    const surfaceGroup = document.getElementById('surface-category');
+    const surfaceToggle = document.getElementById('surface-toggle');
+    const surfaceChildren = document.getElementById('surface-subcategories');
+    const surface = catalogCategories.find(item => item.id === 'surface');
+    const isSurface = () => currentCategory === 'surface' || surface.children.some(child => child.id === currentCategory);
+    const childIndicator = document.createElement('small');
+    childIndicator.className = 'filter-current-child';
+    surfaceGroup.querySelector('.filter-label').append(childIndicator);
+    const setExpanded = (expanded) => {
+        surfaceChildren.hidden = !expanded;
+        surfaceToggle.setAttribute('aria-expanded', String(expanded));
+        surfaceToggle.setAttribute('aria-label', `표면처리제 하위 항목 ${expanded ? '접기' : '펼치기'}`);
+        surfaceGroup.classList.toggle('expanded', expanded);
+    };
+    const syncSelection = () => {
+        filterButtons.forEach(button => {
+            const selected = button.dataset.category === currentCategory;
+            button.classList.toggle('active', selected);
+            button.setAttribute('aria-pressed', String(selected));
+        });
+        const child = surface.children.find(item => item.id === currentCategory);
+        childIndicator.hidden = !child;
+        childIndicator.textContent = child ? `${child.label} 선택됨` : '';
+        surfaceGroup.classList.toggle('has-selected-child', Boolean(child));
+    };
+    surfaceToggle.addEventListener('click', () => setExpanded(surfaceChildren.hidden));
     let searchQuery = "";
     let selectedTag = new URLSearchParams(window.location.search).get('tag') || '';
     const tagBar = document.createElement('div');
@@ -82,11 +120,8 @@ function initProductCatalog() {
     updateFilterCounts();
 
     // Render initial product cards
-    filterButtons.forEach(button => {
-        const selected = button.dataset.category === currentCategory;
-        button.classList.toggle("active", selected);
-        button.setAttribute("aria-pressed", String(selected));
-    });
+    syncSelection();
+    setExpanded(isSurface());
     applyFilters();
     const requestedProduct = new URLSearchParams(window.location.search).get('product');
     const deepProduct = productsList.find(p => p.id === requestedProduct);
@@ -95,16 +130,27 @@ function initProductCatalog() {
     // Sidebar Category Tabs Event
     filterButtons.forEach(button => {
         button.addEventListener("click", () => {
-            filterButtons.forEach(btn => {
-                btn.classList.remove("active");
-                btn.setAttribute("aria-pressed", "false");
-            });
-            button.classList.add("active");
-            button.setAttribute("aria-pressed", "true");
-
             currentCategory = button.getAttribute("data-category");
+            syncSelection();
+            setExpanded(isSurface());
+            const url = new URL(location.href);
+            const child = surface.children.find(item => item.id === currentCategory);
+            url.searchParams.delete('product');
+            url.searchParams.delete('subcategory');
+            if (currentCategory === 'all') url.searchParams.delete('category');
+            else url.searchParams.set('category', child ? 'surface' : currentCategory);
+            if (child) url.searchParams.set('subcategory', child.slug);
+            history.pushState(null, '', url);
             applyFilters();
         });
+    });
+    window.addEventListener('popstate', () => {
+        const params = new URLSearchParams(location.search);
+        currentCategory = resolveCategory(params);
+        selectedTag = params.get('tag') || '';
+        syncSelection();
+        setExpanded(isSurface());
+        applyFilters();
     });
 
     // Real-time Search Event
@@ -120,9 +166,8 @@ function initProductCatalog() {
         const normalizedQuery = searchQuery.replace(/\s+/g, "");
         const includesQuery = (value) => String(value || "").toLowerCase().replace(/\s+/g, "").includes(normalizedQuery);
         const filtered = productsList.filter(item => {
-            const matchesCategory = (currentCategory === "all" || item.category === currentCategory);
-            const matchesSearch = [item.grade, item.name, item.summary, item.chemicalName, item.casNo, ...(item.tags || [])].some(includesQuery);
-            return matchesCategory && matchesSearch && (!selectedTag || (item.tags || []).includes(selectedTag));
+            const matchesSearch = [item.grade, item.name, item.summary, item.chemicalName, item.casNo, CATEGORY_NAMES[item.category], ...(item.tags || [])].some(includesQuery);
+            return matchesCategory(item, currentCategory) && matchesSearch && (!selectedTag || (item.tags || []).includes(selectedTag));
         });
         tagBar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === selectedTag)));
         renderProducts(filtered);
@@ -131,7 +176,7 @@ function initProductCatalog() {
     // Render Cards in DOM
     function renderProducts(products) {
         productsGrid.innerHTML = "";
-        document.getElementById("catalog-result-count").textContent = `제품 ${products.length}개`;
+        document.getElementById("catalog-result-count").textContent = `${CATEGORY_NAMES[currentCategory] || '전체 제품'} · ${products.length}개`;
 
         if (products.length === 0) {
             productsGrid.innerHTML = `
@@ -182,7 +227,7 @@ function initProductCatalog() {
                 if (cat === "all") {
                     countSpan.textContent = productsList.length;
                 } else {
-                    const count = productsList.filter(p => p.category === cat).length;
+                    const count = productsList.filter(p => matchesCategory(p, cat)).length;
                     countSpan.textContent = count;
                 }
             }
@@ -283,7 +328,11 @@ function initContactForm() {
     const contactForm = document.getElementById("chem-inquiry-form");
     if (!contactForm) return;
 
-    const typeSelect = document.getElementById("inquiry-type");
+    const typeGroup = document.getElementById("inquiry-type");
+    const typeRadios = [...typeGroup.querySelectorAll('input[type="radio"]')];
+    const selectedType = () => typeRadios.find(radio => radio.checked)?.value || '';
+    const typeError = document.getElementById('inquiry-type-error');
+    const privacyError = document.getElementById('inquiry-privacy-error');
     const privacyConsent = document.getElementById("inquiry-privacy-consent");
     const messageInput = document.getElementById("inquiry-message");
     const typeFields = contactForm.querySelectorAll("[data-inquiry-type]");
@@ -294,15 +343,18 @@ function initContactForm() {
     };
     const updateTypeFields = () => {
         typeFields.forEach(fields => {
-            const active = fields.dataset.inquiryType === typeSelect.value;
+            const active = fields.dataset.inquiryType === selectedType();
             fields.hidden = !active;
             // Inactive fields retain drafts but cannot block validation or enter the preview.
             fields.disabled = !active;
         });
-        messageInput.placeholder = messagePlaceholders[typeSelect.value]
+        messageInput.placeholder = messagePlaceholders[selectedType()]
             || "추가 요청 사항이나 확인이 필요한 내용을 입력해 주세요.";
+        typeError.hidden = true;
+        typeGroup.removeAttribute('aria-invalid');
+        typeRadios.forEach(radio => radio.removeAttribute('aria-invalid'));
     };
-    typeSelect.addEventListener("change", updateTypeFields);
+    typeGroup.addEventListener("change", updateTypeFields);
     updateTypeFields();
 
     // Fill query parameters into product name input automatically
@@ -315,36 +367,99 @@ function initContactForm() {
 
     // Check consent before native field validation so both button and Enter show the notice.
     contactForm.noValidate = true;
-    contactForm.addEventListener("input", (event) => {
-        if (typeof event.target.setCustomValidity === "function") event.target.setCustomValidity("");
+    const textFields = [...contactForm.querySelectorAll('.form-control')];
+    const fieldErrors = new Map();
+    const fieldLabel = field => field.labels[0].textContent.replace(/\s*\*\s*$/, '').trim();
+    textFields.forEach(field => {
+        const error = document.createElement('p');
+        error.id = field.id + '-error';
+        error.className = 'field-error';
+        error.hidden = true;
+        error.setAttribute('role', 'alert');
+        error.innerHTML = '<span class="icon icon-alert" aria-hidden="true"></span><span></span>';
+        field.parentElement.append(error);
+        field.setAttribute('aria-describedby', [field.getAttribute('aria-describedby'), error.id].filter(Boolean).join(' '));
+        fieldErrors.set(field, error);
     });
-    privacyConsent.addEventListener("change", () => privacyConsent.removeAttribute("aria-invalid"));
+    contactForm.addEventListener("input", (event) => {
+        const field = event.target;
+        if (typeof field.setCustomValidity === "function") field.setCustomValidity('');
+        if (fieldErrors.has(field)) {
+            fieldErrors.get(field).hidden = true;
+            field.removeAttribute('aria-invalid');
+        }
+    });
+    privacyConsent.setAttribute('aria-describedby', 'inquiry-privacy-notice inquiry-privacy-error');
+    privacyConsent.addEventListener("change", () => {
+        privacyConsent.removeAttribute('aria-invalid');
+        privacyError.hidden = true;
+    });
     contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
+        const missingType = !selectedType();
+        typeError.hidden = !missingType;
+        if (missingType) {
+            typeGroup.setAttribute('aria-invalid', 'true');
+            typeRadios.forEach(radio => radio.setAttribute('aria-invalid', 'true'));
+        }
         if (!privacyConsent.checked) {
             privacyConsent.setAttribute("aria-invalid", "true");
-            alert("개인정보 수집·이용 동의에 체크해야 문의를 진행할 수 있습니다.");
+            privacyError.hidden = false;
             privacyConsent.focus();
+            showPrivacyConsentModal();
+            return;
+        }
+        if (missingType) {
+            typeRadios[0].focus();
             return;
         }
 
-        const activeFields = [...contactForm.elements].filter(field =>
-            field.matches('input:not([type="checkbox"]), select, textarea') && !field.matches(":disabled")
-        );
+        const activeFields = textFields.filter(field => !field.matches(':disabled'));
+        let firstInvalid;
         activeFields.forEach(field => {
-            field.setCustomValidity(field.required && !field.value.trim() ? "필수 항목을 입력해 주세요. 공백만 입력할 수 없습니다." : "");
+            let message = '';
+            if (field.required && !field.value.trim()) message = `${fieldLabel(field)} 항목을 입력해 주세요. 공백만 입력할 수 없습니다.`;
+            else if (field.validity.typeMismatch) message = '이메일 주소를 example@email.com 형식으로 입력해 주세요.';
+            field.setCustomValidity(message);
+            const error = fieldErrors.get(field);
+            error.hidden = !message;
+            error.lastElementChild.textContent = message;
+            if (message) {
+                field.setAttribute('aria-invalid', 'true');
+                firstInvalid ||= field;
+            } else field.removeAttribute('aria-invalid');
         });
-        if (!contactForm.reportValidity()) return;
+        if (firstInvalid) {
+            firstInvalid.focus();
+            return;
+        }
 
-        const summary = activeFields.map(field => ({
-            label: field.labels[0].textContent.replace(/\s*\*\s*$/, "").trim(),
-            value: (field.tagName === "SELECT" ? field.selectedOptions[0].textContent : field.value).trim() || "미입력"
-        }));
+        const summary = [
+            {label: '문의 유형', value: typeRadios.find(radio => radio.checked).labels[0].textContent.trim()},
+            ...activeFields.map(field => ({label: fieldLabel(field), value: field.value.trim() || '미입력'}))
+        ];
         summary.push({ label: "개인정보 수집·이용 동의", value: "동의함" });
         // This static website has no delivery endpoint. Keep user input and state this clearly.
         showInquiryPreviewModal(summary);
     });
     document.getElementById("inquiry-submit-btn").disabled = false;
+}
+
+function showPrivacyConsentModal() {
+    let overlay = document.getElementById('privacy-consent-modal');
+    if (!overlay) {
+        overlay = document.createElement('div');
+        overlay.id = 'privacy-consent-modal';
+        overlay.className = 'modal-overlay';
+        overlay.innerHTML = `
+            <div class="modal-container consent-dialog" role="alertdialog" aria-modal="true" aria-labelledby="privacy-dialog-title" aria-describedby="privacy-dialog-message" tabindex="-1">
+                <h3 id="privacy-dialog-title"><span class="icon icon-alert" aria-hidden="true"></span> 개인정보 동의 확인</h3>
+                <p id="privacy-dialog-message">개인정보 수집·이용 동의에 체크해야 문의를 진행할 수 있습니다.</p>
+                <button type="button" class="btn btn-primary form-submit" data-close-modal>동의 항목 확인</button>
+            </div>`;
+        document.body.append(overlay);
+    }
+    showDialog(overlay);
 }
 
 function showInquiryPreviewModal(summary) {
@@ -382,7 +497,7 @@ function showDialog(overlay) {
     background.forEach(element => { element.inert = true; });
     document.body.style.overflow = "hidden";
     overlay.classList.add("active");
-    const dialog = overlay.querySelector('[role="dialog"]');
+    const dialog = overlay.querySelector('[role="dialog"], [role="alertdialog"]');
     const controls = () => [...dialog.querySelectorAll('a[href], button:not([disabled]), input, textarea, [tabindex="0"]')];
     (dialog.querySelector('[data-initial-focus]') || dialog.querySelector('[data-close-modal]') || dialog).focus();
     const onKey = (event) => {

@@ -9,7 +9,10 @@
 
 [제품 카탈로그 보기](http://www.chemizone.co.kr/products.html) [기술 문의하기](http://www.chemizone.co.kr/contact.html)
 
-[세척제 · 방청제 ↗](http://www.chemizone.co.kr/products.html?category=cleaner)[비철금속 도료 ↗](http://www.chemizone.co.kr/products.html?category=coating)[난연제 · 방염제 ↗](http://www.chemizone.co.kr/products.html?category=flame)[무기안료 ↗](http://www.chemizone.co.kr/products.html?category=inorganic)[유기안료 ↗](http://www.chemizone.co.kr/products.html?category=organic)[염료 ↗](http://www.chemizone.co.kr/products.html?category=dye)
+![상자에 담긴 파랑, 보라, 노랑 등 여러 색의 안료 분말](http://www.chemizone.co.kr/assets/pigments-1200.webp) 안료 참고 사진 · 인도 고아 시장
+[Dan Brady](https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 크기 조정
+
+[표면처리제](http://www.chemizone.co.kr/products.html?category=surface)[난연제 / 방염제](http://www.chemizone.co.kr/products.html?category=flame)[무기안료](http://www.chemizone.co.kr/products.html?category=inorganic)[유기안료](http://www.chemizone.co.kr/products.html?category=organic)[염료](http://www.chemizone.co.kr/products.html?category=dye)
 
 Core Values  
 
@@ -31,23 +34,35 @@ Business Areas
 
 ## 주요 사업 부문
 
-### 산업용 세척제 & 방청제
+### 표면처리제
 
-자동차, 중장비, LCD 및 정밀 전기전자 부품용 수용성 유기 알카리 세척제 및 초박막 피막의 수용성 방청제를 제공합니다.
+Biocle 세척제·방청제와 Biocoat 비철금속 내식·친수 도료를 함께 살펴보세요.
 
-[세부 사양 보기 →](http://www.chemizone.co.kr/products.html?category=cleaner)
+[제품 보기](http://www.chemizone.co.kr/products.html?category=surface)
 
-### 비철금속 내식 친수 도료
+### 난연제 / 방염제
 
-알루미늄 열교환기 핀용 Roll coat 하도 및 실리카와 크롬을 배제한 고기능성 친수 상도 표면 처리 도료 라인업입니다.
+수지용 브롬계·비브롬계 난연제와 수용성 방염 가공 처방액을 확인하세요.
 
-[세부 사양 보기 →](http://www.chemizone.co.kr/products.html?category=coating)
+[제품 보기](http://www.chemizone.co.kr/products.html?category=flame)
 
-### 난연제 & 방염제
+### 무기안료
 
-PP, ABS, 나일론 등 수지용 브롬계 및 친환경 비브롬계 난연제(APP, MCA), 수용성 방염 가공 처방액(FL-1191)을 공급합니다.
+울트라마린, 산화철, 복합 무기안료 등 제품별 색상과 공개 사양을 살펴보세요.
 
-[세부 사양 보기 →](http://www.chemizone.co.kr/products.html?category=flame)
+[제품 보기](http://www.chemizone.co.kr/products.html?category=inorganic)
+
+### 유기안료
+
+플라스틱, 도료, 잉크 등에 적용하는 유기안료의 등급별 특성을 확인하세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=organic)
+
+### 염료
+
+용제 염료, 분산 염료 등 용도에 맞는 등급과 색상 정보를 확인하세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=dye)
 
 Technical Blog  
 

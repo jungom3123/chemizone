@@ -10,17 +10,59 @@ import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
+from html import escape
+from catalog_categories import TREE, LABELS, matches, category_url
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web_build'
-CATEGORIES = {
-    'cleaner': '산업용 세척제 및 방청제',
-    'coating': '비철금속 내식·친수 도료',
-    'flame': '난연제 및 방염제',
-    'inorganic': '무기안료',
-    'organic': '유기안료',
-    'dye': '염료',
-}
+CATEGORIES = LABELS
+
+
+def filter_button(category, label, products, description=''):
+    selected = category == 'all'
+    return (f'<button type="button" class="filter-btn{" active" if selected else ""}" id="filter-{category}" '
+            f'data-category="{category}" aria-pressed="{str(selected).lower()}">'
+            f'<span class="filter-label">{escape(label)}'
+            + (f'<small>{escape(description)}</small>' if description else '')
+            + '</span><span class="filter-count">'
+            + str(sum(matches(p, category) for p in products))
+            + '</span><span aria-hidden="true" class="selection-check icon icon-check"></span></button>')
+
+
+def render_category_navigation(soup, products):
+    navigation = soup.select_one('.filter-list')
+    navigation.clear()
+    markup = '<li>' + filter_button('all', '전체 제품', products) + '</li>'
+    for parent in TREE:
+        if parent.get('children'):
+            markup += '<li class="filter-parent" id="surface-category"><div class="filter-parent-row">'
+            markup += filter_button(parent['id'], parent['label'], products)
+            markup += ('<button type="button" class="filter-toggle" id="surface-toggle" aria-expanded="false" '
+                       'aria-controls="surface-subcategories" aria-label="표면처리제 하위 항목 펼치기">'
+                       '<span aria-hidden="true" class="icon icon-chevron"></span></button></div>'
+                       '<ul class="filter-children" id="surface-subcategories" hidden="">')
+            for child in parent['children']:
+                markup += '<li>' + filter_button(child['id'], child['label'], products, child['description']) + '</li>'
+            markup += '</ul></li>'
+        else:
+            markup += '<li>' + filter_button(parent['id'], parent['label'], products) + '</li>'
+    navigation.append(BeautifulSoup(markup, 'html.parser'))
+
+
+def render_home_categories(soup):
+    shortcuts = soup.select_one('.hero-materials')
+    shortcuts.clear()
+    businesses = soup.select_one('.home-products .categories-grid')
+    businesses.clear()
+    for item in TREE:
+        href = category_url(item['id'])
+        shortcuts.append(BeautifulSoup(f'<a href="{href}"><span>{escape(item["label"])}</span>'
+                         '<span class="icon icon-arrow" aria-hidden="true"></span></a>', 'html.parser'))
+        businesses.append(BeautifulSoup('<article class="category-card"><div class="category-body">'
+                          f'<h3 class="category-title">{escape(item["label"])}</h3>'
+                          f'<p class="category-desc">{escape(item["description"])}</p>'
+                          f'<a class="category-link" href="{href}" aria-label="{escape(item["label"])} 제품 보기">'
+                          '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
 def public_pages():
     return ['index.html','about.html','products.html','blog.html',
             *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
@@ -134,7 +176,10 @@ def build(origin):
         for tag in soup.select('script[type="application/ld+json"]'):
             tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
 
+        if filename=='index.html':
+            render_home_categories(soup)
         if filename=='products.html':
+            render_category_navigation(soup, products)
             grid=soup.select_one('#products-grid')
             grid.clear()
             for product in products:
@@ -169,7 +214,7 @@ def build(origin):
             soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
             for button in soup.select('.filter-btn'):
                 category=button['data-category']
-                button.select_one('.filter-count').string=str(sum(category=='all' or p['category']==category for p in products))
+                button.select_one('.filter-count').string=str(sum(matches(p, category) for p in products))
             if not soup.select_one('#catalog-noscript'):
                 notice=soup.new_tag('noscript',id='catalog-noscript')
                 notice.append(BeautifulSoup('<p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p>','html.parser'))
@@ -190,7 +235,7 @@ def build(origin):
     category_links=[]
     for category,label in CATEGORIES.items():
         group=[p for p in products if p['category']==category]
-        human=urljoin(origin,'products.html?category='+category)
+        human=urljoin(origin,category_url(category))
         lines=[f'# 케미존 {label}', '', f'> 케미존 공개 제품 카탈로그의 {label} {len(group)}개 품목.', '',
                f'원문: [제품 카탈로그]({human})', '',
                '아래 정보는 웹사이트에 게시된 제품 데이터입니다. 가격·재고·납기 및 최신 기술자료는 케미존에 문의해 주세요.', '']
@@ -215,7 +260,7 @@ def build(origin):
         (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
 
-    index=['# 케미존 제품 카탈로그','',f'> 6개 제품군, {len(products)}개 공개 제품의 사양 자료.','',
+    index=['# 케미존 제품 카탈로그','',f'> 5개 상위 제품군, {len(products)}개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.','',
            f'원문: [제품 소개]({urljoin(origin,"products.html")})','',
            '## 제품군별 전체 자료','',*category_links,'',
            '## 문의','',f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 본사·공장 연락처와 제품 문의 안내.','']
@@ -229,7 +274,7 @@ def build(origin):
         f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
         f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 연락처.','',
         '## 제품 카탈로그','',
-        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 6개 제품군의 공개 자료 목록.',
+        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',
     ]

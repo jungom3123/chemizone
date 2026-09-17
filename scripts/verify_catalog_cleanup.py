@@ -2,6 +2,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright,expect
 import json
+from catalog_categories import matches
 root=Path.cwd(); web=root/'web_build'
 products=json.loads((root/'content/catalog/products.json').read_text(encoding='utf-8'))
 excluded=set(json.loads((root/'content/catalog/non-product-titles.json').read_text(encoding='utf-8')))
@@ -29,7 +30,7 @@ with sync_playwright() as p:
   for button in page.locator('.filter-btn').all():
    button.click()
    category=button.get_attribute('data-category')
-   expected=sum(category=='all' or x['category']==category for x in products)
+   expected=sum(matches(x,category) for x in products)
    expect(page.locator('.product-card')).to_have_count(expected)
   page.locator('#filter-all').click()
   for grade in ['ND - 812 [JAPAN]','190ED','Oil Yellow 5001','BIOCLE - 7D']:

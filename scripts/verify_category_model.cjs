@@ -1,0 +1,39 @@
+// Data-level regression tests; no browser or DOM implementation required.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.resolve(__dirname, '..');
+const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const source = JSON.parse(read('content/catalog/products.json'));
+const tree = JSON.parse(read('content/catalog/categories.json'));
+const context = vm.createContext({URLSearchParams});
+// The pure category helpers precede the DOM-dependent product description cache.
+const categoryHelpers = read('web_build/js/app.js').split('// Fallback check')[0];
+vm.runInContext(read('web_build/js/products_data.js') + '\n' + categoryHelpers, context);
+const filter = category => vm.runInContext(`PRODUCTS_DATA.filter(p => matchesCategory(p, ${JSON.stringify(category)})).map(p => p.id)`, context);
+const resolve = query => vm.runInContext(`resolveCategory(new URLSearchParams(${JSON.stringify(query)}))`, context);
+assert.equal(tree.length, 5);
+assert.deepEqual(JSON.parse(vm.runInContext('JSON.stringify(PRODUCTS_DATA)', context)), source);
+const all = Array.from(filter('all'));
+const groups = tree.map(item => Array.from(filter(item.id)));
+assert.equal(all.length, 422);
+assert.equal(new Set(all).size, all.length);
+assert.deepEqual(groups.flat().sort(), [...all].sort(), 'Top-level categories must partition the catalog');
+assert.equal(filter('surface').length, 22);
+assert.equal(filter('cleaner').length, 17);
+assert.equal(filter('coating').length, 5);
+assert.deepEqual(Array.from(filter('surface')).sort(), [...filter('cleaner'), ...filter('coating')].sort());
+for (const [query, expected] of [
+    ['', 'all'], ['category=surface', 'surface'],
+    ['category=surface&subcategory=biocle', 'cleaner'],
+    ['category=surface&subcategory=biocoat', 'coating'],
+    ['category=cleaner', 'cleaner'], ['category=coating', 'coating'],
+    ['category=surface&subcategory=unknown', 'surface'], ['category=unknown', 'all'],
+    ['category=coating&product=biocoat-top-3080', 'coating'],
+    ...tree.filter(item => !item.children).map(item => ['category=' + item.id, item.id])
+]) assert.equal(resolve(query), expected, query);
+// Product descriptions, specifications and unique IDs must not change during grouping.
+assert.equal(vm.runInContext("CATEGORY_NAMES.cleaner", context), '표면처리제 / Biocle');
+assert.equal(vm.runInContext("CATEGORY_NAMES.coating", context), '표면처리제 / Biocoat');
+console.log('PASS: unchanged 422 product records; 5 disjoint top-level groups; 22 = 17 + 5 surface products; legacy/new/deep/invalid links; category labels.');

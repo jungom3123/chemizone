@@ -281,7 +281,7 @@ def build(origin):
         '## 회사 및 문의','',
         f'- [홈]({urljoin(origin,"index.html.md")}): 회사 개요와 주요 사업.',
         f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
-        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 연락처.','',
+        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',

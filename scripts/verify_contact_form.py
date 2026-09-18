@@ -138,6 +138,18 @@ def verify(browser, origin):
     expect(preview).to_contain_text("사출 온도 220℃")
     page.keyboard.press("Escape")
 
+    # Development cooperation uses the common fields and excludes previous type drafts.
+    page.locator("#inquiry-type-technical").press("ArrowRight")
+    expect(page.locator("#inquiry-type-development")).to_be_checked()
+    expect(page.locator(".inquiry-fields:visible")).to_have_count(0)
+    expect(page.locator("#inquiry-message")).to_have_attribute("placeholder", "개발하려는 제품이나 적용 분야, 협력 목표, 희망 일정 등을 입력해 주세요.")
+    submit.click()
+    expect(preview).to_be_visible()
+    expect(preview).to_contain_text("개발 협력")
+    expect(preview).not_to_contain_text("ABS 수지")
+    expect(preview).not_to_contain_text("사출 온도 220℃")
+    page.keyboard.press("Escape")
+
     # Revoking consent must block subsequent previews as well.
     consent.uncheck()
     submit.click()
@@ -156,10 +168,10 @@ def verify(browser, origin):
 
     for width in [1440, 390, 320]:
         page.set_viewport_size({"width": width, "height": 1000})
-        for kind in ["quote", "sample", "technical"]:
+        for kind in ["quote", "sample", "technical", "development"]:
             page.locator(f"#inquiry-type-{kind}").check()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-            expect(page.locator(".inquiry-fields:visible")).to_have_count(1)
+            expect(page.locator(".inquiry-fields:visible")).to_have_count(0 if kind == "development" else 1)
             page.evaluate("window.scrollTo(0, 0)")
             page.screenshot(path=str(ARTIFACTS / f"{kind}-{width}.png"), full_page=True)
             submit.click()
@@ -169,6 +181,17 @@ def verify(browser, origin):
             if width == 390 and kind == "sample":
                 page.screenshot(path=str(ARTIFACTS / "sample-preview-mobile.png"))
             page.keyboard.press("Escape")
+
+    # The research CTA preselects cooperation, but never preselects privacy consent.
+    page.goto(origin + "/rnd.html")
+    page.get_by_role("link", name="개발 협력 문의", exact=True).click()
+    expect(page).to_have_url(origin + "/contact.html?type=development")
+    expect(page.locator("#inquiry-type-development")).to_be_checked()
+    expect(page.locator("#inquiry-privacy-consent")).not_to_be_checked()
+    expect(page.locator(".inquiry-fields:visible")).to_have_count(0)
+    page.goto(origin + "/contact.html?type=unknown&product=APP101")
+    expect(page.locator('input[name="inquiryType"]:checked')).to_have_count(0)
+    expect(page.locator("#inquiry-product")).to_have_value("APP101")
 
     assert not errors, errors
     assert not submissions, submissions
@@ -202,7 +225,7 @@ def main():
         server.shutdown()
         server.server_close()
         worker.join()
-    print("PASS: 3 inquiry types; consent click/Enter/revocation; required/whitespace/email validation; "
+    print("PASS: 4 inquiry types; development CTA and unknown-type fallback; consent click/Enter/revocation; required/whitespace/email validation; "
           "active-only escaped previews; preserved drafts; keyboard focus; 1440/390/320px layouts; "
           "no POST; safe JavaScript-disabled fallback.")
 

@@ -339,7 +339,8 @@ function initContactForm() {
     const messagePlaceholders = {
         quote: "포장 단위, 반복 발주 여부 등 견적 검토에 필요한 추가 내용을 입력해 주세요.",
         sample: "필요한 샘플량, 시험 방법, 희망 일정 등 추가 요청 사항을 입력해 주세요.",
-        technical: "현재 발생하는 문제, 목표 성능, 검토한 제품 등을 입력해 주세요."
+        technical: "현재 발생하는 문제, 목표 성능, 검토한 제품 등을 입력해 주세요.",
+        development: "개발하려는 제품이나 적용 분야, 협력 목표, 희망 일정 등을 입력해 주세요."
     };
     const updateTypeFields = () => {
         typeFields.forEach(fields => {
@@ -357,8 +358,16 @@ function initContactForm() {
     typeGroup.addEventListener("change", updateTypeFields);
     updateTypeFields();
 
-    // Fill query parameters into product name input automatically
+    // Select only a known inquiry type from the link, without accepting consent.
     const urlParams = new URLSearchParams(window.location.search);
+    const requestedType = urlParams.get("type");
+    const requestedRadio = typeRadios.find(radio => radio.value === requestedType);
+    if (requestedRadio) {
+        requestedRadio.checked = true;
+        updateTypeFields();
+    }
+
+    // Fill query parameters into product name input automatically
     const selectedProduct = urlParams.get("product");
     const productInput = document.getElementById("inquiry-product");
     if (selectedProduct && productInput) {

@@ -64,7 +64,7 @@ def render_home_categories(soup):
                           f'<a class="category-link" href="{href}" aria-label="{escape(item["label"])} 제품 보기">'
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
 def public_pages():
-    return ['index.html','about.html','products.html','blog.html',
+    return ['index.html','about.html','products.html','rnd.html','blog.html',
             *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
 
 
@@ -136,10 +136,19 @@ def build(origin):
     for filename in PAGES:
         path=WEB/filename
         soup=BeautifulSoup(path.read_text(encoding='utf-8-sig'),'html.parser')
-        # Version public assets so returning visitors receive edited catalog data.
-        for tag,attr in [(tag,'src') for tag in soup.select('script[src]')] + [(tag,'href') for tag in soup.select('link[rel="stylesheet"]')]:
+        # Version shared assets and pipeline images for returning visitors.
+        asset_attributes = (
+            [(tag, 'src') for tag in soup.select('script[src], img[src]')]
+            + [(tag, 'href') for tag in soup.select('link[rel="stylesheet"]')]
+            + [(tag, 'srcset') for tag in soup.select('picture source[srcset]')]
+        )
+        versioned_assets = {
+            'js/app.js', 'js/products_data.js', 'css/style.css',
+            'assets/rnd-pipeline-desktop.svg', 'assets/rnd-pipeline-mobile.svg',
+        }
+        for tag,attr in asset_attributes:
             asset=urlsplit(tag[attr]).path
-            if asset in {'js/app.js','js/products_data.js','css/style.css'}:
+            if asset in versioned_assets:
                 digest=hashlib.sha256((WEB/asset).read_bytes()).hexdigest()[:12]
                 tag[attr]=asset+'?v='+digest
         canonical=urljoin(origin,filename)
@@ -275,7 +284,9 @@ def build(origin):
         f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 연락처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
-        *category_links,'', '## 기술 블로그','',
+        *category_links,'', '## 연구개발','',
+        f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 기존 기술에서 확장하는 PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제와 현재 개발 단계.','',
+        '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',
     ]
     for name in PAGES:

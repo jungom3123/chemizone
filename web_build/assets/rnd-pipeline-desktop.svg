@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="320" viewBox="0 0 1136 320" role="img" aria-labelledby="title desc">
+  <title id="title">PRODUCT DEVELOPMENT PIPELINE</title>
+  <desc id="desc">개발: 01 요구사항, 02 배합개발. 검증: 03 Lab평가, 04 Pilot. 산업화: 05 고객평가, 06 양산. PAM 지력증강제는 Pilot, LFP 양극재 슬러리와 오븐용 세척제는 고객평가 중입니다.</desc>
+  <style>
+    text { font-family: Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif; fill: #253331; }
+    .group { font-size: 15px; font-weight: 700; letter-spacing: 1px; }
+    .number { font-size: 15px; font-weight: 600; }
+    .step { font-size: 19px; font-weight: 700; }
+    .current { font-size: 16px; font-weight: 600; }
+  </style>
+  <text x="0" y="24" font-size="14" font-weight="600" letter-spacing="1.6">PRODUCT DEVELOPMENT PIPELINE</text>
+  <rect x="0" y="52" width="368" height="174" rx="12" fill="#edf6f0"/>
+  <rect x="384" y="52" width="368" height="174" rx="12" fill="#eef4fc"/>
+  <rect x="768" y="52" width="368" height="174" rx="12" fill="#f4f0fa"/>
+  <g text-anchor="middle" class="group">
+    <text x="184" y="86">DEVELOPMENT</text>
+    <text x="568" y="86">VALIDATION</text>
+    <text x="952" y="86">INDUSTRIALIZATION</text>
+  </g>
+  <g fill="none" stroke="#879c95" stroke-width="1.5">
+    <path d="M24 112v-10h320v10"/>
+    <path d="M408 112v-10h320v10"/>
+    <path d="M792 112v-10h320v10"/>
+  </g>
+  <path d="M94 158H846" fill="none" stroke="#718981" stroke-width="2"/>
+  <path d="M846 158H1034" fill="none" stroke="#a09aaa" stroke-width="2" stroke-dasharray="5 6"/>
+  <g text-anchor="middle" class="number">
+    <text x="94" y="139">01</text><text x="282" y="139">02</text>
+    <text x="470" y="139">03</text><text x="658" y="139">04</text>
+    <text x="846" y="139">05</text><text x="1034" y="139">06</text>
+  </g>
+  <g fill="#526e63" stroke="#fff" stroke-width="3">
+    <circle cx="94" cy="158" r="7"/><circle cx="282" cy="158" r="7"/><circle cx="470" cy="158" r="7"/>
+  </g>
+  <circle cx="658" cy="158" r="13" fill="#eef4fc" stroke="#42628a" stroke-width="2"/>
+  <circle cx="658" cy="158" r="6" fill="#42628a"/>
+  <circle cx="846" cy="158" r="13" fill="#f4f0fa" stroke="#70558c" stroke-width="2"/>
+  <circle cx="846" cy="158" r="6" fill="#70558c"/>
+  <circle cx="1034" cy="158" r="7" fill="#fff" stroke="#81768e" stroke-width="2"/>
+  <g text-anchor="middle" class="step">
+    <text x="94" y="196">요구사항</text><text x="282" y="196">배합개발</text>
+    <text x="470" y="196">Lab평가</text><text x="658" y="196">Pilot</text>
+    <text x="846" y="196">고객평가</text><text x="1034" y="196">양산</text>
+  </g>
+  <path d="M658 214v31" fill="none" stroke="#42628a" stroke-width="1.5"/>
+  <path d="M846 214v20h70v11" fill="none" stroke="#70558c" stroke-width="1.5"/>
+  <rect x="542" y="245" width="232" height="58" rx="8" fill="#eef4fc" stroke="#b5c8e0"/>
+  <rect x="790" y="245" width="252" height="58" rx="8" fill="#f4f0fa" stroke="#c9b9db"/>
+  <g text-anchor="middle" class="current">
+    <text x="658" y="280">PAM 지력증강제</text>
+    <text x="916" y="269">LFP 양극재 슬러리</text>
+    <text x="916" y="291">오븐용 세척제</text>
+  </g>
+</svg>

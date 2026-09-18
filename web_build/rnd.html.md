@@ -9,8 +9,6 @@ Research & Development
 
 ## 아이디어에서 현장 적용까지
 
-주요 개발 부문의 현재 진행 단계
-
 ![제품 개발 파이프라인. DEVELOPMENT: 01 요구사항, 02 배합개발. VALIDATION: 03 Lab평가, 04 Pilot. INDUSTRIALIZATION: 05 고객평가, 06 양산. PAM 지력증강제는 04 Pilot, LFP 양극재 슬러리와 오븐용 세척제는 05 고객평가 중입니다.](http://www.chemizone.co.kr/assets/rnd-pipeline-desktop.svg?v=2617890b5b99)  기존 기술의 응용에서 시작해, 단계별 검증을 거쳐 현장 적용으로 이어갑니다.
 
 From Experience to New Applications

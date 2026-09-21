@@ -31,11 +31,11 @@
 - [기술 블로그 목록](http://www.chemizone.co.kr/blog.html.md): 게시된 기술 글 목록.
 - [MCC·MCE와 코팅 방법의 차이: Dipping·Spray·PCM 선택 가이드](http://www.chemizone.co.kr/blog-coating-methods.html.md): 해당 기술 글의 본문과 비교표.
 - [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지](http://www.chemizone.co.kr/blog-coating-performance.html.md): 해당 기술 글의 본문과 비교표.
-- [친환경 비브롬계 난연제(Non-Br)의 소화 원리와 특징 비교](http://www.chemizone.co.kr/blog-flame-retardants.html.md): 해당 기술 글의 본문과 비교표.
-- [금속 부품 세척 공정에서 유기 알카리 세척제 선택 가이드](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
+- [APP와 MCA 난연제의 차이: 작용 원리와 수지 배합의 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html.md): 해당 기술 글의 본문과 비교표.
+- [금속 부품 세척제 선택: 유기알칼리 세정과 소재·설비별 관리](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지](http://www.chemizone.co.kr/blog-metal-surface-treatment.html.md): 해당 기술 글의 본문과 비교표.
 - [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html.md): 해당 기술 글의 본문과 비교표.
-- [울트라마린 블루 안료(PB29)의 결정 구조와 응용 특성](http://www.chemizone.co.kr/blog-ultramarine-pigments.html.md): 해당 기술 글의 본문과 비교표.
+- [울트라마린 블루 PB29: 색상·분산·내산성을 함께 보는 안료 선정법](http://www.chemizone.co.kr/blog-ultramarine-pigments.html.md): 해당 기술 글의 본문과 비교표.
 
 ## Optional
 

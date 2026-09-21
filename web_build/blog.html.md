@@ -7,6 +7,46 @@ Technical Blog
 
 케미존의 전문 엔지니어와 연구원들이 공유하는 고기능성 화학 기술 분석 리포트입니다.
 
+2026-09-21 세척 및 방청 가이드
+
+## [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
+
+철의 녹 발생 원리와 방청유의 역할을 설명하고, 잔류 수분·결로·도포 누락 사례를 통해 유성 방청유와 수용성 공정 방청제의 선택 기준을 알아봅니다.
+
+[#방청유](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%A9%EC%B2%AD%EC%9C%A0)[#녹 발생](http://www.chemizone.co.kr/blog.html?tag=%EB%85%B9%20%EB%B0%9C%EC%83%9D)[#부식](http://www.chemizone.co.kr/blog.html?tag=%EB%B6%80%EC%8B%9D)[#결로](http://www.chemizone.co.kr/blog.html?tag=%EA%B2%B0%EB%A1%9C)[#수용성 방청제](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%9A%A9%EC%84%B1%20%EB%B0%A9%EC%B2%AD%EC%A0%9C)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
+
+[기사 전체 보기 →](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
+
+2026-09-21 표면처리 공정 가이드
+
+## [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
+
+탈지 세정·수세·표면 조정·피막·도장이 맡는 역할을 구분하고, 도장 박리와 알루미늄 핀재의 사례로 공정 관리 포인트와 BIOCLE·BIOCOAT 선택 기준을 살펴봅니다.
+
+[#금속 표면처리](http://www.chemizone.co.kr/blog.html?tag=%EA%B8%88%EC%86%8D%20%ED%91%9C%EB%A9%B4%EC%B2%98%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#화성피막](http://www.chemizone.co.kr/blog.html?tag=%ED%99%94%EC%84%B1%ED%94%BC%EB%A7%89)[#도장](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EC%9E%A5)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+[기사 전체 보기 →](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
+
+2026-09-21 코팅 기술 가이드
+
+## [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지](http://www.chemizone.co.kr/blog-coating-performance.html)
+
+코팅의 성능은 한 가지 시험값으로 설명되지 않습니다. 친수성·내식성·도막취·열교환효율·항균성·색상을 구분하고 실제 사용 조건에서 함께 평가하는 방법을 알아봅니다.
+
+[#코팅 성능](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EC%84%B1%EB%8A%A5)[#친수성](http://www.chemizone.co.kr/blog.html?tag=%EC%B9%9C%EC%88%98%EC%84%B1)[#내식성](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%8B%9D%EC%84%B1)[#도막취](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EB%A7%89%EC%B7%A8)[#열교환효율](http://www.chemizone.co.kr/blog.html?tag=%EC%97%B4%EA%B5%90%ED%99%98%ED%9A%A8%EC%9C%A8)[#항균성](http://www.chemizone.co.kr/blog.html?tag=%ED%95%AD%EA%B7%A0%EC%84%B1)[#색상](http://www.chemizone.co.kr/blog.html?tag=%EC%83%89%EC%83%81)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+[기사 전체 보기 →](http://www.chemizone.co.kr/blog-coating-performance.html)
+
+2026-09-21 코팅 기술 가이드
+
+## [MCC·MCE와 코팅 방법의 차이: Dipping·Spray·PCM 선택 가이드](http://www.chemizone.co.kr/blog-coating-methods.html)
+
+MCC와 MCE는 열교환기의 종류이고, Dipping과 Spray는 도포 방법입니다. PCM 선도장과 Roll coat의 관계까지 정리해 소재·형상·생산 단계에 맞는 공정 선택을 돕습니다.
+
+[#코팅 방법](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EB%B0%A9%EB%B2%95)[#MCC](http://www.chemizone.co.kr/blog.html?tag=MCC)[#MCE](http://www.chemizone.co.kr/blog.html?tag=MCE)[#Dipping](http://www.chemizone.co.kr/blog.html?tag=Dipping)[#Spray](http://www.chemizone.co.kr/blog.html?tag=Spray)[#PCM](http://www.chemizone.co.kr/blog.html?tag=PCM)[#Roll coat](http://www.chemizone.co.kr/blog.html?tag=Roll%20coat)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+[기사 전체 보기 →](http://www.chemizone.co.kr/blog-coating-methods.html)
+
 2026-07-08 난연제 솔루션
 
 ## [친환경 비브롬계 난연제(Non-Br)의 소화 원리와 특징 비교](http://www.chemizone.co.kr/blog-flame-retardants.html)
@@ -39,11 +79,11 @@ Technical Blog
 
 ### 최근 작성된 기사
 
-- [친환경 비브롬계 난연제(Non-Br)의 소화 원리와 특징 비교 2026.07.08](http://www.chemizone.co.kr/blog-flame-retardants.html)
+- [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택 2026.09.21](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
-- [금속 부품 세척 공정에서 유기 알카리 세척제 선택 가이드 2026.07.05](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
+- [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지 2026.09.21](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
-- [울트라마린 블루 안료(PB29)의 결정 구조와 응용 특성 2026.06.30](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
+- [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지 2026.09.21](http://www.chemizone.co.kr/blog-coating-performance.html)
 
 ### 안내 및 참고
 

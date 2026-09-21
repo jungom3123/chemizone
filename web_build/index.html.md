@@ -67,35 +67,35 @@ Technical Blog
 
 ## 최신 화학 기술 인사이트
 
-2026-07-08 난연제 솔루션
+2026-09-21 세척 및 방청 가이드
 
-### [친환경 비브롬계 난연제(Non-Br)의 소화 원리와 특징 비교](http://www.chemizone.co.kr/blog-flame-retardants.html)
+### [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
-최근 유럽 등 해외 환경 규제(RoHS, REACH) 강화에 따라 핵심 원료로 떠오른 APP, MCA 등 친환경 비브롬계 난연제의 소화 원리와 수지 적용 특성을 비교합니다.
+철의 녹 발생 원리와 방청유의 역할을 설명하고, 잔류 수분·결로·도포 누락 사례를 통해 유성 방청유와 수용성 공정 방청제의 선택 기준을 알아봅니다.
 
-[#비브롬계 난연제](http://www.chemizone.co.kr/blog.html?tag=%EB%B9%84%EB%B8%8C%EB%A1%AC%EA%B3%84%20%EB%82%9C%EC%97%B0%EC%A0%9C)[#APP](http://www.chemizone.co.kr/blog.html?tag=APP)[#MCA](http://www.chemizone.co.kr/blog.html?tag=MCA)[#폴리인산암모늄](http://www.chemizone.co.kr/blog.html?tag=%ED%8F%B4%EB%A6%AC%EC%9D%B8%EC%82%B0%EC%95%94%EB%AA%A8%EB%8A%84)[#멜라민 시아누레이트](http://www.chemizone.co.kr/blog.html?tag=%EB%A9%9C%EB%9D%BC%EB%AF%BC%20%EC%8B%9C%EC%95%84%EB%88%84%EB%A0%88%EC%9D%B4%ED%8A%B8)[#인계 난연제](http://www.chemizone.co.kr/blog.html?tag=%EC%9D%B8%EA%B3%84%20%EB%82%9C%EC%97%B0%EC%A0%9C)[#질소계 난연제](http://www.chemizone.co.kr/blog.html?tag=%EC%A7%88%EC%86%8C%EA%B3%84%20%EB%82%9C%EC%97%B0%EC%A0%9C)[#친환경 플라스틱](http://www.chemizone.co.kr/blog.html?tag=%EC%B9%9C%ED%99%98%EA%B2%BD%20%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1)
+[#방청유](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%A9%EC%B2%AD%EC%9C%A0)[#녹 발생](http://www.chemizone.co.kr/blog.html?tag=%EB%85%B9%20%EB%B0%9C%EC%83%9D)[#부식](http://www.chemizone.co.kr/blog.html?tag=%EB%B6%80%EC%8B%9D)[#결로](http://www.chemizone.co.kr/blog.html?tag=%EA%B2%B0%EB%A1%9C)[#수용성 방청제](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%9A%A9%EC%84%B1%20%EB%B0%A9%EC%B2%AD%EC%A0%9C)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
 
-[자세히 읽기 →](http://www.chemizone.co.kr/blog-flame-retardants.html)
+[자세히 읽기 →](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
-2026-07-05 세척 및 방청 가이드
+2026-09-21 표면처리 공정 가이드
 
-### [금속 부품 세척 공정에서 유기 알카리 세척제 선택 가이드](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
+### [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
-가공 후 얼룩이 발생하지 않는 유기 알카리성 세척제의 장점과 스프레이/초음파 세정기 적용 시 온도 및 농도 조건 관리 방안을 기술적으로 제시합니다.
+탈지 세정·수세·표면 조정·피막·도장이 맡는 역할을 구분하고, 도장 박리와 알루미늄 핀재의 사례로 공정 관리 포인트와 BIOCLE·BIOCOAT 선택 기준을 살펴봅니다.
 
-[#산업용 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#알카리 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%95%8C%EC%B9%B4%EB%A6%AC%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#유기 알카리](http://www.chemizone.co.kr/blog.html?tag=%EC%9C%A0%EA%B8%B0%20%EC%95%8C%EC%B9%B4%EB%A6%AC)[#백화 방지](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%B1%ED%99%94%20%EB%B0%A9%EC%A7%80)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)[#금속 탈지](http://www.chemizone.co.kr/blog.html?tag=%EA%B8%88%EC%86%8D%20%ED%83%88%EC%A7%80)[#초음파 세정](http://www.chemizone.co.kr/blog.html?tag=%EC%B4%88%EC%9D%8C%ED%8C%8C%20%EC%84%B8%EC%A0%95)[#방청제](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%A9%EC%B2%AD%EC%A0%9C)
+[#금속 표면처리](http://www.chemizone.co.kr/blog.html?tag=%EA%B8%88%EC%86%8D%20%ED%91%9C%EB%A9%B4%EC%B2%98%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#화성피막](http://www.chemizone.co.kr/blog.html?tag=%ED%99%94%EC%84%B1%ED%94%BC%EB%A7%89)[#도장](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EC%9E%A5)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
 
-[자세히 읽기 →](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
+[자세히 읽기 →](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
-2026-06-30 안료 & 염료 분석
+2026-09-21 코팅 기술 가이드
 
-### [울트라마린 블루 안료(PB29)의 결정 구조와 응용 특성](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
+### [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지](http://www.chemizone.co.kr/blog-coating-performance.html)
 
-플라스틱 수지 배합과 잉크 제조에 사용되는 울트라마린 블루 무기 안료의 특성, Nubiola 안료 라인업 스펙 분석, 내산성 및 은폐력에 관해 자세히 다룹니다.
+친수성부터 도막취·항균성까지, 코팅의 여섯 가지 성능과 열교환기 적용 시 확인할 평가 기준을 정리합니다.
 
-[#울트라마린 블루](http://www.chemizone.co.kr/blog.html?tag=%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%A6%B0%20%EB%B8%94%EB%A3%A8)[#PB29](http://www.chemizone.co.kr/blog.html?tag=PB29)[#무기 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%AC%B4%EA%B8%B0%20%EC%95%88%EB%A3%8C)[#Nubiola](http://www.chemizone.co.kr/blog.html?tag=Nubiola)[#Nubix](http://www.chemizone.co.kr/blog.html?tag=Nubix)[#내산성 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%82%B0%EC%84%B1%20%EC%95%88%EB%A3%8C)[#소달라이트 구조](http://www.chemizone.co.kr/blog.html?tag=%EC%86%8C%EB%8B%AC%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%EA%B5%AC%EC%A1%B0)[#플라스틱 착색](http://www.chemizone.co.kr/blog.html?tag=%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%20%EC%B0%A9%EC%83%89)
+[#코팅 성능](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EC%84%B1%EB%8A%A5)[#친수성](http://www.chemizone.co.kr/blog.html?tag=%EC%B9%9C%EC%88%98%EC%84%B1)[#내식성](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%8B%9D%EC%84%B1)[#도막취](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EB%A7%89%EC%B7%A8)[#열교환효율](http://www.chemizone.co.kr/blog.html?tag=%EC%97%B4%EA%B5%90%ED%99%98%ED%9A%A8%EC%9C%A8)[#항균성](http://www.chemizone.co.kr/blog.html?tag=%ED%95%AD%EA%B7%A0%EC%84%B1)[#색상](http://www.chemizone.co.kr/blog.html?tag=%EC%83%89%EC%83%81)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
 
-[자세히 읽기 →](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
+[자세히 읽기 →](http://www.chemizone.co.kr/blog-coating-performance.html)
 
 ## 케미존과 함께 새로운 화학 파트너십을 시작하세요
 

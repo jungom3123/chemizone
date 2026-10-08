@@ -1,0 +1,86 @@
+{
+  "conditions": "1440x960 Chromium; fresh context; localhost HTTP without compression; external resources blocked; input event through synchronous layout, 48 samples",
+  "baseline": {
+    "initial_bytes": 535016,
+    "initial_cards": 422,
+    "resources": [
+      {
+        "path": "/products.html",
+        "bytes": 180398
+      },
+      {
+        "path": "/css/style.css?v=14e026beda7a",
+        "bytes": 30147
+      },
+      {
+        "path": "/assets/chemizone_logo.png",
+        "bytes": 3036
+      },
+      {
+        "path": "/js/app.js?v=9c4dc63aa3fe",
+        "bytes": 29766
+      },
+      {
+        "path": "/js/products_data.js?v=6682c8810003",
+        "bytes": 291003
+      },
+      {
+        "path": "/assets/icons/chevron-down.svg",
+        "bytes": 335
+      },
+      {
+        "path": "/assets/icons/check.svg",
+        "bytes": 331
+      }
+    ],
+    "search_samples": 48,
+    "search_median_ms": 8.2,
+    "search_p95_ms": 46.3
+  },
+  "current": {
+    "initial_bytes": 404017,
+    "initial_cards": 24,
+    "resources": [
+      {
+        "path": "/products.html",
+        "bytes": 181264
+      },
+      {
+        "path": "/css/style.css?v=f8b9c1155132",
+        "bytes": 32816
+      },
+      {
+        "path": "/assets/chemizone_logo.png",
+        "bytes": 3036
+      },
+      {
+        "path": "/js/products_data.js?v=e3c277d6dc7a",
+        "bytes": 143459
+      },
+      {
+        "path": "/js/app.js?v=3fb09f93e0a9",
+        "bytes": 21708
+      },
+      {
+        "path": "/js/catalog-search.js?v=0d513872d2d7",
+        "bytes": 2925
+      },
+      {
+        "path": "/js/catalog.js?v=986878a10630",
+        "bytes": 18173
+      },
+      {
+        "path": "/assets/icons/check.svg",
+        "bytes": 316
+      },
+      {
+        "path": "/assets/icons/chevron-down.svg",
+        "bytes": 320
+      }
+    ],
+    "search_samples": 48,
+    "search_median_ms": 5.5,
+    "search_p95_ms": 7.4
+  },
+  "transfer_reduction_percent": 24.5
+}

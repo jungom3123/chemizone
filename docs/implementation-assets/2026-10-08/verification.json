@@ -1,0 +1,57 @@
+[
+  {
+    "check": "build_site",
+    "exit_code": 0,
+    "seconds": 4.55
+  },
+  {
+    "check": "test_build_site",
+    "exit_code": 0,
+    "seconds": 45.02
+  },
+  {
+    "check": "test_catalog_search",
+    "exit_code": 0,
+    "seconds": 0.11
+  },
+  {
+    "check": "verify_category_model",
+    "exit_code": 0,
+    "seconds": 0.11
+  },
+  {
+    "check": "verify_blog",
+    "exit_code": 0,
+    "seconds": 8.9
+  },
+  {
+    "check": "verify_admin",
+    "exit_code": 0,
+    "seconds": 90.85
+  },
+  {
+    "check": "verify_contact_form",
+    "exit_code": 0,
+    "seconds": 29.3
+  },
+  {
+    "check": "verify_catalog_cleanup",
+    "exit_code": 0,
+    "seconds": 9.27
+  },
+  {
+    "check": "verify_llm_resources",
+    "exit_code": 0,
+    "seconds": 9.56
+  },
+  {
+    "check": "test_catalog_browser",
+    "exit_code": 0,
+    "seconds": 9.54
+  },
+  {
+    "check": "package_cafe24",
+    "exit_code": 0,
+    "seconds": 5.35
+  }
+]

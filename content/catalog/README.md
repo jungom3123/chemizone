@@ -1,6 +1,6 @@
 # 제품 카탈로그 관리
 
-`products.json`은 검토한 개별 제품의 원본이다. `web_build/js/products_data.js`는 생성 결과이므로 직접 수정하지 않는다.
+`products.json`은 검토한 개별 제품의 원본이다. `web_build/js/products_data.js`(검색 요약)와 `web_build/js/products-details.json`(원본 상세)은 생성 결과이므로 직접 수정하지 않는다.
 
 - 제품 데이터에는 실제 제품명·등급과 사양 또는 구체적인 사용 설명이 있어야 한다.
 - `recordType`은 `product`만 허용한다. 6개 대분류는 제품의 category 속성으로 기록한다.
@@ -13,9 +13,9 @@
 공개 파일과 LLM 문서 갱신:
 
 ```powershell
-python scripts/build_llm_resources.py
+python scripts/build_site.py
 ```
 
-이 명령은 제품 원본 검증 → JS 데이터 생성 → 초기 HTML과 Markdown 생성 순서로 실행한다. 블로그의 build 명령도 이 절차를 호출한다. 배포 ZIP은 `python scripts/package_cafe24.py`로 다시 생성한다.
+이 명령은 전체 원본 검증 → 임시 HTML·JS·JSON·Markdown 생성 → 결과 검사 → 공개 폴더 교체 순서로 실행한다. 기존 개별 빌드 명령도 같은 진입점을 호출한다. 배포 ZIP은 `python scripts/package_cafe24.py`로 다시 생성한다.
 
 이번 정리 내역은 `production_artifacts/catalog-cleanup.json`에 기록했다. 기존 원본 문서 자체는 보존했다.

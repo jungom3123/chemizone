@@ -2,10 +2,72 @@
 
 원문: [회사 소개](http://www.chemizone.co.kr/about.html)
 
-About Us  
+About Us
 
 
-(주)케미존은 최고의 화학 기술 솔루션을 제공하는 신뢰의 파트너입니다.
+취급 분야를 살펴보고, 소재와 공정에 맞는 제품 검토를 준비하세요.
+
+Business Areas
+
+## 취급 제품과 지원 범위
+
+### 표면처리제
+
+Biocle 세척제·방청제와 Biocoat 비철금속 내식·친수 도료를 함께 살펴보세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=surface)
+
+### 난연제 / 방염제
+
+수지용 브롬계·비브롬계 난연제와 수용성 방염 가공 처방액을 확인하세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=flame)
+
+### 무기안료
+
+울트라마린, 산화철, 복합 무기안료 등 제품별 색상과 공개 사양을 살펴보세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=inorganic)
+
+### 유기안료
+
+플라스틱, 도료, 잉크 등에 적용하는 유기안료의 등급별 특성을 확인하세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=organic)
+
+### 염료
+
+용제 염료, 분산 염료 등 용도에 맞는 등급과 색상 정보를 확인하세요.
+
+[제품 보기](http://www.chemizone.co.kr/products.html?category=dye)
+
+Product Selection
+
+## 제품 검토에 필요한 정보
+
+등급명을 몰라도 괜찮습니다. 사용 환경과 필요한 조건을 정리해 주세요.
+
+### 적용 소재
+
+금속의 종류나 사용하는 수지, 도료·잉크 등 적용 대상을 알려주세요.
+
+### 공정 조건
+
+세척 방식, 사용 온도, 건조 조건 등 현재 공정의 조건을 정리해 주세요.
+
+### 목표 성능
+
+세척·방청·코팅·난연·착색에서 필요한 특성과 현재 문제를 알려주세요.
+
+### 필요한 수량
+
+시험용인지 생산용인지, 검토 수량과 희망 일정을 함께 알려주세요.
+
+## 케미존 소개
+
+케미존은 산업용 세척제·방청제, 비철금속 코팅제, 난연제, 안료와 염료를 취급하는 화학 제품 기업입니다.
+
+대표이사 인사말 원문
 
 ## 케미칼의 무한지대(Zone)
 무한한 가능성을 지닌 파트너가 되겠습니다.
@@ -36,7 +98,7 @@ About Us
 
 - 무기안료 & 염료
 
-Our Offices  
+Our Offices
 
 ## 회사 오시는 길
 

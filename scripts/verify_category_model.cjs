@@ -14,7 +14,8 @@ vm.runInContext(read('web_build/js/products_data.js') + '\n' + categoryHelpers, 
 const filter = category => vm.runInContext(`PRODUCTS_DATA.filter(p => matchesCategory(p, ${JSON.stringify(category)})).map(p => p.id)`, context);
 const resolve = query => vm.runInContext(`resolveCategory(new URLSearchParams(${JSON.stringify(query)}))`, context);
 assert.equal(tree.length, 5);
-assert.deepEqual(JSON.parse(vm.runInContext('JSON.stringify(PRODUCTS_DATA)', context)), source);
+assert.deepEqual(Object.values(JSON.parse(read('web_build/js/products-details.json'))), source);
+assert.deepEqual(JSON.parse(vm.runInContext('JSON.stringify(PRODUCTS_DATA.map(({id,grade,category})=>({id,grade,category})))', context)), source.map(({id,grade,category})=>({id,grade,category})));
 const all = Array.from(filter('all'));
 const groups = tree.map(item => Array.from(filter(item.id)));
 assert.equal(all.length, 422);

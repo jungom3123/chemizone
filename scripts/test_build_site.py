@@ -1,0 +1,197 @@
+"""Build publication regressions. All experiments use isolated copies."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def hashes(folder):
+    return {p.relative_to(folder).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in folder.rglob('*') if p.is_file()}
+
+class BuildPublicationTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = TemporaryDirectory(prefix='chemizone-build-test-')
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        for name in ['scripts', 'content', 'web_build', 'templates']:
+            shutil.copytree(ROOT/name, self.root/name, ignore=shutil.ignore_patterns('__pycache__'))
+
+    def test_invalid_research_keeps_previous_output(self):
+        post = next((self.root/'content/blog').glob('blog-*.json'))
+        data = json.loads(post.read_text(encoding='utf-8'))
+        data['title'] = 'Changed title before downstream failure'
+        post.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+        research = self.root/'content/research/page.json'
+        data = json.loads(research.read_text(encoding='utf-8'))
+        data['title'] = ''
+        research.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+        before = hashes(self.root/'web_build')
+        result = subprocess.run([sys.executable, 'scripts/build_blog.py', 'build'],
+                                cwd=self.root, capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(before, hashes(self.root/'web_build'),
+                         'Failed builds must leave every previous output byte unchanged')
+
+    def test_invalid_product_and_blog_keep_output(self):
+        for relative, change in [
+            ('content/catalog/products.json', lambda data: data[0].update(grade='')),
+            ('content/blog/blog-flame-retardants.json', lambda data: data.update(title=''))]:
+            with self.subTest(relative=relative):
+                path=self.root/relative;original=path.read_bytes()
+                data=json.loads(original);change(data)
+                path.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
+                before=hashes(self.root/'web_build')
+                result=subprocess.run([sys.executable,'scripts/build_site.py'],cwd=self.root,capture_output=True)
+                self.assertNotEqual(result.returncode,0)
+                self.assertEqual(before,hashes(self.root/'web_build'))
+                path.write_bytes(original)
+
+    def test_generation_failure_keeps_output(self):
+        import build_site
+        from unittest.mock import patch
+        before=hashes(self.root/'web_build')
+        with patch('build_research.render',side_effect=RuntimeError('injected renderer failure')):
+            with self.assertRaises(RuntimeError):
+                build_site.build_site(self.root)
+        self.assertEqual(before,hashes(self.root/'web_build'))
+
+    def test_publication_failure_restores_output(self):
+        import build_site
+        import site_transaction as tx
+        from unittest.mock import patch
+        before=hashes(self.root/'web_build')
+        original=tx.os.replace
+        def fail_stage(source,target):
+            if Path(source).name=='web_build' and Path(source).parent.name.startswith('site-') and Path(target)==self.root/'web_build':
+                raise PermissionError('injected promotion failure')
+            return original(source,target)
+        with patch.object(tx.os,'replace',side_effect=fail_stage):
+            with self.assertRaises(PermissionError):
+                build_site.build_site(self.root)
+        self.assertEqual(before,hashes(self.root/'web_build'))
+        self.assertFalse((self.root/'production_artifacts/publication.json').exists())
+
+    def test_interrupted_publication_recovers_old_output(self):
+        import site_transaction as tx
+        before=hashes(self.root/'web_build')
+        area=self.root/'production_artifacts/builds/interrupted';area.mkdir(parents=True)
+        backup=area/'backup';stage=area/'stage'
+        shutil.copytree(self.root/'web_build',stage)
+        (stage/'index.html').write_text('Incomplete new site',encoding='utf-8')
+        (self.root/'web_build').rename(backup)
+        stage.rename(self.root/'web_build')
+        journal={'phase':'prepared','entries':[{'target':'web_build','stage':str(stage.relative_to(self.root)),'backup':str(backup.relative_to(self.root)),'existed':True}]}
+        (self.root/'production_artifacts/publication.json').write_text(json.dumps(journal),encoding='utf-8')
+        with tx.project_lock(self.root):
+            tx.recover_publication(self.root)
+        self.assertEqual(before,hashes(self.root/'web_build'))
+
+    def test_committed_publication_retains_new_output(self):
+        import site_transaction as tx
+        area=self.root/'production_artifacts/builds/committed';area.mkdir(parents=True)
+        shutil.copytree(self.root/'web_build',area/'backup')
+        (self.root/'web_build/index.html').write_text('Committed output',encoding='utf-8')
+        journal={'phase':'committed','entries':[{'target':'web_build','stage':str((area/'stage').relative_to(self.root)),'backup':str((area/'backup').relative_to(self.root)),'existed':True}]}
+        (self.root/'production_artifacts/publication.json').write_text(json.dumps(journal),encoding='utf-8')
+        with tx.project_lock(self.root):
+            tx.recover_publication(self.root)
+        self.assertEqual((self.root/'web_build/index.html').read_text(encoding='utf-8'),'Committed output')
+
+    def test_lock_rejects_other_process(self):
+        from site_transaction import project_lock
+        program="import sys;sys.path.insert(0,sys.argv[1]);from site_transaction import project_lock\nwith project_lock(sys.argv[2]): print('unexpected acquisition')"
+        with project_lock(self.root):
+            with project_lock(self.root): pass
+            result=subprocess.run([sys.executable,'-c',program,str(ROOT/'scripts'),str(self.root)],capture_output=True)
+        self.assertNotEqual(result.returncode,0)
+        self.assertIn(b'BuildBusyError',result.stderr)
+
+    def test_zip_validation_failure_preserves_previous_package(self):
+        import package_cafe24
+        from unittest.mock import patch
+        folder=self.root/'production_artifacts/cafe24';folder.mkdir(parents=True)
+        (folder/'chemizone-cafe24-site.zip').write_bytes(b'previous archive')
+        (folder/'upload-manifest.json').write_bytes(b'previous manifest')
+        before=hashes(folder)
+        web_before=hashes(self.root/'web_build')
+        source=self.root/'content/research/page.json'
+        data=json.loads(source.read_text(encoding='utf-8'));data['title']='Changed research title'
+        source.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
+        with patch.object(package_cafe24,'validate_archive',side_effect=ValueError('injected zip check failure')):
+            with self.assertRaises(ValueError):
+                package_cafe24.package(self.root)
+        self.assertEqual(before,hashes(folder))
+        self.assertEqual(web_before,hashes(self.root/'web_build'))
+
+    def test_partial_package_promotion_restores_all_outputs(self):
+        import package_cafe24
+        import site_transaction as tx
+        from unittest.mock import patch
+        folder=self.root/'production_artifacts/cafe24';folder.mkdir(parents=True)
+        (folder/'chemizone-cafe24-site.zip').write_bytes(b'old archive')
+        (folder/'upload-manifest.json').write_bytes(b'old manifest')
+        before=hashes(folder);web_before=hashes(self.root/'web_build')
+        original=tx.os.replace
+        def fail_manifest(source,target):
+            if Path(source).name=='manifest.json' and Path(target).name=='upload-manifest.json':
+                raise PermissionError('injected manifest promotion failure')
+            return original(source,target)
+        with patch.object(tx.os,'replace',side_effect=fail_manifest):
+            with self.assertRaises(PermissionError): package_cafe24.package(self.root)
+        self.assertEqual(before,hashes(folder))
+        self.assertEqual(web_before,hashes(self.root/'web_build'))
+
+    def test_interrupted_creation_removes_new_target(self):
+        import site_transaction as tx
+        area=self.root/'production_artifacts/builds/interrupted-new';area.mkdir(parents=True)
+        target=self.root/'production_artifacts/cafe24/chemizone-cafe24-site.zip'
+        target.parent.mkdir(parents=True);target.write_bytes(b'incomplete first archive')
+        journal={'phase':'prepared','entries':[{'target':str(target.relative_to(self.root)),
+            'stage':str((area/'stage').relative_to(self.root)),
+            'backup':str((area/'backup').relative_to(self.root)),'existed':False}]}
+        (self.root/'production_artifacts/publication.json').write_text(json.dumps(journal),encoding='utf-8')
+        with tx.project_lock(self.root): tx.recover_publication(self.root)
+        self.assertFalse(target.exists())
+
+    def test_first_page_static_cards_preserve_tags(self):
+        import build_site
+        from bs4 import BeautifulSoup
+        source=self.root/'content/catalog/products.json'
+        data=json.loads(source.read_text(encoding='utf-8'));data[0]['tags']=['검토용 태그']
+        source.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
+        build_site.build_site(self.root)
+        soup=BeautifulSoup((self.root/'web_build/products.html').read_text(encoding='utf-8'),'html.parser')
+        self.assertEqual(soup.select_one('.product-card .content-tag').get_text(),'#검토용 태그')
+
+    def test_committed_cleanup_failure_does_not_report_build_failure(self):
+        import build_site
+        import site_transaction as tx
+        from unittest.mock import patch
+        remove=tx._remove
+        def busy_backup(root,path):
+            if path.name=='0' and path.parent.name.startswith('publish-'):
+                raise PermissionError('backup is temporarily held by another program')
+            return remove(root,path)
+        with patch.object(tx,'_remove',side_effect=busy_backup):
+            result=build_site.build_site(self.root)
+        self.assertTrue(result['published'])
+        journal=self.root/'production_artifacts/publication.json'
+        self.assertEqual(json.loads(journal.read_text(encoding='utf-8'))['phase'],'committed')
+        with tx.project_lock(self.root): tx.recover_publication(self.root)
+        self.assertFalse(journal.exists())
+
+    def test_repeat_build_is_byte_identical(self):
+        import build_site
+        build_site.build_site(self.root)
+        before=hashes(self.root/'web_build')
+        build_site.build_site(self.root)
+        self.assertEqual(before,hashes(self.root/'web_build'))
+
+if __name__ == '__main__':
+    unittest.main()

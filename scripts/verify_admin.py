@@ -85,7 +85,7 @@ def run():
                 invalid=json.loads(json.dumps(saved));invalid['projects'].append(dict(invalid['projects'][0]))
                 request('/api/research/save',{'id':'research','revision':result['revision'],'item':invalid},expected=400)
                 request('/api/research/delete',{'id':'research','revision':result['revision']},expected=400)
-                with patch.object(research,'build',side_effect=RuntimeError('intentional research builder failure')):
+                with patch.object(research,'render',side_effect=RuntimeError('intentional research builder failure')):
                     request('/api/research/save',{'id':'research','revision':result['revision'],'item':baseline},expected=500)
                 after={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ['content','web_build'] for p in (root/folder).rglob('*') if p.is_file()}
                 assert before==after,'Research transaction did not roll back exactly'

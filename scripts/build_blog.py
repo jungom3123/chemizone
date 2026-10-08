@@ -55,7 +55,7 @@ def save_draft(slug,title,published_at):
     return path
 
 
-def render_post(post,origin):
+def render_post(post,origin,template=None):
     url=urljoin(origin+'/',post['slug']+'.html')
     structured={
         '@context':'https://schema.org','@type':'BlogPosting',
@@ -64,7 +64,7 @@ def render_post(post,origin):
         'mainEntityOfPage':{'@type':'WebPage','@id':url}
     }
     related=''.join('<li class="widget-post-item"><a href="'+escape(item['href'],quote=True)+'"><span class="widget-post-title">'+escape(item['label'])+'</span></a></li>' for item in post['relatedProducts'])
-    rendered=Template(TEMPLATE.read_text(encoding='utf-8')).substitute(
+    rendered=Template((template or TEMPLATE).read_text(encoding='utf-8')).substitute(
         title=escape(post['title']),description=escape(post['description'],quote=True),
         keywords=escape(', '.join(post['keywords']),quote=True),canonical=escape(url,quote=True),
         slug=post['slug'],category=escape(post['category']),published_at=escape(post['publishedAt'],quote=True),
@@ -95,8 +95,10 @@ def card(post,home=False):
 </div></article>'''
 
 
-def build():
-    import build_llm_resources as llm
+def render(root, web, origin):
+    WEB = web
+    CONTENT = root/'content/blog'
+    TEMPLATE = root/'templates/blog-post.html'
     posts=[]
     for path in sorted(CONTENT.glob('blog-*.json')):
         post=validate_post(json.loads(path.read_text(encoding='utf-8')))
@@ -104,9 +106,8 @@ def build():
         if post['draft']:continue
         posts.append(post)
     posts.sort(key=lambda item:(item['publishedAt'][:10],item['slug']),reverse=True)
-    origin=llm.configured_origin()
     # Validate and render all records before writing any output.
-    rendered={post['slug']:render_post(post,origin) for post in posts}
+    rendered={post['slug']:render_post(post,origin,TEMPLATE) for post in posts}
     # Remove obsolete generated pages for deleted or unpublished sources.
     for path in WEB.glob('blog-*.html'):
         if path.stem not in rendered:
@@ -152,8 +153,12 @@ def build():
         existing[filename].find('{'+ns+'}lastmod').text=date.today().isoformat()
     ET.indent(sitemap,space='  ')
     sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
-    llm.build(origin)
     print(f'Published {len(posts)} posts; rebuilt home, blog list, sitemap and LLM documents.')
+
+
+def build():
+    from build_site import build_site
+    return build_site(ROOT)
 
 
 if __name__=='__main__':

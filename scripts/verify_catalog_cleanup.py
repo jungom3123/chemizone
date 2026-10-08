@@ -1,3 +1,5 @@
+import os
+BASE = os.environ.get('CHEMIZONE_TEST_ORIGIN', 'http://127.0.0.1:8765')
 from pathlib import Path
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright,expect
@@ -25,32 +27,35 @@ with sync_playwright() as p:
  errors=[]; page.on('pageerror',lambda e:errors.append(str(e)))
  for width in [1440,390]:
   page.set_viewport_size({'width':width,'height':960})
-  page.goto('http://127.0.0.1:8765/products.html',wait_until='networkidle')
-  expect(page.locator('.product-card')).to_have_count(len(products))
+  page.goto(BASE+'/products.html',wait_until='networkidle')
+  expect(page.locator('.product-card')).to_have_count(min(24,len(products)))
   for button in page.locator('.filter-btn').all():
    button.click()
    category=button.get_attribute('data-category')
    expected=sum(matches(x,category) for x in products)
-   expect(page.locator('.product-card')).to_have_count(expected)
+   expect(page.locator('.product-card')).to_have_count(min(24,expected))
   page.locator('#filter-all').click()
   for grade in ['ND - 812 [JAPAN]','190ED','Oil Yellow 5001','BIOCLE - 7D']:
    page.locator('#product-search').fill(grade)
-   page.get_by_role('button',name=grade+' 상세 보기',exact=True).click()
+   page.get_by_role('link',name=grade+' 상세 보기',exact=True).click()
    dialog=page.get_by_role('dialog')
+   expect(dialog.locator('.modal-grade')).to_be_visible()
    assert dialog.evaluate('(e)=>e.scrollWidth<=e.clientWidth')
    for section in dialog.locator('.modal-section').all():
     if section.locator('.modal-table').count():assert section.locator('td').count()>0
    if grade=='BIOCLE - 7D':assert '제품 세부 스펙' not in dialog.inner_text()
    if grade=='ND - 812 [JAPAN]':page.screenshot(path=f'production_artifacts/design-qa/real-product-{width}.png')
    page.keyboard.press('Escape')
-  page.goto('http://127.0.0.1:8765/index.html',wait_until='networkidle')
+  page.goto(BASE+'/index.html',wait_until='networkidle')
   assert page.locator('.hero-content > .section-subtitle').count()==0
   page.screenshot(path=f'production_artifacts/design-qa/home-cleaned-{width}.png')
-  page.goto('http://127.0.0.1:8765/blog-industrial-cleaners.html',wait_until='networkidle')
+  page.goto(BASE+'/blog-industrial-cleaners.html',wait_until='networkidle')
   assert '작성자' not in page.locator('main').inner_text()
   citations=page.locator('.post-citations'); citations.scroll_into_view_if_needed()
   assert 'background_catalog' not in citations.inner_text()
-  assert '주식회사 케미존 원료 카탈로그' in citations.inner_text()
+  source=json.loads((root/'content/blog/blog-industrial-cleaners.json').read_text(encoding='utf-8'))
+  expected_citations=BeautifulSoup(source['citationsHtml'],'html.parser').get_text(' ',strip=True)
+  assert ' '.join(citations.inner_text().split())==expected_citations
   page.screenshot(path=f'production_artifacts/design-qa/citations-cleaned-{width}.png')
  assert not errors
  browser.close()

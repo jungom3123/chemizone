@@ -2,7 +2,7 @@
 
 원문: [MCC·MCE와 코팅 방법의 차이: Dipping·Spray·PCM 선택 가이드](http://www.chemizone.co.kr/blog-coating-methods.html)
 
-코팅 기술 가이드  
+코팅 기술 가이드
 
 
 등록일: 2026-09-21

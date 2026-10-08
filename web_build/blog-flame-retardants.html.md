@@ -2,7 +2,7 @@
 
 원문: [APP와 MCA 난연제의 차이: 작용 원리와 수지 배합의 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html)
 
-난연제 솔루션  
+난연제 솔루션
 
 
 등록일: 2026-07-08

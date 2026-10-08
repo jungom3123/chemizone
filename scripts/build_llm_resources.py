@@ -63,7 +63,8 @@ def render_home_categories(soup):
                           f'<p class="category-desc">{escape(item["description"])}</p>'
                           f'<a class="category-link" href="{href}" aria-label="{escape(item["label"])} 제품 보기">'
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
-def public_pages():
+def public_pages(web=None):
+    WEB = web or globals()['WEB']
     return ['index.html','about.html','products.html','rnd.html','blog.html',
             *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
 
@@ -114,23 +115,22 @@ def clean_markdown(html, base):
     soup=BeautifulSoup(html,'html.parser')
     result=markdown(soup,base)
     result=re.sub(r'\n[ \t]+','\n',result)
+    result=re.sub(r'[ \t]+\n','\n',result)
     return re.sub(r'\n{3,}','\n\n',result).strip()
 
 
-def configured_origin():
+def configured_origin(web=None):
+    WEB = web or globals()['WEB']
     location=ET.parse(WEB/'sitemap.xml').find('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text
     url=urlsplit(location)
     return url.scheme+'://'+url.netloc
 
 
-def build(origin):
-    from build_research import build as build_research
-    build_research()
-    PAGES=public_pages()
-    previous_origin=configured_origin()
+def render(root, web, origin, products):
+    WEB = web
+    PAGES=public_pages(web)
+    previous_origin=configured_origin(web)
     origin=origin.rstrip('/')+'/'
-    from build_product_catalog import build as build_products
-    products=build_products()
     assert all(p['category'] in CATEGORIES for p in products)
     (WEB/'catalog').mkdir(exist_ok=True)
     titles={}
@@ -145,7 +145,7 @@ def build(origin):
             + [(tag, 'srcset') for tag in soup.select('picture source[srcset]')]
         )
         versioned_assets = {
-            'js/app.js', 'js/products_data.js', 'css/style.css',
+            'js/app.js', 'js/catalog.js', 'js/catalog-search.js', 'js/products_data.js', 'css/style.css',
             'assets/rnd-pipeline-desktop.svg', 'assets/rnd-pipeline-mobile.svg',
         }
         for tag,attr in asset_attributes:
@@ -193,7 +193,8 @@ def build(origin):
             render_category_navigation(soup, products)
             grid=soup.select_one('#products-grid')
             grid.clear()
-            for product in products:
+            fallback=soup.new_tag('noscript',attrs={'class':'catalog-fallback'})
+            for product_index,product in enumerate(products):
                 card=soup.new_tag('article',attrs={'class':'product-card','data-id':product['id']})
                 for tag_name,css,text in [
                     ('div','product-header',CATEGORIES[product['category']]),
@@ -216,12 +217,18 @@ def build(origin):
                     tag=soup.new_tag('div',attrs={'class':'product-meta-row'})
                     tag.string='CAS No: '+product['casNo']
                     card.append(tag)
-                # Without JS this remains a working contact link. The interactive renderer
-                # replaces the initial cards with detail buttons on DOMContentLoaded.
+                if product.get('tags'):
+                    tag_list=soup.new_tag('div',attrs={'class':'content-tags'})
+                    for label in product['tags']:
+                        tag=soup.new_tag('a',href='products.html?tag='+quote(label),attrs={'class':'content-tag'})
+                        tag.string='#'+label;tag_list.append(tag)
+                    card.append(tag_list)
+                # Without JS this contact link remains usable. JS enhances the same cards.
                 link=soup.new_tag('a',href='contact.html?product='+quote(product['grade']),attrs={'class':'product-detail-btn'})
                 link.string='제품 견적/기술 문의 →'
                 card.append(link)
-                grid.append(card)
+                (grid if product_index < 24 else fallback).append(card)
+            grid.append(fallback)
             soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
             for button in soup.select('.filter-btn'):
                 category=button['data-category']
@@ -312,6 +319,11 @@ def build(origin):
     ET.indent(sitemap,space='  ')
     sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
     print(json.dumps({'origin':origin,'pages':len(PAGES),'products':len(products),'category_documents':len(CATEGORIES),'markdown_documents':len(PAGES)+len(CATEGORIES)},ensure_ascii=False))
+
+
+def build(origin):
+    from build_site import build_site
+    return build_site(ROOT, origin)
 
 
 if __name__=='__main__':

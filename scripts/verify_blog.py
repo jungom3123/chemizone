@@ -55,4 +55,4 @@ for name in ['index.html','blog.html']:
   assert meta.select_one('time') is not None
   assert len(meta.select('span'))==1
   assert '작성자' not in meta.get_text() and '기관' not in meta.get_text()
-print('PASS: 3 source posts, 8 forbidden metadata fields, draft creation/no-overwrite, authorless new-post rendering, repeated publishing, preserved bodies/dates, HTML and Markdown outputs.')
+print(f'PASS: {len(posts)} source posts, 8 forbidden metadata fields, draft creation/no-overwrite, authorless new-post rendering, repeated publishing, preserved bodies/dates, HTML and Markdown outputs.')

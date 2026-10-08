@@ -2,7 +2,7 @@
 
 원문: [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
-세척 및 방청 가이드  
+세척 및 방청 가이드
 
 
 등록일: 2026-09-21

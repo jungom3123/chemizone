@@ -9,7 +9,8 @@ OUTPUT=ROOT/'web_build/js/products_data.js'
 CATEGORIES=set(LEAVES)
 
 
-def load_products():
+def load_products(source=None):
+    SOURCE = source or globals()['SOURCE']
     products=json.loads(SOURCE.read_text(encoding='utf-8'))
     excluded=set(json.loads((SOURCE.parent/'non-product-titles.json').read_text(encoding='utf-8')))
     ids=set()
@@ -28,10 +29,30 @@ def load_products():
     return products
 
 
-def build():
-    products=load_products()
-    OUTPUT.write_text('// Generated from content/catalog/categories.json and products.json.\nconst PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,indent=4)+';\nconst PRODUCTS_DATA = '+json.dumps(products,ensure_ascii=False,indent=4)+';\n',encoding='utf-8')
+def render(root, web):
+    import hashlib
+    products = load_products(root/'content/catalog/products.json')
+    details = json.dumps({p['id']:p for p in products}, ensure_ascii=False, separators=(',',':'))
+    (web/'js/products-details.json').write_text(details, encoding='utf-8')
+    digest = hashlib.sha256(details.encode('utf-8')).hexdigest()[:12]
+    index = []
+    for product in products:
+        plain = ' '.join(BeautifulSoup(product['description'],'html.parser').get_text(' ',strip=True).split())
+        item = {key:product.get(key,'') for key in ['id','grade','name','category','chemicalName','casNo']}
+        item.update(summary=plain[:100]+('...' if len(plain)>100 else ''), searchText=plain, tags=product.get('tags',[]))
+        index.append(item)
+    output = '// Generated catalog index; detailed specifications load on demand.\n'
+    output += 'const PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n'
+    output += 'const PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n'
+    output += 'const PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'
+    (web/'js/products_data.js').write_text(output,encoding='utf-8')
     return products
+
+
+def build():
+    from build_site import build_site
+    build_site(ROOT)
+    return load_products()
 
 
 if __name__=='__main__':

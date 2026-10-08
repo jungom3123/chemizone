@@ -2,7 +2,7 @@
 
 원문: [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지](http://www.chemizone.co.kr/blog-coating-performance.html)
 
-코팅 기술 가이드  
+코팅 기술 가이드
 
 
 등록일: 2026-09-21

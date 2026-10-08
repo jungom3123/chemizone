@@ -1,0 +1,134 @@
+"""Build the public site in isolation and publish only validated output."""
+from pathlib import Path
+from contextlib import contextmanager
+from tempfile import TemporaryDirectory
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit, unquote
+from bs4 import BeautifulSoup
+import argparse
+import hashlib
+import json
+import shutil
+import xml.etree.ElementTree as ET
+from site_transaction import project_lock, recover_publication, publish
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = ['index', 'about', 'products', 'rnd', 'blog', 'contact']
+FONT = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css'
+
+def render_shell(root, web):
+    header = (root/'templates/partials/header.html').read_text(encoding='utf-8')
+    footer = (root/'templates/partials/footer.html').read_text(encoding='utf-8')
+    for path in web.glob('*.html'):
+        soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+        current = 'blog' if path.stem.startswith('blog-') else path.stem
+        nav = BeautifulSoup(header, 'html.parser').header
+        for link in nav.select('.nav-item a'):
+            active = link.get('id') == 'nav-'+('home' if current == 'index' else current)
+            link.parent['class'] = ['nav-item'] + (['active'] if active else [])
+            link.attrs.pop('aria-current', None)
+            if active: link['aria-current'] = 'page'
+        old = soup.select_one('body > header')
+        if old: old.replace_with(nav)
+        else: soup.body.insert(1, nav)
+        old = soup.select_one('body > footer')
+        new = BeautifulSoup(footer, 'html.parser').footer
+        if old: old.replace_with(new)
+        else: soup.body.append(new)
+        if not soup.select_one('.skip-link'):
+            skip = soup.new_tag('a', href='#main-content', attrs={'class':'skip-link'})
+            skip.string = '본문 바로가기'; soup.body.insert(0, skip)
+        if not soup.select_one('link[data-font]'):
+            soup.head.append(soup.new_tag('link', rel='preconnect', href='https://cdn.jsdelivr.net', crossorigin='anonymous'))
+            soup.head.append(soup.new_tag('link', rel='stylesheet', href=FONT, attrs={'data-font':'pretendard'}))
+        path.write_text(str(soup).strip()+'\n', encoding='utf-8')
+
+def validate_output(web):
+    for path in web.glob('*.html'):
+        soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+        if len(soup.select('main')) != 1 or not soup.h1 or len(soup.select('body > header')) != 1:
+            raise ValueError(f'{path.name}: incomplete page structure')
+        for node, attr in [(n, 'src') for n in soup.select('[src]')] + [(n, 'href') for n in soup.select('a[href],link[href]')]:
+            raw = node[attr]
+            url = urlsplit(raw)
+            if url.scheme or url.netloc or not url.path: continue
+            target = (web/unquote(url.path.lstrip('/'))).resolve()
+            if not target.is_relative_to(web.resolve()) or not target.is_file():
+                raise ValueError(f'{path.name}: missing local resource {raw}')
+    tree = ET.parse(web/'sitemap.xml')
+    names = {urlsplit(e.text).path.rsplit('/',1)[-1] for e in tree.iter() if e.tag.endswith('}loc')}
+    if names != {p.name for p in web.glob('*.html')}:
+        raise ValueError('Sitemap does not match the public page set')
+
+def preserve_dates(previous, web):
+    ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+    old = ET.parse(previous/'sitemap.xml')
+    dates = {urlsplit(e.find(ns+'loc').text).path.rsplit('/',1)[-1]: e.findtext(ns+'lastmod') for e in old.getroot()}
+    tree = ET.parse(web/'sitemap.xml')
+    today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+    for entry in tree.getroot():
+        name = urlsplit(entry.find(ns+'loc').text).path.rsplit('/',1)[-1]
+        before = previous/name
+        def content(path):
+            soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+            return soup.get_text(' ',strip=True)
+        unchanged = before.exists() and content(before) == content(web/name)
+        node = entry.find(ns+'lastmod')
+        if node is None: node = ET.SubElement(entry, ns+'lastmod')
+        node.text = dates.get(name) if unchanged and dates.get(name) else today
+    ET.indent(tree, space='  ')
+    tree.write(web/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+
+@contextmanager
+def stage_site(root, site_url=None):
+    """Yield a validated staged site. Caller holds the project lock and publishes it."""
+    import build_blog as blog
+    import build_product_catalog as catalog
+    import build_research as research
+    import build_llm_resources as llm
+    root = Path(root).resolve()
+    previous = root/'web_build'
+    origin = site_url or llm.configured_origin(previous)
+    url = urlsplit(origin)
+    if url.scheme not in ['http','https'] or not url.netloc or url.path not in ['', '/'] or url.query or url.fragment:
+        raise ValueError('site-url must be an HTTP(S) origin without a path')
+    # Reject every source error before even creating a staging output.
+    products = catalog.load_products(root/'content/catalog/products.json')
+    research.load(root/'content/research/page.json')
+    for source in (root/'content/blog').glob('blog-*.json'):
+        post = blog.validate_post(json.loads(source.read_text(encoding='utf-8')))
+        if source.stem != post['slug']: raise ValueError('Blog filename and slug differ')
+    staging = root/'production_artifacts/builds'
+    staging.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix='site-', dir=staging) as folder:
+        web = Path(folder)/'web_build'
+        shutil.copytree(previous, web)
+        for name in PAGES:
+            shutil.copyfile(root/'templates/pages'/(name+'.html'), web/(name+'.html'))
+        blog.render(root, web, origin)
+        research.render(root, web)
+        products = catalog.render(root, web)
+        render_shell(root, web)
+        llm.render(root, web, origin, products)
+        preserve_dates(previous, web)
+        validate_output(web)
+        count = len(list(web.glob('*.html')))
+        yield web, {'pages':count, 'products':len(products), 'origin':origin, 'published':True}
+
+def build_site(root=None, site_url=None):
+    root = Path(root or ROOT).resolve()
+    with project_lock(root):
+        recover_publication(root)
+        with stage_site(root, site_url) as (web, result):
+            publish(root, [(web, root/'web_build')])
+    return result
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--site-url')
+    args = parser.parse_args()
+    try: print(json.dumps(build_site(site_url=args.site_url), ensure_ascii=False))
+    except (ValueError, OSError, RuntimeError) as error: parser.exit(1, str(error)+'\n')
+
+if __name__ == '__main__':
+    main()

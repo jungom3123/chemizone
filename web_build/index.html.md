@@ -1,35 +1,16 @@
-# 화학 제품의 무한지대, 주식회사 케미존
+# 소재와 공정에 맞는 화학 제품을 찾으세요
 
-원문: [화학 제품의 무한지대, 주식회사 케미존](http://www.chemizone.co.kr/index.html)
+원문: [소재와 공정에 맞는 화학 제품을 찾으세요](http://www.chemizone.co.kr/index.html)
 
-# 화학 제품의 무한지대,
-주식회사 케미존
+세척·방청·코팅을 위한 표면처리제부터 난연제, 안료, 염료까지. 적용 분야에 맞는 취급 제품과 공개 사양을 확인하세요.
 
-케미존(Chemizone)은 정밀 화학 원료의 무한한 가능성을 바탕으로, 난연제부터 염료, 안료, 산업용 친환경 세척제 및 특수 코팅제까지 고객사 맞춤형 종합 솔루션을 제안합니다.
-
-[제품 카탈로그 보기](http://www.chemizone.co.kr/products.html) [기술 문의하기](http://www.chemizone.co.kr/contact.html)
+[제품 찾기](http://www.chemizone.co.kr/products.html) [상담 준비 정보](http://www.chemizone.co.kr/index.html#consultation-guide)
 
 ![케미존 로고가 부착된 건물 외관](http://www.chemizone.co.kr/assets/chemizone-building-1200.webp)
 
 [표면처리제](http://www.chemizone.co.kr/products.html?category=surface)[난연제 / 방염제](http://www.chemizone.co.kr/products.html?category=flame)[무기안료](http://www.chemizone.co.kr/products.html?category=inorganic)[유기안료](http://www.chemizone.co.kr/products.html?category=organic)[염료](http://www.chemizone.co.kr/products.html?category=dye)
 
-Core Values  
-
-## 케미존의 핵심 경쟁력
-
-### 뛰어난 기술력
-
-난연 등급 및 화학 배합 기준 충족을 위한 세부 원료 분석과 고기능성 화학 원료 공급 시스템을 구축하고 있습니다.
-
-### 친환경 솔루션
-
-유해 물질을 최소화한 비브롬계(Non-Br) 난연제, 크롬프리(Cr-Free) 안료 등 차세대 환경 기준에 부합하는 솔루션을 제시합니다.
-
-### 1:1 맞춤형 컨설팅
-
-고객사의 가공 라인 조건(온도, 세척기 방식, 건조 조건 등)을 엄밀히 파악하여 최적의 화학 처방제를 공급합니다.
-
-Business Areas  
+Business Areas
 
 ## 주요 사업 부문
 
@@ -63,7 +44,29 @@ Biocle 세척제·방청제와 Biocoat 비철금속 내식·친수 도료를 함
 
 [제품 보기](http://www.chemizone.co.kr/products.html?category=dye)
 
-Technical Blog  
+Product Selection
+
+## 제품 검토에 필요한 정보
+
+등급명을 몰라도 괜찮습니다. 사용 환경과 필요한 조건을 정리해 주세요.
+
+### 적용 소재
+
+금속의 종류나 사용하는 수지, 도료·잉크 등 적용 대상을 알려주세요.
+
+### 공정 조건
+
+세척 방식, 사용 온도, 건조 조건 등 현재 공정의 조건을 정리해 주세요.
+
+### 목표 성능
+
+세척·방청·코팅·난연·착색에서 필요한 특성과 현재 문제를 알려주세요.
+
+### 필요한 수량
+
+시험용인지 생산용인지, 검토 수량과 희망 일정을 함께 알려주세요.
+
+Technical Blog
 
 ## 최신 화학 기술 인사이트
 
@@ -97,8 +100,8 @@ Technical Blog
 
 [자세히 읽기 →](http://www.chemizone.co.kr/blog-coating-performance.html)
 
-## 케미존과 함께 새로운 화학 파트너십을 시작하세요
+## 제품 검토에 필요한 조건을 함께 알려주세요
 
-고객사가 겪고 계신 원료 조달, 성능 개량, 친환경 배합 전환 등의 기술적 난제들을 케미존의 신속한 심부름꾼 서비스로 해결해 드립니다.
+적용 소재, 공정 조건, 목표 성능과 필요한 수량을 준비해 이메일 또는 전화로 문의해 주세요.
 
-[견적 및 샘플 신청하기](http://www.chemizone.co.kr/contact.html)
+[문의 안내 보기](http://www.chemizone.co.kr/contact.html)

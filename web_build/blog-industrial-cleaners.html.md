@@ -2,7 +2,7 @@
 
 원문: [금속 부품 세척제 선택: 유기알칼리 세정과 소재·설비별 관리](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
 
-세척 및 방청 가이드  
+세척 및 방청 가이드
 
 
 등록일: 2026-07-05

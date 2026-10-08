@@ -2,7 +2,7 @@
 
 원문: [울트라마린 블루 PB29: 색상·분산·내산성을 함께 보는 안료 선정법](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
 
-안료 & 염료 분석  
+안료 & 염료 분석
 
 
 등록일: 2026-06-30

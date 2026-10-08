@@ -1,5 +1,4 @@
 /* Chemizone: neutral surfaces, red brand actions and accessible controls. */
-@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css');
 :root {
  --font-primary:'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif;
  --color-bg-base:#ffffff; --color-bg-surface:#f7f7f7; --color-primary:#000000;
@@ -398,3 +397,38 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .catalog-tags .content-tag,.product-card .content-tag {color:var(--color-text-muted);background:var(--color-bg-surface);border-color:var(--border-color);font-size:13px}
 .catalog-tags .content-tag:hover,.catalog-tags .content-tag[aria-pressed="true"] {color:var(--color-brand);background:var(--color-brand-soft);border-color:var(--color-brand)}
 .catalog-tags .content-tag[aria-pressed="true"] {font-weight:700;border-width:2px;text-decoration:underline;text-underline-offset:3px}
+
+/* Catalog suggestions share the site's keyboard and focus treatment. */
+.catalog-search-wrap {position:relative}
+#product-suggestions {position:absolute;z-index:20;top:100%;left:0;right:0;max-height:320px;overflow:auto;list-style:none;background:#fff;border:1px solid var(--border-color);box-shadow:0 12px 28px #0002;margin:4px 0 0;padding:4px}
+#product-suggestions[hidden] {display:none}
+#product-suggestions [role=option] {padding:12px;cursor:pointer;min-height:56px}
+#product-suggestions [role=option] strong,#product-suggestions [role=option] span {display:block;overflow-wrap:anywhere}
+#product-suggestions [role=option] span {font-size:13px;color:var(--color-text-muted);margin-top:4px}
+#product-suggestions [role=option]:hover,#product-suggestions [aria-selected=true] {background:var(--color-brand-soft);outline:2px solid var(--color-brand);outline-offset:-2px}
+.catalog-pagination {display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:32px}
+.catalog-pagination[hidden],.catalog-reset[hidden],#catalog-tags[hidden] {display:none}
+.catalog-pagination button {min-width:44px;min-height:44px;border:1px solid var(--border-color);background:#fff;border-radius:4px}
+.catalog-pagination button[aria-current=page] {background:var(--color-brand);color:#fff;font-weight:700}
+.catalog-pagination button:disabled {opacity:.45;cursor:default}
+.catalog-reset {background:none;border:0;color:var(--color-brand);min-height:44px;text-decoration:underline;margin-bottom:12px}
+.catalog-notice:empty {display:none}
+.catalog-notice {margin-bottom:16px;color:var(--color-brand)}
+.modal-actions {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.modal-actions [data-copy-status],.modal-actions [data-copy-fallback] {flex-basis:100%;max-width:100%}
+#catalog-result-count {scroll-margin-top:110px}
+
+@media (scripting: none) {.catalog-fallback {display:contents}}
+
+.preparation-section {background:var(--color-bg-surface)}
+.preparation-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.preparation-grid article {border-top:1px solid var(--border-color);padding-top:20px}
+.preparation-grid h3 {font-size:20px;margin-bottom:12px}
+.preparation-grid p {font-size:15px;color:var(--color-text-muted);line-height:1.8}
+.company-story > .container > p {margin:20px 0;max-width:760px}
+.company-greeting {border-top:1px solid var(--border-color);padding-top:20px}
+.company-greeting summary {cursor:pointer;font-weight:600;min-height:44px}
+.company-greeting .section {padding-bottom:0}
+.company-greeting .container {padding-inline:0;width:100%}
+@media(max-width:850px){.preparation-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.preparation-grid {grid-template-columns:1fr}}

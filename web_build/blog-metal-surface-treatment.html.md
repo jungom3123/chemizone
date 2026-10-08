@@ -2,7 +2,7 @@
 
 원문: [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
-표면처리 공정 가이드  
+표면처리 공정 가이드
 
 
 등록일: 2026-09-21

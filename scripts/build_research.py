@@ -60,8 +60,8 @@ def validate(data):
     return result
 
 
-def load():
-    return validate(json.loads(SOURCE.read_text(encoding='utf-8')))
+def load(source=None):
+    return validate(json.loads((source or SOURCE).read_text(encoding='utf-8')))
 
 
 def wrap_name(value, limit):
@@ -158,8 +158,9 @@ def multiline(value):
     return '<br/>'.join(escape(line) for line in value.splitlines())
 
 
-def build():
-    data = load()
+def render(root, web):
+    WEB = web
+    data = load(root/'content/research/page.json')
     path = WEB / 'rnd.html'
     original = path.read_text(encoding='utf-8')
     soup = BeautifulSoup(original, 'html.parser')
@@ -224,6 +225,10 @@ def build():
     return data
 
 
+def build():
+    from build_site import build_site
+    return build_site(ROOT)
+
+
 if __name__ == '__main__':
-    import build_llm_resources as llm
-    llm.build(llm.configured_origin())
+    build()

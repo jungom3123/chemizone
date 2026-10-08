@@ -1,3 +1,5 @@
+import os
+BASE = os.environ.get('CHEMIZONE_TEST_ORIGIN', 'http://127.0.0.1:8765')
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from urllib.request import urlopen, Request
@@ -17,7 +19,7 @@ subprocess.run([sys.executable,str(root/'scripts/build_llm_resources.py')],check
 assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==h for p,h in hashes.items()), 'Generator must be idempotent'
 resources=[web/'llms.txt',web/'robots.txt',web/'sitemap.xml',*web.glob('*.html.md'),*web.glob('catalog/*.md')]
 for path in resources:
- url='http://127.0.0.1:8765/'+path.relative_to(web).as_posix()
+ url=BASE+'/'+path.relative_to(web).as_posix()
  with urlopen(Request(url,headers={'User-Agent':'OAI-SearchBot'})) as response:
   assert response.status==200
   assert response.read()==path.read_bytes()
@@ -51,7 +53,7 @@ with sync_playwright() as p:
  browser=p.chromium.launch(headless=True)
  context=browser.new_context(java_script_enabled=False)
  page=context.new_page()
- page.goto('http://127.0.0.1:8765/products.html',wait_until='networkidle')
+ page.goto(BASE+'/products.html',wait_until='networkidle')
  expect(page.locator('.product-card')).to_have_count(product_count)
  expect(page.locator('#catalog-noscript')).to_be_visible()
  assert page.locator('.product-card a').first.get_attribute('href').startswith('contact.html?product=')
@@ -59,13 +61,13 @@ with sync_playwright() as p:
  page=browser.new_page(viewport={'width':390,'height':844})
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto('http://127.0.0.1:8765/products.html?category=coating',wait_until='networkidle')
+ page.goto(BASE+'/products.html?category=coating',wait_until='networkidle')
  expect(page.locator('.product-card')).to_have_count(5)
  page.locator('#product-search').fill('Top-3080')
  expect(page.locator('.product-card')).to_have_count(1)
  page.locator('.product-detail-btn').click()
  expect(page.get_by_role('dialog')).to_be_visible()
- assert '제조 후 3개월' in page.get_by_role('dialog').inner_text()
+ expect(page.get_by_role('dialog')).to_contain_text('제조 후 3개월')
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  assert not errors
  browser.close()

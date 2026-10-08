@@ -9,6 +9,7 @@ import argparse, hashlib, hmac, json, mimetypes, os, re, secrets, shutil, thread
 import build_blog as blog
 import build_product_catalog as catalog
 import build_research as research
+from site_transaction import project_lock, recover_publication, BuildBusyError
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web_build'
@@ -155,7 +156,8 @@ def validate(kind, data, old=None):
 
 
 def mutate(kind, identifier, payload, delete=False):
-    with LOCK:
+    with LOCK, project_lock(ROOT):
+        recover_publication(ROOT)
         if payload.get('revision') != revision():
             raise Problem('다른 창에서 내용이 변경되었습니다. 목록을 새로 불러온 후 다시 편집해 주세요.', 409)
         state = read_state()
@@ -268,6 +270,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.send_header('Content-Length', str(len(body)))
             self.end_headers()
             self.wfile.write(body)
+        except BuildBusyError as error:
+            self.respond({'error': str(error)}, 409)
         except Problem as error:
             self.respond({'error': str(error)}, error.status)
 
@@ -323,6 +327,8 @@ class Handler(SimpleHTTPRequestHandler):
             if action == 'delete' and not identifier:
                 raise Problem('삭제할 항목이 필요합니다.')
             return self.respond(mutate(kind, identifier, payload, action == 'delete'))
+        except BuildBusyError as error:
+            self.respond({'error': str(error)}, 409)
         except Problem as error:
             self.respond({'error': str(error)}, error.status)
         except (ValueError, TypeError, KeyError) as error:

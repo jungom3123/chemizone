@@ -1,5 +1,5 @@
 # 구현 작업 지침
-- 원본은 content/blog 및 content/catalog/products.json이다.
+- 원본은 content/blog, content/catalog/products.json 및 content/research/page.json이다.
 - 기존 블로그 템플릿과 제품 모달을 재사용한다.
 - 공개 디자인·메뉴 구조와 관리자 UI의 스타일을 분리한다.
 - 서버가 인증·검증·동시 수정 검사를 수행한다. 브라우저 저장소만으로 구현하지 않는다.

@@ -124,6 +124,8 @@ def configured_origin():
 
 
 def build(origin):
+    from build_research import build as build_research
+    build_research()
     PAGES=public_pages()
     previous_origin=configured_origin()
     origin=origin.rstrip('/')+'/'
@@ -285,7 +287,7 @@ def build(origin):
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',
-        f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 기존 기술에서 확장하는 PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제와 현재 개발 단계.','',
+        f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 진행 단계.','',
         '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',
     ]

@@ -32,26 +32,33 @@ function input(key,label,value='',required=false,type='text',wide=false) {return
 function area(key,label,value='',required=false){return `<label class="wide">${label}${required?' *':''}<textarea id="f-${key}" ${required?'required':''} maxlength="2000">${esc(value)}</textarea></label>`;}
 function rich(key,label,value) {return `<div class="wide"><p class="rich-label">${label}</p><div class="toolbar" data-editor="${key}"><button type="button" data-command="bold">굵게</button><button type="button" data-command="italic">기울임</button><button type="button" data-command="formatBlock" data-value="h2">제목</button><button type="button" data-command="formatBlock" data-value="p">문단</button><button type="button" data-command="insertUnorderedList">목록</button><button type="button" data-command="formatBlock" data-value="blockquote">인용</button><button type="button" data-command="table">표 추가</button><button type="button" data-command="link">링크</button><button type="button" data-command="source">HTML 편집</button></div><div id="rich-${key}" class="rich" role="textbox" aria-label="${label}" aria-multiline="true" contenteditable="true"></div><textarea id="source-${key}" class="html-source" aria-label="${label} HTML" hidden></textarea><p class="hint">일반 문서처럼 입력할 수 있습니다. 제목·표·목록은 사이트의 공통 서식으로 표시됩니다.</p></div>`;}
 function renderList() {
+  $('search').closest('label').hidden=kind==='research';
+  if(kind==='research'){
+    $('count').textContent=`개발 부문 ${state.research.projects.length}개`;
+    $('items').innerHTML='<button type="button" class="item selected" data-id="research">연구개발 페이지<small>소개 문구 · 개발 부문 · 진행 단계</small></button>';
+    return;
+  }
   const query=$('search').value.trim().toLowerCase();
   const list=state[kind].filter(x=>[x.title,x.grade,x.name,x.category,...(x.tags||x.keywords||[])].join(' ').toLowerCase().includes(query));
   $('count').textContent=`${kind==='posts'?'블로그 글':'제품'} ${list.length}개 / 전체 ${state[kind].length}개`;
   $('items').innerHTML=list.map(x=>`<button type="button" class="item ${current && (current.slug||current.id)===(x.slug||x.id)?'selected':''}" data-id="${esc(x.slug||x.id)}">${esc(x.title||x.grade)}<small>${esc(categories[x.category]||x.category)}${kind==='posts'?' · '+(x.draft?'초안':'공개'):''}</small><small>${esc((x.keywords||x.tags||[]).map(t=>'#'+t).join(' '))}</small></button>`).join('') || '<p class="muted">검색 결과가 없습니다.</p>';
 }
-$('items').onclick=async e=>{const b=e.target.closest('[data-id]');if(b&&await mayLeave())openEditor(state[kind].find(x=>(x.slug||x.id)===b.dataset.id));};
+$('items').onclick=async e=>{const b=e.target.closest('[data-id]');if(b&&await mayLeave())openEditor(kind==='research'?state.research:state[kind].find(x=>(x.slug||x.id)===b.dataset.id));};
 $('search').oninput=renderList;
-for(const name of ['posts','products']) $('tab-'+name).onclick=async()=>{
+for(const name of ['posts','products','research']) $('tab-'+name).onclick=async()=>{
   if(busy||!await mayLeave())return;kind=name;current=null;dirty=false;$('search').value='';$('editor-form').hidden=true;$('empty-editor').hidden=false;
-  for(const k of ['posts','products'])$('tab-'+k).setAttribute('aria-pressed',String(k===kind));
-  $('new-item').textContent=kind==='posts'?'새 글 작성':'새 제품 등록';renderList();
+  for(const k of ['posts','products','research'])$('tab-'+k).setAttribute('aria-pressed',String(k===kind));
+  $('new-item').hidden=kind==='research';$('new-item').textContent=kind==='posts'?'새 글 작성':'새 제품 등록';renderList();if(kind==='research')openEditor(state.research);
 };
 $('new-item').onclick=async()=>{if(await mayLeave())openEditor(null);};
-$('reload').onclick=async()=>{if(!await mayLeave())return;try{await refresh();current=null;dirty=false;$('editor-form').hidden=true;$('empty-editor').hidden=false;message('최신 목록을 불러왔습니다.');}catch(error){message(error.message,true);}};
+$('reload').onclick=async()=>{if(!await mayLeave())return;try{await refresh();current=null;dirty=false;$('editor-form').hidden=true;$('empty-editor').hidden=false;if(kind==='research')openEditor(state.research);message('최신 목록을 불러왔습니다.');}catch(error){message(error.message,true);}};
 function row(type,left='',right='') {
   const div=document.createElement('div');div.className='repeat-row';
   div.innerHTML=`<input aria-label="${type==='specs'?'사양 항목':'관련 품목 이름'}" placeholder="${type==='specs'?'예: 외관':'예: APP'}" value="${esc(left)}">${type==='specs'?`<input aria-label="사양 값" placeholder="예: 백색 분말" value="${esc(right)}">`:`<select aria-label="관련 품목 분류">${options(right||'flame')}</select>`}<button type="button" aria-label="행 삭제">삭제</button>`;
   div.querySelector('button').onclick=()=>{div.remove();markDirty();};$(type+'-rows').append(div);
 }
 function openEditor(item) {
+  if(kind==='research'){openResearchEditor(item||state.research);return;}
   current=item ? structuredClone(item):null; const p=current||{};dirty=false;
   $('editor-form').hidden=false;$('empty-editor').hidden=true;$('dirty-state').textContent='';
   $('editor-title').textContent=kind==='posts'?(item?'블로그 글 수정':'새 글 작성'):(item?'제품 수정':'새 제품 등록');
@@ -83,6 +90,40 @@ function openEditor(item) {
   $('preview').href=kind==='posts'?'/'+p.slug+'.html':'/products.html?category='+p.category+'&product='+encodeURIComponent(p.id);
   renderList();
 }
+function researchProject(project={}) {
+  const card=document.createElement('section');card.className='research-project-editor';card.dataset.id=project.id||'';
+  card.innerHTML=`<div class="research-project-tools"><h3>개발 부문 <span class="research-project-number"></span></h3><div class="actions"><button type="button" data-move="up" aria-label="개발 부문 위로 이동">위로</button><button type="button" data-move="down" aria-label="개발 부문 아래로 이동">아래로</button><button type="button" class="danger" data-remove>부문 삭제</button></div></div><div class="field-grid"><label>개발 부문명 *<input data-field="name" required maxlength="80" value="${esc(project.name||'')}"></label><label>개발 단계 *<select data-field="stage">${state.researchStages.map((label,index)=>`<option value="${index+1}" ${index+1===(project.stage||1)?'selected':''}>${String(index+1).padStart(2,'0')} ${esc(label)}</option>`).join('')}</select></label><label class="wide">개발 부문 설명 *<textarea data-field="description" required maxlength="6000">${esc(project.description||'')}</textarea><span class="hint">빈 줄로 문단을 나눕니다. 단계 배지와 파이프라인은 자동 갱신됩니다. 설명에 적은 단계는 함께 수정해 주세요.</span></label></div>`;
+  card.onclick=e=>{
+    const button=e.target.closest('button');if(!button)return;
+    if(button.hasAttribute('data-remove'))card.remove();
+    else if(button.dataset.move==='up'&&card.previousElementSibling)card.previousElementSibling.before(card);
+    else if(button.dataset.move==='down'&&card.nextElementSibling)card.nextElementSibling.after(card);
+    else return;
+    numberResearchProjects();markDirty();
+  };
+  $('research-projects').append(card);numberResearchProjects();
+}
+function numberResearchProjects(){[...$('research-projects').children].forEach((card,i)=>card.querySelector('.research-project-number').textContent=i+1);}
+function openResearchEditor(item){
+  current=structuredClone(item);dirty=false;
+  $('editor-form').hidden=false;$('empty-editor').hidden=true;$('dirty-state').textContent='';$('editor-title').textContent='연구개발 페이지 수정';
+  const p=current;
+  let html='<p class="muted">저장하면 본문, 단계 배지, PC·모바일 파이프라인과 검색용 문서가 함께 갱신됩니다.</p><h3>페이지 소개</h3><div class="field-grid">';
+  html+=input('title','페이지 제목',p.title,true)+input('eyebrow','상단 영문 문구',p.eyebrow);
+  html+=area('intro','페이지 소개 문구',p.intro,true)+area('description','검색 설명',p.description,true);
+  html+=input('pipelineTitle','파이프라인 제목',p.pipelineTitle,true,'text',true);
+  html+='</div><h3>개발 부문 소개</h3><div class="field-grid">';
+  html+=input('projectsEyebrow','개발 부문 영문 문구',p.projectsEyebrow,false,'text',true);
+  html+=area('projectsTitle','개발 부문 제목 (줄바꿈 가능)',p.projectsTitle,true)+area('projectsIntro','개발 부문 소개 문구',p.projectsIntro,true);
+  html+='</div><div id="research-projects"></div><button type="button" id="add-research-project">개발 부문 추가</button><p class="hint">최대 12개. 추가·삭제·순서 변경은 저장 후 반영됩니다. 전체 부문을 삭제하면 빈 목록 안내가 표시됩니다.</p><h3>개발 협력 문의 안내</h3><div class="field-grid">';
+  html+=input('contactTitle','문의 영역 제목',p.contactTitle,true,'text',true)+area('contactDescription','문의 안내 문구',p.contactDescription,true)+input('contactButton','문의 버튼 문구',p.contactButton,true,'text',true);
+  html+='</div><p class="hint">문의 버튼은 개발 협력 유형이 선택된 고객 문의 페이지로 연결됩니다.</p>';
+  $('fields').innerHTML=html;
+  for(const [key,limit] of Object.entries(state.researchLimits))$('f-'+key).maxLength=limit;
+  for(const project of p.projects)researchProject(project);
+  $('add-research-project').onclick=()=>{if($('research-projects').children.length>=12){message('개발 부문은 최대 12개까지 등록할 수 있습니다.',true);return;}researchProject();markDirty();};
+  $('delete').hidden=true;$('preview').hidden=false;$('preview').href='/rnd.html';renderList();
+}
 function htmlValue(key) {return $('source-'+key).hidden ? $('rich-'+key).innerHTML : $('source-'+key).value;}
 // Source HTML is not inserted into the DOM until the server has sanitized it.
 $('fields').addEventListener('mousedown',e=>{if(e.target.closest('[data-command]'))e.preventDefault();});
@@ -107,6 +148,11 @@ $('editor-form').addEventListener('input',markDirty);
 $('editor-form').addEventListener('change',markDirty);
 function collect(){
   const item={};for(const el of $('fields').querySelectorAll('[id^="f-"]'))item[el.id.slice(2)]=el.type==='checkbox'?el.checked:el.value;
+  if(kind==='research'){
+    item.id='research';
+    item.projects=[...$('research-projects').children].map(card=>({id:card.dataset.id,name:card.querySelector('[data-field="name"]').value,stage:Number(card.querySelector('[data-field="stage"]').value),description:card.querySelector('[data-field="description"]').value}));
+    return item;
+  }
   const key=kind==='posts'?'keywords':'tags';item[key]=[...new Set(item[key].split(',').map(t=>t.trim()).filter(Boolean))];
   if(kind==='posts') {
     if(current && current.publishedAt.slice(0,10)===item.publishedAt)item.publishedAt=current.publishedAt;

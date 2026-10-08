@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup, Comment
 import argparse, hashlib, hmac, json, mimetypes, os, re, secrets, shutil, threading, time
 import build_blog as blog
 import build_product_catalog as catalog
+import build_research as research
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web_build'
@@ -67,12 +68,13 @@ def clean_html(value):
 
 def read_state():
     return {'posts': [json.loads(p.read_text(encoding='utf-8')) for p in sorted(blog.CONTENT.glob('blog-*.json'))],
-            'products': catalog.load_products(), 'revision': revision()}
+            'products': catalog.load_products(), 'research': research.load(),
+            'researchStages': research.STAGES, 'researchLimits': research.LIMITS, 'revision': revision()}
 
 
 def revision():
     digest = hashlib.sha256()
-    for p in [catalog.SOURCE, *sorted(blog.CONTENT.glob('blog-*.json'))]:
+    for p in [catalog.SOURCE, research.SOURCE, *sorted(blog.CONTENT.glob('blog-*.json'))]:
         digest.update(p.name.encode())
         digest.update(p.read_bytes())
     return digest.hexdigest()
@@ -97,6 +99,23 @@ def validate(kind, data, old=None):
     if not isinstance(data, dict):
         raise Problem('입력 형식을 확인해 주세요.')
     item = dict(old or {})
+    if kind == 'research':
+        item = dict(data, id='research')
+        projects = item.get('projects')
+        if not isinstance(projects, list):
+            raise Problem('개발 부문 목록을 확인해 주세요.')
+        item['projects'] = []
+        known_ids = {project['id'] for project in old['projects']}
+        for project in projects:
+            if not isinstance(project, dict):
+                raise Problem('개발 부문의 입력 형식을 확인해 주세요.')
+            project = dict(project)
+            if not project.get('id'):
+                project['id'] = 'project-' + secrets.token_hex(6)
+            elif project['id'] not in known_ids:
+                raise Problem('개발 부문 ID는 변경할 수 없습니다.')
+            item['projects'].append(project)
+        return research.validate(item)
     if kind == 'posts':
         for key in ['title', 'description', 'category', 'excerpt', 'homeExcerpt', 'publishedAt']:
             item[key] = text_field(data, key, key in {'title', 'description', 'category', 'excerpt', 'publishedAt'})
@@ -141,7 +160,12 @@ def mutate(kind, identifier, payload, delete=False):
             raise Problem('다른 창에서 내용이 변경되었습니다. 목록을 새로 불러온 후 다시 편집해 주세요.', 409)
         state = read_state()
         key = 'slug' if kind == 'posts' else 'id'
-        old = next((x for x in state[kind] if x[key] == identifier), None)
+        if kind == 'research':
+            if delete or identifier != 'research':
+                raise Problem('연구개발 페이지는 수정만 할 수 있습니다.')
+            old = state['research']
+        else:
+            old = next((x for x in state[kind] if x[key] == identifier), None)
         if identifier and not old:
             raise Problem('항목을 찾을 수 없습니다.', 404)
         item = None if delete else validate(kind, payload.get('item'), old)
@@ -150,7 +174,9 @@ def mutate(kind, identifier, payload, delete=False):
         for folder in ('content', 'web_build'):
             shutil.copytree(ROOT / folder, backup / folder)
         try:
-            if kind == 'posts':
+            if kind == 'research':
+                research.SOURCE.write_text(json.dumps(item, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            elif kind == 'posts':
                 if delete:
                     (blog.CONTENT / (identifier + '.json')).unlink()
                 else:
@@ -287,7 +313,7 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.respond({'ok': True}, cookie='cz_session=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0')
             if path == '/api/sanitize':
                 return self.respond({'html': clean_html(text_field(payload, 'html', limit=200000))})
-            match = re.fullmatch(r'/api/(posts|products)/(save|delete)', path)
+            match = re.fullmatch(r'/api/(posts|products|research)/(save|delete)', path)
             if not match:
                 raise Problem('경로를 찾을 수 없습니다.', 404)
             kind, action = match.groups()

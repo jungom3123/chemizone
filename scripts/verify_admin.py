@@ -10,6 +10,7 @@ import admin_server as admin
 import build_blog as blog
 import build_product_catalog as catalog
 import build_llm_resources as llm
+import build_research as research
 
 
 def run():
@@ -22,7 +23,8 @@ def run():
             for module, mapping in [(admin,{'ROOT':root,'WEB':root/'web_build','ADMIN':root/'admin'}),
                 (blog,{'ROOT':root,'WEB':root/'web_build','CONTENT':root/'content/blog','SCHEMA':root/'content/blog/post.schema.json','TEMPLATE':root/'templates/blog-post.html'}),
                 (catalog,{'ROOT':root,'SOURCE':root/'content/catalog/products.json','OUTPUT':root/'web_build/js/products_data.js'}),
-                (llm,{'ROOT':root,'WEB':root/'web_build'})]:
+                (llm,{'ROOT':root,'WEB':root/'web_build'}),
+                (research,{'ROOT':root,'WEB':root/'web_build','SOURCE':root/'content/research/page.json'})]:
                 for key,value in mapping.items(): stack.enter_context(patch.object(module,key,value))
             server=admin.ThreadingHTTPServer(('127.0.0.1',0),admin.Handler)
             thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
@@ -44,14 +46,57 @@ def run():
             try:
                 request('/api/content',expected=401)
                 request('/api/posts/save',{},expected=401)
+                request('/api/research/save',{},expected=401)
                 request('/api/login',{'username':'admin','password':'wrong'},expected=401)
                 login=request('/api/login',{'username':'admin','password':'0000'});csrf=login['csrf']
                 request('/api/products/save',{},expected=403,token=False)
+                request('/api/research/save',{},expected=403,token=False)
                 request('/api/products/save',{},expected=403,origin=False)
                 for path in ['/content/catalog/products.json','/scripts/admin_server.py','/admin/../content/catalog/products.json','/production_artifacts/admin-backups','/%2e%2e/content/catalog/products.json']:
                     request(path,expected=404)
                 initial=request('/api/content')
                 request('/api/sanitize',{'html':'<p onclick="x()">안전</p><script>x()</script>'})
+                # Research shares the same transaction, revision and private-source protections.
+                request('/content/research/page.json',expected=404)
+                baseline=json.loads(json.dumps(initial['research']))
+                changed=json.loads(json.dumps(baseline))
+                changed['title']='연구개발 QA'
+                changed['projects'][0]['name']='PAM <script>QA</script> & 시험'
+                changed['projects'][0]['stage']=6
+                changed['projects'][1]['stage']=1
+                changed['projects'][2]['stage']=3
+                changed['projects'].reverse()
+                changed['projects'].append({'id':'','name':'추가 개발 부문','description':'첫 문단\n\n둘째 문단','stage':5})
+                result=request('/api/research/save',{'id':'research','revision':initial['revision'],'item':changed})
+                saved=result['item']
+                assert len(saved['projects'])==4 and saved['projects'][-1]['id'].startswith('project-')
+                assert [p['id'] for p in saved['projects'][:3]]==[p['id'] for p in reversed(baseline['projects'])]
+                assert '연구개발 QA' in request('/rnd.html') and '추가 개발 부문' in request('/rnd.html.md')
+                assert '<script>QA</script>' not in request('/rnd.html')
+                assert '&lt;script&gt;QA&lt;/script&gt;' in request('/assets/rnd-pipeline-mobile.svg')
+                assert '06 양산' in request('/assets/rnd-pipeline-desktop.svg')
+                assert request('/api/content')['research']==saved
+                request('/api/research/save',{'id':'research','revision':initial['revision'],'item':saved},expected=409)
+                request('/api/products/save',{'revision':initial['revision'],'item':{}},expected=409)
+                before={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ['content','web_build'] for p in (root/folder).rglob('*') if p.is_file()}
+                for invalid_stage in [0,7,True,'4']:
+                    invalid=json.loads(json.dumps(saved));invalid['projects'][0]['stage']=invalid_stage
+                    request('/api/research/save',{'id':'research','revision':result['revision'],'item':invalid},expected=400)
+                invalid=json.loads(json.dumps(saved));invalid['projects'].append(dict(invalid['projects'][0]))
+                request('/api/research/save',{'id':'research','revision':result['revision'],'item':invalid},expected=400)
+                request('/api/research/delete',{'id':'research','revision':result['revision']},expected=400)
+                with patch.object(research,'build',side_effect=RuntimeError('intentional research builder failure')):
+                    request('/api/research/save',{'id':'research','revision':result['revision'],'item':baseline},expected=500)
+                after={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ['content','web_build'] for p in (root/folder).rglob('*') if p.is_file()}
+                assert before==after,'Research transaction did not roll back exactly'
+                empty=dict(saved,projects=[])
+                result=request('/api/research/save',{'id':'research','revision':result['revision'],'item':empty})
+                assert '등록된 개발 부문이 없습니다.' in request('/rnd.html')
+                # Re-adding deleted entries creates new IDs; restore the isolated fixture for the other suites.
+                research.SOURCE.write_text(json.dumps(baseline,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+                blog.build()
+                initial=request('/api/content')
+                assert initial['research']==baseline
                 # Existing Korean IDs and specification-only products must remain editable.
                 original=next(p for p in initial['products'] if any(ord(c)>127 for c in p['id']))
                 edited=dict(original, grade=original['grade']+' QA')
@@ -95,7 +140,7 @@ def run():
                 assert '등록된 글이 없습니다.' in request('/blog.html')
                 request('/api/logout',{})
                 request('/api/content',expected=401)
-                print('PASS: authentication, CSRF/origin, private paths, CRUD/persistence, stale revision, HTML sanitation, draft/unpublish, byte-exact rollback, last-post delete, logout.')
+                print('PASS: research edit/add/reorder/empty/stages/escaping/rollback; authentication, CSRF/origin, private paths, CRUD/persistence, stale revision, HTML sanitation, draft/unpublish, byte-exact rollback, last-post delete, logout.')
             finally:
                 server.shutdown();server.server_close()
 

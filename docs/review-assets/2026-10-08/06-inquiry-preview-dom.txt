@@ -1,0 +1,8 @@
+- title: "고객 문의 - 주식회사 케미존 (Chemizone)" [url=https://chemizone.netlify.app/contact.html?product=BIOCLE%20-%20341]
+- dialog "문의 내용 확인" [ref=e26] [scrollable]:
+  - heading "문의 내용 확인" [level=3] [focused]
+  - text: "이 양식은 실제로 전송되지 않습니다. 문의 접수는 대표 이메일 또는 전화로 연락해 주세요.\n            \n                문의 유형 기술 문의\n            \n                 회사명 / 소속 기관 미입력\n            \n                 담당자 이름 화면 검토용 테스트\n            \n                 이메일 주소 audit@example.com\n            \n                 연락처 (전화번호)미입력\n            \n                 문의 대상 품목 (선택 시 자동 입력)BIOCLE - 341\n            \n                 적용 소재 / 수지 철강 부품\n            \n                 공정 조건 (선택)미입력\n            \n                 상세 문의 내용 화면 검토용 입력입니다. 실제 접수하지 않습니다.\n            \n                개인정보 수집·이용 동의 동의함"
+  - paragraph:
+    - link "cz@chemizone.co.kr" [ref=e27]
+    - link "031-211-8550" [ref=e28]
+  - button "작성 내용으로 돌아가기" [ref=e29]

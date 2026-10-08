@@ -1,0 +1,20 @@
+{
+  "test": "isolated invalid research title after blog title change",
+  "exit_code": 2,
+  "changed_output_count": 9,
+  "changed_outputs": [
+    "blog-coating-methods.html",
+    "blog-coating-performance.html",
+    "blog-flame-retardants.html",
+    "blog-industrial-cleaners.html",
+    "blog-metal-surface-treatment.html",
+    "blog-rust-preventive-oils.html",
+    "blog-ultramarine-pigments.html",
+    "blog.html",
+    "sitemap.xml"
+  ],
+  "error_tail": [
+    "usage: build_blog.py [-h] {new,build} ...",
+    "build_blog.py: error: title: 내용을 80자 이내로 입력해 주세요."
+  ]
+}

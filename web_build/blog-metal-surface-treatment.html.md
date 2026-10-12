@@ -1,13 +1,29 @@
-# 금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지
+# 금속 표면처리 공정과 제품 선택
 
-원문: [금속 표면처리의 흐름: 탈지 세정에서 피막 형성과 도장까지](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
+원문: [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
 표면처리 공정 가이드
 
 
+탈지·수세·피막·도장의 역할과 BIOCLE·BIOCOAT를 살펴봅니다.
+
 등록일: 2026-09-21
 
 [#금속 표면처리](http://www.chemizone.co.kr/blog.html?tag=%EA%B8%88%EC%86%8D%20%ED%91%9C%EB%A9%B4%EC%B2%98%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#화성피막](http://www.chemizone.co.kr/blog.html?tag=%ED%99%94%EC%84%B1%ED%94%BC%EB%A7%89)[#도장](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EC%9E%A5)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+## 이 글에서
+
+- [전체 공정은 어떻게 이어질까요?](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-1)
+
+- [탈지 세정은 ‘기름을 없애는 것’에서 끝나지 않습니다](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-2)
+
+- [표면 조정, 화성피막, 도막은 어떤 차이가 있을까요?](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-3)
+
+- [도장에서는 도포와 경화를 함께 관리합니다](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-4)
+
+- [사례로 보는 공정 점검 순서](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-5)
+
+- [케미존 제품으로 공정 조건 연결하기](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#article-section-6)
 
 같은 도료를 사용했는데 어떤 부품은 오래 견디고, 어떤 부품은 가장자리부터 벗겨지는 이유는 무엇일까요? 도장 품질은 마지막에 바르는 도료뿐 아니라 그 아래 금속 표면이 어떤 상태인지에 크게 좌우됩니다. 가공유가 남았는지, 수세액이 틈에 고였는지, 도료가 붙을 바탕이 균일한지를 함께 살펴야 합니다.
 

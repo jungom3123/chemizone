@@ -1,13 +1,29 @@
-# MCC·MCE와 코팅 방법의 차이: Dipping·Spray·PCM 선택 가이드
+# MCC·MCE와 코팅 방법 선택
 
-원문: [MCC·MCE와 코팅 방법의 차이: Dipping·Spray·PCM 선택 가이드](http://www.chemizone.co.kr/blog-coating-methods.html)
+원문: [MCC·MCE와 코팅 방법 선택](http://www.chemizone.co.kr/blog-coating-methods.html)
 
 코팅 기술 가이드
 
 
+사용 환경과 소재에 맞춰 Dipping·Spray·PCM 공정을 비교합니다.
+
 등록일: 2026-09-21
 
 [#코팅 방법](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EB%B0%A9%EB%B2%95)[#MCC](http://www.chemizone.co.kr/blog.html?tag=MCC)[#MCE](http://www.chemizone.co.kr/blog.html?tag=MCE)[#Dipping](http://www.chemizone.co.kr/blog.html?tag=Dipping)[#Spray](http://www.chemizone.co.kr/blog.html?tag=Spray)[#PCM](http://www.chemizone.co.kr/blog.html?tag=PCM)[#Roll coat](http://www.chemizone.co.kr/blog.html?tag=Roll%20coat)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+## 이 글에서
+
+- [MCC와 MCE: 코팅하는 대상부터 정의한다](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-1)
+
+- [Dipping: 담그기와 꺼내기, 배액을 함께 설계한다](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-2)
+
+- [Spray: 분사 패턴과 부품 형상의 관계를 본다](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-3)
+
+- [PCM과 Roll coat: 성형 전에 코팅하는 생산 흐름](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-4)
+
+- [가상 사례로 보는 공정 선택](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-5)
+
+- [마무리: 케미존 제품은 공개된 처리방법부터 확인한다](http://www.chemizone.co.kr/blog-coating-methods.html#article-section-6)
 
 코팅 공정을 검토하는 회의에서는 MCC, MCE, Dipping, Spray, PCM 같은 표현이 함께 등장합니다. 하지만 이 용어들은 같은 기준으로 나눈 선택지가 아닙니다. 무엇에 코팅하는지, 어떤 방식으로 바르는지, 제조 과정의 어느 단계에서 처리하는지를 구분해야 설비와 약제의 적용 가능성을 정확히 검토할 수 있습니다.
 

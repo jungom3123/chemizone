@@ -1,34 +1,34 @@
 {
   "id": "research",
   "title": "연구개발",
-  "eyebrow": "Research & Development",
-  "intro": "축적한 기술을 바탕으로, 새로운 적용 분야를 넓혀갑니다.",
+  "eyebrow": "",
+  "intro": "제지·배터리·세척 분야의 제품을 개발합니다.",
   "description": "케미존의 기존 합성 기술, Al 표면 처리 및 금속 세척제 경험에서 확장하는 PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제의 개발 방향과 현재 단계를 소개합니다.",
-  "pipelineTitle": "아이디어에서 현장 적용까지",
-  "projectsEyebrow": "From Experience to New Applications",
-  "projectsTitle": "경험이 쌓인 곳에서,\n새로운 개발이 시작됩니다.",
-  "projectsIntro": "합성, 표면 처리, 세척 분야에서 쌓아 온 경험을 다음 제품으로 연결합니다.",
+  "pipelineTitle": "개발 진행 단계",
+  "projectsEyebrow": "",
+  "projectsTitle": "개발 중인 제품",
+  "projectsIntro": "제품별 용도와 현재 단계를 확인하세요.",
   "projects": [
     {
       "id": "pam",
       "name": "PAM 지력증강제",
       "stage": 4,
-      "description": "케미존이 보유한 합성 기술을 바탕으로, 종이의 강도 향상을 위한 PAM 지력증강제를 개발하고 있습니다.\n\n축적된 합성 기술의 적용 범위를 제지 분야로 넓히며, 현재 Pilot 단계에서 개발을 진행하고 있습니다."
+      "description": "합성 기술을 활용해 종이의 강도를 높이는 제품을 개발합니다."
     },
     {
       "id": "lfp",
       "name": "LFP 양극재 슬러리",
       "stage": 5,
-      "description": "알루미늄(Al) 표면 처리 분야에서 축적한 경험을 LFP 양극재 슬러리 개발로 확장하고 있습니다.\n\n기존 사업에서 쌓은 소재와 공정에 대한 이해를 새로운 적용 분야로 연결하며, 현재 고객 평가를 진행하고 있습니다."
+      "description": "알루미늄 표면 처리 경험을 바탕으로 LFP 양극재 슬러리를 개발합니다."
     },
     {
       "id": "oven-cleaner",
       "name": "오븐용 세척제",
       "stage": 5,
-      "description": "금속 세척제 분야에서 축적한 경험을 바탕으로 오븐용 세척제를 개발하고 있습니다.\n\n기존 세척 기술의 적용 범위를 오븐 세척 환경으로 넓히고 있으며, 현재 고객 평가를 진행하고 있습니다."
+      "description": "금속 세척 기술을 오븐 세척에 적용합니다."
     }
   ],
-  "contactTitle": "다음 적용 분야를 함께 고민합니다.",
-  "contactDescription": "새로운 소재와 공정에 대한 과제, 케미존과 함께 이야기해 주세요.",
-  "contactButton": "개발 협력 문의"
+  "contactTitle": "개발 협력이 필요하신가요?",
+  "contactDescription": "적용 분야와 목표 성능을 알려주세요.",
+  "contactButton": "개발 협력 문의하기"
 }

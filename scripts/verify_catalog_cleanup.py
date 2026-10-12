@@ -37,13 +37,13 @@ with sync_playwright() as p:
   page.locator('#filter-all').click()
   for grade in ['ND - 812 [JAPAN]','190ED','Oil Yellow 5001','BIOCLE - 7D']:
    page.locator('#product-search').fill(grade)
-   page.get_by_role('link',name=grade+' 상세 보기',exact=True).click()
+   page.get_by_role('link',name=grade+' 사양 보기',exact=True).click()
    dialog=page.get_by_role('dialog')
    expect(dialog.locator('.modal-grade')).to_be_visible()
    assert dialog.evaluate('(e)=>e.scrollWidth<=e.clientWidth')
    for section in dialog.locator('.modal-section').all():
     if section.locator('.modal-table').count():assert section.locator('td').count()>0
-   if grade=='BIOCLE - 7D':assert '제품 세부 스펙' not in dialog.inner_text()
+   if grade=='BIOCLE - 7D':assert dialog.locator('.modal-section-title').filter(has_text='제품 사양').count()==0
    if grade=='ND - 812 [JAPAN]':page.screenshot(path=f'production_artifacts/design-qa/real-product-{width}.png')
    page.keyboard.press('Escape')
   page.goto(BASE+'/index.html',wait_until='networkidle')

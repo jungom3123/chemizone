@@ -184,7 +184,7 @@ def verify(browser, origin):
 
     # The research CTA preselects cooperation, but never preselects privacy consent.
     page.goto(origin + "/rnd.html")
-    page.get_by_role("link", name="개발 협력 문의", exact=True).click()
+    page.get_by_role("link", name="개발 협력 문의하기", exact=True).click()
     expect(page).to_have_url(origin + "/contact.html?type=development")
     expect(page.locator("#inquiry-type-development")).to_be_checked()
     expect(page.locator("#inquiry-privacy-consent")).not_to_be_checked()

@@ -16,11 +16,9 @@
 <!-- Page Banner -->
 <section class="about-hero catalog-hero">
 <div class="container">
-<span class="section-subtitle">Product Catalog</span>
-<h1>제품 소개</h1>
-<p>
-                케미존이 준비한 다양한 등급의 원재료 물성 사양과 세부 스펙을 실시간으로 확인하십시오.
-            </p>
+
+<h1>제품 찾기</h1>
+<p>제품명·등급·CAS 번호로 검색하거나 제품군을 선택하세요.</p>
 </div>
 </section>
 <!-- Interactive Catalog Section -->
@@ -28,16 +26,16 @@
 <div class="container catalog-layout">
 <!-- Sidebar Filter -->
 <aside aria-label="제품 카테고리" class="catalog-sidebar">
-<h3 class="sidebar-title">카테고리 필터</h3>
+<h3 class="sidebar-title">제품군</h3>
 <ul class="filter-list"></ul>
 </aside>
 <!-- Main Catalog Grid Area -->
 <div class="catalog-content">
 <!-- Search Box -->
-<div class="catalog-search-wrap">
+<div class="catalog-search-wrap"><label class="search-label" for="product-search">제품 검색</label>
 <div class="search-input-wrap">
-<span aria-hidden="true" class="search-icon"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
-<input aria-controls="products-grid" aria-label="제품명, 등급명 또는 CAS 번호 검색" class="search-input" id="product-search" placeholder="제품명, 등급명 또는 CAS 번호 검색" type="search"/>
+<span aria-hidden="true" class="search-icon icon icon-search"></span>
+<input aria-controls="products-grid" class="search-input" id="product-search" placeholder="예: BIOCLE 341, APP, 1309-64-4" type="search"/>
 </div>
 <ul aria-label="추천 제품" hidden="" id="product-suggestions" role="listbox"></ul></div>
 <!-- Products Grid -->

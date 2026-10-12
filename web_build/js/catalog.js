@@ -160,8 +160,8 @@ function initProductCatalog() {
             for (const card of existing) {
                 const link=card.querySelector('.product-detail-btn');
                 link.href=urlFor({...state,product:card.dataset.id});
-                link.setAttribute('aria-label',productMap.get(card.dataset.id).grade+' 상세 보기');
-                link.textContent='상세 사양 보기 →';
+                link.setAttribute('aria-label',productMap.get(card.dataset.id).grade+' 사양 보기');
+                link.innerHTML='사양 보기 <span class="icon icon-arrow" aria-hidden="true"></span>';
             }
         } else {
             const fragment=document.createDocumentFragment();
@@ -172,12 +172,12 @@ function initProductCatalog() {
                     +(product.name && !product.searchText.startsWith(product.name)?'<div class="product-name">'+escapeHTML(product.name)+'</div>':'')
                     +(product.summary?'<p class="product-summary">'+escapeHTML(product.summary)+'</p>':'')
                     +(product.casNo?'<div class="product-meta-row"><strong>CAS No: </strong>'+escapeHTML(product.casNo)+'</div>':'')
-                    +productTags(product)+'<a class="product-detail-btn" aria-label="'+escapeHTML(product.grade)+' 상세 보기" href="'+escapeHTML(urlFor({...state,product:product.id}).href)+'">상세 사양 보기 →</a>';
+                    +productTags(product)+'<a class="product-detail-btn" aria-label="'+escapeHTML(product.grade)+' 사양 보기" href="'+escapeHTML(urlFor({...state,product:product.id}).href)+'">사양 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a>';
                 fragment.append(card);
             }
             if (!items.length) {
                 const empty=document.createElement('div');empty.className='no-results';
-                empty.innerHTML='<h3>검색 결과가 없습니다.</h3><p>검색어 또는 필터를 바꾸어 보세요.</p><button class="btn btn-secondary" type="button" data-reset>검색·필터 모두 초기화</button> <a class="btn btn-primary" href="contact.html?type=technical">제품 찾기 문의</a>';
+                empty.innerHTML='<h3>검색 결과가 없습니다.</h3><p>검색어 또는 필터를 바꾸어 보세요.</p><button class="btn btn-primary" type="button" data-reset>검색·필터 모두 초기화</button> <a class="text-link" href="contact.html?type=technical">제품 찾기 문의</a>';
                 empty.querySelector('[data-reset]').addEventListener('click',reset);fragment.append(empty);
             }
             grid.replaceChildren(fragment);
@@ -221,7 +221,7 @@ function initProductCatalog() {
         if (!overlay) {overlay=document.createElement('div');overlay.id='product-modal';overlay.className='modal-overlay';document.body.append(overlay);}
         overlay._closeDialog?.(false);
         overlay.innerHTML='<div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" tabindex="-1">'
-            +'<button class="modal-close-btn" data-close-modal aria-label="제품 상세 닫기">×</button>'
+            +'<button class="modal-close-btn" data-close-modal aria-label="제품 상세 닫기"><span class="icon icon-close" aria-hidden="true"></span></button>'
             +'<h3 id="product-modal-title">'+escapeHTML(product.grade)+'</h3><p role="status">'+(error?'제품 자료를 불러오지 못했습니다. 다시 시도해 주세요.':'제품 자료를 불러오는 중입니다.')+'</p>'
             +(error?'<button type="button" class="btn btn-primary" data-retry>다시 시도</button>':'')+'</div>';
         showDialog(overlay,{onClose:closeProduct});

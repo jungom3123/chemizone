@@ -1,13 +1,33 @@
-# 코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지
+# 코팅 성능을 보는 6가지 기준
 
-원문: [코팅 성능을 읽는 6가지 기준: 친수성부터 도막취·항균성까지](http://www.chemizone.co.kr/blog-coating-performance.html)
+원문: [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html)
 
 코팅 기술 가이드
 
 
+친수성·내식성·도막취·열교환효율·항균성·색상을 확인합니다.
+
 등록일: 2026-09-21
 
 [#코팅 성능](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EC%84%B1%EB%8A%A5)[#친수성](http://www.chemizone.co.kr/blog.html?tag=%EC%B9%9C%EC%88%98%EC%84%B1)[#내식성](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%8B%9D%EC%84%B1)[#도막취](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EB%A7%89%EC%B7%A8)[#열교환효율](http://www.chemizone.co.kr/blog.html?tag=%EC%97%B4%EA%B5%90%ED%99%98%ED%9A%A8%EC%9C%A8)[#항균성](http://www.chemizone.co.kr/blog.html?tag=%ED%95%AD%EA%B7%A0%EC%84%B1)[#색상](http://www.chemizone.co.kr/blog.html?tag=%EC%83%89%EC%83%81)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
+
+## 이 글에서
+
+- [친수성: 물이 표면에서 어떻게 퍼지는가](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-1)
+
+- [내식성: 사용 환경에서 금속을 보호하는가](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-2)
+
+- [도막취: 코팅에서 느껴지는 냄새를 구분한다](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-3)
+
+- [열교환효율: 도막의 특성과 완성품의 결과를 연결한다](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-4)
+
+- [항균성과 색상: 다른 기능의 결과로 대신 판단하지 않는다](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-5)
+
+- [평가표에는 수치와 함께 조건을 남긴다](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-6)
+
+- [가상 사례: 성능의 우선순위를 정하는 방법](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-7)
+
+- [마무리: 케미존 BIOCOAT를 검토할 때의 출발점](http://www.chemizone.co.kr/blog-coating-performance.html#article-section-8)
 
 열교환기나 금속 부품에 코팅을 적용할 때 “성능이 좋은 코팅”이라는 말만으로는 제품을 고르기 어렵습니다. 물이 잘 퍼지는지, 부식을 얼마나 억제하는지, 운전 중 냄새가 생기는지처럼 요구하는 기능이 서로 다르기 때문입니다. 같은 도막이라도 평가 시점과 온습도, 오염 상태에 따라 결과가 달라질 수 있습니다.
 

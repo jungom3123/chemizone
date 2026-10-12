@@ -47,6 +47,7 @@ def main():
             [sys.executable,'scripts/verify_catalog_cleanup.py'],
             [sys.executable,'scripts/verify_llm_resources.py'],
             [sys.executable,'scripts/test_catalog_browser.py'],
+            [sys.executable,'scripts/verify_ui.py'],
             [sys.executable,'scripts/package_cafe24.py'],
         ]
         try:

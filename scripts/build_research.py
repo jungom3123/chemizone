@@ -13,9 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'content/research/page.json'
 WEB = ROOT / 'web_build'
 STAGES = ['요구사항', '배합개발', 'Lab평가', 'Pilot', '고객평가', '양산']
-GROUPS = ['DEVELOPMENT', 'VALIDATION', 'INDUSTRIALIZATION']
-FILLS = ['#edf6f0', '#eef4fc', '#f4f0fa']
-INKS = ['#526e63', '#42628a', '#70558c']
 LIMITS = {'title': 80, 'eyebrow': 120, 'intro': 1000, 'description': 1000,
           'pipelineTitle': 120, 'projectsEyebrow': 120, 'projectsTitle': 200,
           'projectsIntro': 1000, 'contactTitle': 160, 'contactDescription': 1000,
@@ -100,57 +97,45 @@ def svg_text(x, y, value, size=16, anchor='start', weight=600):
 
 def svg_document(width, height, body, projects):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">\n'
-            '<title id="title">PRODUCT DEVELOPMENT PIPELINE</title>\n'
+            '<title id="title">제품 개발 단계</title>\n'
             f'<desc id="desc">{escape(pipeline_description(projects))}</desc>\n'
             '<style>text{font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;fill:#253331}</style>\n'
             + '\n'.join(body) + '\n</svg>\n')
 
 
 def diagram(projects, mobile=False):
-    body = [svg_text(0, 22 if mobile else 24, 'PRODUCT DEVELOPMENT PIPELINE', 14)]
+    body = []
     grouped = {stage: product_lines(projects, stage, 9.0 if mobile else 9.5) for stage in range(1, 7)}
     heights = {stage: len(lines) * 22 + 20 if lines else 0 for stage, lines in grouped.items()}
     if mobile:
-        top = 44
-        for group in range(3):
-            first, second = group * 2 + 1, group * 2 + 2
-            y1 = top + max(74, heights[first] / 2 + 50)
-            y2 = y1 + max(66, heights[first] / 2 + heights[second] / 2 + 28)
-            bottom = y2 + max(46, heights[second] / 2 + 20)
-            body += [f'<rect x="0" y="{top}" width="320" height="{bottom-top}" rx="12" fill="{FILLS[group]}"/>',
-                     svg_text(24, top + 33, GROUPS[group], 15),
-                     f'<path d="M26 {y1}V{y2-36}" fill="none" stroke="{INKS[group]}" stroke-width="1.5"/>']
-            for stage, y in [(first, y1), (second, y2)]:
-                lines = grouped[stage]
-                body += [f'<circle cx="26" cy="{y}" r="{11 if lines else 7}" fill="{FILLS[group]}" stroke="{INKS[group]}" stroke-width="2"/>',
-                         svg_text(26, y-18, f'{stage:02d}', 14, 'middle'),
-                         svg_text(52, y+7, STAGES[stage-1], 18)]
-                if lines:
-                    body += [f'<circle cx="26" cy="{y}" r="5" fill="{INKS[group]}"/>',
-                             f'<path d="M{108 if stage==4 else 132} {y}H149" stroke="{INKS[group]}" stroke-width="1.5"/>',
-                             f'<rect x="149" y="{y-heights[stage]/2}" width="159" height="{heights[stage]}" rx="6" fill="#fff" stroke="{INKS[group]}" stroke-opacity=".4"/>']
-                    for j, line in enumerate(lines):
-                        body.append(svg_text(228.5, y-heights[stage]/2+25+j*22, line, 15.5, 'middle'))
-            top = bottom + 16
-        return svg_document(320, int(top), body, projects), int(top)
-    for group in range(3):
-        x = group * 384
-        body += [f'<rect x="{x}" y="52" width="368" height="174" rx="12" fill="{FILLS[group]}"/>',
-                 svg_text(x+184, 86, GROUPS[group], 15, 'middle'),
-                 f'<path d="M{x+24} 112v-10h320v10" fill="none" stroke="#879c95" stroke-width="1.5"/>']
-    body.append('<path d="M94 158H1034" stroke="#879c95" stroke-width="2"/>')
-    for stage in range(1, 7):
-        x, group, lines = 94+(stage-1)*188, (stage-1)//2, grouped[stage]
-        body += [svg_text(x, 139, f'{stage:02d}', 15, 'middle'),
-                 f'<circle cx="{x}" cy="158" r="{13 if lines else 7}" fill="{FILLS[group]}" stroke="{INKS[group]}" stroke-width="2"/>',
-                 svg_text(x, 196, STAGES[stage-1], 19, 'middle')]
-        if lines:
-            body += [f'<circle cx="{x}" cy="158" r="6" fill="{INKS[group]}"/>',
-                     f'<path d="M{x} 214v31" stroke="{INKS[group]}" stroke-width="1.5"/>',
-                     f'<rect x="{x-88}" y="245" width="176" height="{heights[stage]}" rx="8" fill="{FILLS[group]}" stroke="{INKS[group]}" stroke-opacity=".4"/>']
+        top = 0
+        for stage in range(1, 7):
+            lines = grouped[stage]
+            height = max(76, heights[stage] + 28)
+            y = top + height / 2
+            ink = '#C4312D' if lines else '#666666'
+            body += [f'<path d="M18 {top}V{top+height}" stroke="#d6d6d6" stroke-width="2"/>',
+                     f'<circle cx="18" cy="{y}" r="7" fill="{ink}"/>',
+                     svg_text(40, y-7, f'{stage:02d}', 13),
+                     svg_text(40, y+16, STAGES[stage-1], 17)]
             for j, line in enumerate(lines):
-                body.append(svg_text(x, 270+j*22, line, 15.5, 'middle'))
-    height = max(245 + max(heights.values(), default=0) + 17, 260)
+                body.append(svg_text(162, y-(len(lines)-1)*11+6+j*22, line, 15))
+            if lines:
+                body.append(f'<path d="M146 {top+12}V{top+height-12}" stroke="{ink}" stroke-width="2"/>')
+            top += height
+        return svg_document(320, top, body, projects), top
+    body.append('<path d="M94 62H1034" stroke="#d6d6d6" stroke-width="2"/>')
+    for stage in range(1, 7):
+        x, lines = 94+(stage-1)*188, grouped[stage]
+        ink = '#C4312D' if lines else '#666666'
+        body += [svg_text(x, 28, f'{stage:02d}', 15, 'middle'),
+                 f'<circle cx="{x}" cy="62" r="7" fill="{ink}"/>',
+                 svg_text(x, 103, STAGES[stage-1], 19, 'middle')]
+        if lines:
+            body.append(f'<path d="M{x-72} 126h144" stroke="{ink}" stroke-width="2"/>')
+            for j, line in enumerate(lines):
+                body.append(svg_text(x, 156+j*22, line, 15.5, 'middle'))
+    height = max(150 + max(heights.values(), default=0), 180)
     return svg_document(1136, height, body, projects), height
 
 

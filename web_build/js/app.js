@@ -90,14 +90,14 @@ function renderProductModal(product, options = {}) {
     // Detail information header properties
     const chemRow = product.chemicalName ? `<tr><th>Chemical Name</th><td>${escapeHTML(product.chemicalName)}</td></tr>` : "";
     const casRow = product.casNo ? `<tr><th>CAS No.</th><td>${escapeHTML(product.casNo)}</td></tr>` : "";
-    const formulaRow = product.formula ? `<tr><th>분자식 (Formula)</th><td>${escapeHTML(product.formula)}</td></tr>` : "";
-    const weightRow = product.molWeight ? `<tr><th>분자량 (M.W.)</th><td>${escapeHTML(product.molWeight)}</td></tr>` : "";
+    const formulaRow = product.formula ? `<tr><th>분자식</th><td>${escapeHTML(product.formula)}</td></tr>` : "";
+    const weightRow = product.molWeight ? `<tr><th>분자량</th><td>${escapeHTML(product.molWeight)}</td></tr>` : "";
 
     // Structural image path setup
     let structureImgTag = "";
     if (product.hasStructure) {
         const imgPath = `assets/catalog_image/${product.image ? product.image : (product.id + '.png')}`;
-        const imgTitle = product.category === 'dye' ? '색상 견본 (Color Swatch)' : '화학 구조식 (Chemical Structure)';
+        const imgTitle = product.category === 'dye' ? '색상 견본' : '화학 구조식';
         structureImgTag = `
             <div class="modal-section">
                 <h4 class="modal-section-title">${imgTitle}</h4>
@@ -108,7 +108,7 @@ function renderProductModal(product, options = {}) {
 
     modalOverlay.innerHTML = `
         <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" tabindex="-1">
-            <button class="modal-close-btn" id="modal-close-btn" aria-label="제품 상세 닫기" data-close-modal>&times;</button>
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="제품 상세 닫기" data-close-modal><span class="icon icon-close" aria-hidden="true"></span></button>
             <div class="modal-title-wrap">
                 <span class="modal-category-tag">${CATEGORY_NAMES[product.category]}</span>
                 <h3 class="modal-grade" id="product-modal-title">${escapeHTML(product.grade)}</h3>
@@ -117,13 +117,13 @@ function renderProductModal(product, options = {}) {
             </div>
             
             ${productDescriptionText(product.description) ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 소개 (Description)</h4>
+                <h4 class="modal-section-title">제품 설명</h4>
                 <div class="modal-description">${formatProductDescription(product.description)}</div>
             </div>` : ""}
 
             ${(chemRow || casRow || formulaRow || weightRow) ? `
             <div class="modal-section">
-                <h4 class="modal-section-title">화학적 정보 (Chemical Properties)</h4>
+                <h4 class="modal-section-title">화학 정보</h4>
                 <table class="modal-table">
                     ${chemRow}
                     ${casRow}
@@ -134,7 +134,7 @@ function renderProductModal(product, options = {}) {
             ` : ""}
 
             ${specRows ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 세부 스펙 (Specifications)</h4>
+                <h4 class="modal-section-title">제품 사양</h4>
                 <table class="modal-table">
                     ${specRows}
                 </table>
@@ -143,9 +143,9 @@ function renderProductModal(product, options = {}) {
             ${structureImgTag}
 
             <div class="modal-actions">
-                <button type="button" class="btn btn-secondary" data-copy-product>제품 링크 복사</button>
+                <button type="button" class="text-link" data-copy-product>제품 링크 복사</button>
                 <span role="status" data-copy-status></span>
-                <a href="contact.html?product=${encodeURIComponent(product.grade)}" class="btn btn-primary">제품 견적/기술 문의</a>
+                <a href="contact.html?product=${encodeURIComponent(product.grade)}" class="btn btn-primary">이 제품 문의하기</a>
             </div>
         </div>
     `;
@@ -320,7 +320,7 @@ function showInquiryPreviewModal(summary) {
                 <div><dt>${escapeHTML(field.label)}</dt><dd>${escapeHTML(field.value)}</dd></div>
             `).join("")}</dl>
             <p><a href="mailto:cz@chemizone.co.kr">cz@chemizone.co.kr</a><br><a href="tel:0312118550">031-211-8550</a></p>
-            <button class="btn btn-primary form-submit" type="button" data-close-modal>작성 내용으로 돌아가기</button>
+            <button class="btn btn-primary form-submit" type="button" data-close-modal>내용 수정하기</button>
         </div>
     `;
 
@@ -421,7 +421,11 @@ function initBlogTags() {
     bar.setAttribute('aria-label', '블로그 태그 필터');
     const count = document.createElement('p');
     count.className = 'blog-tag-count'; count.setAttribute('role', 'status');
-    grid.before(bar, count);
+    const options = document.createElement('details');
+    options.className = 'blog-tag-options';
+    const label = document.createElement('summary');
+    options.append(label, bar);
+    grid.before(options, count);
     const empty = document.createElement('p'); empty.textContent = '해당 태그의 글이 없습니다.'; empty.hidden = true;
     grid.after(empty);
     function apply() {
@@ -429,6 +433,7 @@ function initBlogTags() {
         cards.forEach(card => { card.hidden = !!selected && !JSON.parse(card.dataset.tags || '[]').includes(selected); if (!card.hidden) total++; });
         bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === selected)));
         count.textContent = (selected ? '#' + selected + ' · ' : '') + '글 ' + total + '개';
+        label.textContent = selected ? '주제: #' + selected + ' · 변경하기' : '주제로 찾기';
         empty.hidden = total > 0 || !selected;
     }
     for (const tag of ['', ...tags]) {

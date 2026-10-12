@@ -50,16 +50,12 @@ def render_category_navigation(soup, products):
 
 
 def render_home_categories(soup):
-    shortcuts = soup.select_one('.hero-materials')
-    shortcuts.clear()
     businesses = soup.select_one('.home-products .categories-grid')
     businesses.clear()
     for item in TREE:
         href = category_url(item['id'])
-        shortcuts.append(BeautifulSoup(f'<a href="{href}"><span>{escape(item["label"])}</span>'
-                         '<span class="icon icon-arrow" aria-hidden="true"></span></a>', 'html.parser'))
         businesses.append(BeautifulSoup('<article class="category-card"><div class="category-body">'
-                          f'<h3 class="category-title">{escape(item["label"])}</h3>'
+                          f'<h3 class="category-title"><a href="{href}">{escape(item["label"])}</a></h3>'
                           f'<p class="category-desc">{escape(item["description"])}</p>'
                           f'<a class="category-link" href="{href}" aria-label="{escape(item["label"])} 제품 보기">'
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
@@ -211,7 +207,7 @@ def render(root, web, origin, products):
                     card.append(tag)
                 if summary:
                     tag=soup.new_tag('p',attrs={'class':'product-summary'})
-                    tag.string=summary[:100]+('...' if len(summary)>100 else '')
+                    tag.string=summary[:50]+('…' if len(summary)>50 else '')
                     card.append(tag)
                 if product.get('casNo'):
                     tag=soup.new_tag('div',attrs={'class':'product-meta-row'})
@@ -225,7 +221,7 @@ def render(root, web, origin, products):
                     card.append(tag_list)
                 # Without JS this contact link remains usable. JS enhances the same cards.
                 link=soup.new_tag('a',href='contact.html?product='+quote(product['grade']),attrs={'class':'product-detail-btn'})
-                link.string='제품 견적/기술 문의 →'
+                link.string='이 제품 문의하기'
                 card.append(link)
                 (grid if product_index < 24 else fallback).append(card)
             grid.append(fallback)

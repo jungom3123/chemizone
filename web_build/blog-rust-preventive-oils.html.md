@@ -1,13 +1,29 @@
-# 방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택
+# 녹 발생 원인과 방청제 선택
 
-원문: [방청유를 발랐는데 왜 녹이 생길까요? 원인과 공정별 방청 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
+원문: [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
 세척 및 방청 가이드
 
 
+잔류 수분·결로·도포 누락을 점검하고 방청제를 비교합니다.
+
 등록일: 2026-09-21
 
 [#방청유](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%A9%EC%B2%AD%EC%9C%A0)[#녹 발생](http://www.chemizone.co.kr/blog.html?tag=%EB%85%B9%20%EB%B0%9C%EC%83%9D)[#부식](http://www.chemizone.co.kr/blog.html?tag=%EB%B6%80%EC%8B%9D)[#결로](http://www.chemizone.co.kr/blog.html?tag=%EA%B2%B0%EB%A1%9C)[#수용성 방청제](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%9A%A9%EC%84%B1%20%EB%B0%A9%EC%B2%AD%EC%A0%9C)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
+
+## 이 글에서
+
+- [녹은 왜 생길까요?](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-1)
+
+- [방청유는 보호막을 형성합니다](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-2)
+
+- [방청유와 수용성 방청제는 어떻게 선택할까요?](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-3)
+
+- [녹이 생겼을 때 확인할 다섯 가지](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-4)
+
+- [현장 상황을 가정한 두 가지 사례](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-5)
+
+- [케미존의 세정·공정 방청 제품과 연결하기](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#article-section-6)
 
 세척을 마친 부품을 다음 날 확인했더니 갈색 점이 보이거나, 방청유를 바른 제품이 운송 후 녹슬어 돌아오는 일이 있습니다. 이런 문제는 방청제 한 가지만으로 설명하기 어렵습니다. 부품에 남은 물과 오염, 도포 상태, 보관 중 온습도 변화, 포장까지 이어서 봐야 합니다.
 

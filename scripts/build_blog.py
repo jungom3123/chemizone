@@ -73,6 +73,26 @@ def render_post(post,origin,template=None):
     )
     soup=BeautifulSoup(rendered,'html.parser')
     soup.select_one('.post-header').append(BeautifulSoup(tag_links(post),'html.parser'))
+    summary = soup.new_tag('p', attrs={'class': 'post-summary'})
+    summary.string = post['excerpt']
+    soup.select_one('.post-header .blog-meta').insert_before(summary)
+    headings = soup.select('.post-content h2')
+    if headings:
+        toc = soup.new_tag('nav', attrs={'class': 'post-toc', 'aria-label': '글 목차'})
+        title = soup.new_tag('h2'); title.string = '이 글에서'; toc.append(title)
+        links = soup.new_tag('ol')
+        used_ids = {node['id'] for node in soup.select('[id]')}
+        for index, heading in enumerate(headings, 1):
+            if not heading.get('id'):
+                identifier = f'article-section-{index}'
+                while identifier in used_ids: identifier += '-section'
+                heading['id'] = identifier; used_ids.add(identifier)
+            item = soup.new_tag('li')
+            link = soup.new_tag('a', href='#'+heading['id'])
+            link.string = re.sub(r'^\d+\.\s*', '', heading.get_text(' ', strip=True))
+            item.append(link); links.append(item)
+        toc.append(links)
+        soup.select_one('.post-content').insert_before(toc)
     if not post['citationsHtml'].strip():soup.select_one('.post-citations').decompose()
     if not related:soup.select_one('.sidebar-widget').decompose()
     return str(soup).strip()+'\n'
@@ -86,12 +106,12 @@ def card(post,home=False):
     tag='h3' if home else 'h2'
     href=post['slug']+'.html'
     summary=(post['homeExcerpt'] or post['excerpt']) if home else post['excerpt']
-    button_class='category-link' if home else 'btn btn-secondary'
-    label='자세히 읽기 →' if home else '기사 전체 보기 →'
+    button_class='text-link'
+    label='글 읽기 <span class="icon icon-arrow" aria-hidden="true"></span>'
     return f'''<article class="blog-card" data-tags="{escape(json.dumps(post['keywords'],ensure_ascii=False),quote=True)}" data-category="{escape(post['category'],quote=True)}"><div class="blog-card-body">
 <div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{post['publishedAt'][:10]}</time><span>{escape(post['category'])}</span></div>
 <{tag} class="blog-title"><a href="{href}">{escape(post['title'])}</a></{tag}>
-<p class="blog-excerpt">{escape(summary)}</p>{tag_links(post)}<a class="{button_class}" href="{href}">{label}</a>
+<p class="blog-excerpt">{escape(summary)}</p><a class="{button_class}" href="{href}">{label}</a>
 </div></article>'''
 
 
@@ -127,10 +147,6 @@ def render(root, web, origin):
             container.append(BeautifulSoup(card(post,home),'html.parser'))
         if not posts:
             container.append(BeautifulSoup('<p class="blog-empty">등록된 글이 없습니다.</p>','html.parser'))
-        if not home:
-            recent=soup.select_one('.widget-posts-list');recent.clear()
-            for post in posts[:3]:
-                recent.append(BeautifulSoup(f'<li class="widget-post-item"><a href="{post["slug"]}.html"><span class="widget-post-title">{escape(post["title"])}</span><time class="widget-post-date" datetime="{escape(post["publishedAt"])}">{post["publishedAt"][:10].replace("-",".")}</time></a></li>','html.parser'))
         html=str(soup).strip()+'\n'
         if old.strip()!=html.strip():changed.append(filename)
         path.write_text(html,encoding='utf-8')

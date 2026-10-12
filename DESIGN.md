@@ -1,5 +1,17 @@
 # KakaoBank (카카오뱅크) Reference Design System
 
+## Chemizone UI rules — 2026-10-12
+
+These project rules supersede the historical reference below. Public pages guide visitors through finding a product, checking specifications and contacting Chemizone.
+
+- Keep conventional logo-left navigation and a clear current-page indicator. Use Korean task labels such as 제품 찾기, 사양 보기 and 문의 내용 확인.
+- Use one filled primary action at most per page or active dialog. Secondary actions are text links. Selected filters and pagination use a border, weight and colour, not another filled primary button.
+- Group content with headings, whitespace and dividing rules. No detached rounded cards, shadows, pastel icon tiles or pastel research-stage panels. Forms, menus and dialogs remain recognizable functional controls.
+- Use the existing red `#C4312D` for primary actions and current state, black text and neutral backgrounds. Icons combine opaque and translucent layers of the same colour, with no backing box.
+- Shorten navigation, summaries and introductory text. Preserve product IDs, specification values, full technical articles, citations, addresses and privacy information. Longer research articles get a summary and linked contents.
+- Make the inquiry limitation visible before fields: the form only previews entered information and does not automatically send or store it. Email and telephone are the actual contact channels.
+- Validate all 13 public routes at 1440, 390 and 320px, plus search, dialogs, inquiry validation and content editing. Source templates and generators must reproduce the same UI on rebuild.
+
 ## Chemizone project adaptation — 2026-09-17
 
 The reference below describes the original visual source. Chemizone now uses its own logo red `#C4312D` for primary actions, active categories and selected inquiry types, with `#A52825` hover and `#FFF3F2` selected surfaces. White and gray remain the page backgrounds. Black outlines, borders, check icons and explicit error text supplement colour. The original reference yellow is not used.

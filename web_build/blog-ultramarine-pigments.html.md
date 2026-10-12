@@ -1,13 +1,31 @@
-# 울트라마린 블루 PB29: 색상·분산·내산성을 함께 보는 안료 선정법
+# 울트라마린 PB29 안료 선택 기준
 
-원문: [울트라마린 블루 PB29: 색상·분산·내산성을 함께 보는 안료 선정법](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
+원문: [울트라마린 PB29 안료 선택 기준](http://www.chemizone.co.kr/blog-ultramarine-pigments.html)
 
 안료 & 염료 분석
 
 
+색상·분산·내산성과 적용 소재를 함께 검토합니다.
+
 등록일: 2026-06-30
 
 [#울트라마린 블루](http://www.chemizone.co.kr/blog.html?tag=%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%A6%B0%20%EB%B8%94%EB%A3%A8)[#PB29](http://www.chemizone.co.kr/blog.html?tag=PB29)[#무기 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%AC%B4%EA%B8%B0%20%EC%95%88%EB%A3%8C)[#Nubiola](http://www.chemizone.co.kr/blog.html?tag=Nubiola)[#Nubix](http://www.chemizone.co.kr/blog.html?tag=Nubix)[#내산성 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%82%B0%EC%84%B1%20%EC%95%88%EB%A3%8C)[#안료 분산](http://www.chemizone.co.kr/blog.html?tag=%EC%95%88%EB%A3%8C%20%EB%B6%84%EC%82%B0)[#플라스틱 착색](http://www.chemizone.co.kr/blog.html?tag=%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%20%EC%B0%A9%EC%83%89)
+
+## 이 글에서
+
+- [PB29의 청색은 결정 안의 황 성분에서 시작된다](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-1)
+
+- [색조와 착색력: 진한 색과 원하는 색을 구분한다](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-2)
+
+- [분산: 안료를 넣는 것과 고르게 퍼뜨리는 것은 다르다](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-3)
+
+- [내산성과 내열성: 조건이 있는 성능으로 읽는다](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-4)
+
+- [비교표로 정리하는 안료 선정 기준](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-5)
+
+- [가상 사례: 색점과 탈색을 각각 조사한다](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-6)
+
+- [마무리: 케미존 취급 등급을 실제 시편으로 비교하기](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#article-section-7)
 
 울트라마린 블루는 플라스틱과 도료에서 선명한 청색을 표현할 때 검토하는 대표적인 무기 안료입니다. 그러나 분말의 색이 마음에 든다는 이유만으로 바로 제품에 적용하기는 어렵습니다. 같은 안료라도 바탕 수지, 백색 안료의 혼합 비율, 분산 상태와 성형 조건에 따라 완성품에서 보이는 색이 달라질 수 있기 때문입니다.
 

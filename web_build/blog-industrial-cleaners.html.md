@@ -1,13 +1,31 @@
-# 금속 부품 세척제 선택: 유기알칼리 세정과 소재·설비별 관리
+# 금속 부품 세척제 선택 기준
 
-원문: [금속 부품 세척제 선택: 유기알칼리 세정과 소재·설비별 관리](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
+원문: [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html)
 
 세척 및 방청 가이드
 
 
+소재·오염·공정 조건에 맞는 BIOCLE 제품을 살펴봅니다.
+
 등록일: 2026-07-05
 
 [#산업용 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#알칼리 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%95%8C%EC%B9%BC%EB%A6%AC%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#유기알칼리](http://www.chemizone.co.kr/blog.html?tag=%EC%9C%A0%EA%B8%B0%EC%95%8C%EC%B9%BC%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#스프레이 세정](http://www.chemizone.co.kr/blog.html?tag=%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%20%EC%84%B8%EC%A0%95)[#초음파 세정](http://www.chemizone.co.kr/blog.html?tag=%EC%B4%88%EC%9D%8C%ED%8C%8C%20%EC%84%B8%EC%A0%95)[#수세](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%84%B8)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
+
+## 이 글에서
+
+- [알칼리 세척제는 어떻게 오염을 제거할까요?](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-1)
+
+- [유기알칼리 제품을 볼 때 확인할 점](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-2)
+
+- [스프레이·침지·초음파는 관리하는 지점이 다릅니다](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-3)
+
+- [농도·온도·시간을 소재와 함께 맞춥니다](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-4)
+
+- [건조 후 얼룩은 수세·배수까지 이어서 봅니다](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-5)
+
+- [가정 사례로 보는 원인 점검](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-6)
+
+- [케미존 BIOCLE 제품과 공정 조건 연결하기](http://www.chemizone.co.kr/blog-industrial-cleaners.html#article-section-7)
 
 세척을 마친 금속 부품에 기름기가 남거나, 건조한 뒤 흰 얼룩이 나타나면 세척제를 바꿔야 할지 고민하게 됩니다. 그러나 같은 약제를 사용해도 가공유의 종류, 부품 형상, 세척조 상태에 따라 결과는 달라집니다. 세척제 선택은 오염을 제거하는 성능과 소재 표면을 지키는 조건을 함께 맞추는 일입니다.
 

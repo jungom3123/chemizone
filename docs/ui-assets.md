@@ -1,6 +1,6 @@
 # 홈페이지 UI 이미지와 아이콘
 
-확인일: 2026-09-17
+확인일: 2026-10-12
 
 ## 홈 대표 사진
 
@@ -25,8 +25,8 @@
 
 ## 인터페이스 아이콘
 
-- 출처: [Lucide](https://lucide.dev/), `lucide-static@0.468.0`
-- 아이콘: check, chevron-down, circle-alert, arrow-up-right
+- 기존 Lucide 단색 아이콘을 프로젝트용 듀오톤 SVG로 수정했습니다. 선·면의 불투명도를 달리하며 배경 타일은 사용하지 않습니다.
+- 아이콘: check, chevron-down, circle-alert, arrow-up-right, arrow-right, search, close
 - 배포 위치: `web_build/assets/icons/`
-- 라이선스: 동봉된 `LICENSE`의 ISC 라이선스. SVG 파일의 라이선스 주석 유지.
+- 기존 도형의 출처: [Lucide](https://lucide.dev/), `lucide-static@0.468.0`. 동봉된 `LICENSE`의 ISC 라이선스를 유지합니다. arrow-right, search, close는 같은 규격으로 작성했습니다.
 - 사용: 체크 표시, 펼침·접힘 화살표, 오류 안내, 이동 링크에 사용. 장식용 아이콘은 접근성 트리에서 제외하고 버튼·오류 문구로 의미 전달.

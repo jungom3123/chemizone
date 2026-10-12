@@ -1,13 +1,29 @@
-# APP와 MCA 난연제의 차이: 작용 원리와 수지 배합의 선택 기준
+# APP·MCA 난연제 선택 기준
 
-원문: [APP와 MCA 난연제의 차이: 작용 원리와 수지 배합의 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html)
+원문: [APP·MCA 난연제 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html)
 
 난연제 솔루션
 
 
+작용 원리를 비교하고 수지·가공 온도·시험편 두께를 검토합니다.
+
 등록일: 2026-07-08
 
 [#비브롬계 난연제](http://www.chemizone.co.kr/blog.html?tag=%EB%B9%84%EB%B8%8C%EB%A1%AC%EA%B3%84%20%EB%82%9C%EC%97%B0%EC%A0%9C)[#APP](http://www.chemizone.co.kr/blog.html?tag=APP)[#MCA](http://www.chemizone.co.kr/blog.html?tag=MCA)[#폴리인산암모늄](http://www.chemizone.co.kr/blog.html?tag=%ED%8F%B4%EB%A6%AC%EC%9D%B8%EC%82%B0%EC%95%94%EB%AA%A8%EB%8A%84)[#멜라민 시아누레이트](http://www.chemizone.co.kr/blog.html?tag=%EB%A9%9C%EB%9D%BC%EB%AF%BC%20%EC%8B%9C%EC%95%84%EB%88%84%EB%A0%88%EC%9D%B4%ED%8A%B8)[#난연 배합](http://www.chemizone.co.kr/blog.html?tag=%EB%82%9C%EC%97%B0%20%EB%B0%B0%ED%95%A9)[#폴리아미드](http://www.chemizone.co.kr/blog.html?tag=%ED%8F%B4%EB%A6%AC%EC%95%84%EB%AF%B8%EB%93%9C)
+
+## 이 글에서
+
+- [APP: 탄화층을 만드는 배합에서 산 공급원으로 작용한다](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-1)
+
+- [MCA: 분해 과정과 수지의 용융 거동을 함께 본다](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-2)
+
+- [APP와 MCA를 비교할 때의 핵심 항목](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-3)
+
+- [난연 시험 결과는 시편과 조건을 포함해 읽는다](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-4)
+
+- [가상 사례: 소재 변경보다 평가 조건을 먼저 정한다](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-5)
+
+- [마무리: 케미존 난연제를 배합 조건에 맞게 검토하기](http://www.chemizone.co.kr/blog-flame-retardants.html#article-section-6)
 
 플라스틱 부품의 난연성을 검토할 때는 원료 이름보다 먼저 완성품이 충족해야 할 시험과 사용 조건을 정해야 합니다. 같은 난연제를 사용해도 수지 종류, 충전재, 첨가량과 부품 두께에 따라 결과가 달라질 수 있기 때문입니다. 난연제는 재료의 연소 거동을 조절하는 배합 요소이며, 첨가했다는 사실만으로 불이 붙지 않는 재료가 되는 것은 아닙니다.
 

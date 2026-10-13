@@ -106,6 +106,19 @@ def verify(browser, origin):
     page.get_by_role('button',name='다시 시도',exact=True).click()
     expect(page.get_by_role('dialog')).to_contain_text('12±0.5')
     page.keyboard.press('Escape')
+    # Malformed JSON payloads must retain the selected product and allow a fresh retry.
+    for payload in [None, [], 'invalid', 7, False, {},
+                    {'biocle-341': {'id':'other','specs':{}}},
+                    {'biocle-341': {'id':'biocle-341'}}]:
+        page.route('**/products-details.json*',
+                   lambda route:route.fulfill(content_type='application/json',body=json.dumps(payload)))
+        page.goto(origin+'/products.html?product=biocle-341')
+        expect(page.get_by_role('button',name='다시 시도',exact=True)).to_be_visible()
+        assert 'product=biocle-341' in page.url
+        page.unroute('**/products-details.json*')
+        page.get_by_role('button',name='다시 시도',exact=True).click()
+        expect(page.get_by_role('dialog')).to_contain_text('12±0.5')
+        page.keyboard.press('Escape')
     for width in [1440,390,320]:
         page.set_viewport_size({'width':width,'height':960})
         for name in ['index.html','about.html','products.html']:

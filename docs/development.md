@@ -2,13 +2,14 @@
 
 ## 설치와 실행
 
-Python 3.10 이상과 Node.js 18 이상이 필요합니다. 프로젝트 루트에서 실행합니다.
+Python 3.10 이상과 Node.js 22.18 이상이 필요합니다. 프로젝트 루트에서 실행합니다.
 
 ```powershell
 python -m pip install -r requirements-dev.txt
 python -m playwright install chromium
+npm ci
 python scripts/build_site.py
-python scripts/verify_site.py
+npm run verify
 ```
 
 관리자는 `start-admin.cmd`, ZIP은 `export-site.cmd`로 실행합니다. 정적 화면만 확인할 때는 `python -m http.server 8000 --bind 127.0.0.1 --directory web_build` 후 `http://127.0.0.1:8000`을 엽니다. 상세 JSON을 불러오므로 HTML을 파일로 직접 열지 않습니다.
@@ -43,6 +44,20 @@ ZIP에는 지연 로딩용 공개 JSON을 포함합니다. 업로드 시 HTML·J
 페이지당 24개이며 JS가 꺼지면 422개 전체 정적 목록과 문의 링크가 남습니다. 상세 사양은 첫 상세 열기에 한 번 불러오고 메모리에 재사용합니다. 실패하면 재시도하며, 닫았거나 다른 제품을 고른 뒤 도착한 응답은 버립니다. JS·JSON·CSS에는 내용에 따른 버전 해시를 붙입니다.
 
 ## 검증
+
+`npm run verify`는 JavaScript 린트·포맷·구문 검사, 검색·분류 회귀 검사와 아래 사이트 전체 검증을 실행합니다. 빠른 정적 검사는 `npm run check`, JavaScript 회귀 검사만 실행할 때는 `npm test`를 사용합니다. 애플리케이션은 JavaScript이므로 별도 TypeScript 타입 검사 설정은 없으며, `check:syntax`는 구문 검사입니다.
+
+### Anti-slop와 포맷
+
+`tools/oxlint/anti-slop/`에 복사한 플러그인을 `.oxlintrc.json`에서 등록합니다. 일반 규칙 18개와 `oxc/no-accumulating-spread`를 모두 오류로 처리하며, 경고도 `--deny-warnings`로 검증을 실패시킵니다. `oxlint`와 `@oxlint/plugins`는 `1.87.0`으로 함께 고정했습니다. 갱신할 때도 두 패키지를 같은 버전으로 유지합니다.
+
+설치된 에이전트 도구·Netlify 내부 자료·임시 산출물·플러그인 자체는 검사에서 제외합니다. `web_build/js/products_data.js`는 린트 대상에 포함하되 압축된 생성 데이터이므로 Prettier 대상에서는 제외합니다. 이 파일의 공백과 브라우저 전역 선언은 `scripts/build_product_catalog.py`에서 생성하므로 결과 파일만 직접 수정하지 않습니다. 여러 브라우저 스크립트가 공유하는 함수·데이터는 `globalThis`에 명시적으로 공개합니다. Oxlint는 ESLint의 `/* exported ... */` 주석을 지원하지 않으므로 실제 전역 연결로 사용 관계를 표시합니다.
+
+수정 순서는 `npm run lint:fix` → `npm run format` → `npm run check`입니다. 같은 자동 수정·포맷을 한 번 더 실행해 변경이 없는지 확인합니다. 규칙을 끄거나 무시 주석으로 오류를 숨기지 않습니다. `no-array-filter-map`은 배열로 확인되는 수신자만 검사하므로 모든 반복 순회를 탐지하는 것은 아닙니다.
+
+플러그인 원본 저장소와 커밋은 제공된 스킬에서 확인되지 않았습니다. [설치 출처](../tools/oxlint/anti-slop/UPSTREAM.md)에 이 한계와 Git 최초 설치 커밋으로 복구할 수 있는 원본 스냅샷·파일별 SHA-256을 기록했습니다. TypeScript 플러그인 실행 환경은 [Oxlint 설정 안내](https://oxc.rs/docs/guide/usage/linter/config)를 참고합니다.
+
+### 사이트 전체 검증
 
 `python scripts/verify_site.py`는 임시 복사본과 임의 포트 서버에서 빌드 실패/복구, 순수 검색, 기존 분류·블로그·관리자·문의·카탈로그·검색 자료, 브라우저 흐름, ZIP 검사를 순서대로 실행합니다. 원본과 공개 출력의 파일 집합·해시가 유지되는지 확인하고 서버·임시 복사본을 정리합니다. 실행 중 원본 파일을 편집하지 마세요. 로그와 결과는 `production_artifacts/site-verification/`에 남습니다.
 

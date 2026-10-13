@@ -1,0 +1,9 @@
+# Keep the installed plugin snapshot byte-identical for future vendor updates.
+tools/oxlint/anti-slop/** -text
+
+# Match Prettier's line endings on Windows and other development platforms.
+admin/*.js text eol=lf
+web_build/js/app.js text eol=lf
+web_build/js/catalog.js text eol=lf
+web_build/js/catalog-search.js text eol=lf
+scripts/*.cjs text eol=lf

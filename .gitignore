@@ -10,6 +10,9 @@ __pycache__/
 .venv/
 venv/
 
+# JavaScript development dependencies
+node_modules/
+
 # Generated QA, backup, and packaging outputs
 production_artifacts/
 

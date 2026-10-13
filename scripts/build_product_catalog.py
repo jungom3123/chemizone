@@ -42,9 +42,9 @@ def render(root, web):
         item.update(summary=plain[:50]+('…' if len(plain)>50 else ''), searchText=plain, tags=product.get('tags',[]))
         index.append(item)
     output = '// Generated catalog index; detailed specifications load on demand.\n'
-    output += 'const PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n'
-    output += 'const PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n'
-    output += 'const PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'
+    output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n\n'
+    output += 'globalThis.PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n\n'
+    output += 'globalThis.PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'
     (web/'js/products_data.js').write_text(output,encoding='utf-8')
     return products
 

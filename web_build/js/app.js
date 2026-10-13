@@ -2,83 +2,95 @@
 
 // Generated hierarchy preserves the original product category IDs and deep links.
 const catalogCategories = typeof PRODUCT_CATEGORIES !== 'undefined' ? PRODUCT_CATEGORIES : [];
-const CATEGORY_NAMES = Object.fromEntries(catalogCategories.flatMap(parent => [
-    [parent.id, parent.label],
-    ...(parent.children || []).map(child => [child.id, `${parent.label} / ${child.label}`])
-]));
 
-function matchesCategory(product, category) {
+const CATEGORY_NAMES = Object.fromEntries(
+    catalogCategories.flatMap((parent) => [
+        [parent.id, parent.label],
+        ...(parent.children || []).map((child) => [child.id, `${parent.label} / ${child.label}`])
+    ])
+);
+
+globalThis.matchesCategory = function matchesCategory(product, category) {
     if (category === 'all') return true;
-    const parent = catalogCategories.find(item => item.id === category);
-    return parent?.children ? parent.children.some(child => child.id === product.category) : product.category === category;
-}
+    const parent = catalogCategories.find((item) => item.id === category);
 
-function resolveCategory(params) {
+    return parent?.children
+        ? parent.children.some((child) => child.id === product.category)
+        : product.category === category;
+};
+
+globalThis.resolveCategory = function resolveCategory(params) {
     const requested = params.get('category');
-    const parent = catalogCategories.find(item => item.id === requested);
+    const parent = catalogCategories.find((item) => item.id === requested);
+
     if (parent?.children) {
-        const child = parent.children.find(item => item.slug === params.get('subcategory'));
+        const child = parent.children.find((item) => item.slug === params.get('subcategory'));
+
         return child?.id || parent.id;
     }
+
     return Object.hasOwn(CATEGORY_NAMES, requested) ? requested : 'all';
-}
+};
 
 // Fallback check: catalog behavior is loaded only on its page.
 
 // --- Initialization & Document Ready ---
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener('DOMContentLoaded', () => {
     initMobileNav();
-    if (typeof initProductCatalog === 'function') initProductCatalog();
+
+    if (typeof initProductCatalog !== 'undefined') initProductCatalog();
     initContactForm();
     initBlogTags();
 });
 
 // 2. Mobile Nav Toggle
 function initMobileNav() {
-    const navToggle = document.querySelector(".nav-toggle");
-    const navMenu = document.querySelector(".nav-menu");
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('.nav-menu');
 
     if (!navToggle || !navMenu) return;
 
     const setOpen = (open) => {
-        navMenu.classList.toggle("is-open", open);
-        navToggle.setAttribute("aria-expanded", String(open));
-        navToggle.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+        navMenu.classList.toggle('is-open', open);
+        navToggle.setAttribute('aria-expanded', String(open));
+        navToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
     };
-    navToggle.addEventListener("click", () => setOpen(!navMenu.classList.contains("is-open")));
-    navMenu.addEventListener("click", (event) => {
-        if (event.target.closest("a")) setOpen(false);
+
+    navToggle.addEventListener('click', () => setOpen(!navMenu.classList.contains('is-open')));
+    navMenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) setOpen(false);
     });
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && navMenu.classList.contains("is-open")) {
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && navMenu.classList.contains('is-open')) {
             setOpen(false);
             navToggle.focus();
         }
     });
-    document.addEventListener("click", (event) => {
-        if (!event.target.closest(".header")) setOpen(false);
+    document.addEventListener('click', (event) => {
+        if (!event.target.closest('.header')) setOpen(false);
     });
-    window.matchMedia("(max-width: 850px)").addEventListener("change", () => setOpen(false));
+    window.matchMedia('(max-width: 850px)').addEventListener('change', () => setOpen(false));
 }
 
 // 4. Modal Engine for Product Detail View
-function renderProductModal(product, options = {}) {
+globalThis.renderProductModal = function renderProductModal(product, options = {}) {
     // Create Modal overlays on-demand or use existing placeholders
-    let modalOverlay = document.getElementById("product-modal");
-    
+    let modalOverlay = document.getElementById('product-modal');
+
     if (!modalOverlay) {
-        modalOverlay = document.createElement("div");
-        modalOverlay.id = "product-modal";
-        modalOverlay.className = "modal-overlay";
+        modalOverlay = document.createElement('div');
+        modalOverlay.id = 'product-modal';
+        modalOverlay.className = 'modal-overlay';
         document.body.appendChild(modalOverlay);
     }
 
     modalOverlay._closeDialog?.(false);
 
     // Create dynamic specifications table rows
-    let specRows = "";
+    let specRows = '';
+
     for (const [key, val] of Object.entries(product.specs)) {
-        if (["", "-", "\\-"].includes(String(val).trim())) continue;
+        if (['', '-', '\\-'].includes(String(val).trim())) continue;
         specRows += `
             <tr>
                 <th>${escapeHTML(key)}</th>
@@ -88,15 +100,19 @@ function renderProductModal(product, options = {}) {
     }
 
     // Detail information header properties
-    const chemRow = product.chemicalName ? `<tr><th>Chemical Name</th><td>${escapeHTML(product.chemicalName)}</td></tr>` : "";
-    const casRow = product.casNo ? `<tr><th>CAS No.</th><td>${escapeHTML(product.casNo)}</td></tr>` : "";
-    const formulaRow = product.formula ? `<tr><th>분자식</th><td>${escapeHTML(product.formula)}</td></tr>` : "";
-    const weightRow = product.molWeight ? `<tr><th>분자량</th><td>${escapeHTML(product.molWeight)}</td></tr>` : "";
+    const chemRow = product.chemicalName
+        ? `<tr><th>Chemical Name</th><td>${escapeHTML(product.chemicalName)}</td></tr>`
+        : '';
+
+    const casRow = product.casNo ? `<tr><th>CAS No.</th><td>${escapeHTML(product.casNo)}</td></tr>` : '';
+    const formulaRow = product.formula ? `<tr><th>분자식</th><td>${escapeHTML(product.formula)}</td></tr>` : '';
+    const weightRow = product.molWeight ? `<tr><th>분자량</th><td>${escapeHTML(product.molWeight)}</td></tr>` : '';
 
     // Structural image path setup
-    let structureImgTag = "";
+    let structureImgTag = '';
+
     if (product.hasStructure) {
-        const imgPath = `assets/catalog_image/${product.image ? product.image : (product.id + '.png')}`;
+        const imgPath = `assets/catalog_image/${product.image ? product.image : product.id + '.png'}`;
         const imgTitle = product.category === 'dye' ? '색상 견본' : '화학 구조식';
         structureImgTag = `
             <div class="modal-section">
@@ -116,12 +132,18 @@ function renderProductModal(product, options = {}) {
                 ${productTags(product)}
             </div>
             
-            ${productDescriptionText(product.description) ? `<div class="modal-section">
+            ${
+                productDescriptionText(product.description)
+                    ? `<div class="modal-section">
                 <h4 class="modal-section-title">제품 설명</h4>
                 <div class="modal-description">${formatProductDescription(product.description)}</div>
-            </div>` : ""}
+            </div>`
+                    : ''
+            }
 
-            ${(chemRow || casRow || formulaRow || weightRow) ? `
+            ${
+                chemRow || casRow || formulaRow || weightRow
+                    ? `
             <div class="modal-section">
                 <h4 class="modal-section-title">화학 정보</h4>
                 <table class="modal-table">
@@ -131,14 +153,20 @@ function renderProductModal(product, options = {}) {
                     ${weightRow}
                 </table>
             </div>
-            ` : ""}
+            `
+                    : ''
+            }
 
-            ${specRows ? `<div class="modal-section">
+            ${
+                specRows
+                    ? `<div class="modal-section">
                 <h4 class="modal-section-title">제품 사양</h4>
                 <table class="modal-table">
                     ${specRows}
                 </table>
-            </div>` : ""}
+            </div>`
+                    : ''
+            }
 
             ${structureImgTag}
 
@@ -151,55 +179,61 @@ function renderProductModal(product, options = {}) {
     `;
 
     showDialog(modalOverlay, options);
-}
+};
 
 // 5. Contact Page Form Handler
 function initContactForm() {
-    const contactForm = document.getElementById("chem-inquiry-form");
+    const contactForm = document.getElementById('chem-inquiry-form');
+
     if (!contactForm) return;
 
-    const typeGroup = document.getElementById("inquiry-type");
+    const typeGroup = document.getElementById('inquiry-type');
     const typeRadios = [...typeGroup.querySelectorAll('input[type="radio"]')];
-    const selectedType = () => typeRadios.find(radio => radio.checked)?.value || '';
+    const selectedType = () => typeRadios.find((radio) => radio.checked)?.value || '';
     const typeError = document.getElementById('inquiry-type-error');
     const privacyError = document.getElementById('inquiry-privacy-error');
-    const privacyConsent = document.getElementById("inquiry-privacy-consent");
-    const messageInput = document.getElementById("inquiry-message");
-    const typeFields = contactForm.querySelectorAll("[data-inquiry-type]");
+    const privacyConsent = document.getElementById('inquiry-privacy-consent');
+    const messageInput = document.getElementById('inquiry-message');
+    const typeFields = contactForm.querySelectorAll('[data-inquiry-type]');
+
     const messagePlaceholders = {
-        quote: "포장 단위, 반복 발주 여부 등 견적 검토에 필요한 추가 내용을 입력해 주세요.",
-        sample: "필요한 샘플량, 시험 방법, 희망 일정 등 추가 요청 사항을 입력해 주세요.",
-        technical: "현재 발생하는 문제, 목표 성능, 검토한 제품 등을 입력해 주세요.",
-        development: "개발하려는 제품이나 적용 분야, 협력 목표, 희망 일정 등을 입력해 주세요."
+        quote: '포장 단위, 반복 발주 여부 등 견적 검토에 필요한 추가 내용을 입력해 주세요.',
+        sample: '필요한 샘플량, 시험 방법, 희망 일정 등 추가 요청 사항을 입력해 주세요.',
+        technical: '현재 발생하는 문제, 목표 성능, 검토한 제품 등을 입력해 주세요.',
+        development: '개발하려는 제품이나 적용 분야, 협력 목표, 희망 일정 등을 입력해 주세요.'
     };
+
     const updateTypeFields = () => {
-        typeFields.forEach(fields => {
+        typeFields.forEach((fields) => {
             const active = fields.dataset.inquiryType === selectedType();
             fields.hidden = !active;
             // Inactive fields retain drafts but cannot block validation or enter the preview.
             fields.disabled = !active;
         });
-        messageInput.placeholder = messagePlaceholders[selectedType()]
-            || "추가 요청 사항이나 확인이 필요한 내용을 입력해 주세요.";
+        messageInput.placeholder =
+            messagePlaceholders[selectedType()] || '추가 요청 사항이나 확인이 필요한 내용을 입력해 주세요.';
         typeError.hidden = true;
         typeGroup.removeAttribute('aria-invalid');
-        typeRadios.forEach(radio => radio.removeAttribute('aria-invalid'));
+        typeRadios.forEach((radio) => radio.removeAttribute('aria-invalid'));
     };
-    typeGroup.addEventListener("change", updateTypeFields);
+
+    typeGroup.addEventListener('change', updateTypeFields);
     updateTypeFields();
 
     // Select only a known inquiry type from the link, without accepting consent.
     const urlParams = new URLSearchParams(window.location.search);
-    const requestedType = urlParams.get("type");
-    const requestedRadio = typeRadios.find(radio => radio.value === requestedType);
+    const requestedType = urlParams.get('type');
+    const requestedRadio = typeRadios.find((radio) => radio.value === requestedType);
+
     if (requestedRadio) {
         requestedRadio.checked = true;
         updateTypeFields();
     }
 
     // Fill query parameters into product name input automatically
-    const selectedProduct = urlParams.get("product");
-    const productInput = document.getElementById("inquiry-product");
+    const selectedProduct = urlParams.get('product');
+    const productInput = document.getElementById('inquiry-product');
+
     if (selectedProduct && productInput) {
         productInput.value = selectedProduct;
     }
@@ -208,8 +242,8 @@ function initContactForm() {
     contactForm.noValidate = true;
     const textFields = [...contactForm.querySelectorAll('.form-control')];
     const fieldErrors = new Map();
-    const fieldLabel = field => field.labels[0].textContent.replace(/\s*\*\s*$/, '').trim();
-    textFields.forEach(field => {
+    const fieldLabel = (field) => field.labels[0].textContent.replace(/\s*\*\s*$/, '').trim();
+    textFields.forEach((field) => {
         const error = document.createElement('p');
         error.id = field.id + '-error';
         error.className = 'field-error';
@@ -217,75 +251,98 @@ function initContactForm() {
         error.setAttribute('role', 'alert');
         error.innerHTML = '<span class="icon icon-alert" aria-hidden="true"></span><span></span>';
         field.parentElement.append(error);
-        field.setAttribute('aria-describedby', [field.getAttribute('aria-describedby'), error.id].filter(Boolean).join(' '));
+        field.setAttribute(
+            'aria-describedby',
+            [field.getAttribute('aria-describedby'), error.id].filter(Boolean).join(' ')
+        );
         fieldErrors.set(field, error);
     });
-    contactForm.addEventListener("input", (event) => {
+    contactForm.addEventListener('input', (event) => {
         const field = event.target;
-        if (typeof field.setCustomValidity === "function") field.setCustomValidity('');
+
+        if (
+            field instanceof HTMLInputElement ||
+            field instanceof HTMLTextAreaElement ||
+            field instanceof HTMLSelectElement
+        ) {
+            field.setCustomValidity('');
+        }
+
         if (fieldErrors.has(field)) {
             fieldErrors.get(field).hidden = true;
             field.removeAttribute('aria-invalid');
         }
     });
     privacyConsent.setAttribute('aria-describedby', 'inquiry-privacy-notice inquiry-privacy-error');
-    privacyConsent.addEventListener("change", () => {
+    privacyConsent.addEventListener('change', () => {
         privacyConsent.removeAttribute('aria-invalid');
         privacyError.hidden = true;
     });
-    contactForm.addEventListener("submit", (event) => {
+    contactForm.addEventListener('submit', (event) => {
         event.preventDefault();
         const missingType = !selectedType();
         typeError.hidden = !missingType;
+
         if (missingType) {
             typeGroup.setAttribute('aria-invalid', 'true');
-            typeRadios.forEach(radio => radio.setAttribute('aria-invalid', 'true'));
+            typeRadios.forEach((radio) => radio.setAttribute('aria-invalid', 'true'));
         }
+
         if (!privacyConsent.checked) {
-            privacyConsent.setAttribute("aria-invalid", "true");
+            privacyConsent.setAttribute('aria-invalid', 'true');
             privacyError.hidden = false;
             privacyConsent.focus();
             showPrivacyConsentModal();
-            return;
-        }
-        if (missingType) {
-            typeRadios[0].focus();
+
             return;
         }
 
-        const activeFields = textFields.filter(field => !field.matches(':disabled'));
+        if (missingType) {
+            typeRadios[0].focus();
+
+            return;
+        }
+
+        const activeFields = textFields.filter((field) => !field.matches(':disabled'));
         let firstInvalid;
-        activeFields.forEach(field => {
+        activeFields.forEach((field) => {
             let message = '';
-            if (field.required && !field.value.trim()) message = `${fieldLabel(field)} 항목을 입력해 주세요. 공백만 입력할 수 없습니다.`;
+
+            if (field.required && !field.value.trim())
+                message = `${fieldLabel(field)} 항목을 입력해 주세요. 공백만 입력할 수 없습니다.`;
             else if (field.validity.typeMismatch) message = '이메일 주소를 example@email.com 형식으로 입력해 주세요.';
             field.setCustomValidity(message);
             const error = fieldErrors.get(field);
             error.hidden = !message;
             error.lastElementChild.textContent = message;
+
             if (message) {
                 field.setAttribute('aria-invalid', 'true');
                 firstInvalid ||= field;
             } else field.removeAttribute('aria-invalid');
         });
+
         if (firstInvalid) {
             firstInvalid.focus();
+
             return;
         }
 
         const summary = [
-            {label: '문의 유형', value: typeRadios.find(radio => radio.checked).labels[0].textContent.trim()},
-            ...activeFields.map(field => ({label: fieldLabel(field), value: field.value.trim() || '미입력'}))
+            { label: '문의 유형', value: typeRadios.find((radio) => radio.checked).labels[0].textContent.trim() },
+            ...activeFields.map((field) => ({ label: fieldLabel(field), value: field.value.trim() || '미입력' }))
         ];
-        summary.push({ label: "개인정보 수집·이용 동의", value: "동의함" });
+
+        summary.push({ label: '개인정보 수집·이용 동의', value: '동의함' });
         // This static website has no delivery endpoint. Keep user input and state this clearly.
         showInquiryPreviewModal(summary);
     });
-    document.getElementById("inquiry-submit-btn").disabled = false;
+    document.getElementById('inquiry-submit-btn').disabled = false;
 }
 
 function showPrivacyConsentModal() {
     let overlay = document.getElementById('privacy-consent-modal');
+
     if (!overlay) {
         overlay = document.createElement('div');
         overlay.id = 'privacy-consent-modal';
@@ -298,15 +355,17 @@ function showPrivacyConsentModal() {
             </div>`;
         document.body.append(overlay);
     }
+
     showDialog(overlay);
 }
 
 function showInquiryPreviewModal(summary) {
-    let previewOverlay = document.getElementById("inquiry-preview-modal");
+    let previewOverlay = document.getElementById('inquiry-preview-modal');
+
     if (!previewOverlay) {
-        previewOverlay = document.createElement("div");
-        previewOverlay.id = "inquiry-preview-modal";
-        previewOverlay.className = "modal-overlay";
+        previewOverlay = document.createElement('div');
+        previewOverlay.id = 'inquiry-preview-modal';
+        previewOverlay.className = 'modal-overlay';
         document.body.appendChild(previewOverlay);
     }
 
@@ -316,9 +375,13 @@ function showInquiryPreviewModal(summary) {
             <p>
                 이 양식은 실제로 전송되지 않습니다. 문의 접수는 대표 이메일 또는 전화로 연락해 주세요.
             </p>
-            <dl class="inquiry-summary">${summary.map(field => `
+            <dl class="inquiry-summary">${summary
+                .map(
+                    (field) => `
                 <div><dt>${escapeHTML(field.label)}</dt><dd>${escapeHTML(field.value)}</dd></div>
-            `).join("")}</dl>
+            `
+                )
+                .join('')}</dl>
             <p><a href="mailto:cz@chemizone.co.kr">cz@chemizone.co.kr</a><br><a href="tel:0312118550">031-211-8550</a></p>
             <button class="btn btn-primary form-submit" type="button" data-close-modal>내용 수정하기</button>
         </div>
@@ -332,120 +395,190 @@ function showDialog(overlay, options = {}) {
     overlay._closeDialog?.(false);
     const returnFocus = document.activeElement;
     const previousOverflow = document.body.style.overflow;
-    const background = [...document.body.children].filter(element => element !== overlay && element.tagName !== "SCRIPT");
-    const previousInert = background.map(element => element.inert);
-    background.forEach(element => { element.inert = true; });
-    document.body.style.overflow = "hidden";
-    overlay.classList.add("active");
+
+    const background = [...document.body.children].filter(
+        (element) => element !== overlay && element.tagName !== 'SCRIPT'
+    );
+
+    const previousInert = background.map((element) => element.inert);
+    background.forEach((element) => {
+        element.inert = true;
+    });
+    document.body.style.overflow = 'hidden';
+    overlay.classList.add('active');
     const dialog = overlay.querySelector('[role="dialog"], [role="alertdialog"]');
-    const controls = () => [...dialog.querySelectorAll('a[href], button:not([disabled]), input, textarea, [tabindex="0"]')];
+
+    const controls = () => [
+        ...dialog.querySelectorAll('a[href], button:not([disabled]), input, textarea, [tabindex="0"]')
+    ];
+
     (dialog.querySelector('[data-initial-focus]') || dialog.querySelector('[data-close-modal]') || dialog).focus();
+
     const onKey = (event) => {
-        if (event.key === "Escape") { event.preventDefault(); close(); }
-        if (event.key !== "Tab") return;
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            close();
+        }
+
+        if (event.key !== 'Tab') return;
         const elements = controls();
-        const first = elements[0], last = elements[elements.length - 1];
-        if (!first) { event.preventDefault(); dialog.focus(); }
-        else if (!elements.includes(document.activeElement)) { event.preventDefault(); (event.shiftKey ? last : first).focus(); }
-        else if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+
+        const first = elements[0],
+            last = elements[elements.length - 1];
+
+        if (!first) {
+            event.preventDefault();
+            dialog.focus();
+        } else if (!elements.includes(document.activeElement)) {
+            event.preventDefault();
+            (event.shiftKey ? last : first).focus();
+        } else if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+        }
     };
+
     const onClick = (event) => {
         if (event.target === overlay || event.target.closest('[data-close-modal]')) close();
     };
+
     function close(notify = true) {
-        if (!overlay.classList.contains("active")) return;
-        overlay.classList.remove("active");
+        if (!overlay.classList.contains('active')) return;
+        overlay.classList.remove('active');
         document.body.style.overflow = previousOverflow;
-        background.forEach((element, index) => { element.inert = previousInert[index]; });
-        overlay.removeEventListener("click", onClick);
-        document.removeEventListener("keydown", onKey);
+        background.forEach((element, index) => {
+            element.inert = previousInert[index];
+        });
+        overlay.removeEventListener('click', onClick);
+        document.removeEventListener('keydown', onKey);
         delete overlay._closeDialog;
+
         if (returnFocus?.isConnected) returnFocus.focus();
+
         if (notify) options.onClose?.();
     }
+
     overlay._closeDialog = close;
-    overlay.addEventListener("click", onClick);
-    document.addEventListener("keydown", onKey);
+    overlay.addEventListener('click', onClick);
+    document.addEventListener('keydown', onKey);
 }
 
 // Helper: Escape HTML strings (XSS prevention)
 function productDescriptionText(html) {
-    const template = document.createElement("template");
+    const template = document.createElement('template');
     template.innerHTML = html;
-    return template.content.textContent.replace(/\s+/g, " ").trim();
+
+    return template.content.textContent.replace(/\s+/g, ' ').trim();
 }
 
 // Catalog data contains legacy inline presentation. Render it through shared styles.
 function formatProductDescription(html) {
-    const template = document.createElement("template");
+    const template = document.createElement('template');
     template.innerHTML = html;
-    template.content.querySelectorAll("[style]").forEach(element => element.removeAttribute("style"));
-    template.content.querySelectorAll("table").forEach(table => {
-        const wrapper = document.createElement("div");
-        wrapper.className = "table-scroll";
+    template.content.querySelectorAll('[style]').forEach((element) => element.removeAttribute('style'));
+    template.content.querySelectorAll('table').forEach((table) => {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'table-scroll';
         wrapper.tabIndex = 0;
-        wrapper.setAttribute("role", "region");
-        wrapper.setAttribute("aria-label", "제품 상세 표 (좌우로 스크롤)");
+        wrapper.setAttribute('role', 'region');
+        wrapper.setAttribute('aria-label', '제품 상세 표 (좌우로 스크롤)');
         table.replaceWith(wrapper);
         wrapper.append(table);
     });
+
     return template.innerHTML;
 }
 
 function escapeHTML(str) {
     if (!str) return '';
-    return String(str).replace(/[&<>'"]/g, 
-        tag => ({
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            "'": '&#39;',
-            '"': '&quot;'
-        }[tag] || tag)
+
+    return String(str).replace(
+        /[&<>'"]/g,
+        (tag) =>
+            ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            })[tag] || tag
     );
 }
 
 function productTags(product) {
-    return '<div class="content-tags">' + (product.tags || []).map(tag => '<a class="content-tag" href="products.html?tag=' + encodeURIComponent(tag) + '">#' + escapeHTML(tag) + '</a>').join('') + '</div>';
+    return (
+        '<div class="content-tags">' +
+        (product.tags || [])
+            .map(
+                (tag) =>
+                    '<a class="content-tag" href="products.html?tag=' +
+                    encodeURIComponent(tag) +
+                    '">#' +
+                    escapeHTML(tag) +
+                    '</a>'
+            )
+            .join('') +
+        '</div>'
+    );
 }
 
 function initBlogTags() {
     const grid = document.querySelector('.blog-grid');
+
     if (!grid) return;
     const cards = [...grid.querySelectorAll('.blog-card')];
-    const tags = [...new Set(cards.flatMap(card => JSON.parse(card.dataset.tags || '[]')))];
+    const tags = [...new Set(cards.flatMap((card) => JSON.parse(card.dataset.tags || '[]')))];
     let selected = new URLSearchParams(location.search).get('tag') || '';
     const bar = document.createElement('div');
     bar.className = 'content-tags blog-tag-filters';
     bar.setAttribute('aria-label', '블로그 태그 필터');
     const count = document.createElement('p');
-    count.className = 'blog-tag-count'; count.setAttribute('role', 'status');
+    count.className = 'blog-tag-count';
+    count.setAttribute('role', 'status');
     const options = document.createElement('details');
     options.className = 'blog-tag-options';
     const label = document.createElement('summary');
     options.append(label, bar);
     grid.before(options, count);
-    const empty = document.createElement('p'); empty.textContent = '해당 태그의 글이 없습니다.'; empty.hidden = true;
+    const empty = document.createElement('p');
+    empty.textContent = '해당 태그의 글이 없습니다.';
+    empty.hidden = true;
     grid.after(empty);
+
     function apply() {
         let total = 0;
-        cards.forEach(card => { card.hidden = !!selected && !JSON.parse(card.dataset.tags || '[]').includes(selected); if (!card.hidden) total++; });
-        bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tag === selected)));
+        cards.forEach((card) => {
+            card.hidden = !!selected && !JSON.parse(card.dataset.tags || '[]').includes(selected);
+
+            if (!card.hidden) total++;
+        });
+        bar.querySelectorAll('button').forEach((b) =>
+            b.setAttribute('aria-pressed', String(b.dataset.tag === selected))
+        );
         count.textContent = (selected ? '#' + selected + ' · ' : '') + '글 ' + total + '개';
         label.textContent = selected ? '주제: #' + selected + ' · 변경하기' : '주제로 찾기';
         empty.hidden = total > 0 || !selected;
     }
+
     for (const tag of ['', ...tags]) {
-        const button = document.createElement('button'); button.className = 'content-tag'; button.textContent = tag ? '#' + tag : '모든 태그'; button.dataset.tag = tag;
-        button.addEventListener('click', () => { selected = tag; const url = new URL(location.href); tag ? url.searchParams.set('tag', tag) : url.searchParams.delete('tag'); history.replaceState(null, '', url); apply(); });
+        const button = document.createElement('button');
+        button.className = 'content-tag';
+        button.textContent = tag ? '#' + tag : '모든 태그';
+        button.dataset.tag = tag;
+        button.addEventListener('click', () => {
+            selected = tag;
+            const url = new URL(location.href);
+
+            if (tag) url.searchParams.set('tag', tag);
+            else url.searchParams.delete('tag');
+            history.replaceState(null, '', url);
+            apply();
+        });
         bar.append(button);
     }
-    apply();
-}
 
-// Helper: Truncate strings
-function truncateText(str, maxLen) {
-    if (str.length <= maxLen) return str;
-    return str.substring(0, maxLen) + "...";
+    apply();
 }

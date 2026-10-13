@@ -1,0 +1,15 @@
+.agent/
+.agents/
+.claude/
+.codex/
+.continue/
+.cursor/
+.gemini/
+.opencode/
+.pi/
+.roo/
+.windsurf/
+.netlify/
+production_artifacts/
+tools/oxlint/anti-slop/
+web_build/js/products_data.js

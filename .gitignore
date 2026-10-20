@@ -22,3 +22,6 @@ production_artifacts/
 .DS_Store
 Thumbs.db
 
+
+# Claude Code personal overrides
+.claude/settings.local.json

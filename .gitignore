@@ -25,3 +25,7 @@ Thumbs.db
 
 # Claude Code personal overrides
 .claude/settings.local.json
+
+# Local-only folders unrelated to the site build
+.netlify/
+research-2026-09-07/

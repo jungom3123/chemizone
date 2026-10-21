@@ -3,7 +3,7 @@
 ## 실행과 로그인
 1. 프로젝트 폴더의 `start-admin.cmd`를 더블클릭한다.
 2. 자동으로 열린 브라우저에서 로그인한다. 직접 열 때는 http://127.0.0.1:8765/admin 을 사용한다.
-3. 초기 아이디는 `admin`, 비밀번호는 `0000`이다.
+3. 초기 아이디는 `admin`, 비밀번호는 `0000`이다. 운영 PC에서는 [비밀번호 변경](#비밀번호-변경) 절차로 바꾼다.
 4. 관리 중에는 실행 창을 켜 둔다. 종료는 실행 창의 Ctrl+C이다.
 
 현재 PC에는 필요한 Python과 beautifulsoup4가 설치되어 있다. 다른 PC에서는 Python 3.10 이상을 설치하고 프로젝트 폴더에서 `python -m pip install -r requirements-admin.txt`를 실행한다. 포트가 사용 중이면 이미 열린 관리 프로그램을 이용하거나 `python scripts/admin_server.py --port 8766 --open`으로 다른 포트를 사용한다.
@@ -62,6 +62,17 @@
 - 요청한 단순 계정은 로컬 전용이며 서버는 `127.0.0.1`에서만 접속을 받는다.
 - 로그아웃, 서버 재시작 또는 8시간 경과 후에는 다시 로그인해야 한다.
 - 필요하면 실행 전에 `CHEMIZONE_ADMIN_PASSWORD` 환경 변수로 초기 비밀번호를 대체할 수 있다.
+- 공개 사이트에는 관리자가 없다. `admin/`, `scripts/`, `content/`, `templates/`, `production_artifacts/` 경로나 `.py` 파일이 ZIP에 들어가면 `export-site.cmd`가 중단된다. 배포 후에는 `python scripts/check_deployed_site.py`가 운영 주소의 `/admin/` 등이 열리지 않는지 확인한다.
+
+### 비밀번호 변경
+운영 PC에서 한 번 실행한다. 비밀번호는 저장소·문서·메신저에 적지 않는다.
+
+1. 관리 프로그램 실행 창을 닫는다.
+2. PowerShell에서 `setx CHEMIZONE_ADMIN_PASSWORD "새 비밀번호"`를 실행한다. 현재 Windows 사용자에게 계속 적용된다.
+3. 새로 연 창에서 `start-admin.cmd`를 실행한다. 이미 열린 창에는 바뀐 값이 적용되지 않는다.
+4. `0000`으로 로그인이 거부되고 새 비밀번호로 로그인되는지 확인한다.
+
+이번 실행에만 쓰려면 PowerShell에서 `$env:CHEMIZONE_ADMIN_PASSWORD = "새 비밀번호"; python scripts/admin_server.py --open`을 실행한다. 되돌리려면 `[Environment]::SetEnvironmentVariable("CHEMIZONE_ADMIN_PASSWORD", $null, "User")`로 값을 지우면 초기 비밀번호 `0000`이 다시 사용된다. 외부에서 관리자를 쓰려면 인증·HTTPS·권한 설계가 필요하므로 별도 작업으로 다룬다.
 - 공개 메뉴에는 관리자 메뉴를 추가하지 않았다. 관리 주소를 직접 사용한다.
 - 고정 화면은 `templates/pages/`, 공통 메뉴·푸터는 `templates/partials/`, 블로그 상세는 `templates/blog-post.html`에서 수정한다. 공개 HTML은 생성 결과다. 공통 디자인은 `web_build/css/style.css`, 제품 상세 구조는 `web_build/js/app.js`에서 관리한다. 콘텐츠는 별도 JSON 원본이므로 이후 디자인/메뉴 변경과 분리할 수 있다.
 

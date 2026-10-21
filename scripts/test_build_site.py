@@ -129,6 +129,18 @@ class BuildPublicationTests(unittest.TestCase):
         self.assertEqual(before,hashes(folder))
         self.assertEqual(web_before,hashes(self.root/'web_build'))
 
+    def test_package_rejects_admin_files(self):
+        import package_cafe24
+        folder=self.root/'production_artifacts/cafe24';folder.mkdir(parents=True)
+        (folder/'chemizone-cafe24-site.zip').write_bytes(b'previous archive')
+        (folder/'upload-manifest.json').write_bytes(b'previous manifest')
+        (self.root/'web_build/admin').mkdir()
+        (self.root/'web_build/admin/index.html').write_text('<!doctype html>',encoding='utf-8')
+        before=hashes(folder)
+        with self.assertRaisesRegex(ValueError,'private file: admin/index.html'):
+            package_cafe24.package(self.root)
+        self.assertEqual(before,hashes(folder))
+
     def test_partial_package_promotion_restores_all_outputs(self):
         import package_cafe24
         import site_transaction as tx

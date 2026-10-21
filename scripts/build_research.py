@@ -196,8 +196,8 @@ def render(root, web):
     changed = changed or old_description != data['description']
     changed = changed or any(not p.exists() or p.read_text(encoding='utf-8') != svg for p, svg in assets)
     for asset, svg in assets:
-        asset.write_text(svg, encoding='utf-8')
-    path.write_text(html, encoding='utf-8')
+        asset.write_text(svg, encoding='utf-8', newline='\n')
+    path.write_text(html, encoding='utf-8', newline='\n')
     if changed:
         ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
         ET.register_namespace('', ns)

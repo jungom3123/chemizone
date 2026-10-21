@@ -41,7 +41,7 @@ def render_shell(root, web):
         if not soup.select_one('link[data-font]'):
             soup.head.append(soup.new_tag('link', rel='preconnect', href='https://cdn.jsdelivr.net', crossorigin='anonymous'))
             soup.head.append(soup.new_tag('link', rel='stylesheet', href=FONT, attrs={'data-font':'pretendard'}))
-        path.write_text(str(soup).strip()+'\n', encoding='utf-8')
+        path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
 
 def validate_output(web):
     for path in web.glob('*.html'):
@@ -77,7 +77,9 @@ def preserve_dates(previous, web):
         if node is None: node = ET.SubElement(entry, ns+'lastmod')
         node.text = dates.get(name) if unchanged and dates.get(name) else today
     ET.indent(tree, space='  ')
-    tree.write(web/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+    # A binary stream makes ElementTree write LF on every platform.
+    with (web/'sitemap.xml').open('wb') as stream:
+        tree.write(stream, encoding='utf-8', xml_declaration=True)
 
 @contextmanager
 def stage_site(root, site_url=None):

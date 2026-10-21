@@ -33,7 +33,7 @@ def render(root, web):
     import hashlib
     products = load_products(root/'content/catalog/products.json')
     details = json.dumps({p['id']:p for p in products}, ensure_ascii=False, separators=(',',':'))
-    (web/'js/products-details.json').write_text(details, encoding='utf-8')
+    (web/'js/products-details.json').write_text(details, encoding='utf-8', newline='\n')
     digest = hashlib.sha256(details.encode('utf-8')).hexdigest()[:12]
     index = []
     for product in products:
@@ -45,7 +45,7 @@ def render(root, web):
     output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'
-    (web/'js/products_data.js').write_text(output,encoding='utf-8')
+    (web/'js/products_data.js').write_text(output,encoding='utf-8',newline='\n')
     return products
 
 

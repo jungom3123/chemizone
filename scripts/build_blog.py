@@ -137,7 +137,7 @@ def render(root, web, origin):
     for slug,html in rendered.items():
         path=WEB/(slug+'.html')
         if not path.exists() or path.read_text(encoding='utf-8').strip()!=html.strip():changed.append(path.name)
-        path.write_text(html,encoding='utf-8')
+        path.write_text(html,encoding='utf-8',newline='\n')
     for filename,selector,home in [('blog.html','.blog-grid',False),('index.html','.home-blog-grid',True)]:
         path=WEB/filename
         old=path.read_text(encoding='utf-8')
@@ -149,7 +149,7 @@ def render(root, web, origin):
             container.append(BeautifulSoup('<p class="blog-empty">등록된 글이 없습니다.</p>','html.parser'))
         html=str(soup).strip()+'\n'
         if old.strip()!=html.strip():changed.append(filename)
-        path.write_text(html,encoding='utf-8')
+        path.write_text(html,encoding='utf-8',newline='\n')
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('',ns)
     sitemap=ET.parse(WEB/'sitemap.xml')
@@ -168,7 +168,9 @@ def render(root, web, origin):
     for filename in changed:
         existing[filename].find('{'+ns+'}lastmod').text=date.today().isoformat()
     ET.indent(sitemap,space='  ')
-    sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    # A binary stream makes ElementTree write LF on every platform.
+    with (WEB/'sitemap.xml').open('wb') as stream:
+        sitemap.write(stream,encoding='utf-8',xml_declaration=True)
     print(f'Published {len(posts)} posts; rebuilt home, blog list, sitemap and LLM documents.')
 
 

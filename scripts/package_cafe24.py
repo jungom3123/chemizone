@@ -9,6 +9,8 @@ from site_transaction import project_lock, recover_publication, publish
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'.html','.css','.js','.json','.png','.jpg','.jpeg','.webp','.svg','.ico','.woff','.woff2','.txt','.md','.xml'}
+# The local admin, its backups and the sources must never reach public hosting.
+PRIVATE_FOLDERS = {'admin','admin-backups','production_artifacts','scripts','content','templates'}
 
 def validate_archive(archive, manifest):
     with ZipFile(archive) as zipped:
@@ -16,6 +18,9 @@ def validate_archive(archive, manifest):
             raise ValueError('ZIP integrity check failed')
         if not {'index.html','products.html','llms.txt','robots.txt','sitemap.xml'}.issubset(zipped.namelist()):
             raise ValueError('ZIP is missing required public files')
+        for name in zipped.namelist():
+            if PRIVATE_FOLDERS.intersection(name.split('/')[:-1]) or name.endswith('.py'):
+                raise ValueError('ZIP contains a private file: '+name)
         for item in manifest:
             if hashlib.sha256(zipped.read(item['path'])).hexdigest() != item['sha256']:
                 raise ValueError('ZIP manifest mismatch')

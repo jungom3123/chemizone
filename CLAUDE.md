@@ -29,10 +29,11 @@ npm run lint:fix && npm run format && npm run check   # 자동 수정 순서. �
 
 python scripts/verify_site.py   # 임시 복사본 + 임의 포트 서버에서 12단계 전체 검증
 python scripts/verify_ui.py     # 13페이지 × 1440/390/320px UI만 검사
-python scripts/test_build_site.py   # 빌드 실패/복구 회귀 13개 (unittest)
+python scripts/test_build_site.py   # 빌드 실패/복구 회귀 14개 (unittest)
 python -m unittest scripts.test_build_site.BuildPublicationTests.test_repeat_build_is_byte_identical   # 단일 테스트
 
 python -m http.server 8000 --bind 127.0.0.1 --directory web_build   # 정적 미리보기. 파일로 직접 열지 말 것(상세 JSON 로딩)
+python scripts/check_deployed_site.py https://chemizone.netlify.app --canonical-origin http://www.chemizone.co.kr   # 배포 후 공개 주소 점검(읽기 전용)
 start-admin.cmd            # 관리자: http://127.0.0.1:8765/admin (python scripts/admin_server.py --open, --port)
 export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_cafe24.py)
 ```
@@ -61,7 +62,10 @@ export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_c
 
 **배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Netlify 배포는 `web_build`만 CLI로 올렸고, 배포 커밋은 Notion 페이지에 기록한다.
 
-`production_artifacts/`는 git 제외이며 검증 로그·백업·ZIP·감사 자료가 모인다. `.netlify/`, `research-2026-09-07/`, 루트 `debug.log`는 빌드와 무관하다.
+`production_artifacts/`는 git 제외이며 검증 로그·백업·ZIP·감사 자료가 모인다. `.netlify/`, `research-2026-09-07/`(사업 조사 메모), 루트 `debug.log`는 빌드와 무관한 로컬 전용 파일로 git에서 제외한다.
+
+`web_build/`는 `.gitattributes`로 LF 고정이고 생성기도 `newline='
+'`으로 쓴다. `?v=` 해시가 바이트 기준이므로 새 생성 코드도 LF로 써야 배포본과 해시가 맞는다.
 
 ## 코드 규칙
 
@@ -80,7 +84,7 @@ export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_c
 - 브랜드 레드 `#C4312D`(hover `#A52825`, 선택 배경 `#FFF3F2`), 검정 글자, 흰색·회색 배경. 아이콘은 같은 색의 불투명·반투명 레이어 듀오톤, 배경 박스 없음. 분리된 카드·그림자·파스텔 타일 금지. 구분선과 여백으로 그룹화.
 - 문의 양식은 미리보기만 하고 전송하지 않는다는 안내를 입력 전에 표시한다. 제품 ID·사양·기술 글 본문·출처·주소·개인정보 안내는 줄이지 않는다.
 - 13개 공개 경로를 1440·390·320px에서 검증한다(`verify_ui.py`). 템플릿과 생성기가 재빌드 후에도 같은 UI를 재현해야 한다.
-- `DESIGN.md`의 카카오뱅크 절은 과거 참고 자료이며 이 프로젝트의 규칙이 아니다.
+- 카카오뱅크 디자인 참고 자료는 `docs/design-reference-kakaobank.md`로 옮겼다. 과거 참고용이며 이 프로젝트의 규칙이 아니다.
 
 ## 문서
 

@@ -33,7 +33,22 @@ npm run verify
 
 중단 기록은 `production_artifacts/publication.json`, 교체 전 사본은 `production_artifacts/builds/`에 있습니다. 다음 빌드·저장·내보내기가 잠금을 얻으면 미완료 교체를 먼저 복구합니다. 미완료 기록이 있을 때 이 폴더나 사본을 먼저 삭제하지 마세요. 게시 확정 후 사본 정리만 실패하면 게시 성공을 유지하고 다음 실행에서 정리를 재시도합니다. 파일을 잡고 있는 프로그램 때문에 복구가 실패하면 해당 프로그램을 닫고 같은 명령을 다시 실행합니다. 관리자의 콘텐츠 백업·충돌 검사도 유지됩니다.
 
-ZIP에는 지연 로딩용 공개 JSON을 포함합니다. 업로드 시 HTML·JS·JSON을 같은 빌드 버전으로 함께 반영합니다. 원격 파일 삭제나 운영 배포는 이 도구가 자동 수행하지 않습니다.
+ZIP에는 지연 로딩용 공개 JSON을 포함합니다. 업로드 시 HTML·JS·JSON을 같은 빌드 버전으로 함께 반영합니다. 원격 파일 삭제나 운영 배포는 이 도구가 자동 수행하지 않습니다. `admin/`·`scripts/`·`content/`·`templates/`·`production_artifacts/` 경로나 `.py` 파일이 ZIP에 들어가면 내보내기가 중단됩니다.
+
+생성기는 운영체제와 관계없이 LF 줄바꿈으로 파일을 씁니다. `.gitattributes`가 `web_build/`를 LF로 고정하므로 작업 폴더·커밋·배포본의 바이트와 `?v=` 해시가 같습니다. Windows에서 CRLF로 체크아웃된 예전 사본이면 해시가 배포본과 달라지니 다시 체크아웃하거나 빌드합니다.
+
+## 배포 후 점검
+
+배포를 마친 뒤 공개 주소에서 읽기 전용으로 점검합니다. 실패 항목이 있으면 종료 코드 1입니다.
+
+```powershell
+# 검토용 Netlify: 검색용 주소는 아직 빌드 기본값(www.chemizone.co.kr)을 가리킴
+python scripts/check_deployed_site.py https://chemizone.netlify.app --canonical-origin http://www.chemizone.co.kr
+# 정식 도메인 연결 후: 사이트맵·canonical이 공개 주소와 같아야 함
+python scripts/check_deployed_site.py https://승인된주소
+```
+
+검사 항목: robots.txt·sitemap.xml·llms.txt·rnd.html·Markdown·파비콘·OG 이미지 응답과 Markdown 형식, robots.txt의 Sitemap 주소, 사이트맵 각 주소의 HTTP 200·canonical·noindex 메타와 X-Robots-Tag, HTML이 가리키는 CSS·JS·SVG·상세 JSON의 `?v=` 해시와 실제 내용 일치, 관리자·원본 경로 비공개. 모바일 실기기 흐름, 링크 미리보기, 테스트 문의 도착은 스크립트가 목록만 출력하므로 직접 확인합니다. 결과는 Notion 칸반의 "배포 후 운영 점검" 카드에 기록합니다.
 
 ## 검색과 주소 규칙
 

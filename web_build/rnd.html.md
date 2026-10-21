@@ -6,7 +6,7 @@
 
 ## 개발 진행 단계
 
-![제품 개발 파이프라인. 01 요구사항. 02 배합개발. 03 Lab평가. 04 Pilot. 05 고객평가. 06 양산. PAM 지력증강제: 04 Pilot. LFP 양극재 슬러리: 05 고객평가. 오븐용 세척제: 05 고객평가.](http://www.chemizone.co.kr/assets/rnd-pipeline-desktop.svg?v=536a9059f392)
+![제품 개발 파이프라인. 01 요구사항. 02 배합개발. 03 Lab평가. 04 Pilot. 05 고객평가. 06 양산. PAM 지력증강제: 04 Pilot. LFP 양극재 슬러리: 05 고객평가. 오븐용 세척제: 05 고객평가.](http://www.chemizone.co.kr/assets/rnd-pipeline-desktop.svg?v=712606929dc0)
 
 ## 개발 중인 제품
 

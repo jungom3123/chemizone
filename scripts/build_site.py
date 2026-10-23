@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit, unquote
 from bs4 import BeautifulSoup
+from html import escape
 import argparse
 import hashlib
 import json
@@ -13,7 +14,7 @@ import xml.etree.ElementTree as ET
 from site_transaction import project_lock, recover_publication, publish
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index', 'about', 'products', 'rnd', 'blog', 'contact']
+PAGES = ['index', 'about', 'products', 'rnd', 'blog', 'contact', 'privacy', '404']
 FONT = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css'
 
 def render_shell(root, web):
@@ -35,6 +36,14 @@ def render_shell(root, web):
         new = BeautifulSoup(footer, 'html.parser').footer
         if old: old.replace_with(new)
         else: soup.body.append(new)
+        if path.stem not in ('index', '404'):
+            trail = [('index.html', '홈')] + ([('blog.html', '기술 블로그')] if path.stem.startswith('blog-') else [])
+            crumbs = ''.join(f'<li><a href="{href}">{label}</a></li>' for href, label in trail)
+            crumbs += f'<li aria-current="page">{escape(soup.h1.get_text(" ", strip=True))}</li>'
+            new = BeautifulSoup(f'<nav aria-label="현재 위치" class="breadcrumb"><ol class="container">{crumbs}</ol></nav>', 'html.parser').nav
+            old = soup.select_one('main > .breadcrumb')
+            if old: old.replace_with(new)
+            else: soup.main.insert(0, new)
         if not soup.select_one('.skip-link'):
             skip = soup.new_tag('a', href='#main-content', attrs={'class':'skip-link'})
             skip.string = '본문 바로가기'; soup.body.insert(0, skip)
@@ -42,6 +51,14 @@ def render_shell(root, web):
             soup.head.append(soup.new_tag('link', rel='preconnect', href='https://cdn.jsdelivr.net', crossorigin='anonymous'))
             soup.head.append(soup.new_tag('link', rel='stylesheet', href=FONT, attrs={'data-font':'pretendard'}))
         path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
+
+def root_relative(path):
+    # Hosts serve 404.html at any missing URL depth, so relative links would break.
+    soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+    for node, attr in [(n, 'src') for n in soup.select('[src]')] + [(n, 'href') for n in soup.select('[href]')]:
+        url = urlsplit(node[attr])
+        if not (url.scheme or url.netloc or node[attr].startswith(('/', '#'))): node[attr] = '/'+node[attr]
+    path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
 
 def validate_output(web):
     for path in web.glob('*.html'):
@@ -57,7 +74,7 @@ def validate_output(web):
                 raise ValueError(f'{path.name}: missing local resource {raw}')
     tree = ET.parse(web/'sitemap.xml')
     names = {urlsplit(e.text).path.rsplit('/',1)[-1] for e in tree.iter() if e.tag.endswith('}loc')}
-    if names != {p.name for p in web.glob('*.html')}:
+    if names != {p.name for p in web.glob('*.html')} - {'404.html'}:
         raise ValueError('Sitemap does not match the public page set')
 
 def preserve_dates(previous, web):
@@ -112,6 +129,7 @@ def stage_site(root, site_url=None):
         products = catalog.render(root, web)
         render_shell(root, web)
         llm.render(root, web, origin, products)
+        root_relative(web/'404.html')
         preserve_dates(previous, web)
         validate_output(web)
         count = len(list(web.glob('*.html')))

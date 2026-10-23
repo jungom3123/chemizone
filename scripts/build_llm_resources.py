@@ -62,7 +62,7 @@ def render_home_categories(soup):
 def public_pages(web=None):
     WEB = web or globals()['WEB']
     return ['index.html','about.html','products.html','rnd.html','blog.html',
-            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
+            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html']
 
 
 def plain(html):
@@ -131,7 +131,7 @@ def render(root, web, origin, products):
     (WEB/'catalog').mkdir(exist_ok=True)
     titles={}
 
-    for filename in PAGES:
+    for filename in PAGES+['404.html']:
         path=WEB/filename
         soup=BeautifulSoup(path.read_text(encoding='utf-8-sig'),'html.parser')
         # Version shared assets and pipeline images for returning visitors.
@@ -149,6 +149,9 @@ def render(root, web, origin, products):
             if asset in versioned_assets:
                 digest=hashlib.sha256((WEB/asset).read_bytes()).hexdigest()[:12]
                 tag[attr]=asset+'?v='+digest
+        if filename=='404.html':
+            path.write_text(str(soup).strip()+'\n',encoding='utf-8',newline='\n')
+            continue
         canonical=urljoin(origin,filename)
         titles[filename]=soup.h1.get_text(' ',strip=True)
         for attrs in [
@@ -213,6 +216,21 @@ def render(root, web, origin, products):
                     if value==old_origin or value.startswith(old_origin+'/'):
                         return origin.rstrip('/')+value[len(old_origin):]
             return value
+        structured=[]
+        crumbs=soup.select('main > .breadcrumb li')
+        if crumbs:
+            structured.append({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+                {'@type':'ListItem','position':index+1,'name':li.get_text(strip=True),
+                 'item':urljoin(origin,li.a['href']) if li.a else canonical} for index,li in enumerate(crumbs)]})
+        questions=soup.select('.faq-list details')
+        if questions:
+            structured.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[
+                {'@type':'Question','name':item.summary.get_text(strip=True),
+                 'acceptedAnswer':{'@type':'Answer','text':item.p.get_text(' ',strip=True)}} for item in questions]})
+        for data in structured:
+            tag=soup.new_tag('script',type='application/ld+json')
+            tag.string=json.dumps(data,ensure_ascii=False)
+            soup.head.append(tag)
         for tag in soup.select('script[type="application/ld+json"]'):
             tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
 
@@ -270,7 +288,7 @@ def render(root, web, origin, products):
 
         if filename!='products.html':
             content=BeautifulSoup(str(soup.select_one('main')),'html.parser')
-            for node in content.select('.contact-form-card, .post-back-link'):
+            for node in content.select('.contact-form-card, .post-back-link, .breadcrumb'):
                 node.decompose()
             text=clean_markdown(str(content),canonical)
             # Home's eyebrow precedes H1 visually; put the document title first for agents.
@@ -319,7 +337,8 @@ def render(root, web, origin, products):
         '## 회사 및 문의','',
         f'- [홈]({urljoin(origin,"index.html.md")}): 회사 개요와 주요 사업.',
         f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
-        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.','',
+        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.',
+        f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',
@@ -341,6 +360,10 @@ def render(root, web, origin, products):
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('',ns)
     sitemap=ET.parse(WEB/'sitemap.xml')
+    listed={urlsplit(e.findtext('{'+ns+'}loc')).path.rsplit('/',1)[-1] for e in sitemap.getroot()}
+    for name in PAGES:
+        if name not in listed:
+            ET.SubElement(ET.SubElement(sitemap.getroot(),'{'+ns+'}url'),'{'+ns+'}loc').text=name
     for entry in sitemap.getroot():
         loc=entry.find('{'+ns+'}loc')
         filename=urlsplit(loc.text).path.rsplit('/',1)[-1]

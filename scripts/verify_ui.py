@@ -43,7 +43,18 @@ def main():
                 for file in sorted((ROOT / 'web_build').glob('*.html')):
                     page.goto(origin + '/' + file.name)
                     expect(page.locator('main h1')).to_have_count(1)
-                    expect(page.locator('.nav-item a[aria-current=page]')).to_have_count(1)
+                    in_menu = file.stem not in ['privacy', '404']
+                    expect(page.locator('.nav-item a[aria-current=page]')).to_have_count(1 if in_menu else 0)
+                    expect(page.locator('main > .breadcrumb [aria-current=page]')).to_have_count(
+                        0 if file.stem in ['index', '404'] else 1)
+                    cta = page.locator('.mobile-cta')
+                    if width < 850 and file.stem != 'contact':
+                        expect(cta).to_be_visible()
+                        page.evaluate('scrollTo(0, document.body.scrollHeight)')
+                        footer = page.locator('.footer-bottom').bounding_box()
+                        assert footer['y'] + footer['height'] <= cta.bounding_box()['y'] + 1, f'{file.name}: CTA hides footer'
+                    else:
+                        expect(cta).to_be_hidden()
                     overflow = page.evaluate('document.documentElement.scrollWidth > innerWidth + 1')
                     assert not overflow, f'{file.name} overflows at {width}px'
                     primary = page.locator('main .btn-primary:visible').count()

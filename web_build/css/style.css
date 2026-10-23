@@ -464,9 +464,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .contact-channels > div {padding-block:14px;border-top:1px solid var(--border-color)}
 .contact-channels dt {font-size:14px;color:var(--color-text-muted);margin-bottom:6px}
 .contact-channels dd a {display:inline-flex;align-items:center;gap:8px;min-height:32px;font-size:19px;font-weight:600;overflow-wrap:anywhere}
-.sample-guide {padding-block:16px;border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color)}
-.sample-guide summary {font-size:15px;line-height:1.6;font-weight:600;cursor:pointer;min-height:44px}
-.sample-guide p {font-size:14px}
 .inquiry-notice {font-size:15px;line-height:1.7;margin-bottom:24px}
 .inquiry-notice strong {color:var(--color-primary)}
 .inquiry-type-option .selection-check {display:none}
@@ -499,4 +496,31 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .contact-grid {gap:32px}
  .post-summary {font-size:16px}
  .no-results .text-link {margin:12px 0 0;display:flex}
+}
+.breadcrumb ol {display:flex;flex-wrap:wrap;gap:0 8px;list-style:none;padding-block:12px 0;font-size:13px;line-height:24px;color:var(--color-text-secondary)}
+.breadcrumb li + li::before {content:'/';margin-right:8px}
+.breadcrumb a {display:inline-block;min-height:24px;color:var(--color-text-muted)}
+.breadcrumb a:hover {text-decoration:underline}
+.breadcrumb [aria-current] {color:var(--color-text-main);font-weight:600}
+.breadcrumb + .about-hero {padding-top:20px}
+.breadcrumb + .section {padding-top:var(--space-page-top)}
+.faq-section {border-top:1px solid var(--border-color)}
+.faq-section h2 {margin-bottom:20px}
+.faq-list {max-width:800px;border-top:1px solid var(--border-color)}
+.faq-list details {border-bottom:1px solid var(--border-color)}
+.faq-list summary {display:flex;align-items:center;min-height:52px;font-size:16px;font-weight:600;cursor:pointer}
+.faq-list p {padding-bottom:16px;font-size:15px}
+.faq-list a,.policy-content a {text-decoration:underline}
+.policy-content {max-width:800px}
+.policy-content h2 {font-size:18px;margin:32px 0 10px}
+.policy-content h2:first-child {margin-top:0}
+.policy-content ul {list-style:disc;padding-left:20px;color:var(--color-text-muted);line-height:1.7}
+.policy-content ul + p {margin-top:12px}
+.footer-policy {margin-right:12px;font-weight:700;color:var(--color-text-main)}
+.not-found-actions {display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.mobile-cta {display:none}
+@media(max-width:850px) {
+ body:not(.page-contact) {padding-bottom:calc(65px + env(safe-area-inset-bottom))}
+ body:not(.page-contact) .mobile-cta {display:block;position:fixed;inset:auto 0 0;z-index:90;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--color-bg-base);border-top:1px solid var(--border-color)}
+ .mobile-cta .btn {width:100%}
 }

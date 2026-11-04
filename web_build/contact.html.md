@@ -2,8 +2,6 @@
 
 원문: [고객 문의](http://www.chemizone.co.kr/contact.html)
 
-이메일이나 전화로 문의해 주세요.
-
 ## 문의 연락처
 
 이메일 [cz@chemizone.co.kr](mailto:cz@chemizone.co.kr)

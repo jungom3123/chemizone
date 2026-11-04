@@ -2,10 +2,6 @@
 
 원문: [공정에 맞는 화학 제품을 찾으세요](http://www.chemizone.co.kr/index.html)
 
-표면처리제·난연제·안료·염료의 제품과 사양을 확인하세요.
-
-[제품 찾기](http://www.chemizone.co.kr/products.html)
-
 ![케미존 로고가 부착된 건물 외관](http://www.chemizone.co.kr/assets/chemizone-building-1200.webp)
 
 ## 어떤 제품이 필요하세요?

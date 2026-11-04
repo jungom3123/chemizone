@@ -33,7 +33,7 @@ def validate(data):
         raise ValueError('연구개발 페이지의 입력 형식을 확인해 주세요.')
     result = {'id': 'research'}
     for key, limit in LIMITS.items():
-        result[key] = checked_text(data, key, limit, key not in {'eyebrow', 'projectsEyebrow'})
+        result[key] = checked_text(data, key, limit, key not in {'eyebrow', 'projectsEyebrow', 'intro', 'pipelineTitle', 'projectsTitle', 'projectsIntro'})
     projects = data.get('projects')
     if not isinstance(projects, list) or len(projects) > 12:
         raise ValueError('개발 부문은 최대 12개까지 등록할 수 있습니다.')
@@ -158,6 +158,16 @@ def render(root, web):
         node = soup.select_one(selector)
         node.clear()
         node.append(BeautifulSoup(multiline(data[key]), 'html.parser'))
+    # Optional headings: an empty one is removed rather than left as an empty element.
+    for key in ['intro', 'pipelineTitle', 'projectsTitle', 'projectsIntro']:
+        if not data[key]:
+            node = soup.select_one(selectors[key])
+            if key.endswith('Title'):
+                del node.find_parent('section')['aria-labelledby']
+            node.decompose()
+    for wrapper in ['.rnd-pipeline-heading', '.rnd-projects .section-title-wrap']:
+        if not soup.select_one(wrapper).get_text(strip=True):
+            soup.select_one(wrapper).decompose()
     soup.title.string = data['title'] + ' - 주식회사 케미존 (Chemizone)'
     soup.select_one('meta[name="description"]')['content'] = data['description']
     button = soup.select_one('.cta-section a')

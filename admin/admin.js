@@ -361,13 +361,15 @@ function openResearchEditor(item) {
         '<p class="muted">저장하면 본문, 단계 배지, PC·모바일 파이프라인과 검색용 문서가 함께 갱신됩니다.</p><h3>페이지 소개</h3><div class="field-grid">';
 
     html += input('title', '페이지 제목', p.title, true) + input('eyebrow', '상단 영문 문구', p.eyebrow);
-    html += area('intro', '페이지 소개 문구', p.intro, true) + area('description', '검색 설명', p.description, true);
-    html += input('pipelineTitle', '파이프라인 제목', p.pipelineTitle, true, 'text', true);
+    html +=
+        area('intro', '페이지 소개 문구 (비우면 숨김)', p.intro) +
+        area('description', '검색 설명', p.description, true);
+    html += input('pipelineTitle', '파이프라인 제목 (비우면 숨김)', p.pipelineTitle, false, 'text', true);
     html += '</div><h3>개발 부문 소개</h3><div class="field-grid">';
     html += input('projectsEyebrow', '개발 부문 영문 문구', p.projectsEyebrow, false, 'text', true);
     html +=
-        area('projectsTitle', '개발 부문 제목 (줄바꿈 가능)', p.projectsTitle, true) +
-        area('projectsIntro', '개발 부문 소개 문구', p.projectsIntro, true);
+        area('projectsTitle', '개발 부문 제목 (줄바꿈 가능, 비우면 숨김)', p.projectsTitle) +
+        area('projectsIntro', '개발 부문 소개 문구 (비우면 숨김)', p.projectsIntro);
     html +=
         '</div><div id="research-projects"></div><button type="button" id="add-research-project">개발 부문 추가</button><p class="hint">최대 12개. 추가·삭제·순서 변경은 저장 후 반영됩니다. 전체 부문을 삭제하면 빈 목록 안내가 표시됩니다.</p><h3>개발 협력 문의 안내</h3><div class="field-grid">';
     html +=

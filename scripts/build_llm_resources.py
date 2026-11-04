@@ -26,7 +26,7 @@ def filter_button(category, label, products, description=''):
             + (f'<small>{escape(description)}</small>' if description else '')
             + '</span><span class="filter-count">'
             + str(sum(matches(p, category) for p in products))
-            + '</span><span aria-hidden="true" class="selection-check icon icon-check"></span></button>')
+            + '</span></button>')
 
 
 def render_category_navigation(soup, products):

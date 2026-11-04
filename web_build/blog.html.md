@@ -2,8 +2,6 @@
 
 원문: [기술 블로그](http://www.chemizone.co.kr/blog.html)
 
-제품 원리와 공정별 선택 기준을 살펴보세요.
-
 2026-09-21 세척 및 방청 가이드
 
 ## [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)

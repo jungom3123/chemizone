@@ -53,9 +53,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 /* Large Korean statement and material index define the home page. */
 .hero {padding-block:48px;background:var(--color-bg-base)}
 .hero-layout {display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
-.hero-title {font-size:clamp(36px,4vw,52px);font-weight:800;line-height:1.3;letter-spacing:-.035em;margin-bottom:20px;max-width:520px}
-.hero-desc {max-width:460px;font-size:17px;line-height:1.65;margin-bottom:28px}
-.hero-cta {display:flex;gap:12px;flex-wrap:wrap}
+.hero-title {font-size:clamp(36px,4vw,52px);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
 .hero-visual {min-width:0}
 .hero-visual img {display:block;width:100%;height:auto;border-radius:0}
 .hero-visual figcaption {font-size:12px;line-height:1.6;color:var(--color-text-muted);margin-top:10px}
@@ -150,10 +148,9 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .filter-toggle {width:44px;min-height:52px;flex:0 0 44px;display:grid;place-items:center;background:transparent;color:var(--color-text-muted);border:0;border-bottom:1px solid var(--border-color);border-radius:0}
 .filter-toggle:hover {color:var(--color-brand);background:var(--color-brand-soft)}
 .filter-toggle[aria-expanded="true"] .icon {transform:rotate(180deg)}
-/* The chevron takes the check column on the surface row, so every count ends 44px from the edge. */
+/* Other rows reserve the chevron column so every count ends 44px from the edge. */
 .filter-parent-row > .filter-btn {padding-right:0}
-.filter-parent-row .selection-check {display:none}
-@media (min-width:851px) {.filter-btn:not(.filter-parent-row > .filter-btn) {padding-right:18px}}
+@media (min-width:851px) {.filter-btn:not(.filter-parent-row > .filter-btn) {padding-right:44px}}
 .filter-children {list-style:none;border-left:2px solid var(--border-color);margin:8px 0 12px 14px;padding-left:10px}
 .filter-children[hidden],.filter-current-child[hidden] {display:none}
 .filter-children .filter-btn {font-size:15px}
@@ -167,7 +164,6 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .icon-arrow,.icon-back {mask-image:url('../assets/icons/arrow-right.svg')}
 .icon-back {transform:rotate(180deg)}
 .selection-check {visibility:hidden}
-.filter-btn.active .selection-check {visibility:visible}
 .catalog-search-wrap {margin-bottom:24px}
 .search-input-wrap {position:relative}
 .search-icon {position:absolute;left:20px;top:50%;transform:translateY(-50%);width:18px;height:18px;pointer-events:none}
@@ -357,8 +353,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .container {padding-inline:24px}
  .logo-img {width:140px}
  .hero-title {font-size:clamp(28px,7.8vw,38px);margin-bottom:20px}
- .hero-desc {font-size:16px}
- .hero-cta .btn {flex:0 1 auto}
  .hero-materials {grid-template-columns:1fr 1fr;gap:10px}
  .hero-materials a {font-size:14px;padding:12px;min-height:60px}
  .about-hero .section-subtitle {font-size:13px;margin-bottom:8px}
@@ -370,7 +364,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .footer-grid > :first-child {grid-column:auto}
  .intro-highlight {padding:0;border:0;border-top:1px solid var(--border-color);padding-top:24px}
  .filter-btn {min-height:48px;font-size:14px}
- .filter-btn .selection-check {width:14px;height:14px;flex-basis:14px}
  .filter-count {font-size:13px}
  .search-input {font-size:16px}
  .inquiry-type-option {gap:8px;padding:12px 0;font-size:14px;min-height:52px}
@@ -430,11 +423,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .preparation-grid article {border-top:1px solid var(--border-color);padding-top:20px}
 .preparation-grid h3 {font-size:20px;margin-bottom:12px}
 .preparation-grid p {font-size:15px;color:var(--color-text-muted);line-height:1.8}
-.company-story > .container > p {margin:20px 0;max-width:760px}
-.company-greeting {margin-top:28px;border-top:1px solid var(--border-color);padding-top:20px}
-.company-greeting summary {cursor:pointer;font-weight:600;min-height:44px}
-.company-greeting .section {padding-bottom:0}
-.company-greeting .container {padding-inline:0;width:100%}
 @media(max-width:850px){.preparation-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.preparation-grid {grid-template-columns:1fr}}
 

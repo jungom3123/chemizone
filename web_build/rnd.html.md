@@ -2,15 +2,7 @@
 
 원문: [연구개발](http://www.chemizone.co.kr/rnd.html)
 
-제지·배터리·세척 분야의 제품을 개발합니다.
-
-## 개발 진행 단계
-
 ![제품 개발 파이프라인. 01 요구사항. 02 배합개발. 03 Lab평가. 04 Pilot. 05 고객평가. 06 양산. PAM 지력증강제: 04 Pilot. LFP 양극재 슬러리: 05 고객평가. 오븐용 세척제: 05 고객평가.](http://www.chemizone.co.kr/assets/rnd-pipeline-desktop.svg?v=712606929dc0)
-
-## 개발 중인 제품
-
-제품별 용도와 현재 단계를 확인하세요.
 
 ### PAM 지력증강제
 

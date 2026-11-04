@@ -2,12 +2,12 @@
   "id": "research",
   "title": "연구개발",
   "eyebrow": "",
-  "intro": "제지·배터리·세척 분야의 제품을 개발합니다.",
+  "intro": "",
   "description": "케미존의 기존 합성 기술, Al 표면 처리 및 금속 세척제 경험에서 확장하는 PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제의 개발 방향과 현재 단계를 소개합니다.",
-  "pipelineTitle": "개발 진행 단계",
+  "pipelineTitle": "",
   "projectsEyebrow": "",
-  "projectsTitle": "개발 중인 제품",
-  "projectsIntro": "제품별 용도와 현재 단계를 확인하세요.",
+  "projectsTitle": "",
+  "projectsIntro": "",
   "projects": [
     {
       "id": "pam",

@@ -331,7 +331,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 closeSuggestions();
                 writeState({ ...state, page: number, product: '' }, 'push');
                 count.focus({ preventScroll: true });
-                count.scrollIntoView({ block: 'start' });
+                grid.scrollIntoView({ block: 'start' });
             });
             pagination.append(button);
         }

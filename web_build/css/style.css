@@ -135,7 +135,8 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 /* Catalog: flat filters, search and ruled product entries. */
 .catalog-layout {display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start}
 .catalog-sidebar {position:sticky;top:112px}
-.sidebar-title {font-size:16px;margin-bottom:16px}
+.sidebar-head {display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin-bottom:4px}
+.sidebar-title {font-size:16px}
 .filter-list {list-style:none}
 .filter-btn {width:100%;display:flex;align-items:center;gap:8px;min-height:52px;padding:12px 10px;color:var(--color-text-muted);background:transparent;border:0;border-bottom:1px solid var(--border-color);border-left:3px solid transparent;text-align:left;font-size:16px;line-height:1.5;border-radius:0}
 .filter-btn:hover {color:var(--color-brand);background:var(--color-bg-surface)}
@@ -149,6 +150,10 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .filter-toggle {width:44px;min-height:52px;flex:0 0 44px;display:grid;place-items:center;background:transparent;color:var(--color-text-muted);border:0;border-bottom:1px solid var(--border-color);border-radius:0}
 .filter-toggle:hover {color:var(--color-brand);background:var(--color-brand-soft)}
 .filter-toggle[aria-expanded="true"] .icon {transform:rotate(180deg)}
+/* The chevron takes the check column on the surface row, so every count ends 44px from the edge. */
+.filter-parent-row > .filter-btn {padding-right:0}
+.filter-parent-row .selection-check {display:none}
+@media (min-width:851px) {.filter-btn:not(.filter-parent-row > .filter-btn) {padding-right:18px}}
 .filter-children {list-style:none;border-left:2px solid var(--border-color);margin:8px 0 12px 14px;padding-left:10px}
 .filter-children[hidden],.filter-current-child[hidden] {display:none}
 .filter-children .filter-btn {font-size:15px}
@@ -170,7 +175,6 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .search-input {padding-left:52px;background:var(--color-bg-base);border-color:#888}
 .search-input::placeholder,.form-control::placeholder {color:var(--color-text-secondary);opacity:1}
 .search-input:focus,.form-control:focus {border-color:var(--color-primary)}
-.catalog-result-count {margin-bottom:16px;font-size:16px;font-weight:600;color:var(--color-text-main);line-height:1.6}
 .products-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
 .product-card {display:flex;flex-direction:column;padding:22px 0;border-top:1px solid var(--border-color);min-width:0}
 .product-header {margin-bottom:12px;font-size:15px;line-height:1.6;color:var(--color-text-muted)}
@@ -412,12 +416,12 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .catalog-pagination button {min-width:44px;min-height:44px;border:1px solid var(--border-color);background:#fff;border-radius:4px}
 .catalog-pagination button[aria-current=page] {border:2px solid var(--color-brand);color:var(--color-brand);font-weight:700}
 .catalog-pagination button:disabled {opacity:.45;cursor:default}
-.catalog-reset {background:none;border:0;color:var(--color-brand);min-height:44px;text-decoration:underline;margin-bottom:12px}
+.catalog-reset {background:none;border:0;color:var(--color-brand);min-height:44px;text-decoration:underline}
 .catalog-notice:empty {display:none}
 .catalog-notice {margin-bottom:16px;color:var(--color-brand)}
 .modal-actions {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .modal-actions [data-copy-status],.modal-actions [data-copy-fallback] {flex-basis:100%;max-width:100%}
-#catalog-result-count {scroll-margin-top:110px}
+#products-grid {scroll-margin-top:110px}
 
 @media (scripting: none) {.catalog-fallback {display:contents}}
 

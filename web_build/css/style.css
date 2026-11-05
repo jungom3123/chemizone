@@ -51,11 +51,13 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .nav-toggle {display:none;width:44px;height:44px;border:0;background:transparent}
 .nav-toggle span {display:block;width:22px;height:2px;margin:5px auto;background:var(--color-primary)}
 /* Large Korean statement and material index define the home page. */
-.hero {padding-block:48px;background:var(--color-bg-base)}
-.hero-layout {display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+/* The building photo fills the hero behind the title, faded so the text stays readable. */
+.hero {position:relative;overflow:hidden;padding-block:48px;background:var(--color-bg-base)}
+.hero-layout {display:flex;align-items:center;min-height:320px}
+.hero-content {position:relative;z-index:1}
 .hero-title {font-size:clamp(36px,4vw,52px);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
-.hero-visual {min-width:0}
-.hero-visual img {display:block;width:100%;height:auto;border-radius:0}
+.hero-visual {position:absolute;inset:0;margin:0}
+.hero-visual img {display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;opacity:.3;border-radius:0}
 .hero-visual figcaption {font-size:12px;line-height:1.6;color:var(--color-text-muted);margin-top:10px}
 .hero-visual figcaption a {text-decoration:underline;text-underline-offset:3px}
 .hero-materials {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;margin-top:36px}
@@ -328,9 +330,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .nav-menu.is-open {display:flex;flex-direction:column;align-items:stretch}
  .nav-item a {height:52px;padding-inline:12px}
  .nav-item.active a::after {left:12px;right:auto;width:28px}
- .hero-layout {grid-template-columns:1fr;gap:28px}
  .hero-title {font-size:44px}
- .hero-visual {max-width:640px}
  .hero-materials {margin-top:28px;grid-template-columns:repeat(3,minmax(0,1fr))}
  .intro-block,.contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
  .catalog-sidebar {position:static}
@@ -471,8 +471,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 }
 @media(max-width:560px) {
  .hero {padding-block:24px 32px}
- .hero-layout {gap:24px}
- .hero-visual {max-width:420px}
+ .hero-layout {min-height:220px}
  .about-hero {padding-block:24px}
  .category-body {grid-template-columns:1fr auto;gap:6px 16px;padding-block:20px}
  .category-title {font-size:22px}

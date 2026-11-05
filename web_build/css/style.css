@@ -189,7 +189,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .blog-layout {display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:64px;align-items:start}
 .blog-grid {display:grid}
 .blog-card {border-top:1px solid var(--border-color)}
-.blog-card-body {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;padding-block:28px}
+.blog-card-body {display:grid;grid-template-columns:minmax(0,1fr);gap:10px 24px;padding-block:28px}
 .blog-meta {display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--color-text-muted);font-size:13px;line-height:1.6;margin-bottom:8px}
 .blog-title {font-size:var(--size-card);line-height:1.44;margin:0}
 .blog-title a:hover {text-decoration:underline}
@@ -438,7 +438,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .home-blog-grid {display:block}
 .blog-card-body > .blog-meta {grid-column:1 / -1;flex-direction:row-reverse;justify-content:space-between}
 .blog-card-body > .blog-title,.blog-card-body > .blog-excerpt {grid-column:1}
-.blog-card-body > .text-link {grid-column:2;grid-row:2 / 4;align-self:center}
 .post-summary {font-size:18px;line-height:1.65;margin:20px 0}
 .post-toc {border-bottom:1px solid var(--border-color);padding-bottom:24px;margin-bottom:32px}
 .post-toc h2 {font-size:16px;margin-bottom:12px}
@@ -477,7 +476,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .section-heading-row h2 {font-size:24px}
  .section-heading-row > a {margin:0;white-space:nowrap;font-size:14px}
  .blog-card-body {grid-template-columns:1fr;gap:8px}
- .blog-card-body > .text-link {grid-column:1;grid-row:auto;justify-self:start}
  .contact-info-wrap {display:block}
  .contact-channels dd a {font-size:18px}
  .contact-grid {gap:32px}

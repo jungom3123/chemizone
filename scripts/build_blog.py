@@ -106,12 +106,10 @@ def card(post,home=False):
     tag='h3' if home else 'h2'
     href=post['slug']+'.html'
     summary=(post['homeExcerpt'] or post['excerpt']) if home else post['excerpt']
-    button_class='text-link'
-    label='글 읽기 <span class="icon icon-arrow" aria-hidden="true"></span>'
     return f'''<article class="blog-card" data-tags="{escape(json.dumps(post['keywords'],ensure_ascii=False),quote=True)}" data-category="{escape(post['category'],quote=True)}"><div class="blog-card-body">
 <div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{post['publishedAt'][:10]}</time><span>{escape(post['category'])}</span></div>
 <{tag} class="blog-title"><a href="{href}">{escape(post['title'])}</a></{tag}>
-<p class="blog-excerpt">{escape(summary)}</p><a class="{button_class}" href="{href}">{label}</a>
+<p class="blog-excerpt">{escape(summary)}</p>
 </div></article>'''
 
 

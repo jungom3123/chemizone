@@ -117,15 +117,16 @@ main > .section:first-child {padding-top:var(--space-page-top)}
  .rnd-project-heading {align-items:start;flex-direction:column}
  .rnd-projects .section-title-wrap {margin-bottom:24px}
 }
-.intro-block {display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:start}
+.intro-block {display:grid;gap:40px}
+.intro-block > * {max-width:860px}
 .intro-block h2 {margin-bottom:28px}
 .intro-message p {margin-bottom:20px;line-height:1.8}
 .intro-message .signature {margin-top:28px;color:var(--color-primary);font-weight:600}
-.intro-highlight {padding:0 0 0 32px;border-left:1px solid var(--border-color);background:none}
-.intro-highlight h3 {margin-bottom:20px}
+.intro-highlight {padding-bottom:40px;border-bottom:1px solid var(--border-color)}
+.intro-highlight h2 {font-size:var(--size-card);margin-bottom:20px}
 .intro-highlight p {line-height:1.7;margin-bottom:28px}
 .lineup {border-top:1px solid var(--border-color);padding-top:24px}
-.lineup h4 {margin-bottom:12px}
+.lineup h3 {font-size:16px;margin-bottom:12px}
 .lineup ul {list-style:none;display:grid;gap:12px;font-size:14px;color:var(--color-text-muted)}
 .map-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .map-grid .contact-info-card {padding:0;display:flex;flex-direction:column}
@@ -332,7 +333,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .nav-item.active a::after {left:12px;right:auto;width:28px}
  .hero-title {font-size:44px}
  .hero-materials {margin-top:28px;grid-template-columns:repeat(3,minmax(0,1fr))}
- .intro-block,.contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
+ .contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
  .catalog-sidebar {position:static}
  .catalog-layout {gap:24px}
  .filter-list {display:flex;flex-wrap:wrap;gap:8px}
@@ -362,7 +363,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .section-heading-row > a {margin-top:16px}
  .categories-grid,.products-grid,.map-grid,.form-row,.footer-grid,.blog-layout > aside {grid-template-columns:1fr}
  .footer-grid > :first-child {grid-column:auto}
- .intro-highlight {padding:0;border:0;border-top:1px solid var(--border-color);padding-top:24px}
+ .intro-highlight {padding-bottom:28px}
  .filter-btn {min-height:48px;font-size:14px}
  .filter-count {font-size:13px}
  .search-input {font-size:16px}

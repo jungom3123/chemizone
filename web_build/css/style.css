@@ -136,7 +136,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .catalog-layout {display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start}
 .catalog-sidebar {position:sticky;top:112px}
 .sidebar-head {display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin-bottom:4px}
-.sidebar-title {font-size:16px}
+.sidebar-title {font-size:16px;line-height:1.44}
 .filter-list {list-style:none}
 .filter-btn {width:100%;display:flex;align-items:center;gap:8px;min-height:52px;padding:12px 10px;color:var(--color-text-muted);background:transparent;border:0;border-bottom:1px solid var(--border-color);border-left:3px solid transparent;text-align:left;font-size:16px;line-height:1.5;border-radius:0}
 .filter-btn:hover {color:var(--color-brand);background:var(--color-bg-surface)}

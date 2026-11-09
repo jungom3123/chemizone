@@ -26,7 +26,7 @@ def filter_button(category, label, products, description=''):
             + (f'<small>{escape(description)}</small>' if description else '')
             + '</span><span class="filter-count">'
             + str(sum(matches(p, category) for p in products))
-            + '</span><span aria-hidden="true" class="selection-check icon icon-check"></span></button>')
+            + '</span></button>')
 
 
 def render_category_navigation(soup, products):
@@ -62,7 +62,7 @@ def render_home_categories(soup):
 def public_pages(web=None):
     WEB = web or globals()['WEB']
     return ['index.html','about.html','products.html','rnd.html','blog.html',
-            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html']
+            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html']
 
 
 def plain(html):
@@ -131,7 +131,7 @@ def render(root, web, origin, products):
     (WEB/'catalog').mkdir(exist_ok=True)
     titles={}
 
-    for filename in PAGES:
+    for filename in PAGES+['404.html']:
         path=WEB/filename
         soup=BeautifulSoup(path.read_text(encoding='utf-8-sig'),'html.parser')
         # Version shared assets and pipeline images for returning visitors.
@@ -149,6 +149,9 @@ def render(root, web, origin, products):
             if asset in versioned_assets:
                 digest=hashlib.sha256((WEB/asset).read_bytes()).hexdigest()[:12]
                 tag[attr]=asset+'?v='+digest
+        if filename=='404.html':
+            path.write_text(str(soup).strip()+'\n',encoding='utf-8',newline='\n')
+            continue
         canonical=urljoin(origin,filename)
         titles[filename]=soup.h1.get_text(' ',strip=True)
         for attrs in [
@@ -167,11 +170,44 @@ def render(root, web, origin, products):
             soup.head.append(robots)
         robots['content']='index, follow, max-image-preview:large'
 
+        for attrs in [
+            {'rel':'icon','href':'favicon.ico','sizes':'32x32'},
+            {'rel':'icon','href':'assets/favicon.svg','type':'image/svg+xml'},
+            {'rel':'apple-touch-icon','href':'assets/apple-touch-icon.png'},
+        ]:
+            existing=soup.head.find('link',href=attrs['href'])
+            if existing is None:
+                existing=soup.new_tag('link')
+                soup.head.append(existing)
+            existing.attrs.update(attrs)
+
+        # Link previews: page-specific title and description, one shared 1200x630 image.
         # All public URLs derive from a single deployment origin.
-        for tag in soup.select('meta[property="og:url"]'):
-            tag['content']=canonical
-        for tag in soup.select('meta[property="og:image"]'):
-            tag['content']=urljoin(origin,'assets/chemizone_logo.png')
+        description=soup.head.find('meta',attrs={'name':'description'})
+        previews={
+            'og:type':'article' if filename.startswith('blog-') else 'website',
+            'og:site_name':'주식회사 케미존',
+            'og:locale':'ko_KR',
+            'og:title':soup.title.get_text(strip=True),
+            'og:description':description['content'] if description else '',
+            'og:url':canonical,
+            'og:image':urljoin(origin,'assets/og-image.jpg'),
+            'og:image:width':'1200',
+            'og:image:height':'630',
+            'og:image:alt':'케미존 로고가 부착된 건물 외관',
+        }
+        for key,value in previews.items():
+            tag=soup.head.find('meta',attrs={'property':key})
+            if tag is None:
+                tag=soup.new_tag('meta',attrs={'property':key,'content':value})
+                soup.head.append(tag)
+            elif key not in ('og:title','og:description'):
+                tag['content']=value
+        card=soup.head.find('meta',attrs={'name':'twitter:card'})
+        if card is None:
+            card=soup.new_tag('meta',attrs={'name':'twitter:card'})
+            soup.head.append(card)
+        card['content']='summary_large_image'
         def replace_origin(value):
             if isinstance(value, dict): return {k:replace_origin(v) for k,v in value.items()}
             if isinstance(value, list): return [replace_origin(v) for v in value]
@@ -180,6 +216,21 @@ def render(root, web, origin, products):
                     if value==old_origin or value.startswith(old_origin+'/'):
                         return origin.rstrip('/')+value[len(old_origin):]
             return value
+        structured=[]
+        crumbs=soup.select('main > .breadcrumb li')
+        if crumbs:
+            structured.append({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+                {'@type':'ListItem','position':index+1,'name':li.get_text(strip=True),
+                 'item':urljoin(origin,li.a['href']) if li.a else canonical} for index,li in enumerate(crumbs)]})
+        questions=soup.select('.faq-list details')
+        if questions:
+            structured.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[
+                {'@type':'Question','name':item.summary.get_text(strip=True),
+                 'acceptedAnswer':{'@type':'Answer','text':item.p.get_text(' ',strip=True)}} for item in questions]})
+        for data in structured:
+            tag=soup.new_tag('script',type='application/ld+json')
+            tag.string=json.dumps(data,ensure_ascii=False)
+            soup.head.append(tag)
         for tag in soup.select('script[type="application/ld+json"]'):
             tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
 
@@ -233,18 +284,18 @@ def render(root, web, origin, products):
                 notice=soup.new_tag('noscript',id='catalog-noscript')
                 notice.append(BeautifulSoup('<p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p>','html.parser'))
                 grid.insert_before(notice)
-        path.write_text(str(BeautifulSoup(str(soup),'html.parser')).strip()+'\n',encoding='utf-8')
+        path.write_text(str(BeautifulSoup(str(soup),'html.parser')).strip()+'\n',encoding='utf-8',newline='\n')
 
         if filename!='products.html':
             content=BeautifulSoup(str(soup.select_one('main')),'html.parser')
-            for node in content.select('.contact-form-card, .post-back-link'):
+            for node in content.select('.contact-form-card, .post-back-link, .breadcrumb'):
                 node.decompose()
             text=clean_markdown(str(content),canonical)
             # Home's eyebrow precedes H1 visually; put the document title first for agents.
             title=titles[filename]
             text=re.sub(r'^# '+re.escape(title)+r'\s*$', '', text, count=1, flags=re.M).strip()
             preamble=f'# {title}\n\n원문: [{title}]({canonical})\n\n'
-            (WEB/(filename+'.md')).write_text(preamble+text+'\n',encoding='utf-8')
+            (WEB/(filename+'.md')).write_text(preamble+text+'\n',encoding='utf-8',newline='\n')
 
     category_links=[]
     for category,label in CATEGORIES.items():
@@ -271,14 +322,14 @@ def render(root, web, origin, products):
                 if (WEB/'assets/catalog_image'/image).is_file():
                     lines += ['[제품 참고 이미지]('+urljoin(origin,'assets/catalog_image/'+quote(image))+')','']
             lines += ['[이 제품 문의]('+urljoin(origin,'contact.html?product='+quote(product['grade']))+')','']
-        (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8')
+        (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8',newline='\n')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
 
     index=['# 케미존 제품 카탈로그','',f'> 5개 상위 제품군, {len(products)}개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.','',
            f'원문: [제품 소개]({urljoin(origin,"products.html")})','',
            '## 제품군별 전체 자료','',*category_links,'',
            '## 문의','',f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 본사·공장 연락처와 제품 문의 안내.','']
-    (WEB/'products.html.md').write_text('\n'.join(index),encoding='utf-8')
+    (WEB/'products.html.md').write_text('\n'.join(index),encoding='utf-8',newline='\n')
     overview=['# 주식회사 케미존 (Chemizone)','',
         '> 케미존은 산업용 세척제·방청제, 비철금속 내식·친수 도료, 난연제·방염제, 무기안료·유기안료 및 염료를 취급하는 화학 제품 기업입니다.','',
         '주요 언어는 한국어입니다. 아래 문서는 공개 웹페이지와 제품 카탈로그의 텍스트 버전입니다. 제품별 가격·재고·납기 및 최신 기술자료는 회사에 문의해 주세요.','',
@@ -286,7 +337,8 @@ def render(root, web, origin, products):
         '## 회사 및 문의','',
         f'- [홈]({urljoin(origin,"index.html.md")}): 회사 개요와 주요 사업.',
         f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
-        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.','',
+        f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.',
+        f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',
@@ -298,22 +350,28 @@ def render(root, web, origin, products):
         if name.startswith('blog-'):
             overview.append(f'- [{titles[name]}]({urljoin(origin,name+".md")}): 해당 기술 글의 본문과 비교표.')
     overview += ['', '## Optional','',f'- [사이트맵]({urljoin(origin,"sitemap.xml")}): 공개 HTML 페이지 목록.','']
-    (WEB/'llms.txt').write_text('\n'.join(overview),encoding='utf-8')
+    (WEB/'llms.txt').write_text('\n'.join(overview),encoding='utf-8',newline='\n')
     (WEB/'robots.txt').write_text(
         '# Public search crawling is allowed. This file does not guarantee indexing.\n'
         'User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: *\nAllow: /\n\n'
-        'Sitemap: '+urljoin(origin,'sitemap.xml')+'\n',encoding='utf-8')
+        'Sitemap: '+urljoin(origin,'sitemap.xml')+'\n',encoding='utf-8',newline='\n')
 
     # Preserve honest source modification dates; merely generating this file is not a content change.
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('',ns)
     sitemap=ET.parse(WEB/'sitemap.xml')
+    listed={urlsplit(e.findtext('{'+ns+'}loc')).path.rsplit('/',1)[-1] for e in sitemap.getroot()}
+    for name in PAGES:
+        if name not in listed:
+            ET.SubElement(ET.SubElement(sitemap.getroot(),'{'+ns+'}url'),'{'+ns+'}loc').text=name
     for entry in sitemap.getroot():
         loc=entry.find('{'+ns+'}loc')
         filename=urlsplit(loc.text).path.rsplit('/',1)[-1]
         loc.text=urljoin(origin,filename)
     ET.indent(sitemap,space='  ')
-    sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    # A binary stream makes ElementTree write LF on every platform.
+    with (WEB/'sitemap.xml').open('wb') as stream:
+        sitemap.write(stream,encoding='utf-8',xml_declaration=True)
     print(json.dumps({'origin':origin,'pages':len(PAGES),'products':len(products),'category_documents':len(CATEGORIES),'markdown_documents':len(PAGES)+len(CATEGORIES)},ensure_ascii=False))
 
 

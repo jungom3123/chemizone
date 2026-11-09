@@ -8,7 +8,8 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright,expect
 import json,re,hashlib,subprocess,sys,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[1]; web=root/'web_build'
-page_count=len(list(web.glob('*.html')))
+pages=[p for p in web.glob('*.html') if p.name!='404.html']
+page_count=len(pages)
 product_count=len(json.loads((root/'content/catalog/products.json').read_text(encoding='utf-8')))
 markdown_count=len(list(web.glob('*.html.md')))+len(list(web.glob('catalog/*.md')))
 first_url=urlsplit(ET.parse(web/'sitemap.xml').find('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text)
@@ -36,12 +37,17 @@ for path in [web/'llms.txt',*web.glob('*.html.md'),*web.glob('catalog/*.md')]:
    target=web/unquote(url.path.lstrip('/'))
    assert target.is_file(), (path.name,raw)
    links+=1
-for path in web.glob('*.html'):
+for path in pages:
  soup=BeautifulSoup(path.read_text(encoding='utf-8'),'html.parser')
  assert len(soup.select('link[rel="canonical"]'))==1
  assert soup.select_one('link[rel="canonical"]')['href']==origin+'/'+path.name
  assert soup.select_one('link[rel="describedby"]')['href']=='/llms.txt'
  assert (web/soup.select_one('link[rel="alternate"]')['href'].lstrip('/')).exists()
+ for icon in soup.select('link[rel="icon"], link[rel="apple-touch-icon"]'): assert (web/icon['href']).is_file()
+ assert len(soup.select('link[rel="icon"]'))==2 and soup.select_one('link[rel="apple-touch-icon"]')
+ assert soup.select_one('meta[property="og:url"]')['content']==origin+'/'+path.name
+ assert soup.select_one('meta[property="og:image"]')['content']==origin+'/assets/og-image.jpg'
+ assert soup.select_one('meta[property="og:title"]')['content'] and soup.select_one('meta[property="og:description"]')['content']
  for tag in soup.select('script[type="application/ld+json"]'):json.loads(tag.string)
 assert sum(len(re.findall(r'^제품 ID: ',p.read_text(encoding='utf-8'),re.M)) for p in web.glob('catalog/*.md'))==product_count
 robot=RobotFileParser(); robot.parse((web/'robots.txt').read_text().splitlines())

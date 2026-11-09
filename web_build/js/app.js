@@ -529,56 +529,226 @@ function initBlogTags() {
     const grid = document.querySelector('.blog-grid');
 
     if (!grid) return;
-    const cards = [...grid.querySelectorAll('.blog-card')];
-    const tags = [...new Set(cards.flatMap((card) => JSON.parse(card.dataset.tags || '[]')))];
-    let selected = new URLSearchParams(location.search).get('tag') || '';
-    const bar = document.createElement('div');
-    bar.className = 'content-tags blog-tag-filters';
-    bar.setAttribute('aria-label', '블로그 태그 필터');
+    const fold = (text) => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+
+    const posts = [...grid.querySelectorAll('.blog-card')].map((card) => {
+        const link = card.querySelector('.blog-title a');
+        const tags = JSON.parse(card.dataset.tags || '[]');
+        const excerpt = card.querySelector('.blog-excerpt')?.textContent || '';
+
+        return {
+            card,
+            tags,
+            category: card.dataset.category || '',
+            title: link.textContent.trim(),
+            href: link.href,
+            text: fold(link.textContent + excerpt + tags.join(''))
+        };
+    });
+
+    const tags = [...new Set(posts.flatMap((post) => post.tags))];
+    const categories = [...new Set(posts.map((post) => post.category))];
+    const params = new URLSearchParams(location.search);
+    let selected = tags.includes(params.get('tag')) ? params.get('tag') : '';
+    let category = categories.includes(params.get('category')) ? params.get('category') : '';
+    let candidates = [];
+    let active = -1;
+    let composing = false;
+
+    const wrap = document.createElement('div');
+    wrap.className = 'catalog-search-wrap blog-search';
+    wrap.innerHTML =
+        '<label class="search-label" for="blog-search">글 검색</label><div class="search-input-wrap">' +
+        '<span aria-hidden="true" class="search-icon icon icon-search"></span>' +
+        '<input class="search-input" id="blog-search" type="search" placeholder="제목·내용·태그로 검색" autocomplete="off"' +
+        ' role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="blog-suggestions"></div>' +
+        '<ul id="blog-suggestions" role="listbox" aria-label="추천 검색어" hidden></ul>';
+    const search = wrap.querySelector('input');
+    const list = wrap.querySelector('ul');
     const count = document.createElement('p');
-    count.className = 'blog-tag-count';
+    // Kept for screen readers only; the visible count was removed.
+    count.className = 'sr-only blog-tag-count';
     count.setAttribute('role', 'status');
-    const options = document.createElement('details');
-    options.className = 'blog-tag-options';
-    const label = document.createElement('summary');
-    options.append(label, bar);
-    grid.before(options, count);
+    grid.before(wrap, count);
     const empty = document.createElement('p');
-    empty.textContent = '해당 태그의 글이 없습니다.';
+    empty.textContent = '조건에 맞는 글이 없습니다.';
     empty.hidden = true;
     grid.after(empty);
 
-    function apply() {
-        let total = 0;
-        cards.forEach((card) => {
-            card.hidden = !!selected && !JSON.parse(card.dataset.tags || '[]').includes(selected);
+    const filters = document.querySelector('.blog-categories');
 
-            if (!card.hidden) total++;
-        });
-        bar.querySelectorAll('button').forEach((b) =>
-            b.setAttribute('aria-pressed', String(b.dataset.tag === selected))
-        );
-        count.textContent = (selected ? '#' + selected + ' · ' : '') + '글 ' + total + '개';
-        label.textContent = selected ? '주제: #' + selected + ' · 변경하기' : '주제로 찾기';
-        empty.hidden = total > 0 || !selected;
-    }
-
-    for (const tag of ['', ...tags]) {
+    const buttons = ['', ...categories].map((name) => {
         const button = document.createElement('button');
-        button.className = 'content-tag';
-        button.textContent = tag ? '#' + tag : '모든 태그';
-        button.dataset.tag = tag;
+        button.type = 'button';
+        button.className = 'filter-btn';
+        button.dataset.category = name;
+        const label = document.createElement('span');
+        label.className = 'filter-label';
+        label.textContent = name || '분류 전체보기';
+        const total = document.createElement('span');
+        total.className = 'filter-count';
+        total.textContent = String(name ? posts.filter((post) => post.category === name).length : posts.length);
+        button.append(label, total);
         button.addEventListener('click', () => {
-            selected = tag;
-            const url = new URL(location.href);
-
-            if (tag) url.searchParams.set('tag', tag);
-            else url.searchParams.delete('tag');
-            history.replaceState(null, '', url);
+            category = name;
+            setParam('category', name);
             apply();
         });
-        bar.append(button);
+        const item = document.createElement('li');
+        item.append(button);
+        filters?.append(item);
+
+        return button;
+    });
+
+    function setParam(key, value) {
+        const url = new URL(location.href);
+
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+        history.replaceState(null, '', url);
     }
 
+    function apply() {
+        const query = selected ? '' : fold(search.value.replace(/^#/, ''));
+        let total = 0;
+        posts.forEach((post) => {
+            const matches = selected ? post.tags.includes(selected) : post.text.includes(query);
+            post.card.hidden = !matches || (category !== '' && post.category !== category);
+
+            if (!post.card.hidden) total++;
+        });
+        buttons.forEach((button) => {
+            const on = button.dataset.category === category;
+            button.classList.toggle('active', on);
+            button.setAttribute('aria-pressed', String(on));
+        });
+
+        const filter = [
+            category,
+            selected ? '#' + selected : query ? '"' + search.value.trim() + '" 검색' : '',
+            '글 ' + total + '개'
+        ];
+
+        count.textContent = filter.filter(Boolean).join(' · ');
+        empty.hidden = total > 0;
+    }
+
+    function close() {
+        list.hidden = true;
+        search.setAttribute('aria-expanded', 'false');
+        search.removeAttribute('aria-activedescendant');
+        active = -1;
+    }
+
+    // Empty input lists every tag; typed text suggests matching tags first, then matching posts.
+    function open() {
+        const query = fold(search.value.replace(/^#/, ''));
+        candidates = query
+            ? [
+                  ...tags.flatMap((tag) => (fold(tag).includes(query) ? [{ tag }] : [])),
+                  ...posts.flatMap((post) => (post.text.includes(query) ? [{ post }] : []))
+              ]
+            : tags.map((tag) => ({ tag }));
+        list.replaceChildren(
+            ...candidates.map((item, index) => {
+                const option = document.createElement('li');
+                option.id = 'blog-option-' + index;
+                option.dataset.index = index;
+                option.setAttribute('role', 'option');
+                option.setAttribute('aria-selected', 'false');
+                const label = document.createElement('strong');
+                label.textContent = item.tag ? '#' + item.tag : item.post.title;
+                const kind = document.createElement('span');
+                kind.textContent = item.tag ? '태그로 보기' : '글 읽기';
+                option.append(label, kind);
+
+                return option;
+            })
+        );
+        active = -1;
+        search.removeAttribute('aria-activedescendant');
+        list.hidden = !candidates.length;
+        search.setAttribute('aria-expanded', String(!list.hidden));
+    }
+
+    function choose(index) {
+        const item = candidates[index];
+
+        if (!item) return;
+
+        if (item.post) {
+            location.href = item.post.href;
+
+            return;
+        }
+
+        search.value = '#' + item.tag;
+        close();
+        selected = item.tag;
+        setParam('tag', selected);
+        apply();
+    }
+
+    list.addEventListener('pointerdown', (event) => event.preventDefault());
+    list.addEventListener('click', (event) => {
+        const option = event.target.closest('[data-index]');
+
+        if (option) choose(Number(option.dataset.index));
+    });
+    search.addEventListener('input', () => {
+        selected = '';
+        setParam('tag', '');
+        apply();
+        open();
+    });
+    search.addEventListener('focus', open);
+    // Safari reports the IME-committing Enter with isComposing=false, so track composition explicitly.
+    search.addEventListener('compositionstart', () => {
+        composing = true;
+    });
+    search.addEventListener('compositionend', () => {
+        composing = false;
+    });
+    search.addEventListener('blur', close);
+    search.addEventListener('keydown', (event) => {
+        if (composing || event.isComposing) return;
+
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            close();
+
+            return;
+        }
+
+        if (event.key === 'Enter') {
+            event.preventDefault();
+
+            if (!list.hidden && active >= 0) choose(active);
+            else close();
+
+            return;
+        }
+
+        if (!['ArrowDown', 'ArrowUp'].includes(event.key)) return;
+
+        if (list.hidden) open();
+
+        if (!candidates.length) return;
+        event.preventDefault();
+        const step = event.key === 'ArrowDown' ? 1 : -1;
+        active =
+            active < 0
+                ? step > 0
+                    ? 0
+                    : candidates.length - 1
+                : Math.max(0, Math.min(candidates.length - 1, active + step));
+        [...list.children].forEach((option, index) => option.setAttribute('aria-selected', String(index === active)));
+        const option = list.children[active];
+        search.setAttribute('aria-activedescendant', option.id);
+        option.scrollIntoView({ block: 'nearest' });
+    });
+
+    if (selected) search.value = '#' + selected;
     apply();
 }

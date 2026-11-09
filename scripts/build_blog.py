@@ -106,12 +106,10 @@ def card(post,home=False):
     tag='h3' if home else 'h2'
     href=post['slug']+'.html'
     summary=(post['homeExcerpt'] or post['excerpt']) if home else post['excerpt']
-    button_class='text-link'
-    label='글 읽기 <span class="icon icon-arrow" aria-hidden="true"></span>'
     return f'''<article class="blog-card" data-tags="{escape(json.dumps(post['keywords'],ensure_ascii=False),quote=True)}" data-category="{escape(post['category'],quote=True)}"><div class="blog-card-body">
 <div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{post['publishedAt'][:10]}</time><span>{escape(post['category'])}</span></div>
 <{tag} class="blog-title"><a href="{href}">{escape(post['title'])}</a></{tag}>
-<p class="blog-excerpt">{escape(summary)}</p><a class="{button_class}" href="{href}">{label}</a>
+<p class="blog-excerpt">{escape(summary)}</p>
 </div></article>'''
 
 
@@ -137,7 +135,7 @@ def render(root, web, origin):
     for slug,html in rendered.items():
         path=WEB/(slug+'.html')
         if not path.exists() or path.read_text(encoding='utf-8').strip()!=html.strip():changed.append(path.name)
-        path.write_text(html,encoding='utf-8')
+        path.write_text(html,encoding='utf-8',newline='\n')
     for filename,selector,home in [('blog.html','.blog-grid',False),('index.html','.home-blog-grid',True)]:
         path=WEB/filename
         old=path.read_text(encoding='utf-8')
@@ -149,7 +147,7 @@ def render(root, web, origin):
             container.append(BeautifulSoup('<p class="blog-empty">등록된 글이 없습니다.</p>','html.parser'))
         html=str(soup).strip()+'\n'
         if old.strip()!=html.strip():changed.append(filename)
-        path.write_text(html,encoding='utf-8')
+        path.write_text(html,encoding='utf-8',newline='\n')
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('',ns)
     sitemap=ET.parse(WEB/'sitemap.xml')
@@ -168,7 +166,9 @@ def render(root, web, origin):
     for filename in changed:
         existing[filename].find('{'+ns+'}lastmod').text=date.today().isoformat()
     ET.indent(sitemap,space='  ')
-    sitemap.write(WEB/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    # A binary stream makes ElementTree write LF on every platform.
+    with (WEB/'sitemap.xml').open('wb') as stream:
+        sitemap.write(stream,encoding='utf-8',xml_declaration=True)
     print(f'Published {len(posts)} posts; rebuilt home, blog list, sitemap and LLM documents.')
 
 

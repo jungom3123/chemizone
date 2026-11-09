@@ -7,3 +7,6 @@ web_build/js/app.js text eol=lf
 web_build/js/catalog.js text eol=lf
 web_build/js/catalog-search.js text eol=lf
 scripts/*.cjs text eol=lf
+
+# Public files are hashed for cache versions; keep their bytes identical on every checkout and deploy.
+web_build/** text=auto eol=lf

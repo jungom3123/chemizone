@@ -18,7 +18,8 @@ class BuildPublicationTests(unittest.TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory(prefix='chemizone-build-test-')
         self.addCleanup(self.temp.cleanup)
-        self.root = Path(self.temp.name)
+        # Windows temp paths may be 8.3 short names; transactions compare resolved long paths.
+        self.root = Path(self.temp.name).resolve()
         for name in ['scripts', 'content', 'web_build', 'templates']:
             shutil.copytree(ROOT/name, self.root/name, ignore=shutil.ignore_patterns('__pycache__'))
 
@@ -41,6 +42,7 @@ class BuildPublicationTests(unittest.TestCase):
     def test_invalid_product_and_blog_keep_output(self):
         for relative, change in [
             ('content/catalog/products.json', lambda data: data[0].update(grade='')),
+            ('content/catalog/applications.json', lambda data: data[0].update(category='unknown')),
             ('content/blog/blog-flame-retardants.json', lambda data: data.update(title=''))]:
             with self.subTest(relative=relative):
                 path=self.root/relative;original=path.read_bytes()

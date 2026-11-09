@@ -91,7 +91,7 @@ def verify(browser, origin):
     second=page.locator('.product-grade').first.inner_text()
     page.reload();expect(page.locator('.product-grade').first).to_have_text(second)
     page.goto(origin+'/products.html?page=9999')
-    expect(page.locator('.product-card')).to_have_count(14)
+    expect(page.locator('.product-card')).to_have_count(24)
     assert 'page=18' in page.url
     page.goto(origin+'/products.html?category=coating&q=Top-3080')
     expect(page.locator('.product-card')).to_have_count(1)
@@ -166,7 +166,7 @@ def verify(browser, origin):
     context=browser.new_context(java_script_enabled=False)
     plain=context.new_page()
     plain.goto(origin+'/products.html')
-    expect(plain.locator('.product-card')).to_have_count(422)
+    expect(plain.locator('.product-card')).to_have_count(432)
     assert plain.locator('.product-card a').first.get_attribute('href').startswith('contact.html?product=')
     context.close()
     page.close()

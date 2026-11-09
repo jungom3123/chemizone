@@ -30,7 +30,7 @@ const filter = (category) =>
 
 const resolve = (query) => vm.runInContext(`resolveCategory(new URLSearchParams(${JSON.stringify(query)}))`, context);
 
-assert.equal(tree.length, 5);
+assert.equal(tree.length, 7);
 
 assert.deepEqual(Object.values(JSON.parse(read('web_build/js/products-details.json'))), source);
 
@@ -45,17 +45,23 @@ const all = Array.from(filter('all'));
 
 const groups = tree.map((item) => Array.from(filter(item.id)));
 
-assert.equal(all.length, 422);
+assert.equal(all.length, 432);
 
 assert.equal(new Set(all).size, all.length);
 
 assert.deepEqual(groups.flat().sort(), [...all].sort(), 'Top-level categories must partition the catalog');
 
-assert.equal(filter('surface').length, 22);
+assert.equal(filter('surface').length, 30);
 
-assert.equal(filter('cleaner').length, 17);
+assert.equal(filter('cleaner').length, 18);
 
-assert.equal(filter('coating').length, 5);
+assert.equal(filter('coating').length, 12);
+
+assert.equal(filter('paper').length, 2);
+
+assert.equal(filter('battery').length, 2);
+
+assert.equal(filter('flame').length, 15);
 
 assert.deepEqual(Array.from(filter('surface')).sort(), [...filter('cleaner'), ...filter('coating')].sort());
 
@@ -79,5 +85,5 @@ assert.equal(vm.runInContext('CATEGORY_NAMES.cleaner', context), '표면처리�
 assert.equal(vm.runInContext('CATEGORY_NAMES.coating', context), '표면처리제 / Biocoat');
 
 console.log(
-    'PASS: unchanged 422 product records; 5 disjoint top-level groups; 22 = 17 + 5 surface products; legacy/new/deep/invalid links; category labels.'
+    'PASS: unchanged 432 product records; 7 disjoint top-level groups; 30 = 18 + 12 surface products; 2 paper, 2 battery, 15 flame; legacy/new/deep/invalid links; category labels.'
 );

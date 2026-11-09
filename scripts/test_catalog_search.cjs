@@ -48,7 +48,7 @@ assert.equal(search.page(records, 1).items.length, 24);
 
 assert.equal(search.page(records, 9999).number, 18);
 
-assert.equal(search.page(records, 9999).items.length, 14);
+assert.equal(search.page(records, 9999).items.length, 24);
 
 assert.equal(search.page([], 2).number, 1);
 

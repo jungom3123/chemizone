@@ -46,9 +46,9 @@ assert.equal(search.filter(records, { q: 'BIOCLE341', category: 'all', tag: 'mis
 
 assert.equal(search.page(records, 1).items.length, 24);
 
-assert.equal(search.page(records, 9999).number, 18);
+assert.equal(search.page(records, 9999).number, 19);
 
-assert.equal(search.page(records, 9999).items.length, 24);
+assert.equal(search.page(records, 9999).items.length, 6);
 
 assert.equal(search.page([], 2).number, 1);
 

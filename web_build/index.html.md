@@ -44,7 +44,7 @@
 
 ### [이차전지 소재](http://www.chemizone.co.kr/products.html?category=battery)
 
-HSC 전해액 첨가제 VC·FEC 공식 대리점, 양극 바인더·슬러리
+VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더·슬러리
 
 [제품 보기](http://www.chemizone.co.kr/products.html?category=battery)
 

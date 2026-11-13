@@ -45,7 +45,7 @@ const all = Array.from(filter('all'));
 
 const groups = tree.map((item) => Array.from(filter(item.id)));
 
-assert.equal(all.length, 432);
+assert.equal(all.length, 438);
 
 assert.equal(new Set(all).size, all.length);
 
@@ -59,7 +59,7 @@ assert.equal(filter('coating').length, 12);
 
 assert.equal(filter('paper').length, 2);
 
-assert.equal(filter('battery').length, 2);
+assert.equal(filter('battery').length, 8);
 
 assert.equal(filter('flame').length, 15);
 
@@ -85,5 +85,5 @@ assert.equal(vm.runInContext('CATEGORY_NAMES.cleaner', context), '표면처리�
 assert.equal(vm.runInContext('CATEGORY_NAMES.coating', context), '표면처리제 / Biocoat');
 
 console.log(
-    'PASS: unchanged 432 product records; 7 disjoint top-level groups; 30 = 18 + 12 surface products; 2 paper, 2 battery, 15 flame; legacy/new/deep/invalid links; category labels.'
+    'PASS: unchanged 438 product records; 7 disjoint top-level groups; 30 = 18 + 12 surface products; 2 paper, 8 battery, 15 flame; legacy/new/deep/invalid links; category labels.'
 );

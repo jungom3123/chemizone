@@ -127,6 +127,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .lineup {border-top:1px solid var(--border-color);padding-top:24px}
 .lineup h3 {margin-bottom:16px}
 .lineup ul {list-style:none;display:grid;gap:12px;font-size:14px;color:var(--color-text-muted)}
+.lineup + .lineup {margin-top:28px}
 .map-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .map-grid .contact-info-card {padding:0;display:flex;flex-direction:column}
 .map-grid .contact-details {flex:1}

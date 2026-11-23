@@ -68,7 +68,7 @@ with sync_playwright() as p:
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/products.html?category=coating',wait_until='networkidle')
- expect(page.locator('.product-card')).to_have_count(5)
+ expect(page.locator('.product-card')).to_have_count(12)
  page.locator('#product-search').fill('Top-3080')
  expect(page.locator('.product-card')).to_have_count(1)
  page.locator('.product-detail-btn').click()

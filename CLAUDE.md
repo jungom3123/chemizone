@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 프로젝트 개요
 
-주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드하고, 로컬 Python 관리자(CMS)로 콘텐츠를 편집한다. 프레임워크·번들러 없음. 공개 페이지 14개(고정 7 + 기술 글 7, 사이트맵 제외 404 별도), 제품 422개.
+주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드하고, 로컬 Python 관리자(CMS)로 콘텐츠를 편집한다. 프레임워크·번들러 없음. 공개 페이지 14개(고정 7 + 기술 글 7, 사이트맵 제외 404 별도), 제품 438개.
 
 - 저장소: `github.com/jungom3123/chemizone`. 작업 이력은 Notion `바이브 코딩` DB의 "케미존 홈페이지" 페이지와 `CHANGELOG.md`에 기록한다.
 - 운영: Netlify `chemizone.netlify.app`(수동 CLI 배포, 자동 빌드 꺼짐). 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
@@ -47,7 +47,7 @@ export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_c
 | 수정할 원본 | 생성되는 결과 |
 |---|---|
 | `content/blog/blog-*.json` (스키마 `post.schema.json`, 추가 필드 금지) | `web_build/blog-*.html`, `blog.html`, 홈 최신 글 3개 |
-| `content/catalog/products.json`, `categories.json` | `web_build/js/products_data.js`(검색 요약, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 카드 422개 |
+| `content/catalog/products.json`, `categories.json` | `web_build/js/products_data.js`(검색 요약, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 카드 438개 |
 | `content/research/page.json` | `web_build/rnd.html`, `assets/rnd-pipeline-{desktop,mobile}.svg` |
 | `templates/pages/*.html`, `templates/partials/{header,footer}.html`, `templates/blog-post.html` | 모든 공개 HTML |
 | `web_build/css/style.css`, `web_build/js/{app,catalog,catalog-search}.js` | 직접 편집하는 유일한 web_build 파일 (해시 버전은 빌드가 붙임) |

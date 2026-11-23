@@ -6,6 +6,92 @@
 
 아래 정보는 웹사이트에 게시된 제품 데이터입니다. 가격·재고·납기 및 최신 기술자료는 케미존에 문의해 주세요.
 
+## Ultramarine Blue
+
+제품 ID: india-ultramarine-pigment
+
+India Ultramarine Pigment
+
+### 제품 정보 및 사양
+
+| 항목 | 내용 |
+| --- | --- |
+| Product | Ultramarine Blue |
+| Appearance | Blue |
+| Color Index No. | Pigment Blue 29 |
+| Chemical Composition | Na8-x[(Al,Si)12]O24(Sy)2 |
+| Oduor | Mild |
+| Melting Point | 350℃ |
+| Moisture Content at 105℃ | below 1% |
+| Water soluble matter | below 1% |
+| Sulphur (ppm by weight) | below 500 |
+| pH | Alkaline |
+| Tinting strength | ± 5 % |
+
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Ultramarine%20Blue)
+
+## Yellow 5000 (Cr Free)
+
+제품 ID: yellow-5000
+
+inorganic 안료 등급: Ti-Ni-Sb
+
+### 제품 정보 및 사양
+
+| 항목 | 내용 |
+| --- | --- |
+| CAS No. | 8007-18-9 |
+| Composition | Ti-Ni-Sb |
+| CAS No. | 8007-18-9 |
+| CIGN | Pigment Yellow 53 |
+| CI No | 77788 |
+| Density [g/ml] | 4.3 |
+| Bulking Value [ml/g] | 2.1 |
+| Oil Abs. [ml/100g] | 13.5 |
+| Ave. Particle Size [㎛] | 1.1 |
+
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000%20%28Cr%20Free%29)
+
+## Yellow 5000
+
+제품 ID: yellow-5000-2
+
+inorganic 안료 등급: Ti-Ni-Sb
+
+### 제품 정보 및 사양
+
+| 항목 | 내용 |
+| --- | --- |
+| CAS No. | 8007-18-9 |
+| Composition | Ti-Ni-Sb |
+| CAS No. | 8007-18-9 |
+| Density [g/ml] | 4.3 |
+| Bulking Value [ml/g] | 2.1 |
+| Oil Abs. [ml/100g] | 13.5 |
+| Ave. Particle Size [㎛] | 1.1 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <100 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
+
+## Yellow 5000
+
+제품 ID: yellow-5000-3
+
+inorganic 안료 등급: Ti-Ni-Sb
+
+### 제품 정보 및 사양
+
+| 항목 | 내용 |
+| --- | --- |
+| Composition | Ti-Ni-Sb |
+| TSR measured range [400-2100 nm] | 68% |
+| TSR measured range [800-2100 nm] | 77% |
+
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
+
 ## Co Blue 1199 (Cr Free)
 
 제품 ID: co-blue-1199
@@ -203,28 +289,6 @@ inorganic 안료 등급: Co-Al-Ni-Ti
 | Ave. Particle Size [㎛] | 1.4 |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024%20%28Cr%20Free%29)
-
-## Yellow 5000 (Cr Free)
-
-제품 ID: yellow-5000
-
-inorganic 안료 등급: Ti-Ni-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 8007-18-9 |
-| Composition | Ti-Ni-Sb |
-| CAS No. | 8007-18-9 |
-| CIGN | Pigment Yellow 53 |
-| CI No | 77788 |
-| Density [g/ml] | 4.3 |
-| Bulking Value [ml/g] | 2.1 |
-| Oil Abs. [ml/100g] | 13.5 |
-| Ave. Particle Size [㎛] | 1.1 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000%20%28Cr%20Free%29)
 
 ## Yellow 5150
 
@@ -583,30 +647,6 @@ inorganic 안료 등급: Co-Zn-Ni-Ti
 | Cr⁺⁶ (ppm) | <5 |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024)
-
-## Yellow 5000
-
-제품 ID: yellow-5000-2
-
-inorganic 안료 등급: Ti-Ni-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 8007-18-9 |
-| Composition | Ti-Ni-Sb |
-| CAS No. | 8007-18-9 |
-| Density [g/ml] | 4.3 |
-| Bulking Value [ml/g] | 2.1 |
-| Oil Abs. [ml/100g] | 13.5 |
-| Ave. Particle Size [㎛] | 1.1 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <100 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
 
 ## Brown 4128
 
@@ -984,22 +1024,6 @@ inorganic 안료 등급: Co-Zn-Ni-Ti
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024)
 
-## Yellow 5000
-
-제품 ID: yellow-5000-3
-
-inorganic 안료 등급: Ti-Ni-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Ti-Ni-Sb |
-| TSR measured range [400-2100 nm] | 68% |
-| TSR measured range [800-2100 nm] | 77% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
-
 ## Yellow 5970
 
 제품 ID: yellow-5970-2
@@ -1079,30 +1103,6 @@ inorganic 안료 등급: P-Ba-Sr
 | TSR measured range [800-2100 nm] | 72% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Violet%207000)
-
-## Ultramarine Blue
-
-제품 ID: india-ultramarine-pigment
-
-India Ultramarine Pigment
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Product | Ultramarine Blue |
-| Appearance | Blue |
-| Color Index No. | Pigment Blue 29 |
-| Chemical Composition | Na8-x[(Al,Si)12]O24(Sy)2 |
-| Oduor | Mild |
-| Melting Point | 350℃ |
-| Moisture Content at 105℃ | below 1% |
-| Water soluble matter | below 1% |
-| Sulphur (ppm by weight) | below 500 |
-| pH | Alkaline |
-| Tinting strength | ± 5 % |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Ultramarine%20Blue)
 
 ## BP-10
 

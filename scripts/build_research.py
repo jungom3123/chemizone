@@ -139,6 +139,13 @@ def diagram(projects, mobile=False):
     return svg_document(1136, height, body, projects), height
 
 
+def progress_bar(stage):
+    """One cell per pipeline stage; cells up to the current stage are filled."""
+    cells = ''.join('<span class="is-done"></span>' if index < stage else '<span></span>' for index in range(len(STAGES)))
+    return (f'<div class="rnd-progress" role="img" aria-label="{len(STAGES)}단계 중 {stage}단계: {escape(STAGES[stage-1])}">'
+            + cells + '</div>')
+
+
 def multiline(value):
     return '<br/>'.join(escape(line) for line in value.splitlines())
 
@@ -186,6 +193,7 @@ def render(root, web):
         markup = (f'<article class="rnd-project" id="{key}" aria-labelledby="{key}-heading"><div class="rnd-project-copy">'
                   f'<div class="rnd-project-heading"><h3 id="{key}-heading">{escape(project["name"])}</h3>'
                   f'<div class="rnd-project-status"><span class="rnd-stage{stage_class}"><span>{stage:02d}</span> {STAGES[stage-1]}</span></div></div>'
+                  + progress_bar(stage)
                   + paragraphs + '</div></article>')
         container.append(BeautifulSoup(markup, 'html.parser'))
     if not data['projects']:

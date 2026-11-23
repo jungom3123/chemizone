@@ -116,6 +116,9 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .rnd-project-copy > p {max-width:860px;line-height:1.85}
 .rnd-project-copy > p + p {margin-top:10px}
 .rnd-project-status {flex-shrink:0}
+.rnd-progress {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;max-width:480px;margin:0 0 20px}
+.rnd-progress span {height:6px;background:var(--border-color)}
+.rnd-progress .is-done {background:var(--color-brand)}
 @media (max-width:850px) {
  .rnd-pipeline picture {max-width:360px;margin-inline:auto}
  .rnd-project {padding-block:32px}

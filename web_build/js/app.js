@@ -41,7 +41,42 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof initProductCatalog !== 'undefined') initProductCatalog();
     initContactForm();
     initBlogTags();
+    initReveal();
 });
+
+// Section titles and list rows rise into place once as they enter the viewport.
+// The hidden start state comes only from this class, so content stays visible without JS or with reduced motion.
+function initReveal() {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const targets = document.querySelectorAll(
+        'main .section-title-wrap, main .section-heading-row, .category-card, .blog-grid .blog-card, .home-blog-grid .blog-card, .rnd-project, .faq-list details'
+    );
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                entry.target.classList.add('is-revealed');
+                observer.unobserve(entry.target);
+            }
+        },
+        { rootMargin: '0px 0px -40px 0px' }
+    );
+
+    for (const target of targets) {
+        const position = [...target.parentElement.children].indexOf(target);
+        target.style.setProperty('--reveal-delay', Math.min(position, 4) * 60 + 'ms');
+        target.classList.add('reveal');
+        target.addEventListener('transitionend', function settle(event) {
+            if (event.target !== target) return;
+            target.classList.remove('reveal', 'is-revealed');
+            target.style.removeProperty('--reveal-delay');
+            target.removeEventListener('transitionend', settle);
+        });
+        observer.observe(target);
+    }
+}
 
 // 2. Mobile Nav Toggle
 function initMobileNav() {

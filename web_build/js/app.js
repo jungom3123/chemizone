@@ -43,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initBlogTags();
     initReveal();
     initAddressCopy();
+    initArticleToc();
 });
 
 // Section titles and list rows rise into place once as they enter the viewport.
@@ -92,6 +93,45 @@ function initAddressCopy() {
             }
         });
     }
+}
+
+// Wide screens move the contents list into the sticky sidebar and mark the section being read.
+// Narrow screens keep it once, before the article body, where the generator placed it.
+function initArticleToc() {
+    const toc = document.querySelector('.post-toc');
+    const sidebar = document.querySelector('.blog-layout > aside');
+
+    if (!toc || !sidebar) return;
+    const home = document.createComment('post-toc');
+    toc.before(home);
+    const wide = matchMedia('(min-width: 851px)');
+    const place = () => (wide.matches ? sidebar.prepend(toc) : home.after(toc));
+
+    wide.addEventListener('change', place);
+    place();
+
+    const sections = [...toc.querySelectorAll('a')].map((link) => ({
+        link,
+        heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    }));
+
+    let frame = 0;
+
+    const mark = () => {
+        frame = 0;
+        const passed = sections.filter((section) => section.heading.getBoundingClientRect().top < 140);
+        const current = passed[passed.length - 1];
+
+        for (const section of sections) {
+            if (section === current) section.link.setAttribute('aria-current', 'location');
+            else section.link.removeAttribute('aria-current');
+        }
+    };
+
+    addEventListener('scroll', () => {
+        frame ||= requestAnimationFrame(mark);
+    });
+    mark();
 }
 
 // 2. Mobile Nav Toggle

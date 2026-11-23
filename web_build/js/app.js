@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initContactForm();
     initBlogTags();
     initReveal();
+    initAddressCopy();
 });
 
 // Section titles and list rows rise into place once as they enter the viewport.
@@ -75,6 +76,21 @@ function initReveal() {
             target.removeEventListener('transitionend', settle);
         });
         observer.observe(target);
+    }
+}
+
+// Location cards copy their address; the status line reports the result to screen readers too.
+function initAddressCopy() {
+    for (const button of document.querySelectorAll('[data-copy-address]')) {
+        const status = button.nextElementSibling;
+        button.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(button.dataset.copyAddress);
+                status.textContent = '주소를 복사했습니다.';
+            } catch {
+                status.textContent = '복사하지 못했습니다. 주소를 길게 눌러 복사해 주세요.';
+            }
+        });
     }
 }
 

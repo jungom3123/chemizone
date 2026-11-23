@@ -183,16 +183,23 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .search-input {padding-left:52px;background:var(--color-bg-base);border-color:#888}
 .search-input::placeholder,.form-control::placeholder {color:var(--color-text-secondary);opacity:1}
 .search-input:focus,.form-control:focus {border-color:var(--color-primary)}
-.products-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
-.product-card {display:flex;flex-direction:column;padding:22px 0;border-top:1px solid var(--border-color);min-width:0}
-.product-header {margin-bottom:12px;font-size:15px;line-height:1.6;color:var(--color-text-muted)}
+.products-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.product-card {position:relative;display:flex;flex-direction:column;padding:22px 0;border-top:1px solid var(--border-color);min-width:0;cursor:pointer}
+.product-header {margin-bottom:8px;font-size:13px;line-height:1.6;color:var(--color-text-muted)}
+.product-card .product-tag {font-size:13px}
 .product-tag,.modal-category-tag {display:inline-block;color:var(--color-text-muted);font-size:15px;line-height:1.6;font-weight:500}
 .product-grade {font-size:var(--size-card);overflow-wrap:anywhere;margin-bottom:8px}
 .product-name {font-size:15px;line-height:1.6;color:var(--color-text-muted);margin-bottom:14px}
-.product-summary {flex:1;font-size:16px;line-height:1.75;margin-bottom:16px;color:var(--color-text-muted)}
+.product-summary {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.7;margin-bottom:12px;color:var(--color-text-muted)}
 .product-meta-row {display:flex;flex-wrap:wrap;font-size:14px;line-height:1.6;color:var(--color-text-muted);margin-bottom:12px}
-.product-detail-btn {display:inline-flex;align-items:center;gap:8px;align-self:start;border:0;background:transparent;min-height:44px;font-size:15px;font-weight:600;color:var(--color-brand)}
-.product-detail-btn:hover {text-decoration:underline;text-underline-offset:5px}
+/* The whole card opens the details (catalog.js); the link itself is the arrow closing the card. */
+.product-detail-btn {display:grid;place-items:center;align-self:flex-end;width:44px;height:44px;margin-top:auto;color:var(--color-brand)}
+.product-detail-btn .icon {opacity:0}
+.product-card:hover .product-detail-btn .icon,.product-card:focus-within .product-detail-btn .icon {opacity:1}
+.product-card:hover .product-grade {color:var(--color-brand)}
+.product-detail-label {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media (hover:none) {.product-detail-btn .icon {opacity:1}}
+@media (scripting:none) {.product-detail-btn {position:static;display:inline-flex;gap:8px;width:auto;height:auto;min-height:44px;font-weight:600}.product-detail-btn .icon {opacity:1}.product-detail-label {position:static;width:auto;height:auto;clip:auto}}
 .no-results {grid-column:1 / -1;text-align:left;padding:40px 0;border-top:1px solid var(--border-color)}
 .no-results h3 {margin-bottom:16px}
 /* One editorial system for the blog hub and every article. */
@@ -331,7 +338,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .nav-item a {padding-inline:14px}
  .intro-block,.contact-grid,.catalog-layout,.blog-layout {gap:40px}
  .features-grid,.home-blog-grid {gap:28px}
- .categories-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .categories-grid,.products-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:850px) {
  :root {--size-hero:60px;--size-display:36px}

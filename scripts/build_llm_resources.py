@@ -249,13 +249,14 @@ def render(root, web, origin, products):
             fallback=soup.new_tag('noscript',attrs={'class':'catalog-fallback'})
             for product_index,product in enumerate(products):
                 card=soup.new_tag('article',attrs={'class':'product-card','data-id':product['id']})
-                for tag_name,css,text in [
-                    ('div','product-header',CATEGORIES[product['category']]),
-                    ('h3','product-grade',product['grade']),
-                ]:
-                    tag=soup.new_tag(tag_name,attrs={'class':css})
-                    tag.string=text
-                    card.append(tag)
+                header=soup.new_tag('div',attrs={'class':'product-header'})
+                label=soup.new_tag('span',attrs={'class':'product-tag'})
+                label.string=CATEGORIES[product['category']]
+                header.append(label)
+                card.append(header)
+                tag=soup.new_tag('h3',attrs={'class':'product-grade'})
+                tag.string=product['grade']
+                card.append(tag)
                 summary=plain(product.get('description',''))
                 name=product.get('name','')
                 if name and not summary.startswith(name):
@@ -264,11 +265,14 @@ def render(root, web, origin, products):
                     card.append(tag)
                 if summary:
                     tag=soup.new_tag('p',attrs={'class':'product-summary'})
-                    tag.string=summary[:50]+('…' if len(summary)>50 else '')
+                    tag.string=summary[:120]+('…' if len(summary)>120 else '')
                     card.append(tag)
                 if product.get('casNo'):
                     tag=soup.new_tag('div',attrs={'class':'product-meta-row'})
-                    tag.string='CAS No: '+product['casNo']
+                    label=soup.new_tag('strong')
+                    label.string='CAS No: '
+                    tag.append(label)
+                    tag.append(product['casNo'])
                     card.append(tag)
                 if product.get('tags'):
                     tag_list=soup.new_tag('div',attrs={'class':'content-tags'})
@@ -278,7 +282,7 @@ def render(root, web, origin, products):
                     card.append(tag_list)
                 # Without JS this contact link remains usable. JS enhances the same cards.
                 link=soup.new_tag('a',href='contact.html?product='+quote(product['grade']),attrs={'class':'product-detail-btn'})
-                link.string='이 제품 문의하기'
+                link.append(BeautifulSoup('<span class="product-detail-label">이 제품 문의하기</span><span class="icon icon-arrow" aria-hidden="true"></span>','html.parser'))
                 card.append(link)
                 (grid if product_index < 24 else fallback).append(card)
             grid.append(fallback)

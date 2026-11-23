@@ -39,7 +39,7 @@ def render(root, web):
     for product in products:
         plain = ' '.join(BeautifulSoup(product['description'],'html.parser').get_text(' ',strip=True).split())
         item = {key:product.get(key,'') for key in ['id','grade','name','category','chemicalName','casNo']}
-        item.update(summary=plain[:50]+('…' if len(plain)>50 else ''), searchText=plain, tags=product.get('tags',[]))
+        item.update(summary=plain[:120]+('…' if len(plain)>120 else ''), searchText=plain, tags=product.get('tags',[]))
         index.append(item)
     output = '// Generated catalog index; detailed specifications load on demand.\n'
     output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n\n'

@@ -17,4 +17,23 @@ These project rules supersede the historical KakaoBank reference in [docs/design
 
 The KakaoBank reference describes the original visual source. Chemizone now uses its own logo red `#C4312D` for primary actions, active categories and selected inquiry types, with `#A52825` hover and `#FFF3F2` selected surfaces. White and gray remain the page backgrounds. Black outlines, borders, check icons and explicit error text supplement colour. The original reference yellow is not used.
 
-Public categories are defined in `content/catalog/categories.json`: 표면처리제 (Biocle / Biocoat), 난연제 / 방염제, 무기안료, 유기안료, 염료. Original product IDs and stored leaf categories remain unchanged. The homepage uses the user-provided Chemizone building image, documented in `docs/ui-assets.md`, with its complete framing preserved. Shared page spacing uses 32px top / 28px bottom for desktop introductions and 24px on mobile; the following content starts after 32px / 24px respectively.
+Public categories are defined in `content/catalog/categories.json`: 표면처리제 (Biocle / Biocoat), 난연제 / 방염제, 무기안료, 유기안료, 염료. Original product IDs and stored leaf categories remain unchanged. The homepage uses the user-provided Chemizone building image, documented in `docs/ui-assets.md`, with its complete framing preserved.
+
+## Tokens
+
+Screen CSS takes spacing, type size and radius from these `:root` variables in `web_build/css/style.css`. A dash keeps the value of the wider column.
+
+| Token | Desktop | 1100px and below | 850px and below | 560px and below | Use |
+|---|---|---|---|---|---|
+| --layout-max | 1200px | - | - | - | Content width |
+| --space-page-top | 32px | - | - | 24px | Page introduction top |
+| --space-page-bottom | 28px | - | - | 24px | Page introduction bottom |
+| --space-content-start | 32px | - | - | 24px | First content after the introduction |
+| --space-section | 72px | 64px | - | 56px | Between sections |
+| --size-hero | 90px | 72px | 60px | 42px | Hero display size |
+| --size-display | 42px | - | 36px | 32px | Page h1 |
+| --size-heading | 32px | - | - | 28px | Section h2 |
+| --size-card | 24px | - | - | 22px | Item titles |
+| --radius-action | 3px | - | - | - | Buttons and fields |
+
+Add a token to this table before using a new spacing, size or radius value in screen CSS.

@@ -353,13 +353,17 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
  .catalog-sidebar {position:static}
  .catalog-layout {gap:24px}
- .filter-list {display:flex;flex-wrap:wrap;gap:8px}
- .filter-list > li {min-width:0}
- .filter-btn {gap:6px;min-height:48px;padding:10px 8px;font-size:15px}
- .filter-toggle {min-height:48px}
- .filter-parent.expanded {flex-basis:100%}
- .filter-children {display:flex;flex-wrap:wrap;gap:8px}
- .filter-children > li {flex:1;min-width:120px}
+ /* One sideways-scrolling row of categories; the selected one is underlined in red. */
+ .filter-list {display:flex;flex-wrap:nowrap;overflow-x:auto;margin-inline:-32px;padding-inline:32px;scroll-padding-inline:32px;border-bottom:1px solid var(--border-color);scrollbar-width:none}
+ .filter-list::-webkit-scrollbar {display:none}
+ .filter-list .filter-label small {display:none}
+ .filter-list > li,.filter-children > li {flex:0 0 auto}
+ .filter-parent,.filter-parent-row {display:flex}
+ .filter-btn,.filter-toggle {gap:6px;min-height:48px;padding:10px 8px;font-size:15px;white-space:nowrap;border:0;border-bottom:3px solid transparent}
+ .filter-btn.active,.has-selected-child .filter-parent-row > .filter-btn {border-left:0;border-bottom-color:var(--color-brand)}
+ .has-selected-child .filter-parent-row {border-left:0}
+ .filter-toggle[aria-expanded="true"] .icon {transform:rotate(90deg)}
+ .filter-children {display:flex;margin:0;padding-left:0;border-left:2px solid var(--border-color)}
  .features-grid,.home-blog-grid {grid-template-columns:1fr}
  .home-blog-grid .blog-card-body {padding-block:28px}
  .footer-grid {grid-template-columns:1fr 1fr;gap:32px}
@@ -369,6 +373,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(max-width:560px) {
  :root {--size-hero:42px;--size-display:32px;--size-heading:28px;--size-card:22px;--space-section:56px;--space-page-top:24px;--space-page-bottom:24px;--space-content-start:24px}
  .container {padding-inline:24px}
+ .filter-list {margin-inline:-24px;padding-inline:24px;scroll-padding-inline:24px}
  .logo-img {width:140px}
  .hero-title {font-size:clamp(28px,7.8vw,38px);margin-bottom:20px}
  .hero-materials {grid-template-columns:1fr 1fr;gap:10px}

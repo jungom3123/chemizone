@@ -217,6 +217,18 @@ globalThis.initProductCatalog = function initProductCatalog() {
         })
     );
 
+    // On narrow screens the categories scroll sideways; keep the selected one inside the row.
+    function revealActiveFilter() {
+        const active = filters.find((button) => button.classList.contains('active'));
+        const row = active?.closest('.filter-list');
+
+        if (!row || row.scrollWidth <= row.clientWidth) return;
+        const box = active.getBoundingClientRect();
+        const frame = row.getBoundingClientRect();
+
+        if (box.left < frame.left || box.right > frame.right) row.scrollLeft += box.left - frame.left - 24;
+    }
+
     function reset() {
         closeSuggestions();
         notice.textContent = '';
@@ -481,6 +493,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
             button.setAttribute('aria-pressed', String(active));
         });
         setExpanded(state.category === 'surface' || surface.children.some((child) => child.id === state.category));
+        revealActiveFilter();
         tags.querySelectorAll('button').forEach((button) =>
             button.setAttribute('aria-pressed', String(button.dataset.tag === state.tag))
         );

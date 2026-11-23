@@ -390,9 +390,15 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 /* Entering content: 12px rise over --motion-enter, staggered 60ms per item by app.js. */
 .reveal {opacity:0;transform:translateY(12px)}
 .reveal.is-revealed {opacity:1;transform:none;transition:opacity var(--motion-enter) var(--ease-out),transform var(--motion-enter) var(--ease-out);transition-delay:var(--reveal-delay,0ms)}
+/* Rows that open something answer hover and keyboard focus alike: grey row, arrow nudged 4px. */
+.category-card,.product-card {margin-inline:-12px;padding-inline:12px;transition:background-color var(--motion-fast) var(--ease-out)}
+.category-card:hover,.category-card:focus-within,.product-card:hover,.product-card:focus-within {background:var(--color-bg-surface)}
+.category-link .icon,.product-detail-btn .icon {transition:transform var(--motion-fast) var(--ease-out)}
+.category-card:hover .category-link .icon,.category-card:focus-within .category-link .icon,.product-card:hover .product-detail-btn .icon,.product-card:focus-within .product-detail-btn .icon {transform:translateX(4px)}
 @media(prefers-reduced-motion:reduce) {
  *,*::before,*::after {scroll-behavior:auto !important;animation:none !important;transition:none !important}
  .reveal {opacity:1;transform:none}
+ .category-link .icon,.product-detail-btn .icon {transform:none !important}
 }
 /* Content management uses the existing public templates and responsive type. */
 .content-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0;min-width:0}

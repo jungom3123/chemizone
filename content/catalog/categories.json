@@ -2,7 +2,7 @@
   {
     "id": "surface",
     "label": "표면처리제",
-    "description": "세척·방청·비철금속 코팅",
+    "description": "세척·방청·열교환기 코팅",
     "children": [
       {
         "id": "cleaner",
@@ -14,19 +14,14 @@
         "id": "coating",
         "slug": "biocoat",
         "label": "Biocoat",
-        "description": "비철금속 내식·친수 도료"
+        "description": "열교환기 내식·친수·항균 도료"
       }
     ]
   },
   {
-    "id": "flame",
-    "label": "난연제 / 방염제",
-    "description": "수지 난연·수용성 방염"
-  },
-  {
     "id": "inorganic",
     "label": "무기안료",
-    "description": "울트라마린·산화철·복합 무기안료"
+    "description": "울트라마린·티탄 옐로·산화철·복합 무기안료"
   },
   {
     "id": "organic",
@@ -37,5 +32,20 @@
     "id": "dye",
     "label": "염료",
     "description": "용제·분산 염료"
+  },
+  {
+    "id": "paper",
+    "label": "제지약품",
+    "description": "제지·벽지용 방염액, 지력제·응집제 상담"
+  },
+  {
+    "id": "battery",
+    "label": "이차전지 소재",
+    "description": "전해액 첨가제 · 양극 바인더·슬러리 · 음극 소재 개발 중"
+  },
+  {
+    "id": "flame",
+    "label": "난연제 / 방염제",
+    "description": "수지 난연·수용성 방염"
   }
 ]

@@ -11,10 +11,11 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from html import escape
-from catalog_categories import TREE, LABELS, matches, category_url
+from catalog_categories import TREE, LEAVES, LABELS, matches, category_url
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web_build'
+APPLICATIONS = ROOT / 'content/catalog/applications.json'
 CATEGORIES = LABELS
 
 
@@ -52,12 +53,14 @@ def render_category_navigation(soup, products):
 def render_home_categories(soup):
     businesses = soup.select_one('.home-products .categories-grid')
     businesses.clear()
-    for item in TREE:
-        href = category_url(item['id'])
+    for item in json.loads(APPLICATIONS.read_text(encoding='utf-8')):
+        if item['category'] not in LEAVES:
+            raise ValueError('Unknown home application category: ' + item['category'])
+        href = category_url(item['category'])
         businesses.append(BeautifulSoup('<article class="category-card"><div class="category-body">'
-                          f'<h3 class="category-title"><a href="{href}">{escape(item["label"])}</a></h3>'
+                          f'<h3 class="category-title"><a href="{href}">{escape(item["title"])}</a></h3>'
                           f'<p class="category-desc">{escape(item["description"])}</p>'
-                          f'<a class="category-link" href="{href}" aria-label="{escape(item["label"])} 제품 보기">'
+                          f'<a class="category-link" href="{href}" aria-label="{escape(item["title"])} 제품 보기">'
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
 def public_pages(web=None):
     WEB = web or globals()['WEB']
@@ -325,13 +328,13 @@ def render(root, web, origin, products):
         (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8',newline='\n')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
 
-    index=['# 케미존 제품 카탈로그','',f'> 5개 상위 제품군, {len(products)}개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.','',
+    index=['# 케미존 제품 카탈로그','',f'> {len(TREE)}개 상위 제품군, {len(products)}개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.','',
            f'원문: [제품 소개]({urljoin(origin,"products.html")})','',
            '## 제품군별 전체 자료','',*category_links,'',
            '## 문의','',f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 본사·공장 연락처와 제품 문의 안내.','']
     (WEB/'products.html.md').write_text('\n'.join(index),encoding='utf-8',newline='\n')
     overview=['# 주식회사 케미존 (Chemizone)','',
-        '> 케미존은 산업용 세척제·방청제, 비철금속 내식·친수 도료, 난연제·방염제, 무기안료·유기안료 및 염료를 취급하는 화학 제품 기업입니다.','',
+        '> 케미존은 산업용 세척제·방청제, 열교환기 내식·친수 도료, 무기안료·유기안료, 염료, 제지약품, 이차전지 소재, 난연제·방염제를 취급하는 화학 제품 기업입니다.','',
         '주요 언어는 한국어입니다. 아래 문서는 공개 웹페이지와 제품 카탈로그의 텍스트 버전입니다. 제품별 가격·재고·납기 및 최신 기술자료는 회사에 문의해 주세요.','',
         '본사: 경기도 수원시 영통구 신원로 283번길 42 (매탄동). 전화: 031-211-8550. 이메일: cz@chemizone.co.kr.','',
         '## 회사 및 문의','',
@@ -340,7 +343,7 @@ def render(root, web, origin, products):
         f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.',
         f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
-        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): 5개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
+        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',
         f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 진행 단계.','',
         '## 기술 블로그','',

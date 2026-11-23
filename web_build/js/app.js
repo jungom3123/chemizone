@@ -157,21 +157,32 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
         `;
     }
 
+    // The name is often the first sentence of the description; show it only when it adds something.
+    const descriptionText = productDescriptionText(product.description);
+
+    const subtitle =
+        product.name && !descriptionText.startsWith(product.name.trim())
+            ? `<div class="modal-subtitle">${escapeHTML(product.name)}</div>`
+            : '';
+
+    // Specifications come first: they are what visitors open the dialog for.
     modalOverlay.innerHTML = `
         <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" tabindex="-1">
             <button class="modal-close-btn" id="modal-close-btn" aria-label="제품 상세 닫기" data-close-modal><span class="icon icon-close" aria-hidden="true"></span></button>
             <div class="modal-title-wrap">
                 <span class="modal-category-tag">${CATEGORY_NAMES[product.category]}</span>
                 <h3 class="modal-grade" id="product-modal-title">${escapeHTML(product.grade)}</h3>
-                <div class="modal-subtitle">${escapeHTML(product.name)}</div>
+                ${subtitle}
                 ${productTags(product)}
             </div>
-            
+
             ${
-                productDescriptionText(product.description)
+                specRows
                     ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 설명</h4>
-                <div class="modal-description">${formatProductDescription(product.description)}</div>
+                <h4 class="modal-section-title">제품 사양</h4>
+                <table class="modal-table">
+                    ${specRows}
+                </table>
             </div>`
                     : ''
             }
@@ -193,12 +204,10 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
             }
 
             ${
-                specRows
+                descriptionText
                     ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 사양</h4>
-                <table class="modal-table">
-                    ${specRows}
-                </table>
+                <h4 class="modal-section-title">제품 설명</h4>
+                <div class="modal-description">${formatProductDescription(product.description)}</div>
             </div>`
                     : ''
             }

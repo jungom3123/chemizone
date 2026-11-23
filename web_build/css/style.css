@@ -444,7 +444,10 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .catalog-reset {background:none;border:0;color:var(--color-brand);min-height:44px;text-decoration:underline}
 .catalog-notice:empty {display:none}
 .catalog-notice {margin-bottom:16px;color:var(--color-brand)}
-.modal-actions {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+/* Inquiry and link copy stay pinned to the bottom of the scrolling dialog. */
+.modal-actions {position:sticky;bottom:0;z-index:1;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin:32px -48px 0;padding:16px 48px;background:var(--color-bg-base);border-top:1px solid var(--border-color)}
+.modal-container:has(.modal-actions) {padding-bottom:0}
+@media(max-width:560px) {.modal-actions {margin-inline:-24px;padding:12px 24px}}
 .modal-actions [data-copy-status],.modal-actions [data-copy-fallback] {flex-basis:100%;max-width:100%}
 #products-grid {scroll-margin-top:110px}
 

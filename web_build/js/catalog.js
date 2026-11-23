@@ -17,6 +17,9 @@ globalThis.initProductCatalog = function initProductCatalog() {
     const toggle = document.getElementById('surface-toggle');
     const tags = document.getElementById('catalog-tags');
 
+    const DETAIL_LINK_CONTENT =
+        '<span class="product-detail-label">사양 보기</span><span class="icon icon-arrow" aria-hidden="true"></span>';
+
     let state,
         composing = false,
         candidates = [],
@@ -214,6 +217,18 @@ globalThis.initProductCatalog = function initProductCatalog() {
         })
     );
 
+    // On narrow screens the categories scroll sideways; keep the selected one inside the row.
+    function revealActiveFilter() {
+        const active = filters.find((button) => button.classList.contains('active'));
+        const row = active?.closest('.filter-list');
+
+        if (!row || row.scrollWidth <= row.clientWidth) return;
+        const box = active.getBoundingClientRect();
+        const frame = row.getBoundingClientRect();
+
+        if (box.left < frame.left || box.right > frame.right) row.scrollLeft += box.left - frame.left - 24;
+    }
+
     function reset() {
         closeSuggestions();
         notice.textContent = '';
@@ -253,7 +268,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 const link = card.querySelector('.product-detail-btn');
                 link.href = urlFor({ ...state, product: card.dataset.id });
                 link.setAttribute('aria-label', productMap.get(card.dataset.id).grade + ' 사양 보기');
-                link.innerHTML = '사양 보기 <span class="icon icon-arrow" aria-hidden="true"></span>';
+                link.innerHTML = DETAIL_LINK_CONTENT;
             }
         } else {
             const fragment = document.createDocumentFragment();
@@ -278,12 +293,14 @@ globalThis.initProductCatalog = function initProductCatalog() {
                           escapeHTML(product.casNo) +
                           '</div>'
                         : '') +
-                    productTags(product) +
+                    (product.tags?.length ? productTags(product) : '') +
                     '<a class="product-detail-btn" aria-label="' +
                     escapeHTML(product.grade) +
                     ' 사양 보기" href="' +
                     escapeHTML(urlFor({ ...state, product: product.id }).href) +
-                    '">사양 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a>';
+                    '">' +
+                    DETAIL_LINK_CONTENT +
+                    '</a>';
                 fragment.append(card);
             }
 
@@ -302,8 +319,13 @@ globalThis.initProductCatalog = function initProductCatalog() {
         grid.dataset.renderedIds = ids;
     }
 
+    // The whole card opens the details; other links inside it (tags) keep their own targets.
     grid.addEventListener('click', (event) => {
-        const link = event.target.closest('.product-detail-btn');
+        const card = event.target.closest('.product-card');
+        const ownTarget = event.target.closest('a, button');
+        const link = ownTarget ? ownTarget.closest('.product-detail-btn') : card?.querySelector('.product-detail-btn');
+
+        if (!ownTarget && getSelection().toString()) return;
 
         if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
@@ -471,6 +493,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
             button.setAttribute('aria-pressed', String(active));
         });
         setExpanded(state.category === 'surface' || surface.children.some((child) => child.id === state.category));
+        revealActiveFilter();
         tags.querySelectorAll('button').forEach((button) =>
             button.setAttribute('aria-pressed', String(button.dataset.tag === state.tag))
         );

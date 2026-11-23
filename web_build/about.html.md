@@ -69,7 +69,7 @@
 
 - [cz@chemizone.co.kr](mailto:cz@chemizone.co.kr)
 
-[본사 지도 열기](https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EC%8B%A0%EC%9B%90%EB%A1%9C%20283%EB%B2%88%EA%B8%B8%2042)
+[네이버 지도](https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EC%8B%A0%EC%9B%90%EB%A1%9C%20283%EB%B2%88%EA%B8%B8%2042)[카카오맵](https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EC%8B%A0%EC%9B%90%EB%A1%9C%20283%EB%B2%88%EA%B8%B8%2042)[Google 지도](https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EC%8B%A0%EC%9B%90%EB%A1%9C%20283%EB%B2%88%EA%B8%B8%2042)
 
 ### 공장·연구소 · 용인
 
@@ -81,4 +81,4 @@
 
 - [cz@chemizone.co.kr](mailto:cz@chemizone.co.kr)
 
-[공장·연구소 지도 열기](https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99%EC%9D%8D%20%EB%8D%95%EC%84%B1%EC%82%B0%EB%8B%A81%EB%A1%9C%2046%EB%B2%88%EA%B8%B8%206)
+[네이버 지도](https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99%EC%9D%8D%20%EB%8D%95%EC%84%B1%EC%82%B0%EB%8B%A81%EB%A1%9C%2046%EB%B2%88%EA%B8%B8%206)[카카오맵](https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99%EC%9D%8D%20%EB%8D%95%EC%84%B1%EC%82%B0%EB%8B%A81%EB%A1%9C%2046%EB%B2%88%EA%B8%B8%206)[Google 지도](https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99%EC%9D%8D%20%EB%8D%95%EC%84%B1%EC%82%B0%EB%8B%A81%EB%A1%9C%2046%EB%B2%88%EA%B8%B8%206)

@@ -41,7 +41,98 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof initProductCatalog !== 'undefined') initProductCatalog();
     initContactForm();
     initBlogTags();
+    initReveal();
+    initAddressCopy();
+    initArticleToc();
 });
+
+// Section titles and list rows rise into place once as they enter the viewport.
+// The hidden start state comes only from this class, so content stays visible without JS or with reduced motion.
+function initReveal() {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const targets = document.querySelectorAll(
+        'main .section-title-wrap, main .section-heading-row, .category-card, .blog-grid .blog-card, .home-blog-grid .blog-card, .rnd-project, .faq-list details'
+    );
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                entry.target.classList.add('is-revealed');
+                observer.unobserve(entry.target);
+            }
+        },
+        { rootMargin: '0px 0px -40px 0px' }
+    );
+
+    for (const target of targets) {
+        const position = [...target.parentElement.children].indexOf(target);
+        target.style.setProperty('--reveal-delay', Math.min(position, 4) * 60 + 'ms');
+        target.classList.add('reveal');
+        target.addEventListener('transitionend', function settle(event) {
+            if (event.target !== target) return;
+            target.classList.remove('reveal', 'is-revealed');
+            target.style.removeProperty('--reveal-delay');
+            target.removeEventListener('transitionend', settle);
+        });
+        observer.observe(target);
+    }
+}
+
+// Location cards copy their address; the status line reports the result to screen readers too.
+function initAddressCopy() {
+    for (const button of document.querySelectorAll('[data-copy-address]')) {
+        const status = button.nextElementSibling;
+        button.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(button.dataset.copyAddress);
+                status.textContent = '주소를 복사했습니다.';
+            } catch {
+                status.textContent = '복사하지 못했습니다. 주소를 길게 눌러 복사해 주세요.';
+            }
+        });
+    }
+}
+
+// Wide screens move the contents list into the sticky sidebar and mark the section being read.
+// Narrow screens keep it once, before the article body, where the generator placed it.
+function initArticleToc() {
+    const toc = document.querySelector('.post-toc');
+    const sidebar = document.querySelector('.blog-layout > aside');
+
+    if (!toc || !sidebar) return;
+    const home = document.createComment('post-toc');
+    toc.before(home);
+    const wide = matchMedia('(min-width: 851px)');
+    const place = () => (wide.matches ? sidebar.prepend(toc) : home.after(toc));
+
+    wide.addEventListener('change', place);
+    place();
+
+    const sections = [...toc.querySelectorAll('a')].map((link) => ({
+        link,
+        heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    }));
+
+    let frame = 0;
+
+    const mark = () => {
+        frame = 0;
+        const passed = sections.filter((section) => section.heading.getBoundingClientRect().top < 140);
+        const current = passed[passed.length - 1];
+
+        for (const section of sections) {
+            if (section === current) section.link.setAttribute('aria-current', 'location');
+            else section.link.removeAttribute('aria-current');
+        }
+    };
+
+    addEventListener('scroll', () => {
+        frame ||= requestAnimationFrame(mark);
+    });
+    mark();
+}
 
 // 2. Mobile Nav Toggle
 function initMobileNav() {
@@ -122,21 +213,32 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
         `;
     }
 
+    // The name is often the first sentence of the description; show it only when it adds something.
+    const descriptionText = productDescriptionText(product.description);
+
+    const subtitle =
+        product.name && !descriptionText.startsWith(product.name.trim())
+            ? `<div class="modal-subtitle">${escapeHTML(product.name)}</div>`
+            : '';
+
+    // Specifications come first: they are what visitors open the dialog for.
     modalOverlay.innerHTML = `
         <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" tabindex="-1">
             <button class="modal-close-btn" id="modal-close-btn" aria-label="제품 상세 닫기" data-close-modal><span class="icon icon-close" aria-hidden="true"></span></button>
             <div class="modal-title-wrap">
                 <span class="modal-category-tag">${CATEGORY_NAMES[product.category]}</span>
                 <h3 class="modal-grade" id="product-modal-title">${escapeHTML(product.grade)}</h3>
-                <div class="modal-subtitle">${escapeHTML(product.name)}</div>
+                ${subtitle}
                 ${productTags(product)}
             </div>
-            
+
             ${
-                productDescriptionText(product.description)
+                specRows
                     ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 설명</h4>
-                <div class="modal-description">${formatProductDescription(product.description)}</div>
+                <h4 class="modal-section-title">제품 사양</h4>
+                <table class="modal-table">
+                    ${specRows}
+                </table>
             </div>`
                     : ''
             }
@@ -158,12 +260,10 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
             }
 
             ${
-                specRows
+                descriptionText
                     ? `<div class="modal-section">
-                <h4 class="modal-section-title">제품 사양</h4>
-                <table class="modal-table">
-                    ${specRows}
-                </table>
+                <h4 class="modal-section-title">제품 설명</h4>
+                <div class="modal-description">${formatProductDescription(product.description)}</div>
             </div>`
                     : ''
             }
@@ -218,6 +318,25 @@ function initContactForm() {
     };
 
     typeGroup.addEventListener('change', updateTypeFields);
+
+    // The step line only shows where the visitor is; the form itself stays on one page.
+    const steps = [...document.querySelectorAll('.form-steps li')];
+
+    const stepOf = (field) => {
+        if (field.closest('#inquiry-type')) return 0;
+
+        if (field.matches('#inquiry-company, #inquiry-name, #inquiry-email, #inquiry-phone')) return 1;
+
+        return field.closest('.privacy-consent') || field.type === 'submit' ? 3 : 2;
+    };
+
+    contactForm.addEventListener('focusin', (event) => {
+        const current = stepOf(event.target);
+        steps.forEach((step, index) => {
+            if (index === current) step.setAttribute('aria-current', 'step');
+            else step.removeAttribute('aria-current');
+        });
+    });
     updateTypeFields();
 
     // Select only a known inquiry type from the link, without accepting consent.
@@ -329,7 +448,13 @@ function initContactForm() {
         }
 
         const summary = [
-            { label: '문의 유형', value: typeRadios.find((radio) => radio.checked).labels[0].textContent.trim() },
+            {
+                label: '문의 유형',
+                value: typeRadios
+                    .find((radio) => radio.checked)
+                    .labels[0].querySelector('.inquiry-type-name')
+                    .textContent.trim()
+            },
             ...activeFields.map((field) => ({ label: fieldLabel(field), value: field.value.trim() || '미입력' }))
         ];
 

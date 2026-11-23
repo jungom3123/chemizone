@@ -36,6 +36,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory web_build   # 정적 미
 python scripts/check_deployed_site.py https://chemizone.netlify.app --canonical-origin http://www.chemizone.co.kr   # 배포 후 공개 주소 점검(읽기 전용)
 start-admin.cmd            # 관리자: http://127.0.0.1:8765/admin (python scripts/admin_server.py --open, --port)
 export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_cafe24.py)
+python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) http://127.0.0.1:8770/redesign-lab/ , 썸네일은 python redesign-lab/capture.py
 ```
 
 `verify_site.py`는 `build_site → test_build_site → test_catalog_search → verify_category_model → verify_blog → verify_admin → verify_contact_form → verify_catalog_cleanup → verify_llm_resources → test_catalog_browser → verify_ui → package_cafe24` 순서로 실행하며, 로그는 `production_artifacts/site-verification/`에 남는다. 실행 중 원본 파일을 편집하지 않는다. 개별 `verify_*.py` 중 일부(`verify_blog.py`, `verify_llm_resources.py`)는 작업 폴더의 출력을 직접 수정하거나 8765 포트 서버를 가정하므로, 단독 실행보다 `verify_site.py`를 쓴다.

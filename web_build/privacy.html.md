@@ -4,6 +4,22 @@
 
 주식회사 케미존(이하 "회사")은 문의에 회신하는 데 필요한 개인정보만 처리합니다.
 
+- [1. 처리 목적](http://www.chemizone.co.kr/privacy.html#policy-1)
+
+- [2. 처리 항목과 수집 방법](http://www.chemizone.co.kr/privacy.html#policy-2)
+
+- [3. 보유 기간과 파기](http://www.chemizone.co.kr/privacy.html#policy-3)
+
+- [4. 제3자 제공](http://www.chemizone.co.kr/privacy.html#policy-4)
+
+- [5. 정보주체의 권리](http://www.chemizone.co.kr/privacy.html#policy-5)
+
+- [6. 웹사이트 이용 정보](http://www.chemizone.co.kr/privacy.html#policy-6)
+
+- [7. 개인정보 문의처](http://www.chemizone.co.kr/privacy.html#policy-7)
+
+- [8. 시행일](http://www.chemizone.co.kr/privacy.html#policy-8)
+
 ## 1. 처리 목적
 
 견적·샘플·기술 상담·개발 협력 문의를 확인하고 회신합니다.

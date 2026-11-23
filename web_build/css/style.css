@@ -238,7 +238,11 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .post-header .blog-meta {margin-bottom:0}
 .post-content h2 {margin:48px 0 20px;font-size:28px}
 .post-content h3 {margin:32px 0 16px}
-.post-content p {margin-bottom:24px;line-height:1.8}
+.post-content p {margin-bottom:24px;line-height:1.85}
+/* Running text keeps a readable line length; tables and figures still use the full column. */
+.post-content > p,.post-content > ul,.post-content > ol,.post-content > h2,.post-content > h3,.post-content > blockquote {max-width:720px}
+.post-content p,.post-content li {font-size:17px}
+.post-content li {line-height:1.85}
 .post-content ul,.post-content ol {padding-left:24px;color:var(--color-text-muted);line-height:1.8;margin-bottom:24px}
 .post-content li + li {margin-top:10px}
 .post-content blockquote {border-left:3px solid var(--border-color);padding:0 0 0 24px;margin-block:32px;background:none}

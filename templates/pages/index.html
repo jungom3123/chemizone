@@ -55,6 +55,12 @@
 <section class="hero">
 <div class="container"><div class="hero-layout"><div class="hero-content">
 <h1 class="hero-title">공정에 맞는 화학 제품을 찾으세요</h1>
+<form action="products.html" class="hero-search" role="search">
+<label class="sr-only" for="hero-search-input">제품 검색</label>
+<div class="search-input-wrap"><span aria-hidden="true" class="search-icon icon icon-search"></span><input class="search-input" id="hero-search-input" name="q" placeholder="제품명·CAS 번호 (예: BIOCLE 341, 1345-16-0)" type="search"/></div>
+<button class="btn btn-primary" type="submit">검색</button>
+</form>
+<ul aria-label="제품군 바로가기" class="hero-categories"></ul>
 </div><figure class="hero-visual">
 <img alt="케미존 로고가 부착된 건물 외관" decoding="async" fetchpriority="high" height="941" sizes="100vw" src="assets/chemizone-building-1200.webp" srcset="assets/chemizone-building-640.webp 640w, assets/chemizone-building-1200.webp 1200w" width="1672"/>
 </figure></div></div>

@@ -53,6 +53,8 @@ def render_category_navigation(soup, products):
 def render_home_categories(soup):
     businesses = soup.select_one('.home-products .categories-grid')
     businesses.clear()
+    shortcuts = soup.select_one('.hero-categories')
+    shortcuts.clear()
     for item in json.loads(APPLICATIONS.read_text(encoding='utf-8')):
         if item['category'] not in LEAVES:
             raise ValueError('Unknown home application category: ' + item['category'])
@@ -62,6 +64,7 @@ def render_home_categories(soup):
                           f'<p class="category-desc">{escape(item["description"])}</p>'
                           f'<a class="category-link" href="{href}" aria-label="{escape(item["title"])} 제품 보기">'
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
+        shortcuts.append(BeautifulSoup(f'<li><a href="{href}">{escape(item["title"])}</a></li>', 'html.parser'))
 def public_pages(web=None):
     WEB = web or globals()['WEB']
     return ['index.html','about.html','products.html','rnd.html','blog.html',

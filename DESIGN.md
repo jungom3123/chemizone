@@ -10,7 +10,8 @@ These project rules supersede the historical KakaoBank reference in [docs/design
 - Use the existing red `#C4312D` for primary actions and current state, black text and neutral backgrounds. Icons combine opaque and translucent layers of the same colour, with no backing box.
 - Shorten navigation, summaries and introductory text. Preserve product IDs, specification values, full technical articles, citations, addresses and privacy information. Longer research articles get a summary and linked contents.
 - Make the inquiry limitation visible before fields: the form only previews entered information and does not automatically send or store it. Email and telephone are the actual contact channels.
-- Validate all 13 public routes at 1440, 390 and 320px, plus search, dialogs, inquiry validation and content editing. Source templates and generators must reproduce the same UI on rebuild.
+- Validate all 14 public routes and the 404 page at 1440, 390 and 320px, plus search, dialogs, inquiry validation and content editing. Source templates and generators must reproduce the same UI on rebuild.
+- Fixed or floating elements (sticky header, mobile contact bar, dialogs) must never cover page content. Reserve their height with padding so the last line of every page stays visible above the mobile contact bar.
 
 ## Chemizone project adaptation — 2026-09-17
 

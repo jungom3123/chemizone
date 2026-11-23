@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>케미존 리디자인 랩</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <a class="wordmark" href="index.html">
+            <strong>REDESIGN LAB</strong>
+            <small>케미존 홈페이지</small>
+        </a>
+        <nav class="side-nav" aria-label="영역">
+            <button class="side-link" type="button" data-view="all">전체<b id="count-all"></b></button>
+            <button class="side-link" type="button" data-view="selected">선택함<b id="count-selected"></b></button>
+            <div class="nav-divider"></div>
+            <p class="side-heading">영역</p>
+            <div id="area-nav"></div>
+        </nav>
+    </aside>
+    <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="영역 메뉴 닫기"></button>
+
+    <div class="site-column">
+        <header class="topbar">
+            <button class="menu-button" id="menu-button" type="button" aria-label="영역 메뉴 열기" aria-expanded="false" aria-controls="sidebar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+            <div class="title-block">
+                <h1 id="view-title">전체</h1>
+                <p id="view-description"></p>
+            </div>
+            <label class="search-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+                <span class="sr-only">항목 검색</span>
+                <input id="search-input" type="search" placeholder="항목·문제·파일 검색" autocomplete="off">
+                <kbd>/</kbd>
+            </label>
+        </header>
+
+        <main>
+            <div class="filter-row" role="group" aria-label="영향도">
+                <span class="filter-label">영향도</span>
+                <div class="chips" id="impact-filters"></div>
+                <p class="result-count"><strong id="result-count">0</strong>개 항목</p>
+            </div>
+            <div class="card-grid" id="card-grid"></div>
+            <p class="empty" id="empty-state" hidden>조건에 맞는 항목이 없습니다.</p>
+        </main>
+    </div>
+</div>
+
+<div class="selection-bar" id="selection-bar" hidden>
+    <p><strong id="selection-count">0</strong>개 선택</p>
+    <button class="text-button" type="button" id="clear-selection">선택 해제</button>
+    <button class="primary-button" type="button" id="open-prompt">요청 프롬프트 보기</button>
+</div>
+
+<dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="dialog-head">
+        <div>
+            <p class="dialog-area" id="detail-area"></p>
+            <h2 id="detail-title"></h2>
+            <p class="dialog-tags" id="detail-tags"></p>
+        </div>
+        <div class="dialog-head-actions">
+            <label class="select-toggle"><input type="checkbox" id="detail-select"><span>이 변경 선택</span></label>
+            <button class="icon-button" type="button" id="detail-prev" aria-label="이전 항목">‹</button>
+            <button class="icon-button" type="button" id="detail-next" aria-label="다음 항목">›</button>
+            <button class="icon-button" type="button" id="detail-close" aria-label="닫기">×</button>
+        </div>
+    </div>
+    <div class="dialog-body">
+        <section class="compare-section" aria-label="변경 전후 비교">
+            <div class="compare-toolbar">
+                <div class="segmented" role="group" aria-label="보기 방식">
+                    <button type="button" data-mode="swipe" class="active">스와이프</button>
+                    <button type="button" data-mode="side">나란히</button>
+                </div>
+                <div class="segmented" role="group" aria-label="화면 폭" id="viewport-switch">
+                    <button type="button" data-viewport="desktop">데스크톱 1280</button>
+                    <button type="button" data-viewport="mobile">모바일 390</button>
+                </div>
+                <button class="text-button" type="button" id="replay" hidden>다시 재생</button>
+                <p class="compare-status" id="compare-status" role="status"></p>
+            </div>
+            <div class="compare" id="compare" data-mode="swipe">
+                <div class="compare-pane pane-before"><span class="pane-label">AS-IS</span><div class="pane-body" id="pane-before"></div></div>
+                <div class="compare-pane pane-after"><span class="pane-label">TO-BE</span><div class="pane-body" id="pane-after"></div></div>
+                <div class="compare-handle" aria-hidden="true"></div>
+                <input class="compare-range" id="compare-range" type="range" min="0" max="100" value="50" aria-label="AS-IS와 TO-BE 경계 위치">
+            </div>
+        </section>
+        <div class="detail-grid" id="detail-content"></div>
+    </div>
+</dialog>
+
+<dialog class="prompt-dialog" id="prompt-dialog" aria-labelledby="prompt-title">
+    <div class="dialog-head">
+        <div>
+            <h2 id="prompt-title">요청 프롬프트</h2>
+            <p class="dialog-tags">Claude Code 대화창에 그대로 붙여 넣으세요.</p>
+        </div>
+        <div class="dialog-head-actions">
+            <button class="primary-button" type="button" id="copy-prompt">복사</button>
+            <button class="icon-button" type="button" id="prompt-close" aria-label="닫기">×</button>
+        </div>
+    </div>
+    <div class="dialog-body">
+        <textarea id="prompt-text" readonly aria-label="요청 프롬프트"></textarea>
+    </div>
+</dialog>
+
+<script src="items.js"></script>
+<script src="specimen.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>

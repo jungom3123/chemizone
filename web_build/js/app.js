@@ -429,7 +429,13 @@ function initContactForm() {
         }
 
         const summary = [
-            { label: '문의 유형', value: typeRadios.find((radio) => radio.checked).labels[0].textContent.trim() },
+            {
+                label: '문의 유형',
+                value: typeRadios
+                    .find((radio) => radio.checked)
+                    .labels[0].querySelector('.inquiry-type-name')
+                    .textContent.trim()
+            },
             ...activeFields.map((field) => ({ label: fieldLabel(field), value: field.value.trim() || '미입력' }))
         ];
 

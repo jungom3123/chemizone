@@ -37,3 +37,10 @@ Screen CSS takes spacing, type size and radius from these `:root` variables in `
 | --radius-action | 3px | - | - | - | Buttons and fields |
 
 Add a token to this table before using a new spacing, size or radius value in screen CSS.
+
+## Motion
+
+- Motion only confirms an action or reveals the next content. Never animate product IDs, specifications or form errors.
+- Durations come from three tokens: --motion-fast 150ms (hover, focus), --motion-base 250ms (menus, dialogs), --motion-enter 400ms (content entering the viewport). One easing token: --ease-out cubic-bezier(.2,.7,.2,1).
+- Entering content moves at most 12px and staggers by 60ms per item, five items at most.
+- Respect prefers-reduced-motion: reduce by removing every animation and transition. Content must be fully visible without JavaScript.

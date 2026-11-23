@@ -318,6 +318,25 @@ function initContactForm() {
     };
 
     typeGroup.addEventListener('change', updateTypeFields);
+
+    // The step line only shows where the visitor is; the form itself stays on one page.
+    const steps = [...document.querySelectorAll('.form-steps li')];
+
+    const stepOf = (field) => {
+        if (field.closest('#inquiry-type')) return 0;
+
+        if (field.matches('#inquiry-company, #inquiry-name, #inquiry-email, #inquiry-phone')) return 1;
+
+        return field.closest('.privacy-consent') || field.type === 'submit' ? 3 : 2;
+    };
+
+    contactForm.addEventListener('focusin', (event) => {
+        const current = stepOf(event.target);
+        steps.forEach((step, index) => {
+            if (index === current) step.setAttribute('aria-current', 'step');
+            else step.removeAttribute('aria-current');
+        });
+    });
     updateTypeFields();
 
     // Select only a known inquiry type from the link, without accepting consent.

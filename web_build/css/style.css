@@ -512,6 +512,11 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .contact-channels dd a {display:inline-flex;align-items:center;gap:8px;min-height:32px;font-size:19px;font-weight:600;overflow-wrap:anywhere}
 .inquiry-notice {font-size:15px;line-height:1.7;margin-bottom:24px}
 .inquiry-notice strong {color:var(--color-primary)}
+.form-steps {list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:24px;counter-reset:step;font-size:13px;font-weight:600;color:var(--color-text-muted)}
+.form-steps li {counter-increment:step;padding-top:8px;border-top:3px solid var(--border-color)}
+.form-steps li::before {content:counter(step) ' '}
+.form-steps [aria-current] {border-top-color:var(--color-brand);color:var(--color-brand)}
+@media(min-width:851px) {.contact-info-wrap {position:sticky;top:104px}}
 .inquiry-type-option .selection-check {margin-left:auto}
 .no-results p {margin-bottom:20px}
 .no-results .text-link {margin-left:16px}

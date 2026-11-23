@@ -7,7 +7,7 @@
 
 잔류 수분·결로·도포 누락을 점검하고 방청제를 비교합니다.
 
-등록일: 2026-09-21
+등록일: 2026년 9월 21일
 
 [#방청유](http://www.chemizone.co.kr/blog.html?tag=%EB%B0%A9%EC%B2%AD%EC%9C%A0)[#녹 발생](http://www.chemizone.co.kr/blog.html?tag=%EB%85%B9%20%EB%B0%9C%EC%83%9D)[#부식](http://www.chemizone.co.kr/blog.html?tag=%EB%B6%80%EC%8B%9D)[#결로](http://www.chemizone.co.kr/blog.html?tag=%EA%B2%B0%EB%A1%9C)[#수용성 방청제](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%9A%A9%EC%84%B1%20%EB%B0%A9%EC%B2%AD%EC%A0%9C)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
 

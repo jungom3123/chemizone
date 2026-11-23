@@ -7,7 +7,7 @@
 
 친수성·내식성·도막취·열교환효율·항균성·색상을 확인합니다.
 
-등록일: 2026-09-21
+등록일: 2026년 9월 21일
 
 [#코팅 성능](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EC%84%B1%EB%8A%A5)[#친수성](http://www.chemizone.co.kr/blog.html?tag=%EC%B9%9C%EC%88%98%EC%84%B1)[#내식성](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%8B%9D%EC%84%B1)[#도막취](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EB%A7%89%EC%B7%A8)[#열교환효율](http://www.chemizone.co.kr/blog.html?tag=%EC%97%B4%EA%B5%90%ED%99%98%ED%9A%A8%EC%9C%A8)[#항균성](http://www.chemizone.co.kr/blog.html?tag=%ED%95%AD%EA%B7%A0%EC%84%B1)[#색상](http://www.chemizone.co.kr/blog.html?tag=%EC%83%89%EC%83%81)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
 

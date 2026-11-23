@@ -7,7 +7,7 @@
 
 소재·오염·공정 조건에 맞는 BIOCLE 제품을 살펴봅니다.
 
-등록일: 2026-07-05
+등록일: 2026년 7월 5일
 
 [#산업용 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#알칼리 세척제](http://www.chemizone.co.kr/blog.html?tag=%EC%95%8C%EC%B9%BC%EB%A6%AC%20%EC%84%B8%EC%B2%99%EC%A0%9C)[#유기알칼리](http://www.chemizone.co.kr/blog.html?tag=%EC%9C%A0%EA%B8%B0%EC%95%8C%EC%B9%BC%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#스프레이 세정](http://www.chemizone.co.kr/blog.html?tag=%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%20%EC%84%B8%EC%A0%95)[#초음파 세정](http://www.chemizone.co.kr/blog.html?tag=%EC%B4%88%EC%9D%8C%ED%8C%8C%20%EC%84%B8%EC%A0%95)[#수세](http://www.chemizone.co.kr/blog.html?tag=%EC%88%98%EC%84%B8)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)
 

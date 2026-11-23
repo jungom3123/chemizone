@@ -66,19 +66,19 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026-09-21 세척 및 방청 가이드
+2026년 9월 21일 세척 및 방청 가이드
 
 ### [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html)
 
 잔류 수분·결로·도포 누락을 점검하고 방청제를 비교합니다.
 
-2026-09-21 표면처리 공정 가이드
+2026년 9월 21일 표면처리 공정 가이드
 
 ### [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html)
 
 탈지·수세·피막·도장의 역할과 BIOCLE·BIOCOAT를 살펴봅니다.
 
-2026-09-21 코팅 기술 가이드
+2026년 9월 21일 코팅 기술 가이드
 
 ### [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html)
 

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://www.chemizone.co.kr/index.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>http://www.chemizone.co.kr/blog.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,5 +73,17 @@
   <url>
     <loc>http://www.chemizone.co.kr/privacy.html</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-why-rust-forms.html</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-ai-chemical-industry.html</loc>
+    <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>

@@ -7,7 +7,7 @@
 
 색상·분산·내산성과 적용 소재를 함께 검토합니다.
 
-등록일: 2026-06-30
+등록일: 2026년 6월 30일
 
 [#울트라마린 블루](http://www.chemizone.co.kr/blog.html?tag=%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%A6%B0%20%EB%B8%94%EB%A3%A8)[#PB29](http://www.chemizone.co.kr/blog.html?tag=PB29)[#무기 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%AC%B4%EA%B8%B0%20%EC%95%88%EB%A3%8C)[#Nubiola](http://www.chemizone.co.kr/blog.html?tag=Nubiola)[#Nubix](http://www.chemizone.co.kr/blog.html?tag=Nubix)[#내산성 안료](http://www.chemizone.co.kr/blog.html?tag=%EB%82%B4%EC%82%B0%EC%84%B1%20%EC%95%88%EB%A3%8C)[#안료 분산](http://www.chemizone.co.kr/blog.html?tag=%EC%95%88%EB%A3%8C%20%EB%B6%84%EC%82%B0)[#플라스틱 착색](http://www.chemizone.co.kr/blog.html?tag=%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%20%EC%B0%A9%EC%83%89)
 

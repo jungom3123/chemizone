@@ -55,6 +55,11 @@ def save_draft(slug,title,published_at):
     return path
 
 
+def korean_date(value):
+    day=date.fromisoformat(value[:10])
+    return f'{day.year}년 {day.month}월 {day.day}일'
+
+
 def render_post(post,origin,template=None):
     url=urljoin(origin+'/',post['slug']+'.html')
     structured={
@@ -68,7 +73,7 @@ def render_post(post,origin,template=None):
         title=escape(post['title']),description=escape(post['description'],quote=True),
         keywords=escape(', '.join(post['keywords']),quote=True),canonical=escape(url,quote=True),
         slug=post['slug'],category=escape(post['category']),published_at=escape(post['publishedAt'],quote=True),
-        date_label=post['publishedAt'][:10],body_html=post['bodyHtml'],citations_html=post['citationsHtml'],
+        date_label=korean_date(post['publishedAt']),body_html=post['bodyHtml'],citations_html=post['citationsHtml'],
         related_products=related,structured_data=json.dumps(structured,ensure_ascii=False,indent=2).replace('<','\\u003c')
     )
     soup=BeautifulSoup(rendered,'html.parser')
@@ -107,7 +112,7 @@ def card(post,home=False):
     href=post['slug']+'.html'
     summary=(post['homeExcerpt'] or post['excerpt']) if home else post['excerpt']
     return f'''<article class="blog-card" data-tags="{escape(json.dumps(post['keywords'],ensure_ascii=False),quote=True)}" data-category="{escape(post['category'],quote=True)}"><div class="blog-card-body">
-<div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{post['publishedAt'][:10]}</time><span>{escape(post['category'])}</span></div>
+<div class="blog-meta"><time datetime="{escape(post['publishedAt'])}">{korean_date(post['publishedAt'])}</time><span>{escape(post['category'])}</span></div>
 <{tag} class="blog-title"><a href="{href}">{escape(post['title'])}</a></{tag}>
 <p class="blog-excerpt">{escape(summary)}</p>
 </div></article>'''

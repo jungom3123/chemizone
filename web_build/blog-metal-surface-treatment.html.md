@@ -7,7 +7,7 @@
 
 탈지·수세·피막·도장의 역할과 BIOCLE·BIOCOAT를 살펴봅니다.
 
-등록일: 2026-09-21
+등록일: 2026년 9월 21일
 
 [#금속 표면처리](http://www.chemizone.co.kr/blog.html?tag=%EA%B8%88%EC%86%8D%20%ED%91%9C%EB%A9%B4%EC%B2%98%EB%A6%AC)[#탈지 세정](http://www.chemizone.co.kr/blog.html?tag=%ED%83%88%EC%A7%80%20%EC%84%B8%EC%A0%95)[#화성피막](http://www.chemizone.co.kr/blog.html?tag=%ED%99%94%EC%84%B1%ED%94%BC%EB%A7%89)[#도장](http://www.chemizone.co.kr/blog.html?tag=%EB%8F%84%EC%9E%A5)[#BIOCLE](http://www.chemizone.co.kr/blog.html?tag=BIOCLE)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
 

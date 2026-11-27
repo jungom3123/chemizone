@@ -7,7 +7,7 @@
 
 사용 환경과 소재에 맞춰 Dipping·Spray·PCM 공정을 비교합니다.
 
-등록일: 2026-09-21
+등록일: 2026년 9월 21일
 
 [#코팅 방법](http://www.chemizone.co.kr/blog.html?tag=%EC%BD%94%ED%8C%85%20%EB%B0%A9%EB%B2%95)[#MCC](http://www.chemizone.co.kr/blog.html?tag=MCC)[#MCE](http://www.chemizone.co.kr/blog.html?tag=MCE)[#Dipping](http://www.chemizone.co.kr/blog.html?tag=Dipping)[#Spray](http://www.chemizone.co.kr/blog.html?tag=Spray)[#PCM](http://www.chemizone.co.kr/blog.html?tag=PCM)[#Roll coat](http://www.chemizone.co.kr/blog.html?tag=Roll%20coat)[#BIOCOAT](http://www.chemizone.co.kr/blog.html?tag=BIOCOAT)
 

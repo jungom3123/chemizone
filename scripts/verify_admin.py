@@ -134,7 +134,8 @@ def run():
                 final=request('/api/content')
                 assert final['posts']==initial['posts'] and final['products']==initial['products']
                 # All posts may be deleted; no stale detail/Markdown/sitemap entries remain.
-                for p in final['posts']:
+                # Delete posts that link to other posts first; the server refuses deletes that break links.
+                for p in sorted(final['posts'],key=lambda p:'href="blog-' not in p['bodyHtml']):
                     result=request('/api/posts/delete',{'revision':result['revision'],'id':p['slug']})
                 assert not list((root/'web_build').glob('blog-*.html'))
                 assert '등록된 글이 없습니다.' in request('/blog.html')

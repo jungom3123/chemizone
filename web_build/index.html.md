@@ -72,17 +72,17 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 물·산소·소금기로 녹의 원리를 풀고 집에서 막는 방법을 알아봅니다.
 
+2026년 11월 27일 안료 & 염료 분석
+
+### [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html)
+
+햇빛이 색을 지우는 원리와 안료·염료의 차이, 집에서 색 바램을 줄이는 방법을 알아봅니다.
+
 2026년 11월 27일 세척 및 방청 가이드
 
-### [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html)
+### [주전자의 하얀 물때는 무엇일까요?](http://www.chemizone.co.kr/blog-white-scale-deposits.html)
 
-계면활성제의 원리와 잘 닦이게 하는 네 가지 요소를 알아봅니다.
-
-2026년 11월 27일 화학산업 동향
-
-### [AI가 화학산업에 가져오는 변화](http://www.chemizone.co.kr/blog-ai-chemical-industry.html)
-
-소재 탐색·공정 운전·품질 관리의 공개 사례와 한계를 살펴봅니다.
+하얀 물때가 생기는 원리와 식초·구연산으로 없애는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

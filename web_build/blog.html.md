@@ -10,11 +10,71 @@
 
 물·산소·소금기로 녹의 원리를 풀고 집에서 막는 방법을 알아봅니다.
 
+2026년 11월 27일 안료 & 염료 분석
+
+## [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html)
+
+햇빛이 색을 지우는 원리와 안료·염료의 차이, 집에서 색 바램을 줄이는 방법을 알아봅니다.
+
+2026년 11월 27일 세척 및 방청 가이드
+
+## [주전자의 하얀 물때는 무엇일까요?](http://www.chemizone.co.kr/blog-white-scale-deposits.html)
+
+하얀 물때가 생기는 원리와 식초·구연산으로 없애는 방법을 알아봅니다.
+
+2026년 11월 27일 세척 및 방청 가이드
+
+## [방청 스프레이는 어떻게 물기를 밀어낼까요?](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html)
+
+젖은 공구의 물기를 밀어내는 방청 스프레이의 원리와 쓸 때 주의할 점을 알아봅니다.
+
+2026년 11월 27일 안료 & 염료 분석
+
+## [파란 물감은 왜 금보다 비쌌을까요?](http://www.chemizone.co.kr/blog-ultramarine-history.html)
+
+청금석 울트라마린이 비쌌던 이유와 합성 안료의 등장을 알아봅니다.
+
+2026년 11월 27일 이차전지 가이드
+
+## [휴대폰 배터리 수명은 왜 줄어들까요?](http://www.chemizone.co.kr/blog-phone-battery-lifespan.html)
+
+충전할수록 용량이 줄어드는 원리와 수명을 늘리는 충전 습관을 알아봅니다.
+
 2026년 11월 27일 세척 및 방청 가이드
 
 ## [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html)
 
 계면활성제의 원리와 잘 닦이게 하는 네 가지 요소를 알아봅니다.
+
+2026년 11월 27일 난연제 솔루션
+
+## [벽지에 붙은 방염 표시는 무슨 뜻일까요?](http://www.chemizone.co.kr/blog-flame-retardant-wallpaper.html)
+
+방염의 뜻과 기준, 방염 벽지를 써야 하는 곳을 알아봅니다.
+
+2026년 11월 27일 난연제 솔루션
+
+## [불에 잘 안 타는 플라스틱은 어떻게 만들까요?](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html)
+
+난연제가 불을 늦추는 네 가지 방법과 집에서 할 수 있는 일을 알아봅니다.
+
+2026년 11월 27일 세척 및 방청 가이드
+
+## [식기세척기 세제와 주방 세제는 뭐가 다를까요?](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html)
+
+거품이 적어야 하는 이유와 알칼리·효소·온도의 역할을 알아봅니다.
+
+2026년 11월 27일 이차전지 가이드
+
+## [겨울에는 왜 배터리가 빨리 닳을까요?](http://www.chemizone.co.kr/blog-battery-cold-weather.html)
+
+추위에 배터리가 약해지는 원리와 겨울철 휴대폰·전기차 사용 요령을 알아봅니다.
+
+2026년 11월 27일 코팅 기술 가이드
+
+## [에어컨에서 왜 쉰내가 날까요?](http://www.chemizone.co.kr/blog-aircon-smell.html)
+
+열교환기에 맺힌 물·먼지·곰팡이로 에어컨 냄새의 원리를 풀고 집에서 하는 관리를 알아봅니다.
 
 2026년 11월 27일 화학산업 동향
 

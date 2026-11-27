@@ -1,0 +1,32 @@
+# 케미존 기술 블로그 새 글 작성 의뢰
+
+작업 폴더: 케미존 홈페이지 프로젝트 루트(현재 폴더). `cd`를 붙이지 말고 현재 폴더에서 명령을 실행한다.
+당신의 역할은 **글 원본 JSON 1개 작성까지**다. 빌드·검증·커밋·배포는 하지 않는다.
+
+## 쓸 글
+- 파일: `content/blog/{{SLUG}}.json` (slug = 파일명)
+- 주제: {{TITLE}} (기존 글처럼 짧게 다듬어도 된다)
+- 메모: {{NOTES}}
+
+## 먼저 읽을 것
+- `content/blog/README.md`(필드 설명), `content/blog/post.schema.json`(추가 필드 금지)
+- 기존 글 `content/blog/blog-*.json` — 문체, HTML 구조(h2 소제목, p, table-scroll 비교표, citationsHtml 형식)를 그대로 따른다
+- `content/catalog/products.json`, `categories.json` — 관련 제품은 실제 존재하는 제품 ID만 쓴다
+
+## 독자와 방향
+- 독자는 화학 업계 사람이 아닌 일반인이다. 쉬운 말로, 실생활 예시로 시작한다.
+- 실생활의 궁금증을 실제로 해결한다(왜 그런지 + 집에서 할 수 있는 일).
+- 마무리는 "산업 현장에서는 이 원리를 이렇게 쓴다 → 관련 제품"으로 자연스럽게 잇는다. 과장 광고 문구는 쓰지 않는다. 케미존에 대해 사실이 아닌 내용을 지어내지 않는다.
+- 겹치는 기존 글이 있으면 원리 중심의 입문 글로 쓰고 끝에서 `<a href="blog-기존글.html">`로 안내한다.
+
+## 규칙
+- `draft`는 true, `publishedAt`은 "{{DATE}}".
+- category는 기존 글들의 값 중 맞는 것을 쓰고, 없으면 짧게 새로 정한다.
+- 작성자·기관 정보를 넣지 않는다. 출처에 내부 폴더·파일 경로를 쓰지 않는다.
+- 사실 주장(수치, 기관, 사례)은 실제로 확인한 공개 출처만 쓰고 본문 링크 + citationsHtml에 적는다. 확인 못 한 내용은 쓰지 않는다.
+- 제품 수치(농도·온도)는 products.json 값 그대로 쓴다.
+- 비교표는 `<div class="table-scroll" role="region" aria-label="..." tabindex="0">` 안에 넣는다.
+- 분량은 기존 글과 비슷하게. relatedProducts는 2~3개, href는 `products.html?category=...&subcategory=...&product=<실제ID>`(하위 분류가 없으면 subcategory 생략).
+
+## 끝나면
+`python -X utf8 -c "import json;json.load(open('content/blog/{{SLUG}}.json',encoding='utf-8'))"`로 JSON이 열리는지 확인하고, 제목·사용한 출처·관련 제품·원문 대조가 필요한 수치를 짧게 보고한 뒤 멈춘다.

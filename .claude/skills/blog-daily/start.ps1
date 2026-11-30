@@ -3,7 +3,8 @@
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $root = (Resolve-Path "$PSScriptRoot\..\..\..").Path
-$argv = '["claude","--permission-mode","auto"]'
+# Windows PowerShell 5.1 strips bare double quotes from native-command arguments, so escape them.
+$argv = '[\"claude\",\"--permission-mode\",\"auto\"]'
 try {
     $spaces = (herdr-app ls | Out-String | ConvertFrom-Json).spaces
     $space = $spaces | Where-Object name -eq '기술 블로그' | Select-Object -First 1

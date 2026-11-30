@@ -9,16 +9,19 @@ description: 케미존 기술 블로그의 새 주제 5개를 제안하고, 사�
 
 ## 1. 주제 5개 제안
 
-1. `content/blog/blog-*.json`의 title·keywords·excerpt를 모두 읽는다(초안 포함).
-2. 기존 글과 겹치지 않는 주제 5개를 만든다. 각 주제는 아래 세 기준을 모두 만족해야 한다.
+1. `content/blog/blog-*.json`의 title·keywords·excerpt를 모두 읽는다(초안 포함). 제안 기록 `production_artifacts/blog-daily/topics.md`가 있으면 함께 읽는다.
+2. 기존 글과도, 제안 기록에 있는 주제(상태와 관계없이)와도 겹치지 않는 주제 5개를 만든다. 각 주제는 아래 세 기준을 모두 만족해야 한다.
    - 화학 업계가 아닌 일반인이 궁금해서 검색할 만한가?
    - 실생활의 문제나 궁금증을 해결해 주는가?
    - 마무리가 케미존 실제 제품(`content/catalog/products.json`, `categories.json`)으로 이어지는가?
-3. 번호 목록으로 보여 준다: 제목 · 독자가 검색할 만한 질문 한 줄 · 연결할 제품 카테고리와 대표 제품 ID. 그리고 번호를 골라 달라고 묻고 멈춘다.
+3. 제안 기록에 5개를 덧붙인다. 파일이 없으면 `# 블로그 주제 제안 기록` 제목으로 만든다. 한 줄에 하나: `- YYYY-MM-DD | 제안 | 제목 | 연결 제품 ID`.
+4. 번호 목록으로 보여 준다: 제목 · 독자가 검색할 만한 질문 한 줄 · 연결할 제품 카테고리와 대표 제품 ID. 그리고 번호를 골라 달라고 묻고 멈춘다.
+
+제안 기록의 상태는 `제안` → `선택`(사용자가 고름) → `게시 <커밋 해시>`(푸시 완료) 순으로 그 줄만 고친다. 기록에 있는 주제를 사용자가 직접 지목하면 다시 써도 된다.
 
 ## 2. Fable에게 작성 맡기기 (사용자가 번호를 고른 뒤)
 
-1. 영문 slug를 정한다(`blog-` + 소문자·숫자·하이픈, 기존 파일과 겹치지 않게).
+1. 제안 기록에서 고른 주제의 상태를 `선택`으로 고친다. 영문 slug를 정한다(`blog-` + 소문자·숫자·하이픈, 기존 파일과 겹치지 않게).
 2. `.claude/skills/blog-daily/writer-brief.md`를 읽고 `{{TITLE}}`, `{{SLUG}}`, `{{DATE}}`(오늘, `YYYY-MM-DDT10:00:00+09:00`), `{{NOTES}}`(관련 기존 글, 제품 방향)를 채워 `production_artifacts/blog-daily/brief-{{SLUG}}.md`로 저장한다.
 3. 새 터미널에서 Fable 5.2를 시작한다.
    ```
@@ -42,5 +45,5 @@ description: 케미존 기술 블로그의 새 주제 5개를 제안하고, 사�
 3. `python scripts/build_site.py`로 실제 `web_build`에 반영한다.
 4. `python -m http.server`로 `web_build`를 띄우고 Playwright로 새 글을 390px·1440px에서 열어 가로 넘침·콘솔 오류가 없는지, 스크린샷이 기존 글과 같은 틀인지 확인한다.
 5. `CHANGELOG.md` 맨 위 오늘 날짜에 한 줄 추가.
-6. 커밋 하나: `feat: publish blog post on <주제 영문 요약>` (글 JSON, web_build 변경, CHANGELOG만). `git push origin main`.
+6. 커밋 하나: `feat: publish blog post on <주제 영문 요약>` (글 JSON, web_build 변경, CHANGELOG만). `git push origin main`. 제안 기록의 상태를 `게시 <커밋 해시>`로 고친다(기록 파일은 git 제외라 커밋하지 않는다).
 7. 보고: 글 제목, 커밋 해시, 검증 결과, 확인한 출처와 고친 문장. 운영 반영은 사용자가 직접 `npx netlify-cli deploy --prod --dir web_build`를 실행해야 한다고 알린다.

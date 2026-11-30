@@ -7,6 +7,11 @@ $root = (Resolve-Path "$PSScriptRoot\..\..\..").Path
 $argv = '[\"claude\",\"--permission-mode\",\"auto\"]'
 try {
     $spaces = (herdr-app ls | Out-String | ConvertFrom-Json).spaces
+    # Close earlier topic tabs unless their session is still working or waiting for an approval.
+    $oldTabs = $spaces.tabs | Where-Object {
+        $_.name -eq '블로그 주제' -and -not ($_.terminals | Where-Object { $_.status -in 'working', 'blocked' })
+    }
+    foreach ($tab in $oldTabs) { herdr-app do tab.close --id $tab.id --confirmed true | Out-Null }
     $space = $spaces | Where-Object name -eq '기술 블로그' | Select-Object -First 1
     $tabArgs = @('do', 'tab.new', '--name', '블로그 주제', '--folder', $root, '--argv', $argv, '--task', '/blog-daily', '--focus', 'false')
     if ($space) { $tabArgs += @('--space', $space.id) }

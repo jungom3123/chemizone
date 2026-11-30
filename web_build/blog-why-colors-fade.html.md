@@ -31,6 +31,10 @@
 
 물건의 색은 그 안에 든 착색제 분자가 만듭니다. [위키백과의 내광성(Lightfastness) 항목](https://en.wikipedia.org/wiki/Lightfastness)은 분자에서 색을 담당하는 부분을 발색단이라고 부르며, 빛이 착색제의 화학 결합을 바꾸거나 끊을 수 있다고 설명합니다. 결합이 끊기면 그 분자는 더 이상 원래 색을 내지 못합니다. 이런 분자가 하나둘 늘어나면서 우리 눈에는 색이 옅어지는 것으로 보입니다.
 
+![페인트가 벗겨지고 색이 바랜 가게 간판](http://www.chemizone.co.kr/assets/blog/blog-why-colors-fade-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/rustic-abandoned-video-audio-studio-frontage-33611095/)
+
 햇빛 가운데 특히 자외선이 문제입니다. 같은 항목은 자외선의 높은 에너지가 색 바램을 빠르게 한다고 설명합니다. 자외선은 눈에 보이지 않지만 분자의 결합을 끊을 만큼 에너지가 큽니다.
 
 다만 자외선만 막으면 된다는 뜻은 아닙니다. 캐나다 보존연구소(CCI)의 [빛·자외선·적외선 안내](https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html)는 눈에 보이는 빛도 색을 바래게 하며, 자외선이 색 바램에서 차지하는 몫은 보통 절반에 못 미치고 흔히 10분의 1 정도라고 설명합니다. 자외선의 몫이 커지는 것은 빛에 잘 견디는 색의 경우입니다. 같은 자료는 자외선이 재료를 누렇게 만들고 약하게 한다고도 설명합니다. 결국 색을 지키려면 자외선과 밝은 빛을 함께 줄여야 합니다.
@@ -60,6 +64,10 @@
 ## 4. 집에서 색 바램을 줄이는 방법
 
 CCI 자료에 따르면 빛에 의한 손상 속도는 빛의 세기에 비례하고, 받은 빛의 총량은 세기와 시간을 곱한 값입니다. 따라서 할 일은 두 가지입니다. 빛을 약하게 하고, 빛을 받는 시간을 줄이는 것입니다.
+
+![햇볕 아래 빨랫줄에 널린 옷](http://www.chemizone.co.kr/assets/blog/blog-why-colors-fade-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/towels-hanging-on-a-clothesline-10156021/)
 
 - **색이 있는 옷은 그늘에서 말립니다:** 영국 소비자 단체 Which?의 [여름 세탁 안내](https://www.which.co.uk/news/article/summer-laundry-hacks-for-fresher-brighter-clothes-a68OH1a5ihLf)는 햇빛이 어두운 옷감과 데님의 색을 바래게 할 수 있으므로 그늘에서, 어려우면 실내 건조대에서 말리라고 권합니다.
 

@@ -33,6 +33,10 @@
 
 APP는 Ammonium Polyphosphate의 약자로 인을 포함하는 난연 소재입니다. 팽창형 난연 배합에서는 가열 시 탄화 반응을 돕는 산 공급원으로 활용됩니다. 탄소 공급원, 발포 성분과 바인더가 적절히 조합되면 표면에 팽창한 탄화층을 형성하여 내부로 전달되는 열을 줄이는 방향으로 작용합니다.
 
+![여러 색으로 착색된 플라스틱 펠릿](http://www.chemizone.co.kr/assets/blog/blog-flame-retardants-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/colorful-plastic-pellets-on-white-background-38741337/)
+
 [Clariant의 Exolit AP 422 기술 자료](https://www.clariant.com/en/Solutions/Products/2014/03/18/16/31/Exolit-AP-422)도 APP를 팽창형 도료의 산 공급원으로 설명하며, 탄소 공급원·발포제·바인더를 함께 제시합니다. 이는 APP 하나가 모든 수지에서 동일한 보호층을 만든다는 뜻이 아닙니다. 수지의 탄화 특성과 다른 성분의 조합을 검토해야 하며, 외부 제조사의 특정 배합 성능을 다른 APP 제품에 그대로 적용할 수도 없습니다.
 
 APP를 선정할 때는 등급별 인 함량, 입도와 수용성 등을 확인합니다. 분말이 액상 배합에 들어가는지, 용융 수지에 들어가는지에 따라 분산과 가공 관리의 관점이 달라집니다. 입도가 작다는 이유만으로 난연성이나 기계적 물성이 항상 좋아진다고 판단하지 말고, 실제 혼련 조건에서 평가해야 합니다.
@@ -60,6 +64,10 @@ MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루
 ## 4. 난연 시험 결과는 시편과 조건을 포함해 읽는다
 
 [UL Solutions의 플라스틱 연소 시험 안내](https://www.ul.com/services/combustion-fire-tests-plastics)는 수평·수직 시험의 차이와 연소 시간, 적하물의 착화 여부 등 평가 항목을 설명합니다. 난연 등급을 비교할 때는 시험 방법과 시편 두께, 상태 조절 조건을 함께 확인해야 합니다. 다른 두께에서 얻은 결과를 얇은 부품에 그대로 적용하거나 원료 자체의 성능표처럼 읽으면 잘못된 선정으로 이어질 수 있습니다.
+
+![실험실에서 버너 불꽃 위에 시험관을 대는 손](http://www.chemizone.co.kr/assets/blog/blog-flame-retardants-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/scientist-mixing-liquid-in-vial-8851788/)
 
 개발 단계에서는 요구 등급과 함께 인장·충격 성능, 유동성, 외관의 허용 범위도 정리합니다. 난연제의 양만 계속 늘리는 방식으로 접근하기보다, 가공 온도와 체류 시간, 원료 건조, 분산 상태를 기록하며 배합을 비교하는 편이 원인을 파악하기 쉽습니다. 비브롬이라는 분류만으로 전체 배합의 환경성·안전성이나 사용 적합성이 결정되는 것도 아닙니다.
 

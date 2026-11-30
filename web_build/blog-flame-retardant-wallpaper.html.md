@@ -31,6 +31,10 @@
 
 방염의 기준은 [소방시설 설치 및 관리에 관한 법률 시행령](https://www.law.go.kr/법령/소방시설설치및관리에관한법률시행령) 제31조에 적혀 있습니다. 기준을 보면 방염이 무엇을 약속하는지 알 수 있습니다. 시험에서는 재료에 버너 불꽃을 댔다가 떼고, 그 뒤에 불이 얼마나 빨리 꺼지는지와 얼마나 넓게 탔는지를 봅니다. 타지 않을 것을 요구하는 기준이 아닙니다.
 
+![상자 안에 말려 세워 둔 여러 무늬의 벽지 두루마리](http://www.chemizone.co.kr/assets/blog/blog-flame-retardant-wallpaper-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/assorted-color-rolled-paper-beside-white-textile-1037776/)
+
 | 보는 항목 | 시행령의 기준 | 쉬운 풀이 |
 | --- | --- | --- |
 | 불꽃이 남는 시간 | 버너 불꽃을 뗀 뒤 불꽃을 올리며 타는 상태가 20초 이내에 그칠 것 | 불을 치우면 불꽃이 곧 꺼져야 함 |
@@ -50,6 +54,10 @@
 ## 3. 어떤 곳에서 방염 벽지를 써야 할까요?
 
 같은 시행령 제30조는 방염 성능이 있는 실내장식물을 써야 하는 시설을 정해 두었습니다. 사람이 많이 모이거나, 불이 났을 때 스스로 대피하기 어려운 사람이 머무는 곳이 중심입니다.
+
+![테이블과 의자가 놓인 식당 실내](http://www.chemizone.co.kr/assets/blog/blog-flame-retardant-wallpaper-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/interior-of-restaurant-10135116/)
 
 - 근린생활시설 중 의원·치과의원·한의원·조산원·산후조리원·체력단련장·공연장·종교집회장
 

@@ -39,6 +39,10 @@
 
 물건이 햇빛을 튕겨 내는 비율을 **햇빛 반사율**이라고 합니다. 0이면 모두 받아들이고 1이면 모두 튕겨 낸다는 뜻입니다. 튕겨 내지 못한 햇빛은 물건에 흡수되어 열로 바뀝니다.
 
+![햇빛을 정면으로 받고 서 있는 검은색 승용차](http://www.chemizone.co.kr/assets/blog/blog-black-car-summer-heat-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/modern-black-car-in-forest-10982211/)
+
 미국 로런스 버클리 국립연구소(LBNL) 열섬 연구 그룹의 [자동차 색 연구 소개](https://heatisland.lbl.gov/news/11089/cool-colors-for-cars-could-improve-fuel-economy-reduce-emissions)에 따르면 실험에 쓴 검은 차 차체의 햇빛 반사율은 0.05, 은색 차는 0.58이었습니다. 검은 차는 받은 햇빛의 5%만 튕겨 내고 나머지를 받아들인 것입니다. 같은 자료는 흰색, 은색 같은 밝은 색이 햇빛의 약 60%를 반사해 가장 시원하다고 설명합니다.
 
 검은색 페인트와 플라스틱에 널리 쓰이는 안료는 카본 블랙입니다. [위키백과의 카본 블랙(Carbon black) 항목](https://en.wikipedia.org/wiki/Carbon_black)은 카본 블랙이 플라스틱, 페인트, 잉크의 안료로 쓰이며, 가시광 영역에서 빛을 거의 반사하지 않아 검게 보인다고 설명합니다.
@@ -67,6 +71,10 @@ LBNL 자료는 이런 색을 쿨 컬러(cool colors)라고 부릅니다. 같은 
 ## 5. 차를 덜 뜨겁게 하는 방법
 
 이미 타고 있는 차의 색은 바꾸기 어렵습니다. 대신 차가 받는 햇빛을 줄이고, 쌓인 열을 빨리 내보내면 됩니다. 미국 에너지부와 환경보호청이 운영하는 fueleconomy.gov의 [더운 날씨 연비 안내](https://fueleconomy.gov/feg/hotweather.shtml)는 다음과 같이 권합니다.
+
+![앞유리로 햇빛이 쏟아져 들어오는 자동차 안](http://www.chemizone.co.kr/assets/blog/blog-black-car-summer-heat-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/person-in-a-vehicle-with-legs-stretched-on-the-dashboard-2847037/)
 
 - **그늘에 세우거나 햇빛 가리개를 씁니다:** 같은 안내는 그늘에 주차하거나 햇빛 가리개를 쓰면 실내가 덜 뜨거워진다고 설명합니다. 앞에서 본 것처럼 유리창으로 들어오는 햇빛이 실내를 데우므로, 앞 유리를 가리는 것만으로도 도움이 됩니다.
 

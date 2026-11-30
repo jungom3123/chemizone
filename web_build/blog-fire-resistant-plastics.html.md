@@ -31,6 +31,10 @@
 
 플라스틱 덩어리 자체가 바로 불꽃이 되는 것은 아닙니다. 열을 받으면 플라스틱이 분해되면서 불에 타는 기체가 나오고, 이 기체가 공기 중의 산소와 만나 불꽃을 만듭니다. 불꽃의 열은 다시 아래쪽 플라스틱을 분해합니다. 열, 타는 기체, 산소가 고리처럼 이어져 불이 계속되는 것입니다.
 
+![어둠 속에서 타오르는 불꽃](http://www.chemizone.co.kr/assets/blog/blog-fire-resistant-plastics-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-photo-of-flames-9667194/)
+
 따라서 불을 늦추려면 이 고리의 한 곳을 약하게 만들면 됩니다. 난연제가 하는 일이 바로 이것입니다.
 
 ## 2. 난연제가 불을 늦추는 네 가지 방법
@@ -71,6 +75,10 @@
 ## 5. 산업 현장에서는 이 원리를 이렇게 씁니다
 
 가전 케이스, 전선 피복, 자동차 부품을 만드는 현장에서는 플라스틱의 종류와 가공 온도에 맞춰 난연제를 고릅니다. 케미존 카탈로그의 난연제도 위의 원리로 나누어 볼 수 있습니다.
+
+![피복을 벗긴 끝으로 구리 가닥이 보이는 전선](http://www.chemizone.co.kr/assets/blog/blog-fire-resistant-plastics-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/copper-wire-28286038/)
 
 [수산화알루미늄](http://www.chemizone.co.kr/products.html?category=flame&product=수산화알루미늄-aluminum-hydroxide)은 앞에서 본 것처럼 열을 흡수하고 수증기를 내놓는 소재입니다. 카탈로그 사양은 Al(OH)₃ 함량 99.8% 이상, 평균 입도 8㎛ 이하의 백색 분말입니다.
 

@@ -33,11 +33,19 @@
 
 손 설거지에서는 수세미로 문지르는 힘이 때를 떼어 냅니다. 식기세척기에는 수세미가 없습니다. 회전하는 분사 날개가 세제 푼 물을 그릇에 세게 뿌리고, 그 물을 다시 모아 계속 돌려 씁니다. 때를 떼는 힘이 물줄기에서 나오는 셈입니다.
 
+![문을 열어 둔 식기세척기의 빈 식기 바구니](http://www.chemizone.co.kr/assets/blog/blog-dishwasher-vs-dish-soap-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/empty-dishwasher-3829549/)
+
 세제가 기름때를 물에 풀어 주는 기본 원리는 두 경우 모두 같습니다. 이 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서 자세히 다루었으니, 여기서는 두 세제가 갈라지는 지점만 보겠습니다.
 
 ## 2. 식기세척기에서는 거품이 방해가 됩니다
 
 주방 세제는 거품이 풍성하게 나도록 만들어집니다. 손 설거지에서는 문제가 없지만, 물을 세게 뿌리고 순환시키는 기계 안에서는 거품이 순식간에 불어납니다. 주택 관리 매체 This Old House는 [식기세척기 세제 해설](https://www.thisoldhouse.com/plumbing/why-dishwasher-soap-matters)에서 주방 세제를 넣었을 때의 가장 큰 문제로 지나친 거품을 꼽고, 거품이 많으면 물과 세제가 고르게 퍼지지 못해 그릇이 덜 닦인다고 설명합니다. 거품과 물이 문틈으로 새어 바닥에 흐르고, 반복되면 센서·밸브·분사 날개에 문제가 생길 수 있다고도 적고 있습니다.
+
+![거품이 묻은 수세미를 흐르는 물 아래에서 든 손](http://www.chemizone.co.kr/assets/blog/blog-dishwasher-vs-dish-soap-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/woman-holding-an-eco-friendly-dish-sponge-5237879/)
 
 그래서 식기세척기 세제는 거품이 적게 나도록 만듭니다. 같은 글은 식기세척기 세제가 거품이 적어 분사 날개가 제대로 작동할 수 있다고 설명합니다. [위키백과의 식기세척기 세제 항목](https://en.wikipedia.org/wiki/Dishwasher_detergent)도 거품이 세척 작용을 방해하고 수위 센서 작동에 영향을 줄 수 있어, 거품을 억제하는 성분을 넣기도 한다고 소개합니다.
 

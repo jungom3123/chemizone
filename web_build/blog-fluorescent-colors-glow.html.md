@@ -31,6 +31,10 @@
 
 보통 물건의 색은 받은 빛 가운데 일부만 반사해서 생깁니다. 노란 종이는 노란빛을 반사하고 나머지는 흡수합니다. 그래서 보통 색은 받은 빛보다 밝아질 수 없습니다.
 
+![여러 색의 형광펜과 수첩](http://www.chemizone.co.kr/assets/blog/blog-fluorescent-colors-glow-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/open-notebook-beside-highlighters-6192516/)
+
 형광 물질은 한 단계가 더 있습니다. [위키백과의 형광(Fluorescence) 항목](https://en.wikipedia.org/wiki/Fluorescence)에 따르면 형광은 분자가 빛을 흡수해 에너지가 높은 상태가 되었다가 낮은 상태로 돌아오면서 빛을 내는 현상이고, 이때 나오는 빛은 흡수한 빛보다 파장이 깁니다. 흡수하는 빛이 사람 눈에 보이지 않는 자외선이고 나오는 빛이 눈에 보이는 빛일 수 있습니다. 같은 항목은 자외선뿐 아니라 파장이 더 짧은 빛이면 형광을 일으킬 수 있다고 설명합니다. 파란빛을 받아 노란빛을 내는 식입니다.
 
 그래서 형광 노랑은 원래 반사하던 노란빛에 자외선과 파란빛을 바꿔 만든 노란빛을 더해 내보냅니다. 같은 항목은 이 때문에 형광 물질의 색이 반사만으로 낼 수 있는 것보다 더 밝아 보일 수 있다고 설명합니다. 형광펜이 대표적입니다. [위키백과의 형광펜(Highlighter) 항목](https://en.wikipedia.org/wiki/Highlighter)에 따르면 형광펜은 투명한 형광 잉크를 채운 펜이고, 형광 물질이 들어 있어 블랙라이트(자외선 등) 아래에서 빛납니다.
@@ -38,6 +42,10 @@
 ## 2. 야광, 반사띠와는 무엇이 다를까요?
 
 형광과 자주 헷갈리는 것이 야광입니다. 어두운 방에서 빛나는 별 스티커나 시계 문자판은 야광(축광)이고, 과학에서는 인광이라고 부릅니다. [위키백과의 인광(Phosphorescence) 항목](https://en.wikipedia.org/wiki/Phosphorescence)에 따르면 형광 물질은 빛이 사라지면 10억분의 1초 단위의 짧은 시간 안에 빛을 멈추지만, 야광 물질은 흡수한 에너지를 오래 걸쳐 내보냅니다. 같은 항목은 생활 속 야광 제품이 밝은 빛을 받은 뒤 짧게는 몇 분, 길게는 몇 시간 동안 빛나다가 서서히 어두워진다고 설명합니다.
+
+![보관대에 걸린 주황색 반사띠 안전 조끼와 안전모](http://www.chemizone.co.kr/assets/blog/blog-fluorescent-colors-glow-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/orange-safety-vests-and-blue-helmets-hanging-34442873/)
 
 안전 조끼에는 형광 천 위에 은색 띠가 붙어 있습니다. 이 띠는 형광도 야광도 아닌 재귀반사 소재입니다. 캐나다 산업안전보건센터(CCOHS)의 [고시인성 안전복 안내](https://www.ccohs.ca/oshanswers/prevention/ppe/high_visibility.html)에 따르면 재귀반사 소재는 빛을 그 빛이 온 방향으로 되돌려 보내므로, 전조등을 비춘 운전자에게 밝게 보입니다.
 

@@ -38,3 +38,65 @@
 - 파비콘: 브랜드 레드 `#C4312D` 바탕에 흰색 C 모양을 그린 임시 마크. 공식 심볼이 정해지면 교체한다. 배포 파일은 `web_build/favicon.ico`(16·32·48px), `web_build/assets/favicon.svg`, `web_build/assets/apple-touch-icon.png`(180×180, 투명 없음).
 - 링크 미리보기(OG): `web_build/assets/og-image.jpg`(1200×630). 홈 대표 사진 `chemizone-building-1200.webp`(1200×675)에서 위 15px·아래 30px만 잘라 비율을 맞췄다. 색상 변경·합성 없음.
 - 생성기(`scripts/build_llm_resources.py`)가 공개 13페이지 모두에 아이콘 링크와 `og:*`·`twitter:card` 태그를 넣는다. 제목·설명은 페이지의 `<title>`과 검색 설명을 쓰며, 홈은 템플릿의 기존 OG 문구를 유지한다. 이미지 절대 주소는 빌드 기준 주소를 따른다.
+
+## 기술 블로그 사진
+
+확인일: 2026-11-30
+
+- 글 24편에 글마다 2장, 모두 48장을 넣었다. 전부 [Pexels](https://www.pexels.com/license/)에서 받았다.
+- 라이선스: Pexels License. 상업적 사용 가능, 출처 표기 의무 없음, 수정 가능. 금지 사항은 사진 속 사람·브랜드가 우리 제품을 보증하는 것처럼 쓰기, 원본 그대로 판매·재배포, 상표로 쓰기다. 그래서 얼굴이 크게 나오거나 상표가 보이는 사진은 고르지 않았다.
+- 함께 검토한 사이트: pxhere·Little Visuals(CC0), Pixabay·Unsplash(상업적 사용 가능, 단 Pixabay는 자동 수집 금지, Unsplash는 공식 API 외 자동 수집 금지), picjumbo(무료 사진 상업적 사용 가능, 핫링크 금지). morguefile은 라이선스 페이지가 접속을 거부(403)해 규정을 확인하지 못해 쓰지 않았다.
+- 처리: 가운데를 기준으로 3:2로 자르고 1200×800 WebP(품질 78)로 줄였다. 색상 변경·합성 없음.
+- 배포 위치: `web_build/assets/blog/<글 주소>-<번호>.webp`. 원본 글(`content/blog/*.json`)의 `bodyHtml`에 `<figure>`로 넣고, 캡션에 "사진: Pexels"와 원본 사진 링크를 단다.
+- 사용 범위: 글 내용을 돕는 참고 사진이다. 케미존 제품·시설·시험 현장 사진으로 표현하지 않는다.
+
+| 파일 | 원본 |
+| --- | --- |
+| `blog-ai-chemical-industry-1.webp` | https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940509/ |
+| `blog-ai-chemical-industry-2.webp` | https://www.pexels.com/photo/industrial-refinery-at-twilight-in-rotterdam-32399141/ |
+| `blog-aircon-smell-1.webp` | https://www.pexels.com/photo/wall-mounted-air-conditioner-in-modern-interior-38788452/ |
+| `blog-aircon-smell-2.webp` | https://www.pexels.com/photo/man-hand-holding-remote-16695385/ |
+| `blog-battery-cold-weather-1.webp` | https://www.pexels.com/photo/a-person-holding-a-mobile-phone-while-taking-picture-13092014/ |
+| `blog-battery-cold-weather-2.webp` | https://www.pexels.com/photo/close-up-of-a-the-process-of-charging-an-electric-car-10800215/ |
+| `blog-black-car-summer-heat-1.webp` | https://www.pexels.com/photo/modern-black-car-in-forest-10982211/ |
+| `blog-black-car-summer-heat-2.webp` | https://www.pexels.com/photo/person-in-a-vehicle-with-legs-stretched-on-the-dashboard-2847037/ |
+| `blog-coating-methods-1.webp` | https://www.pexels.com/photo/a-man-painting-the-metal-5657435/ |
+| `blog-coating-methods-2.webp` | https://www.pexels.com/photo/industrial-metal-rolls-in-a-factory-setting-37598393/ |
+| `blog-coating-performance-1.webp` | https://www.pexels.com/photo/water-droplets-on-a-black-surface-11540169/ |
+| `blog-coating-performance-2.webp` | https://www.pexels.com/photo/air-conditioning-unit-on-residential-wall-41253532/ |
+| `blog-dishwasher-vs-dish-soap-1.webp` | https://www.pexels.com/photo/empty-dishwasher-3829549/ |
+| `blog-dishwasher-vs-dish-soap-2.webp` | https://www.pexels.com/photo/woman-holding-an-eco-friendly-dish-sponge-5237879/ |
+| `blog-fire-resistant-plastics-1.webp` | https://www.pexels.com/photo/close-up-photo-of-flames-9667194/ |
+| `blog-fire-resistant-plastics-2.webp` | https://www.pexels.com/photo/copper-wire-28286038/ |
+| `blog-flame-retardant-wallpaper-1.webp` | https://www.pexels.com/photo/assorted-color-rolled-paper-beside-white-textile-1037776/ |
+| `blog-flame-retardant-wallpaper-2.webp` | https://www.pexels.com/photo/interior-of-restaurant-10135116/ |
+| `blog-flame-retardants-1.webp` | https://www.pexels.com/photo/colorful-plastic-pellets-on-white-background-38741337/ |
+| `blog-flame-retardants-2.webp` | https://www.pexels.com/photo/scientist-mixing-liquid-in-vial-8851788/ |
+| `blog-fluorescent-colors-glow-1.webp` | https://www.pexels.com/photo/open-notebook-beside-highlighters-6192516/ |
+| `blog-fluorescent-colors-glow-2.webp` | https://www.pexels.com/photo/orange-safety-vests-and-blue-helmets-hanging-34442873/ |
+| `blog-how-cleaners-remove-dirt-1.webp` | https://www.pexels.com/photo/abstract-close-up-of-oil-and-water-bubbles-33967141/ |
+| `blog-how-cleaners-remove-dirt-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/ |
+| `blog-industrial-cleaners-1.webp` | https://www.pexels.com/photo/close-up-of-precision-machined-metal-parts-28752153/ |
+| `blog-industrial-cleaners-2.webp` | https://www.pexels.com/photo/a-person-wiping-a-part-of-a-metal-engine-7565174/ |
+| `blog-metal-surface-treatment-1.webp` | https://www.pexels.com/photo/industrial-factory-floor-with-machinery-31352672/ |
+| `blog-metal-surface-treatment-2.webp` | https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/ |
+| `blog-phone-battery-lifespan-1.webp` | https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/ |
+| `blog-phone-battery-lifespan-2.webp` | https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/ |
+| `blog-power-bank-swelling-1.webp` | https://www.pexels.com/photo/modern-power-bank-and-multi-connector-cable-on-grey-surface-34338614/ |
+| `blog-power-bank-swelling-2.webp` | https://www.pexels.com/photo/collection-of-batteries-in-a-box-on-blue-background-38040016/ |
+| `blog-rust-preventive-oils-1.webp` | https://www.pexels.com/photo/full-shot-of-rusty-screws-5571776/ |
+| `blog-rust-preventive-oils-2.webp` | https://www.pexels.com/photo/close-up-view-of-auto-mechanical-gears-7568428/ |
+| `blog-toy-pigment-heavy-metals-1.webp` | https://www.pexels.com/photo/plastic-toy-guns-5257434/ |
+| `blog-toy-pigment-heavy-metals-2.webp` | https://www.pexels.com/photo/girl-holding-a-toy-7296459/ |
+| `blog-ultramarine-history-1.webp` | https://www.pexels.com/photo/polished-lapis-lazuli-stone-on-white-background-37942952/ |
+| `blog-ultramarine-history-2.webp` | https://www.pexels.com/photo/vibrant-frescoes-in-a-historic-roman-chapel-35708935/ |
+| `blog-ultramarine-pigments-1.webp` | https://www.pexels.com/photo/different-colors-of-holi-powder-7176723/ |
+| `blog-ultramarine-pigments-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-person-mixing-a-blue-paint-7256447/ |
+| `blog-water-displacing-rust-spray-1.webp` | https://www.pexels.com/photo/close-up-shot-of-water-droplets-on-a-gold-surface-9821737/ |
+| `blog-water-displacing-rust-spray-2.webp` | https://www.pexels.com/photo/hands-cleaning-bicycle-gears-with-cloth-outdoors-38597828/ |
+| `blog-white-scale-deposits-1.webp` | https://www.pexels.com/photo/electric-glass-kettle-with-water-10965749/ |
+| `blog-white-scale-deposits-2.webp` | https://www.pexels.com/photo/industrial-architecture-of-zollverein-in-essen-30321822/ |
+| `blog-why-colors-fade-1.webp` | https://www.pexels.com/photo/rustic-abandoned-video-audio-studio-frontage-33611095/ |
+| `blog-why-colors-fade-2.webp` | https://www.pexels.com/photo/towels-hanging-on-a-clothesline-10156021/ |
+| `blog-why-rust-forms-1.webp` | https://www.pexels.com/photo/brown-chains-114108/ |
+| `blog-why-rust-forms-2.webp` | https://www.pexels.com/photo/decaying-boat-moored-in-harbor-15766626/ |

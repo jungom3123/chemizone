@@ -35,9 +35,17 @@
 
 옛 울트라마린의 원료는 청금석(라피스 라줄리)이라는 푸른 돌입니다. 색채 자료를 모은 [WebExhibits의 울트라마린 개요](https://www.webexhibits.org/pigments/indiv/overview/ultramarine.html)에 따르면 청금석은 아프가니스탄 코크차 계곡에서 수백 년 동안 캐 왔고, 이 광산은 지금도 쓰입니다. 유럽 사람들은 이 돌을 갈아 만든 비싼 가루를 울트라마린이라고 불렀습니다. 라틴어로 ‘바다 너머’라는 뜻입니다. 멀리서 배를 타고 온 색이라는 이름인 셈입니다.
 
+![짙은 파란색에 금빛 무늬가 섞인 청금석 원석](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-history-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/polished-lapis-lazuli-stone-on-white-background-37942952/)
+
 ## 2. 왜 금보다 비쌌을까요?
 
 이유는 두 가지입니다. 원료가 먼 곳에서 왔고, 돌에서 파란색만 골라내는 일이 까다로웠습니다. 같은 자료의 [역사 편](https://www.webexhibits.org/pigments/indiv/history/ultramarine.html)은 이 안료가 베네치아를 거쳐 유럽에 들어왔고, 르네상스 시대에는 금보다 비쌌다고 설명합니다.
+
+![파란색이 많이 쓰인 르네상스 시대 천장 벽화](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-history-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/vibrant-frescoes-in-a-historic-roman-chapel-35708935/)
 
 청금석을 곱게 간다고 바로 선명한 파란 가루가 되지는 않습니다. [제조법 편](https://www.webexhibits.org/pigments/indiv/recipe/ultramarine.html)에 따르면 간 돌가루를 밀랍과 섞어 반죽한 뒤 묽은 잿물 속에서 주물러야 파란 결정이 먼저 씻겨 나옵니다. 사람 손이 많이 가는 작업이었습니다.
 

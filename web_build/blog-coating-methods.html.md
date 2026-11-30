@@ -56,11 +56,19 @@ Dipping은 부품을 코팅액에 담갔다가 꺼내 표면에 액막을 형성
 
 Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니다. 노즐과 부품 사이의 거리, 분사 각도, 이동 속도와 패턴의 겹침이 균일성에 영향을 줍니다. [Nordson의 스프레이 건 설명서](https://emanuals.nordson.com/finishing/files/Cont-Liq/1601053.pdf)도 건의 자세와 일정한 이동이 균일한 도포에 중요하다고 설명합니다. 설명서의 장비별 설정값을 다른 노즐이나 약제에 그대로 적용하지 말고 해당 시스템의 조건을 확인해야 합니다.
 
+![보호복을 입은 작업자가 철골 부재에 도료를 분사하는 모습](http://www.chemizone.co.kr/assets/blog/blog-coating-methods-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/a-man-painting-the-metal-5657435/)
+
 분사 방식은 필요한 부위를 향해 도포 경로를 설정할 수 있지만, 형상이 복잡할수록 직접 분사되지 않는 면의 상태를 확인해야 합니다. 시제품 검증에서는 정면 외관뿐 아니라 측면·후면·핀 사이도 관찰하고, 도포 제외 부위의 마스킹과 비산액 관리까지 공정에 포함합니다. 분사량을 늘리는 조정만으로 미도포 부위가 해결되는지 먼저 실물에서 확인하는 편이 좋습니다.
 
 ## 4. PCM과 Roll coat: 성형 전에 코팅하는 생산 흐름
 
 **PCM(Pre-Coated Metal)은 금속 원판에 미리 코팅한 뒤 필요한 형상으로 가공하는 선도장 금속**을 뜻합니다. 연속 코일 코팅은 이를 생산하는 대표적인 흐름입니다. [미국 코일코팅협회 NCCA의 공정 설명](https://www.coilcoating.org/process)에서는 코일을 풀어 세정·전처리하고, 프라이머 도포·경화와 상도 도포·경화를 거쳐 다시 감는 과정을 제시합니다.
+
+![공장 바닥에 줄지어 놓인 강판 코일](http://www.chemizone.co.kr/assets/blog/blog-coating-methods-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/industrial-metal-rolls-in-a-factory-setting-37598393/)
 
 이때 **Roll coat는 롤을 통해 코팅액을 소재에 전달하는 도포 방법**입니다. PCM이 “언제 코팅하는가”를 설명한다면 Roll coat는 “어떻게 바르는가”를 설명합니다. 두 용어를 동의어로 쓰기보다 생산 단계와 도포 방식을 각각 명시하는 것이 설비·약제 사양을 협의하기에 좋습니다.
 

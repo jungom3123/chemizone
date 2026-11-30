@@ -35,6 +35,10 @@
 
 **울트라마린 블루의 색 지수명은 C.I. Pigment Blue 29, 줄여서 PB29**입니다. [Vibrantz의 무기 안료 설명](https://vibrantz.com/expertise-and-solutions/organic-and-inorganic-pigments/inorganic-pigments)에서는 이를 나트륨 알루미노설포실리케이트 계열로 소개합니다. 알루미늄·실리콘·산소가 이루는 입체적인 골격 안에 황을 포함한 발색종이 자리 잡는 구조입니다.
 
+![그릇에 담긴 파란색과 여러 색의 안료 가루](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-pigments-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/different-colors-of-holi-powder-7176723/)
+
 그중 청색 발색에 중요한 것은 **삼황 라디칼 음이온(S3 •− )**입니다. [Chivers와 Elder의 화학 리뷰](https://pubs.rsc.org/en/content/articlehtml/2013/cs/c3cs60119f)는 이 발색종이 울트라마린의 결정 골격 안에 갇혀 청색을 나타낸다고 설명합니다. 쉽게 말해, 결정의 틀과 그 안의 황 발색종이 함께 안료의 색을 만들어 냅니다. 따라서 울트라마린을 단순히 파란 분말로 보기보다 구조와 환경에 영향을 받는 착색 재료로 이해할 필요가 있습니다.
 
 ## 2. 색조와 착색력: 진한 색과 원하는 색을 구분한다
@@ -46,6 +50,10 @@
 ## 3. 분산: 안료를 넣는 것과 고르게 퍼뜨리는 것은 다르다
 
 분산은 안료 입자가 배합 안에 고르게 퍼지도록 하는 과정입니다. 덩어리나 색점이 남으면 목표 색을 맞추기 어려워지고, 얇은 필름이나 매끈한 도막에서는 외관 차이가 쉽게 드러날 수 있습니다. 분산성은 안료뿐 아니라 사용하는 수지나 바인더, 분산제, 혼련 설비와 작업 조건까지 포함해 평가해야 합니다.
+
+![장갑을 낀 손으로 컵 속 파란 안료를 섞는 모습](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-pigments-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-shot-of-a-person-mixing-a-blue-paint-7256447/)
 
 체 잔류물은 정해진 체를 통과하지 못한 성분의 양을 확인하는 지표입니다. 평균 입도나 실제 배합의 분산성을 그대로 뜻하는 것은 아닙니다. 따라서 체 잔류물 수치가 낮다는 이유만으로 사출 점도 저하, 필터 막힘 방지나 모든 수지에서의 균일 분산을 보장할 수 없습니다. 시편의 색점, 색 편차와 가공 중 관찰 결과를 함께 기록해야 제품 사양을 실제 품질에 연결할 수 있습니다.
 

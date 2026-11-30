@@ -108,7 +108,7 @@ def markdown(node, base):
     if node.name in ['em','i']: return '*'+text+'*'
     if node.name == 'li': return '\n- '+text+'\n'
     if node.name == 'blockquote': return '\n\n> '+text.replace('\n','\n> ')+'\n\n'
-    if node.name in ['p','div','section','article','header','footer','ul','ol','nav','aside','main']:
+    if node.name in ['p','div','section','article','header','footer','ul','ol','nav','aside','main','figure','figcaption']:
         return '\n\n'+text+'\n\n'
     return text+' '
 

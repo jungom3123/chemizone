@@ -37,6 +37,10 @@
 
 친수성은 물이 표면을 잘 적시는 성질입니다. 물방울의 접촉각은 이를 비교하는 대표 지표지만, 실제 부품에서는 물이 어느 방향으로 퍼지고 빠지는지도 중요합니다. 친수 처리는 열교환기 핀 사이에 응축수가 다리처럼 걸리는 현상을 줄여 냉방 성능 저하를 억제하는 데 활용됩니다. [Nippon Paint Surf Chemicals의 친수화 처리 설명](https://www.nipponpaint-surf.com/products/functional_film/)에서도 이러한 목적을 확인할 수 있습니다.
 
+![코팅된 표면 위에 둥글게 맺힌 물방울](http://www.chemizone.co.kr/assets/blog/blog-coating-performance-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/water-droplets-on-a-black-surface-11540169/)
+
 초기 접촉각만으로 장기간의 배수 성능을 단정해서는 안 됩니다. 평가 계획에는 반복적인 습윤·건조와 오염 후의 젖음성을 넣고, 실제 핀 간격과 설치 방향에서 물 고임을 관찰하는 것이 좋습니다. 표면이 물에 잘 젖는 것과 완성품에서 물이 원활하게 배출되는 것은 각각 확인할 항목입니다.
 
 ## 2. 내식성: 사용 환경에서 금속을 보호하는가
@@ -54,6 +58,10 @@
 ## 4. 열교환효율: 도막의 특성과 완성품의 결과를 연결한다
 
 열교환효율은 코팅 시험편 하나의 수치로 판단하기 어려운 시스템 성능입니다. 응축수 배출, 공기 흐름, 열교환기 형상과 운전 조건을 함께 비교해야 합니다. [Kaltra의 마이크로채널 코팅 설명](https://www.kaltra.com/single-post/2022/09/12/hydrophilic-coating-microchannel-coil)도 응축수가 있는 환경에서 친수성과 공기측 배수의 관계를 다룹니다.
+
+![외벽에 설치된 에어컨 실외기와 열교환기 핀](http://www.chemizone.co.kr/assets/blog/blog-coating-performance-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/air-conditioning-unit-on-residential-wall-41253532/)
 
 평가할 때는 코팅 전후의 열교환량과 공기측 압력손실을 동일한 조건에서 비교하고, 건조 운전과 응축수가 생기는 습윤 운전을 구분합니다. 도포량을 늘린다고 성능이 비례해 좋아진다고 가정하지 말고, 피막의 균일성과 핀 사이의 막힘 여부도 함께 확인합니다. 친수성이 좋다는 사실만으로 특정 효율 향상률을 보장할 수는 없습니다.
 

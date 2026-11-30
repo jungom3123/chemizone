@@ -33,11 +33,19 @@
 
 철강 표면에 수분이 있으면 전기화학적 반응이 일어날 수 있는 환경이 만들어집니다. 일반적인 대기 환경에서는 철이 용출되는 반응과 산소가 관여하는 반응이 연결되고, 철의 산화물·수산화물 등이 생성되면서 우리가 보는 녹으로 발전합니다. 염분과 표면 오염은 이 과정을 촉진할 수 있습니다. 부식의 기본 원리와 환경 요인은 [AMPP의 부식 해설](https://www.ampp.org/technical-research/what-is-corrosion)에서 설명합니다.
 
+![녹이 슨 너트와 볼트 더미](http://www.chemizone.co.kr/assets/blog/blog-rust-preventive-oils-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/full-shot-of-rusty-screws-5571776/)
+
 눈에 보이는 물방울이 없어도 얇은 수분층이나 틈 안의 잔류액이 문제가 될 수 있습니다. 차가운 부품을 덥고 습한 장소로 옮기면 표면에 결로가 생길 수 있고, 겹쳐 쌓은 부품 사이에서는 물이 잘 빠지지 않습니다. 손자국, 세정액 잔류, 포장 전 건조 상태도 점검 대상입니다. 알루미늄의 백색 부식 생성물처럼 다른 금속의 부식은 철의 붉은 녹과 구분해 원인을 찾아야 합니다.
 
 ## 2. 방청유는 보호막을 형성합니다
 
 방청유는 금속 표면에 유막을 남기고 방청 성분이 작용하도록 설계한 제품입니다. 이 막은 수분과 부식성 물질의 접촉을 줄이는 데 기여합니다. 일반 윤활유와 방청유는 설계 목적이 다르므로, 유분이 묻어 있다는 사실만으로 필요한 방청 성능이 확보됐다고 판단하지 않습니다.
+
+![기름이 묻은 변속기 안의 톱니바퀴](http://www.chemizone.co.kr/assets/blog/blog-rust-preventive-oils-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-view-of-auto-mechanical-gears-7568428/)
 
 젖은 부품에는 표면의 물을 밀어내는 **수치환성**이 중요한 선택 기준이 될 수 있습니다. 다만 모든 방청유가 수치환형은 아니며, 떨어져 나온 물이 처리조에 계속 축적되지 않도록 분리·배출 상태도 관리해야 합니다. 건조된 부품인지 젖은 부품인지, 침지인지 순환 스프레이인지에 따라 필요한 물성이 달라집니다. [FUCHS의 공정 간 방청 가이드](https://www.fuchs.com/us/en/part-2-how-to-keep-your-parts-in-good-condition-with-in-process-corrosion-protection/)도 투입 부품의 수분, 도포 방법과 다음 공정을 함께 검토하도록 설명합니다.
 

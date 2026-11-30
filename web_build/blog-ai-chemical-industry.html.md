@@ -33,11 +33,19 @@
 
 새로운 소재를 찾는 일은 넓은 도서관에서 책 한 권을 찾는 것과 비슷합니다. 가능한 원소 조합이 너무 많아 하나씩 만들어 보기 어렵기 때문입니다. 구글 딥마인드는 2023년 GNoME이라는 AI로 새로운 결정 구조 220만 개를 예측했고, 그중 38만 개가 안정적일 가능성이 높은 후보라고 발표했습니다. 발표 당시 외부 연구자들이 이 가운데 736개를 실험으로 만들어 냈다고 [딥마인드의 발표문](https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/)은 설명합니다.
 
+![장갑을 낀 손으로 다채널 피펫을 써서 시료를 나누는 실험실 작업](http://www.chemizone.co.kr/assets/blog/blog-ai-chemical-industry-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940509/)
+
 배터리 분야의 사례도 있습니다. 마이크로소프트와 미국 퍼시픽 노스웨스트 국립연구소(PNNL)는 AI와 계산으로 3,200만 개가 넘는 후보 물질을 걸러 18개로 좁혔고, 연구소가 그중 가장 유망한 후보를 실제로 합성해 구조와 전도도를 측정했습니다. 이 물질은 기존 리튬이온 배터리보다 리튬을 약 70% 적게 쓰는 고체 전해질 후보로 소개됐습니다. 다만 [마이크로소프트의 설명](https://azure.microsoft.com/en-us/blog/quantum/2024/01/09/unlocking-a-new-era-for-scientific-discovery-with-ai-how-microsofts-ai-screened-over-32-million-candidates-to-find-a-better-battery/)에도 추가 검증과 최적화가 진행 중이라는 단서가 붙어 있습니다.
 
 ## 2. 공장 운전: 조건을 스스로 맞춥니다
 
 화학 공장의 증류탑은 온도·압력·액체 높이를 계속 맞춰야 하는 설비입니다. 비나 눈으로 바깥 기온이 바뀌면 숙련된 운전원이 밸브를 조금씩 손봐야 합니다. 일본 요코가와전기와 ENEOS 머티리얼즈는 이 조작을 AI에 맡기는 시험을 했습니다. [요코가와의 2023년 발표](https://www.yokogawa.com/news/press-releases/2023/2023-03-30/)에 따르면 AI는 2022년 초 35일(840시간) 동안 증류탑을 연속으로 제어했고, 이후 거의 1년에 걸친 현장 시험을 거쳐 공장에 정식 채택됐습니다.
+
+![해 질 무렵 불이 켜진 석유화학 공장의 탑과 배관](http://www.chemizone.co.kr/assets/blog/blog-ai-chemical-industry-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/industrial-refinery-at-twilight-in-rotterdam-32399141/)
 
 회사 측은 기존 수동 제어와 비교해 액위 유지에 쓰던 증기 사용량과 이산화탄소 배출을 40% 줄였다고 밝혔습니다. 이 수치는 설비 공급사의 자체 발표이고 특정 증류탑 한 곳의 결과이므로, 다른 공장에서도 같은 효과가 난다는 뜻으로 읽어서는 안 됩니다.
 

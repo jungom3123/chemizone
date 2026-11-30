@@ -33,6 +33,10 @@
 
 대표적인 습식 전처리·도장 흐름은 **소재와 오염 확인 → 탈지 세정 → 수세 → 필요한 표면 조정·화성피막 → 공정에 맞는 수세·건조 → 도장 → 건조·경화 → 검사**입니다. 모든 소재에 모든 단계를 적용하는 것은 아닙니다. 산화물 제거, 표면 조정, 후처리의 유무와 순서는 금속과 약제 시스템에 따라 달라집니다.
 
+![공장 안에 줄지어 선 프레스 설비](http://www.chemizone.co.kr/assets/blog/blog-metal-surface-treatment-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/industrial-factory-floor-with-machinery-31352672/)
+
 | 단계 | 주된 역할 | 확인할 항목 |
 | --- | --- | --- |
 | 탈지 세정 | 가공유·그리스·입자 등 오염 제거 | 소재 적합성, 세정액 농도·온도·오염 부하 |
@@ -56,6 +60,10 @@
 ## 4. 도장에서는 도포와 경화를 함께 관리합니다
 
 금속 표면이 준비되면 제품 형상과 생산 방식에 맞춰 스프레이, 롤 코팅 등으로 도료를 도포합니다. 액이 잘 발렸더라도 목표 두께를 벗어나거나 건조·경화가 맞지 않으면 원하는 성능을 얻기 어렵습니다. 가열 공정에서는 오븐 설정온도와 실제 소재 온도가 다를 수 있습니다. 사양이 PMT(Peak Metal Temperature) 기준이면 소재가 도달한 최고 온도와 필요한 시간 조건을 확인해야 합니다.
+
+![도장 부스에서 금속 관에 도료를 분사하는 작업자](http://www.chemizone.co.kr/assets/blog/blog-metal-surface-treatment-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/)
 
 코일 소재를 먼저 코팅하고 나중에 성형하는 경우에는 도장 직후 외관뿐 아니라 굽힘·가공 후 도막 상태도 살핍니다. 연속 코일 코팅의 세정·전처리·프라이머·상도·경화 흐름은 [미국 코일코팅협회(NCCA)의 공정 설명](https://www.coilcoating.org/process)에서 확인할 수 있습니다.
 

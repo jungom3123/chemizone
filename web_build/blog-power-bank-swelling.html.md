@@ -35,6 +35,10 @@
 
 보조배터리 안의 리튬이온 배터리는 양극, 음극, 그리고 그 사이를 채운 액체인 전해액으로 이루어져 있습니다. 얇은 제품에는 이 재료들을 알루미늄 필름 주머니(파우치)로 감싼 배터리가 들어갑니다. 주머니는 가볍고 얇지만, 안에서 가스가 생기면 풍선처럼 부풉니다.
 
+![케이블 세 가닥이 연결된 흰색 보조배터리](http://www.chemizone.co.kr/assets/blog/blog-power-bank-swelling-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/modern-power-bank-and-multi-connector-cable-on-grey-surface-34338614/)
+
 파우치 배터리의 부풂을 다룬 [2022년 연구 논문](https://www.frontiersin.org/journals/chemical-engineering/articles/10.3389/fceng.2022.828375/full)은 부풂이 주로 배터리 내부에서 생긴 가스 때문이며, 이 가스는 배터리 안에서 일어나는 화학 반응의 부산물이라고 설명합니다.
 
 ## 2. 가스는 전해액이 분해되면서 생깁니다
@@ -72,6 +76,10 @@
 ## 5. 버릴 때는 전용 수거함에
 
 부풀었든 아니든 보조배터리는 일반 쓰레기로 버리면 안 됩니다. 정책브리핑의 [보조배터리 배출 안내 기사](https://www.korea.kr/news/policyNewsView.do?newsId=148973278)는 보조배터리를 종량제 봉투나 다른 재활용품과 섞어 버리면 수거·처리 과정에서 눌리거나 부서져 폭발과 큰 화재로 이어질 위험이 크다고 설명합니다. 집 근처 전용 수거함 위치는 '분리배출' 누리집에서 찾을 수 있다고 안내합니다.
+
+![상자에 가지런히 모아 둔 원통형 배터리](http://www.chemizone.co.kr/assets/blog/blog-power-bank-swelling-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/collection-of-batteries-in-a-box-on-blue-background-38040016/)
 
 서울시의 [2차 전지 분리배출 안내](https://news.seoul.go.kr/env/archives/565185)는 다음과 같이 안내합니다.
 

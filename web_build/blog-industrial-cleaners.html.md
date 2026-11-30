@@ -35,6 +35,10 @@
 
 수계 알칼리 세척제는 물을 바탕으로 알칼리 성분, 계면활성제, 세정 보조 성분 등을 조합한 제품입니다. 계면활성제는 물이 오염된 표면을 적시고 유분을 분리·분산하는 데 도움을 줍니다. 제거할 오염이 가공유인지, 그리스인지, 미세 금속분인지에 따라 필요한 조합이 달라집니다. [Alconox의 수계 세정 핸드북](https://www.alconox.com/wp-content/uploads/2024/02/Aqueous-Cleaning-Handbook-5th-Edition-Online-Protected-20240223.pdf)도 세척제를 계면활성제와 보조 성분, 공정 조건을 함께 고려하는 시스템으로 설명합니다.
 
+![가공을 마친 황동 금속 부품](http://www.chemizone.co.kr/assets/blog/blog-industrial-cleaners-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-of-precision-machined-metal-parts-28752153/)
+
 알칼리성이 강하다는 사실만으로 모든 오염에 더 효과적이라고 판단하지는 않습니다. 세정 후에는 떨어져 나온 오염이 다시 묻지 않도록 처리액을 관리하고, 목표 청정도에 맞게 잔류액을 제거해야 합니다. 도장이나 접착 전처리라면 눈에 보이는 외관뿐 아니라 후공정의 밀착성과 표면 상태도 함께 확인합니다.
 
 ## 2. 유기알칼리 제품을 볼 때 확인할 점
@@ -52,6 +56,10 @@
 | 초음파 | 약제의 작용과 초음파의 물리적 세정 작용 | 제품 적합성, 적재량·배치, 접촉 시간과 처리 온도 |
 
 스프레이용 제품을 침지에 넣거나 초음파용 제품을 분사한다고 같은 결과가 나오는 것은 아닙니다. 거품, 부품의 적재 형태, 오염물의 배출 경로가 달라지기 때문입니다. 설비와 약제의 적합성을 먼저 확인하고, 실제 부품과 비슷한 형상·오염을 가진 시료로 비교하는 편이 좋습니다.
+
+![천으로 캠축 부품의 기름을 닦는 손](http://www.chemizone.co.kr/assets/blog/blog-industrial-cleaners-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/a-person-wiping-a-part-of-a-metal-engine-7565174/)
 
 ## 4. 농도·온도·시간을 소재와 함께 맞춥니다
 

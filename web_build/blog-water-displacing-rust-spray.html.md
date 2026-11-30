@@ -31,6 +31,10 @@
 
 물 분자는 서로를 강하게 끌어당깁니다. 물 표면에 있는 분자는 바깥쪽에 붙잡을 분자가 없어서 옆의 분자와 더 단단히 붙고, 이 때문에 표면이 얇은 막처럼 팽팽해집니다. 이 힘을 표면장력이라고 합니다. [미국 지질조사국(USGS)의 표면장력 해설](https://www.usgs.gov/water-science-school/science/surface-tension-and-water)은 수은을 빼면 물의 표면장력이 액체 가운데 가장 크다고 설명합니다.
 
+![금속 표면 위에 맺힌 물방울](http://www.chemizone.co.kr/assets/blog/blog-water-displacing-rust-spray-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-shot-of-water-droplets-on-a-gold-surface-9821737/)
+
 그래서 물은 금속 위에서 얇게 퍼지기보다 방울로 뭉쳐 있고, 좁은 틈에 한번 들어가면 잘 나오지 않습니다. 같은 자료는 비누와 세제가 물의 표면장력을 낮춘다고도 설명합니다. 표면장력이 낮아지면 액체는 더 잘 퍼지고 더 잘 스며듭니다.
 
 ## 2. 더 잘 퍼지는 액체가 금속 표면을 차지합니다
@@ -54,6 +58,10 @@
 | 오일·그리스를 두껍게 바르기 | 물기를 먼저 없앤 뒤 바름 | 두꺼운 막 | 오래 두거나 습한 곳에 두는 공구 |
 
 ## 4. 방청 스프레이를 쓸 때 주의할 점
+
+![천으로 자전거 체인을 닦는 손](http://www.chemizone.co.kr/assets/blog/blog-water-displacing-rust-spray-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/hands-cleaning-bicycle-gears-with-cloth-outdoors-38597828/)
 
 - **큰 물기는 먼저 털어 냅니다:** 물이 많이 고여 있으면 밀려난 물이 낮은 곳에 다시 모입니다. 공구를 기울여 물이 빠지게 뿌리고, 밀려난 물은 닦아 냅니다.
 

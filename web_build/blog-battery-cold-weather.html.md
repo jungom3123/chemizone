@@ -33,6 +33,10 @@
 
 휴대폰과 전기차에 들어가는 리튬이온 배터리 안에는 전해액이라는 액체가 있습니다. 전기를 쓸 때와 충전할 때 리튬 이온이 이 전해액을 지나 두 전극 사이를 오갑니다. 배터리는 건전지 모양의 통이 아니라 작은 화학 공장에 가깝습니다.
 
+![눈 덮인 숲에서 휴대폰으로 사진을 찍는 손](http://www.chemizone.co.kr/assets/blog/blog-battery-cold-weather-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/a-person-holding-a-mobile-phone-while-taking-picture-13092014/)
+
 화학 반응은 추우면 느려집니다. 배터리도 마찬가지입니다. 배터리 기술 자료인 [Battery University의 저온 방전 설명](https://batteryuniversity.com/article/bu-502-discharging-at-high-and-low-temperatures)은 낮은 온도가 배터리의 내부 저항을 높이고 용량을 낮춘다고 설명합니다. 내부 저항은 전기가 나오는 길이 좁아지는 정도라고 생각하면 됩니다. 같은 자료는 27℃에서 용량을 100% 내는 배터리가 영하 18℃에서는 보통 50% 정도만 낸다고 안내합니다.
 
 전기가 다 떨어진 것이 아니라, 있는 전기를 꺼내 쓰기 어려워진 상태입니다. 그래서 휴대폰은 잔량이 남아 있어도 필요한 힘을 내지 못해 꺼질 수 있습니다.
@@ -59,6 +63,10 @@
 ## 4. 전기차는 난방까지 배터리로 합니다
 
 전기차의 겨울 주행거리가 크게 줄어드는 데는 이유가 하나 더 있습니다. 엔진의 남는 열을 쓰는 내연기관차와 달리, 전기차는 실내 난방에도 배터리의 전기를 씁니다.
+
+![눈이 쌓인 날 충전 케이블을 꽂고 충전 중인 전기차](http://www.chemizone.co.kr/assets/blog/blog-battery-cold-weather-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-of-a-the-process-of-charging-an-electric-car-10800215/)
 
 미국자동차협회(AAA)는 2019년 전기차 5종을 시험한 [결과](https://newsroom.aaa.com/2019/02/cold-weather-reduces-electric-vehicle-range/)에서, 기온이 화씨 20도(약 영하 7℃)이고 난방을 켰을 때 평균 주행거리가 41% 줄었다고 발표했습니다. 미국 정부의 연비 정보 사이트 [fueleconomy.gov](https://fueleconomy.gov/feg/coldweather.shtml)는 이 연구를 바탕으로, 난방을 쓰지 않으면 화씨 20도에서의 주행거리가 화씨 75도(약 24℃) 때보다 약 12% 짧고, 추가로 쓰는 에너지의 약 3분의 2가 실내 난방에 들어간다고 설명합니다. 줄어든 주행거리의 큰 부분은 배터리 자체보다 난방 때문인 셈입니다.
 

@@ -33,6 +33,10 @@
 
 휴대폰에 들어 있는 리튬 이온 배터리는 양극, 음극, 그리고 그 사이를 채운 액체인 전해액으로 이루어져 있습니다. 충전할 때는 리튬이 양극에서 음극으로 옮겨 가고, 휴대폰을 쓸 때는 다시 양극으로 돌아옵니다. 이렇게 오갈 수 있는 리튬의 양이 곧 배터리 용량입니다. 오가는 리튬이 줄면 용량도 줄어듭니다.
 
+![나무 책상 위에서 케이블을 꽂고 충전 중인 휴대폰 세 대](http://www.chemizone.co.kr/assets/blog/blog-phone-battery-lifespan-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/)
+
 ## 2. 음극 표면에 생기는 얇은 피막이 리튬을 씁니다
 
 배터리를 처음 충전하면 전해액 성분 일부가 음극 표면에서 분해되어 아주 얇은 막으로 쌓입니다. 이 막을 SEI(고체 전해질 계면)라고 부릅니다. 미국 전기화학회 학술지에 실린 [SEI 리뷰 논문](https://iopscience.iop.org/article/10.1149/2.1441707jes)은 이 층이 전해액 성분이 환원되어 생긴 물질로 이루어진다고 설명합니다.
@@ -50,6 +54,10 @@
 ## 4. 수명을 더 빨리 줄이는 조건
 
 같은 배터리라도 쓰는 환경에 따라 줄어드는 속도가 다릅니다. 배터리 교육 자료인 [Battery University의 수명 연장 안내](https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries)는 리튬 이온 배터리가 열에 노출될 때, 그리고 높은 충전 전압으로 유지될 때 스트레스를 받는다고 설명합니다. 가득 찬 상태로 오래 머무는 것이 충전과 방전을 반복하는 것보다 더 부담이 될 수 있다고도 안내합니다.
+
+![해 질 녘 햇빛을 향해 휴대폰을 든 사람](http://www.chemizone.co.kr/assets/blog/blog-phone-battery-lifespan-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/)
 
 한 번에 깊이 쓰는 것도 영향을 줍니다. 같은 자료의 추정표에서 NMC 계열 배터리는 매번 100%를 다 쓰면 약 300회, 20%씩만 쓰면 약 2,000회 뒤에 용량이 70%로 내려갑니다. 조금 쓰고 자주 충전하는 편이 배터리에는 덜 힘듭니다.
 

@@ -33,6 +33,10 @@
 
 수돗물과 지하수에는 칼슘과 마그네슘이 녹아 있습니다. 미국 지질조사국(USGS)은 물에 녹아 있는 칼슘과 마그네슘의 양을 물의 **경도**라고 정의하고, 이 성분이 많은 물을 센물(경수)이라고 [물의 경도 자료](https://www.usgs.gov/special-topics/water-science-school/science/hardness-water)에서 설명합니다. 같은 자료는 경도가 건강 문제는 아니지만 생활에서는 성가신 존재가 될 수 있다고 덧붙입니다.
 
+![물이 끓고 있는 유리 전기 주전자](http://www.chemizone.co.kr/assets/blog/blog-white-scale-deposits-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/electric-glass-kettle-with-water-10965749/)
+
 USGS가 소개하는 일반적인 구분은 아래와 같습니다. 숫자는 물 1리터에 든 양을 탄산칼슘으로 환산한 값입니다.
 
 | 구분 | 경도(mg/L, 탄산칼슘 환산) |
@@ -67,6 +71,10 @@ Which?가 안내하는 전기 주전자 물때 제거 방법은 다음과 같습
 ## 5. 공장에서는 물때가 비용 문제가 됩니다
 
 집에서는 보기 싫은 정도지만, 물을 많이 데우는 설비에서는 사정이 다릅니다. 산업 현장에서는 이렇게 굳어 붙은 층을 **스케일**이라고 부릅니다. USGS는 스케일이 물을 데우는 비용을 높이고 전기 온수기의 효율을 떨어뜨리며 배관을 막을 수 있다고 설명합니다.
+
+![배관으로 이어진 공장의 대형 금속 탱크](http://www.chemizone.co.kr/assets/blog/blog-white-scale-deposits-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/industrial-architecture-of-zollverein-in-essen-30321822/)
 
 미국 에너지부(DOE)의 [증기 보일러 관리 자료](https://www.energy.gov/sites/prod/files/2014/05/f16/steam7_surfaces.pdf)는 그 이유를 열전달로 설명합니다. 물속의 칼슘, 마그네슘, 실리카가 반응해 보일러 관의 물 쪽 표면에 층을 만드는데, 이 층은 강철보다 열을 훨씬 덜 전달해 얇아도 단열재처럼 작용합니다. 같은 자료의 표에 따르면 일반적인 조성의 스케일이 1/32인치(약 0.8mm) 두께로 쌓이면 연료 손실이 2%이고, 스케일 때문에 연료 사용량이 최대 5%까지 늘 수 있습니다. 관이 과열되어 손상되는 원인도 됩니다.
 

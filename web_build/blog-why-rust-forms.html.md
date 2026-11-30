@@ -31,11 +31,19 @@
 
 녹은 철이 공기 중의 산소, 그리고 물과 만나 만들어지는 붉은 갈색 물질입니다. 화학에서는 물을 품은 산화철이라고 부릅니다. 중요한 점은 **물과 산소가 둘 다 있어야** 한다는 것입니다. [Chemguide의 녹 설명](https://www.chemguide.co.uk/14to16/metals/rusting.html)도 녹이 생기려면 공기와 물이 함께 있어야 한다고 설명합니다.
 
+![녹이 슬어 붉게 변한 쇠사슬 더미](http://www.chemizone.co.kr/assets/blog/blog-why-rust-forms-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/brown-chains-114108/)
+
 이 과정은 아주 작은 건전지처럼 전기가 흐르는 반응입니다. 부식 분야 국제 단체인 AMPP는 금속이 수분과 닿으면 전기화학 반응이 일어나 금속이 줄어든다고 [부식 해설](https://www.ampp.org/technical-research/what-is-corrosion)에서 설명합니다. 그래서 눈에 보이는 물방울이 없어도, 습한 공기가 표면에 얇은 물막을 만들면 녹은 시작될 수 있습니다.
 
 ## 2. 소금기가 있으면 더 빨리 녹습니다
 
 바닷가에 세워 둔 자전거가 더 빨리 녹스는 데는 이유가 있습니다. 소금처럼 물에 녹아 이온이 되는 물질은 녹이 생기는 속도를 높입니다. 겨울철 제설제가 뿌려진 길을 달린 자전거나 자동차 하부, 땀이 묻은 공구 손잡이 주변이 먼저 녹스는 것도 같은 원리입니다.
+
+![항구에 정박한 녹슨 배](http://www.chemizone.co.kr/assets/blog/blog-why-rust-forms-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/decaying-boat-moored-in-harbor-15766626/)
 
 ## 3. 녹은 왜 계속 번질까요?
 

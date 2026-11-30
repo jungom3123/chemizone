@@ -33,6 +33,10 @@
 
 물은 물끼리, 기름은 기름끼리 뭉치려는 성질이 있습니다. 그래서 기름때 위에 물을 부어도 물은 기름 위를 미끄러져 흘러갈 뿐, 기름을 붙잡아 데려가지 못합니다. 세척의 핵심은 이 둘 사이에 다리를 놓는 것입니다.
 
+![물속에 떠 있는 둥근 기름방울](http://www.chemizone.co.kr/assets/blog/blog-how-cleaners-remove-dirt-1.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/abstract-close-up-of-oil-and-water-bubbles-33967141/)
+
 ## 2. 계면활성제는 물과 기름을 이어 줍니다
 
 비누나 세제 분자는 한쪽 끝은 물을 좋아하고, 반대쪽 긴 꼬리는 물을 싫어하고 기름과 잘 어울립니다. 세제를 푼 물이 기름때에 닿으면 꼬리 쪽이 기름에 달라붙어 기름방울을 둘러쌉니다. 물을 좋아하는 머리는 바깥을 향하므로, 기름방울은 물속에 떠 있는 작은 공 모양(미셀)이 됩니다. [OpenStax 유기화학 교재](https://openstax.org/books/organic-chemistry/pages/27-2-soap)는 이렇게 둘러싸인 기름과 때가 물에 풀려 헹굼물과 함께 씻겨 나간다고 설명합니다.
@@ -42,6 +46,10 @@
 ## 3. 손 씻기에 비누가 필요한 이유
 
 손 씻기도 같은 원리입니다. 미국 질병통제예방센터(CDC)는 비누 속 계면활성제가 피부에서 때와 미생물을 들어 올리고, 문지르는 마찰이 더해져 물로 헹궈 낼 수 있게 된다고 [손 씻기 자료](https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html)에서 설명합니다. 같은 자료는 여러 나라와 국제기구가 약 20초 동안 손을 씻도록 권고한다고 소개합니다.
+
+![비누 거품으로 손을 씻는 모습](http://www.chemizone.co.kr/assets/blog/blog-how-cleaners-remove-dirt-2.webp)
+
+사진: [Pexels](https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/)
 
 비누 분자는 일부 세균과 바이러스를 감싼 기름 성분의 막에 끼어들어 막을 벌려 놓기도 합니다. [예일대 의과대학에 실린 글](https://medicine.yale.edu/news-article/why-soap-works/)은 비누가 쇠지레처럼 작용한다고 표현합니다. 비누칠만 하고 바로 헹구기보다 충분히 문지르는 것이 중요한 이유입니다.
 

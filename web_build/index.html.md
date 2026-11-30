@@ -66,23 +66,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026년 11월 27일 세척 및 방청 가이드
+2026년 11월 30일 안료 & 염료 분석
 
-### [녹은 왜 생길까요?](http://www.chemizone.co.kr/blog-why-rust-forms.html)
+### [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html)
 
-물·산소·소금기로 녹의 원리를 풀고 집에서 막는 방법을 알아봅니다.
+예전 노란 안료에 납과 크롬이 쓰였던 이유와 지금의 어린이제품 기준, 집에서 확인하는 방법을 알아봅니다.
 
-2026년 11월 27일 안료 & 염료 분석
+2026년 11월 30일 이차전지 가이드
 
-### [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html)
+### [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html)
 
-햇빛이 색을 지우는 원리와 안료·염료의 차이, 집에서 색 바램을 줄이는 방법을 알아봅니다.
+보조배터리가 부푸는 원리와 부푼 배터리를 안전하게 다루고 버리는 방법을 알아봅니다.
 
-2026년 11월 27일 세척 및 방청 가이드
+2026년 11월 30일 안료 & 염료 분석
 
-### [주전자의 하얀 물때는 무엇일까요?](http://www.chemizone.co.kr/blog-white-scale-deposits.html)
+### [형광펜과 안전 조끼는 왜 유난히 밝을까요?](http://www.chemizone.co.kr/blog-fluorescent-colors-glow.html)
 
-하얀 물때가 생기는 원리와 식초·구연산으로 없애는 방법을 알아봅니다.
+형광색이 유난히 밝아 보이는 원리와 야광과의 차이, 안전 조끼와 형광펜을 오래 쓰는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

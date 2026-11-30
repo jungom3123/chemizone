@@ -4,6 +4,30 @@
 
 ## 분류
 
+2026년 11월 30일 안료 & 염료 분석
+
+## [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html)
+
+예전 노란 안료에 납과 크롬이 쓰였던 이유와 지금의 어린이제품 기준, 집에서 확인하는 방법을 알아봅니다.
+
+2026년 11월 30일 이차전지 가이드
+
+## [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html)
+
+보조배터리가 부푸는 원리와 부푼 배터리를 안전하게 다루고 버리는 방법을 알아봅니다.
+
+2026년 11월 30일 안료 & 염료 분석
+
+## [형광펜과 안전 조끼는 왜 유난히 밝을까요?](http://www.chemizone.co.kr/blog-fluorescent-colors-glow.html)
+
+형광색이 유난히 밝아 보이는 원리와 야광과의 차이, 안전 조끼와 형광펜을 오래 쓰는 방법을 알아봅니다.
+
+2026년 11월 30일 안료 & 염료 분석
+
+## [여름에 검은 차는 왜 더 뜨거울까요?](http://www.chemizone.co.kr/blog-black-car-summer-heat.html)
+
+검은 차가 여름에 더 뜨거운 이유와 주차 요령, 적외선을 반사하는 검은 안료의 원리를 알아봅니다.
+
 2026년 11월 27일 세척 및 방청 가이드
 
 ## [녹은 왜 생길까요?](http://www.chemizone.co.kr/blog-why-rust-forms.html)

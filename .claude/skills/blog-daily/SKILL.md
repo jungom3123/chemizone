@@ -38,12 +38,25 @@ description: 케미존 기술 블로그의 새 주제 5개를 제안하고, 사�
 - 관련 제품 ID가 products.json에 있는지, 본문의 제품 수치(농도·온도 등)가 카탈로그와 같은지 대조한다.
 - Fable이 "원문 대조가 필요하다"고 한 수치는 web-fetch로 원문을 확인하고 문장을 고친다. 확인되지 않으면 문장을 뺀다.
 
+## 3-1. 사진 2장 넣기
+
+기존 글 24편과 같은 방식이다. 라이선스 검토와 사진 목록은 `docs/ui-assets.md`의 "기술 블로그 사진"에 있다.
+
+1. **찾기**: Aside 브라우저로 Pexels(`https://www.pexels.com/ko-kr/search/<영문 검색어>/`)를 검색한다. 글의 h2 소제목 중 사진이 내용을 도울 두 곳을 고르고, 곳마다 맞는 사진 하나를 고른다. Aside를 쓸 수 없으면 사용자에게 알리고 다른 브라우저를 써도 되는지 묻는다.
+2. **고르는 기준**: 얼굴이 크게 나오거나 상표·로고가 보이는 사진은 빼고, 이미 쓴 사진(`docs/ui-assets.md` 표)은 다시 쓰지 않는다. 케미존 제품·시설처럼 보이게 쓰지 않는다. 맞는 사진이 없으면 그 자리는 비우고 보고한다.
+3. **받기·변환**: 검색 결과 `<img>`의 src에서 `?` 뒤를 지우고 `?auto=compress&w=1880`을 붙여 받는다. Pillow로 가운데 기준 3:2로 자르고 1200×800 WebP(품질 78)로 `web_build/assets/blog/<slug>-1.webp`, `-2.webp`에 저장한다.
+4. **넣기**: 고른 h2 아래 첫 `<p>` 바로 뒤에 넣는다. 다른 본문 글자는 건드리지 않는다.
+   ```html
+   <figure><img src="assets/blog/<slug>-1.webp" alt="<사진 내용을 설명하는 한국어>" width="1200" height="800" loading="lazy" decoding="async"><figcaption>사진: <a href="<Pexels 사진 페이지 주소>">Pexels</a></figcaption></figure>
+   ```
+5. **기록**: `docs/ui-assets.md` 사진 표에 두 줄(파일, Pexels 사진 페이지 주소)을 추가한다.
+
 ## 4. 로컬 게시
 
 1. `"draft": true` → `false`.
 2. `python scripts/verify_site.py` — 12단계 모두 PASS여야 한다. 실패하면 원인을 고치고 다시 돌린다.
 3. `python scripts/build_site.py`로 실제 `web_build`에 반영한다.
-4. `python -m http.server`로 `web_build`를 띄우고 Playwright로 새 글을 390px·1440px에서 열어 가로 넘침·콘솔 오류가 없는지, 스크린샷이 기존 글과 같은 틀인지 확인한다.
+4. `python -m http.server`로 `web_build`를 띄우고 Playwright로 새 글을 390px·1440px에서 열어 가로 넘침·콘솔 오류가 없는지, 사진 2장이 보이는지, 스크린샷이 기존 글과 같은 틀인지 확인한다.
 5. `CHANGELOG.md` 맨 위 오늘 날짜에 한 줄 추가.
-6. 커밋 하나: `feat: publish blog post on <주제 영문 요약>` (글 JSON, web_build 변경, CHANGELOG만). `git push origin main`. 제안 기록의 상태를 `게시 <커밋 해시>`로 고친다(기록 파일은 git 제외라 커밋하지 않는다).
-7. 보고: 글 제목, 커밋 해시, 검증 결과, 확인한 출처와 고친 문장. 운영 반영은 사용자가 직접 `npx netlify-cli deploy --prod --dir web_build`를 실행해야 한다고 알린다.
+6. 커밋 하나: `feat: publish blog post on <주제 영문 요약>` (글 JSON, web_build 변경과 사진, `docs/ui-assets.md`, CHANGELOG만). `git push origin main`. 제안 기록의 상태를 `게시 <커밋 해시>`로 고친다(기록 파일은 git 제외라 커밋하지 않는다).
+7. 보고: 글 제목, 커밋 해시, 검증 결과, 확인한 출처와 고친 문장, 넣은 사진 2장(위치와 Pexels 주소). 운영 반영은 사용자가 직접 `npx netlify-cli deploy --prod --dir web_build`를 실행해야 한다고 알린다.

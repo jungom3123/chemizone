@@ -66,23 +66,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026년 11월 30일 안료 & 염료 분석
+2026년 12월 1일 코팅 기술 가이드
 
-### [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html)
+### [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html)
 
-예전 노란 안료에 납과 크롬이 쓰였던 이유와 지금의 어린이제품 기준, 집에서 확인하는 방법을 알아봅니다.
+소금기와 서로 다른 금속의 만남으로 바닷가 실외기 부식의 원리를 풀고 집에서 하는 관리를 알아봅니다.
 
-2026년 11월 30일 이차전지 가이드
+2026년 12월 1일 안료 & 염료 분석
 
-### [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html)
+### [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html)
 
-보조배터리가 부푸는 원리와 부푼 배터리를 안전하게 다루고 버리는 방법을 알아봅니다.
+프린터가 네 가지 잉크로 수많은 색을 내는 원리와 화면과 인쇄 색이 다른 이유, 인쇄 전에 할 수 있는 일을 알아봅니다.
 
-2026년 11월 30일 안료 & 염료 분석
+2026년 12월 1일 안료 & 염료 분석
 
-### [형광펜과 안전 조끼는 왜 유난히 밝을까요?](http://www.chemizone.co.kr/blog-fluorescent-colors-glow.html)
+### [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html)
 
-형광색이 유난히 밝아 보이는 원리와 야광과의 차이, 안전 조끼와 형광펜을 오래 쓰는 방법을 알아봅니다.
+폴리에스터를 물들이는 분산 염료가 열과 물에 움직이는 원리와 집에서 이염을 줄이는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

@@ -4,6 +4,30 @@
 
 ## 분류
 
+2026년 12월 1일 코팅 기술 가이드
+
+## [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html)
+
+소금기와 서로 다른 금속의 만남으로 바닷가 실외기 부식의 원리를 풀고 집에서 하는 관리를 알아봅니다.
+
+2026년 12월 1일 안료 & 염료 분석
+
+## [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html)
+
+프린터가 네 가지 잉크로 수많은 색을 내는 원리와 화면과 인쇄 색이 다른 이유, 인쇄 전에 할 수 있는 일을 알아봅니다.
+
+2026년 12월 1일 안료 & 염료 분석
+
+## [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html)
+
+폴리에스터를 물들이는 분산 염료가 열과 물에 움직이는 원리와 집에서 이염을 줄이는 방법을 알아봅니다.
+
+2026년 12월 1일 이차전지 가이드
+
+## [전기차 불은 왜 끄기 어려울까요?](http://www.chemizone.co.kr/blog-ev-battery-fire.html)
+
+전기차 배터리 불이 오래 가고 다시 붙는 이유와 주차장·충전 때 할 수 있는 일을 알아봅니다.
+
 2026년 11월 30일 안료 & 염료 분석
 
 ## [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html)

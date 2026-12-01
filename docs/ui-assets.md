@@ -67,6 +67,8 @@
 | `blog-coating-performance-2.webp` | https://www.pexels.com/photo/air-conditioning-unit-on-residential-wall-41253532/ |
 | `blog-dishwasher-vs-dish-soap-1.webp` | https://www.pexels.com/photo/empty-dishwasher-3829549/ |
 | `blog-dishwasher-vs-dish-soap-2.webp` | https://www.pexels.com/photo/woman-holding-an-eco-friendly-dish-sponge-5237879/ |
+| `blog-ev-battery-fire-1.webp` | https://www.pexels.com/photo/15745156/ |
+| `blog-ev-battery-fire-2.webp` | https://www.pexels.com/photo/3846205/ |
 | `blog-fire-resistant-plastics-1.webp` | https://www.pexels.com/photo/close-up-photo-of-flames-9667194/ |
 | `blog-fire-resistant-plastics-2.webp` | https://www.pexels.com/photo/copper-wire-28286038/ |
 | `blog-flame-retardant-wallpaper-1.webp` | https://www.pexels.com/photo/assorted-color-rolled-paper-beside-white-textile-1037776/ |
@@ -83,10 +85,16 @@
 | `blog-metal-surface-treatment-2.webp` | https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/ |
 | `blog-phone-battery-lifespan-1.webp` | https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/ |
 | `blog-phone-battery-lifespan-2.webp` | https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/ |
+| `blog-polyester-dye-transfer-1.webp` | https://www.pexels.com/photo/16678677/ |
+| `blog-polyester-dye-transfer-2.webp` | https://www.pexels.com/photo/4386143/ |
 | `blog-power-bank-swelling-1.webp` | https://www.pexels.com/photo/modern-power-bank-and-multi-connector-cable-on-grey-surface-34338614/ |
 | `blog-power-bank-swelling-2.webp` | https://www.pexels.com/photo/collection-of-batteries-in-a-box-on-blue-background-38040016/ |
+| `blog-printer-four-colors-1.webp` | https://www.pexels.com/photo/23534042/ |
+| `blog-printer-four-colors-2.webp` | https://www.pexels.com/photo/9550363/ |
 | `blog-rust-preventive-oils-1.webp` | https://www.pexels.com/photo/full-shot-of-rusty-screws-5571776/ |
 | `blog-rust-preventive-oils-2.webp` | https://www.pexels.com/photo/close-up-view-of-auto-mechanical-gears-7568428/ |
+| `blog-seaside-aircon-corrosion-1.webp` | https://www.pexels.com/photo/3964341/ |
+| `blog-seaside-aircon-corrosion-2.webp` | https://www.pexels.com/photo/18262498/ |
 | `blog-toy-pigment-heavy-metals-1.webp` | https://www.pexels.com/photo/plastic-toy-guns-5257434/ |
 | `blog-toy-pigment-heavy-metals-2.webp` | https://www.pexels.com/photo/girl-holding-a-toy-7296459/ |
 | `blog-ultramarine-history-1.webp` | https://www.pexels.com/photo/polished-lapis-lazuli-stone-on-white-background-37942952/ |

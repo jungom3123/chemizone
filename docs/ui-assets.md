@@ -57,10 +57,16 @@
 | `blog-ai-chemical-industry-2.webp` | https://www.pexels.com/photo/industrial-refinery-at-twilight-in-rotterdam-32399141/ |
 | `blog-aircon-smell-1.webp` | https://www.pexels.com/photo/wall-mounted-air-conditioner-in-modern-interior-38788452/ |
 | `blog-aircon-smell-2.webp` | https://www.pexels.com/photo/man-hand-holding-remote-16695385/ |
+| `blog-aircon-water-spray-1.webp` | https://www.pexels.com/photo/8439294/ |
+| `blog-aircon-water-spray-2.webp` | https://www.pexels.com/photo/6316065/ |
 | `blog-battery-cold-weather-1.webp` | https://www.pexels.com/photo/a-person-holding-a-mobile-phone-while-taking-picture-13092014/ |
 | `blog-battery-cold-weather-2.webp` | https://www.pexels.com/photo/close-up-of-a-the-process-of-charging-an-electric-car-10800215/ |
 | `blog-black-car-summer-heat-1.webp` | https://www.pexels.com/photo/modern-black-car-in-forest-10982211/ |
 | `blog-black-car-summer-heat-2.webp` | https://www.pexels.com/photo/person-in-a-vehicle-with-legs-stretched-on-the-dashboard-2847037/ |
+| `blog-black-plastic-recycling-1.webp` | https://www.pexels.com/photo/36751334/ |
+| `blog-black-plastic-recycling-2.webp` | https://www.pexels.com/photo/6613050/ |
+| `blog-candle-dyes-1.webp` | https://www.pexels.com/photo/7234543/ |
+| `blog-candle-dyes-2.webp` | https://www.pexels.com/photo/13745116/ |
 | `blog-coating-methods-1.webp` | https://www.pexels.com/photo/a-man-painting-the-metal-5657435/ |
 | `blog-coating-methods-2.webp` | https://www.pexels.com/photo/industrial-metal-rolls-in-a-factory-setting-37598393/ |
 | `blog-coating-performance-1.webp` | https://www.pexels.com/photo/water-droplets-on-a-black-surface-11540169/ |
@@ -101,6 +107,8 @@
 | `blog-ultramarine-history-2.webp` | https://www.pexels.com/photo/vibrant-frescoes-in-a-historic-roman-chapel-35708935/ |
 | `blog-ultramarine-pigments-1.webp` | https://www.pexels.com/photo/different-colors-of-holi-powder-7176723/ |
 | `blog-ultramarine-pigments-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-person-mixing-a-blue-paint-7256447/ |
+| `blog-ultrasonic-cleaner-1.webp` | https://www.pexels.com/photo/5201938/ |
+| `blog-ultrasonic-cleaner-2.webp` | https://www.pexels.com/photo/14593018/ |
 | `blog-water-displacing-rust-spray-1.webp` | https://www.pexels.com/photo/close-up-shot-of-water-droplets-on-a-gold-surface-9821737/ |
 | `blog-water-displacing-rust-spray-2.webp` | https://www.pexels.com/photo/hands-cleaning-bicycle-gears-with-cloth-outdoors-38597828/ |
 | `blog-white-scale-deposits-1.webp` | https://www.pexels.com/photo/electric-glass-kettle-with-water-10965749/ |

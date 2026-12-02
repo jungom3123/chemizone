@@ -66,23 +66,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026년 12월 1일 코팅 기술 가이드
+2026년 12월 2일 세척 및 방청 가이드
 
-### [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html)
+### [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html)
 
-소금기와 서로 다른 금속의 만남으로 바닷가 실외기 부식의 원리를 풀고 집에서 하는 관리를 알아봅니다.
+작은 기포가 터지며 때를 떼는 원리와 집에서 쓸 때 확인할 점을 알아봅니다.
 
-2026년 12월 1일 안료 & 염료 분석
+2026년 12월 2일 안료 & 염료 분석
 
-### [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html)
+### [색깔 양초는 무엇으로 물들일까요?](http://www.chemizone.co.kr/blog-candle-dyes.html)
 
-프린터가 네 가지 잉크로 수많은 색을 내는 원리와 화면과 인쇄 색이 다른 이유, 인쇄 전에 할 수 있는 일을 알아봅니다.
+식용 색소가 왁스에 섞이지 않는 이유와 기름에 녹는 염료로 양초를 물들이는 원리, 집에서 색을 낼 때 주의할 점을 알아봅니다.
 
-2026년 12월 1일 안료 & 염료 분석
+2026년 12월 2일 안료 & 염료 분석
 
-### [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html)
+### [검은 플라스틱은 왜 재활용이 어려울까요?](http://www.chemizone.co.kr/blog-black-plastic-recycling.html)
 
-폴리에스터를 물들이는 분산 염료가 열과 물에 움직이는 원리와 집에서 이염을 줄이는 방법을 알아봅니다.
+검은 플라스틱이 재활용 선별에서 빠지기 쉬운 이유와 집에서 할 수 있는 일, 선별기가 읽을 수 있는 검정 색소를 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

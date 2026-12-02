@@ -4,6 +4,30 @@
 
 ## 분류
 
+2026년 12월 2일 세척 및 방청 가이드
+
+## [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html)
+
+작은 기포가 터지며 때를 떼는 원리와 집에서 쓸 때 확인할 점을 알아봅니다.
+
+2026년 12월 2일 안료 & 염료 분석
+
+## [색깔 양초는 무엇으로 물들일까요?](http://www.chemizone.co.kr/blog-candle-dyes.html)
+
+식용 색소가 왁스에 섞이지 않는 이유와 기름에 녹는 염료로 양초를 물들이는 원리, 집에서 색을 낼 때 주의할 점을 알아봅니다.
+
+2026년 12월 2일 안료 & 염료 분석
+
+## [검은 플라스틱은 왜 재활용이 어려울까요?](http://www.chemizone.co.kr/blog-black-plastic-recycling.html)
+
+검은 플라스틱이 재활용 선별에서 빠지기 쉬운 이유와 집에서 할 수 있는 일, 선별기가 읽을 수 있는 검정 색소를 알아봅니다.
+
+2026년 12월 2일 코팅 기술 가이드
+
+## [에어컨 바람에 왜 물방울이 튈까요?](http://www.chemizone.co.kr/blog-aircon-water-spray.html)
+
+열교환기에 맺힌 물이 바람에 실려 나오는 원리와 집에서 할 수 있는 점검을 알아봅니다.
+
 2026년 12월 1일 코팅 기술 가이드
 
 ## [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html)

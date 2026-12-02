@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://www.chemizone.co.kr/index.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>http://www.chemizone.co.kr/blog.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -157,5 +157,21 @@
   <url>
     <loc>http://www.chemizone.co.kr/blog-ev-battery-fire.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-candle-dyes.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-black-plastic-recycling.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>http://www.chemizone.co.kr/blog-aircon-water-spray.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

@@ -5,6 +5,12 @@ $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path "$PSScriptRoot\..\..\..").Path
 # Windows PowerShell 5.1 strips bare double quotes from native-command arguments, so escape them.
 $argv = '[\"claude\",\"--permission-mode\",\"auto\"]'
+# Scheduled runs have no visible console, so record which path ran and why (production_artifacts is git-ignored).
+$log = "$root\production_artifacts\blog-daily\start.log"
+function Write-Log($message) {
+    New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
+    Add-Content -Encoding UTF8 $log "$(Get-Date -Format s) $message"
+}
 try {
     $spaces = (herdr-app ls | Out-String | ConvertFrom-Json).spaces
     # Close earlier topic tabs unless their session is still working or waiting for an approval.
@@ -17,11 +23,21 @@ try {
     if ($space) { $tabArgs += @('--space', $space.id) }
     herdr-app @tabArgs
     if ($LASTEXITCODE -ne 0) { throw "herdr-app tab.new failed: $LASTEXITCODE" }
+    Write-Log 'herdr tab opened'
 } catch {
+    Write-Log "herdr tab failed, using background terminal: $_"
     $hc = "$env:LOCALAPPDATA\Programs\herdr-core\hc.exe"
     $name = "blog-daily-$(Get-Random -Maximum 99999)"
     & $hc run --bg --no-parent --name $name --label job=blog-daily --cwd $root claude --permission-mode auto
     # hc run drops a prompt passed as an argument, so send it after startup.
     & $hc wait $name --timeout 60
-    & $hc send $name '/blog-daily'
+    # A send typed while Claude is still drawing its start screen is lost, so resend until a turn starts.
+    # --if idle keeps a resend from queuing a second /blog-daily behind one that did start.
+    for ($try = 1; $try -le 3; $try++) {
+        & $hc send --if idle $name '/blog-daily'
+        Start-Sleep -Seconds 15
+        $terminal = (& $hc ls --json | Out-String | ConvertFrom-Json).terminals | Where-Object name -eq $name
+        if ($terminal.turn -gt 0) { break }
+    }
+    Write-Log "background terminal $name, turn $($terminal.turn)"
 }

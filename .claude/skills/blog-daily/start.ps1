@@ -1,5 +1,5 @@
 ﻿# Opens a "블로그 주제" tab in the "기술 블로그" herdr space running Claude with /blog-daily.
-# Falls back to a background hc terminal when the herdr window is not open.
+# Opens the herdr window first if it is closed; falls back to a background hc terminal if that fails.
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $root = (Resolve-Path "$PSScriptRoot\..\..\..").Path
@@ -11,8 +11,22 @@ function Write-Log($message) {
     New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
     Add-Content -Encoding UTF8 $log "$(Get-Date -Format s) $message"
 }
+function Get-HerdrSpaces {
+    # ls exits 1 with { "error": ... } when no window is open.
+    $out = herdr-app ls | Out-String
+    if ($LASTEXITCODE -eq 0) { ($out | ConvertFrom-Json).spaces }
+}
 try {
-    $spaces = (herdr-app ls | Out-String | ConvertFrom-Json).spaces
+    $spaces = Get-HerdrSpaces
+    if (-not $spaces) {
+        Write-Log 'herdr window closed, opening it'
+        Start-Process herdr-app
+        for ($i = 0; $i -lt 15 -and -not $spaces; $i++) {
+            Start-Sleep -Seconds 2
+            $spaces = Get-HerdrSpaces
+        }
+        if (-not $spaces) { throw 'herdr window did not open within 30 seconds' }
+    }
     # Close earlier topic tabs unless their session is still working or waiting for an approval.
     $oldTabs = $spaces.tabs | Where-Object {
         $_.name -eq '블로그 주제' -and -not ($_.terminals | Where-Object { $_.status -in 'working', 'blocked' })

@@ -4,6 +4,24 @@
 
 ## 분류
 
+2026년 12월 3일 안료 & 염료 분석
+
+## [플라스틱 반찬통에 밴 김치·카레 물은 왜 안 빠질까요?](http://www.chemizone.co.kr/blog-plastic-container-stains.html)
+
+기름에 녹는 음식 색소가 플라스틱 반찬통에 달라붙어 빠지지 않는 이유와 얼룩을 줄이는 방법, 같은 원리를 쓰는 산업용 염료를 알아봅니다.
+
+2026년 12월 3일 안료 & 염료 분석
+
+## [주유소 휘발유는 왜 노란색일까요?](http://www.chemizone.co.kr/blog-gasoline-yellow-color.html)
+
+원래 색이 없는 휘발유에 노란색을 넣는 이유와 국내 기준이 정한 연료별 색, 등유의 식별제, 연료를 잘못 넣었을 때 대처를 알아봅니다.
+
+2026년 12월 3일 이차전지 가이드
+
+## [전기차 급속 충전은 왜 80%부터 느려질까요?](http://www.chemizone.co.kr/blog-ev-fast-charging-80.html)
+
+급속 충전이 80% 전후부터 느려지는 원리와 충전 시간을 아끼는 방법을 알아봅니다.
+
 2026년 12월 2일 세척 및 방청 가이드
 
 ## [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html)

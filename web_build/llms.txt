@@ -43,14 +43,17 @@
 - [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html.md): 해당 기술 글의 본문과 비교표.
 - [식기세척기 세제와 주방 세제는 뭐가 다를까요?](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html.md): 해당 기술 글의 본문과 비교표.
 - [전기차 불은 왜 끄기 어려울까요?](http://www.chemizone.co.kr/blog-ev-battery-fire.html.md): 해당 기술 글의 본문과 비교표.
+- [전기차 급속 충전은 왜 80%부터 느려질까요?](http://www.chemizone.co.kr/blog-ev-fast-charging-80.html.md): 해당 기술 글의 본문과 비교표.
 - [불에 잘 안 타는 플라스틱은 어떻게 만들까요?](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html.md): 해당 기술 글의 본문과 비교표.
 - [벽지에 붙은 방염 표시는 무슨 뜻일까요?](http://www.chemizone.co.kr/blog-flame-retardant-wallpaper.html.md): 해당 기술 글의 본문과 비교표.
 - [APP·MCA 난연제 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html.md): 해당 기술 글의 본문과 비교표.
 - [형광펜과 안전 조끼는 왜 유난히 밝을까요?](http://www.chemizone.co.kr/blog-fluorescent-colors-glow.html.md): 해당 기술 글의 본문과 비교표.
+- [주유소 휘발유는 왜 노란색일까요?](http://www.chemizone.co.kr/blog-gasoline-yellow-color.html.md): 해당 기술 글의 본문과 비교표.
 - [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html.md): 해당 기술 글의 본문과 비교표.
 - [휴대폰 배터리 수명은 왜 줄어들까요?](http://www.chemizone.co.kr/blog-phone-battery-lifespan.html.md): 해당 기술 글의 본문과 비교표.
+- [플라스틱 반찬통에 밴 김치·카레 물은 왜 안 빠질까요?](http://www.chemizone.co.kr/blog-plastic-container-stains.html.md): 해당 기술 글의 본문과 비교표.
 - [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html.md): 해당 기술 글의 본문과 비교표.
 - [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html.md): 해당 기술 글의 본문과 비교표.
 - [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html.md): 해당 기술 글의 본문과 비교표.

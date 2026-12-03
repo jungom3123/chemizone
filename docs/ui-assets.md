@@ -75,6 +75,8 @@
 | `blog-dishwasher-vs-dish-soap-2.webp` | https://www.pexels.com/photo/woman-holding-an-eco-friendly-dish-sponge-5237879/ |
 | `blog-ev-battery-fire-1.webp` | https://www.pexels.com/photo/15745156/ |
 | `blog-ev-battery-fire-2.webp` | https://www.pexels.com/photo/3846205/ |
+| `blog-ev-fast-charging-80-1.webp` | https://www.pexels.com/photo/electric-vehicle-charging-close-up-in-sunlight-37576219/ |
+| `blog-ev-fast-charging-80-2.webp` | https://www.pexels.com/photo/modern-electric-vehicle-charging-station-outdoor-33661082/ |
 | `blog-fire-resistant-plastics-1.webp` | https://www.pexels.com/photo/close-up-photo-of-flames-9667194/ |
 | `blog-fire-resistant-plastics-2.webp` | https://www.pexels.com/photo/copper-wire-28286038/ |
 | `blog-flame-retardant-wallpaper-1.webp` | https://www.pexels.com/photo/assorted-color-rolled-paper-beside-white-textile-1037776/ |
@@ -83,6 +85,8 @@
 | `blog-flame-retardants-2.webp` | https://www.pexels.com/photo/scientist-mixing-liquid-in-vial-8851788/ |
 | `blog-fluorescent-colors-glow-1.webp` | https://www.pexels.com/photo/open-notebook-beside-highlighters-6192516/ |
 | `blog-fluorescent-colors-glow-2.webp` | https://www.pexels.com/photo/orange-safety-vests-and-blue-helmets-hanging-34442873/ |
+| `blog-gasoline-yellow-color-1.webp` | https://www.pexels.com/photo/colorful-fuel-pumps-at-a-gas-station-31161428/ |
+| `blog-gasoline-yellow-color-2.webp` | https://www.pexels.com/photo/light-aircraft-filling-station-in-open-field-36894444/ |
 | `blog-how-cleaners-remove-dirt-1.webp` | https://www.pexels.com/photo/abstract-close-up-of-oil-and-water-bubbles-33967141/ |
 | `blog-how-cleaners-remove-dirt-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/ |
 | `blog-industrial-cleaners-1.webp` | https://www.pexels.com/photo/close-up-of-precision-machined-metal-parts-28752153/ |
@@ -91,6 +95,8 @@
 | `blog-metal-surface-treatment-2.webp` | https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/ |
 | `blog-phone-battery-lifespan-1.webp` | https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/ |
 | `blog-phone-battery-lifespan-2.webp` | https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/ |
+| `blog-plastic-container-stains-1.webp` | https://www.pexels.com/photo/homemade-chicken-stew-in-plastic-container-38003491/ |
+| `blog-plastic-container-stains-2.webp` | https://www.pexels.com/photo/ripe-vegetables-and-glass-jars-placed-on-kitchen-counter-7262904/ |
 | `blog-polyester-dye-transfer-1.webp` | https://www.pexels.com/photo/16678677/ |
 | `blog-polyester-dye-transfer-2.webp` | https://www.pexels.com/photo/4386143/ |
 | `blog-power-bank-swelling-1.webp` | https://www.pexels.com/photo/modern-power-bank-and-multi-connector-cable-on-grey-surface-34338614/ |

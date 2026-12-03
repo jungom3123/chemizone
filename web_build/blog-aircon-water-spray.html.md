@@ -39,15 +39,15 @@
 
 ## 2. 물방울이 바람에 실려 나오는 조건
 
-공조 분야에서는 이 현상을 응축수 캐리오버(carryover) 또는 워터 캐링(water carrying)이라고 부릅니다. 공조 전문지 HPAC Engineering의 [사례 해설](https://www.hpac.com/air-conditioning/article/20926058/the-case-of-the-wet-filters)은 이를 냉각 코일에 맺힌 물이 공기 흐름의 운동 에너지에 밀려 코일 출구 면에서 떨어져 나가는 기계적 현상이라고 설명합니다. 같은 글은 물이 날리기 시작하는 풍속이 핀 간격, 핀 표면의 모양, 핀 표면에 입힌 코팅, 핀 표면의 청결도, 코일에 맺힌 물의 양 등에 따라 달라진다고 정리합니다.
+공조 분야에서는 이 현상을 응축수 캐리오버(carryover) 또는 워터 캐링(water carrying)이라고 부릅니다. 이는 냉각 코일에 맺힌 물이 공기 흐름의 운동 에너지에 밀려 코일 출구 면에서 떨어져 나가는 기계적 현상입니다.[1](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-1)  물이 날리기 시작하는 풍속은 핀 간격, 핀 표면의 모양, 핀 표면에 입힌 코팅, 핀 표면의 청결도, 코일에 맺힌 물의 양 등에 따라 달라집니다.[1](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-1)
 
-여기서 중요한 것이 **물이 맺히는 모양**입니다. 물이 잘 퍼지지 않는 표면에서는 응축수가 동글동글한 방울로 매달립니다. 대만 연구진이 학술지 Applied Sciences에 발표한 [핀 표면 코팅 실험](https://www.mdpi.com/2076-3417/13/18/10450)은 물방울이 커지면 서로 합쳐져 핀과 핀 사이를 잇는 물다리가 생기고, 이것이 공기가 지나가기 어렵게 만든다고 설명합니다.
+여기서 중요한 것이 **물이 맺히는 모양**입니다. 물이 잘 퍼지지 않는 표면에서는 응축수가 동글동글한 방울로 매달립니다. 물방울이 커지면 서로 합쳐져 핀과 핀 사이를 잇는 물다리가 생기고, 이것이 공기가 지나가기 어렵게 만듭니다.[2](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-2)
 
-이 실험은 물이 닿는 각도(접촉각)가 약 85°인 코팅하지 않은 핀, 약 35°인 친수 코팅 핀, 약 95°인 발수 코팅 핀을 비교했습니다. 물이 튀는 양은 발수 코팅 핀이 가장 많았고 친수 코팅 핀이 가장 적었습니다. 물이 튀기 시작하는 풍속도 코팅하지 않은 핀은 약 2.5 m/s, 친수 코팅 핀은 약 3 m/s로 달랐습니다. 연구진은 발수 표면의 물방울은 바람에 쉽게 날려 가지만 친수 표면에서는 물이 막을 이루어 그렇지 않다고 설명합니다. 다만 이 수치는 해당 실험의 열교환기와 조건에서 얻은 값이므로, 집에 있는 에어컨에 그대로 적용되는 기준은 아닙니다.
+대만 연구진의 핀 표면 코팅 실험은 물이 닿는 각도(접촉각)가 약 85°인 코팅하지 않은 핀, 약 35°인 친수 코팅 핀, 약 95°인 발수 코팅 핀을 비교했습니다. 물이 튀는 양은 발수 코팅 핀이 가장 많았고 친수 코팅 핀이 가장 적었습니다. 물이 튀기 시작하는 풍속도 코팅하지 않은 핀은 약 2.5 m/s, 친수 코팅 핀은 약 3 m/s로 달랐습니다.[2](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-2)  발수 표면의 물방울은 바람에 쉽게 날려 가지만, 친수 표면에서는 물이 막을 이루어 쉽게 날려 가지 않습니다.[2](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-2)  다만 이 수치는 해당 실험의 열교환기와 조건에서 얻은 값이므로, 집에 있는 에어컨에 그대로 적용되는 기준은 아닙니다.
 
 ## 3. 바람 나오는 곳에 맺힌 이슬일 수도 있습니다
 
-물방울이 꼭 열교환기에서 날아온 것만은 아닙니다. 습하고 더운 방 안 공기가 찬 바람과 만나면 바람이 나오는 곳 주변에 이슬이 맺히고, 이것이 떨어지거나 바람에 날릴 수 있습니다. LG전자는 [토출구 물방울 안내](https://www.lge.co.kr/support/solutions-20150464916109)에서 에어컨 주변 창문이 열려 있거나 장마철이거나 음식을 조리할 때 이런 이슬이 맺힐 수 있고, 장마철처럼 실내 습도가 높은 날에 이슬이 맺히는 것은 제품의 이상이 아니라고 설명합니다. 같은 안내는 바람 나오는 부분이 좁혀져 있거나 막혀 있을 때, 필터의 먼지 때문에 공기 순환이 잘되지 않을 때도 물방울이 맺힐 수 있다고 덧붙입니다.
+물방울이 꼭 열교환기에서 날아온 것만은 아닙니다. 습하고 더운 방 안 공기가 찬 바람과 만나면 바람이 나오는 곳 주변에 이슬이 맺히고, 이것이 떨어지거나 바람에 날릴 수 있습니다. 에어컨 주변 창문이 열려 있거나 장마철이거나 음식을 조리할 때 이런 이슬이 맺힐 수 있습니다. 장마철처럼 실내 습도가 높은 날에 이슬이 맺히는 것은 제품의 이상이 아닙니다.[3](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-3)  바람 나오는 부분이 좁혀져 있거나 막혀 있을 때, 필터의 먼지 때문에 공기 순환이 잘되지 않을 때도 물방울이 맺힐 수 있습니다.[3](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-3)
 
 ![창가 벽 위쪽에 벽걸이 에어컨이 설치된 거실](http://www.chemizone.co.kr/assets/blog/blog-aircon-water-spray-2.webp)
 
@@ -63,13 +63,13 @@
 
 ## 4. 집에서 할 수 있는 일
 
-- **먼지 필터를 청소합니다:** LG전자는 [누수 점검 안내](https://www.lge.co.kr/support/solutions-20150358970933)에서 공기 흡입 필터가 먼지로 막혀 있으면 찬바람과 함께 작은 물방울이 밖으로 튀어나올 수 있다고 설명합니다. 청소 전에는 전원을 끄고 전원코드를 뽑습니다. LG전자의 [물 떨어짐 안내](https://www.lge.co.kr/support/solutions-20154870943281)는 극세 필터를 청소한 지 한 달 이상 지났다면 청소하도록 권합니다.
+- **먼지 필터를 청소합니다:** 공기 흡입 필터가 먼지로 막혀 있으면 찬바람과 함께 작은 물방울이 밖으로 튀어나올 수 있습니다.[4](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-4)  청소 전에는 전원을 끄고 전원코드를 뽑습니다.[4](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-4)  극세 필터를 청소한 지 한 달 이상 지났다면 청소하는 것이 좋습니다.[5](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-5)
 
-- **습한 공기가 들어오는 길을 막습니다:** 창문이 열려 있다면 닫습니다. LG전자는 요리할 때 생기는 습기와 열로 이슬이 맺힐 수 있으니 요리 중에는 에어컨을 끄는 것이 좋다고 안내합니다. 바람 나오는 곳에 맺힌 물기는 마른 수건으로 닦습니다.
+- **습한 공기가 들어오는 길을 막습니다:** 창문이 열려 있다면 닫습니다. 요리할 때 생기는 습기와 열로 이슬이 맺힐 수 있으니 요리 중에는 에어컨을 끄는 것이 좋습니다.[3](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-3)  바람 나오는 곳에 맺힌 물기는 마른 수건으로 닦습니다.[3](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-3)
 
-- **설정 온도와 바람을 조절합니다:** 삼성전자 중동 지역 고객지원의 [물 떨어짐 안내](https://www.samsung.com/ae/support/home-appliances/what-to-do-when-water-drops-fall-from-my-air-conditioner/)는 냉방 설정 온도를 26°C 이상으로 올리고, 제습 운전을 3~4시간 한 뒤 냉방으로 바꾸고, 풍량을 중 또는 강으로 두도록 안내합니다. 이 안내는 풍량을 낮추라고 하지 않고 중 이상으로 두라고 하므로, 물이 튄다고 풍량부터 낮추기보다 아래 항목을 먼저 확인합니다. LG전자는 바람 나오는 부분이 좁혀져 있다면 상하 바람 조절로 바람이 잘 나오게 하라고 안내합니다.
+- **설정 온도와 바람을 조절합니다:** 냉방 설정 온도를 26°C 이상으로 올리고, 제습 운전을 3~4시간 한 뒤 냉방으로 바꾸고, 풍량은 낮추지 않고 중 또는 강으로 두는 것이 좋습니다.[6](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-6)  물이 튄다고 풍량부터 낮추기보다 아래 항목을 먼저 확인합니다. 바람 나오는 부분이 좁혀져 있다면 상하 바람 조절로 바람이 잘 나오게 합니다.[3](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-3)
 
-- **배수 호스와 설치 상태를 봅니다:** 삼성전자의 같은 안내는 실내기가 수평이 아니면 응축수가 넘칠 수 있다고 설명하고, 배수 호스가 아래를 향하고 곧게 펴져 있으며 물에 잠기지 않았는지 확인하라고 안내합니다.
+- **배수 호스와 설치 상태를 봅니다:** 실내기가 수평이 아니면 응축수가 넘칠 수 있습니다.[6](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-6)  배수 호스가 아래를 향하고 곧게 펴져 있으며 물에 잠기지 않았는지 확인합니다.[6](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-6)
 
 - **계속되면 점검을 받습니다:** 위 항목을 살핀 뒤에도 물이 계속 튀거나 떨어지면 제조사 서비스 점검을 받습니다. 열교환기 핀은 얇은 금속판이므로 직접 긁거나 휘지 않게 합니다.
 
@@ -79,23 +79,23 @@
 
 에어컨을 만드는 쪽에서는 물이 맺히는 모양을 핀 표면에서 먼저 바꿔 둡니다. 알루미늄 핀에 물이 잘 퍼지는 **친수 코팅**을 입히면 응축수가 방울로 매달리지 않고 얇은 막으로 퍼져 아래로 흘러내립니다. 핀 사이를 막는 물다리가 줄고, 바람에 떨어져 나갈 큰 물방울도 줄어듭니다.
 
-케미존 카탈로그의 [Biocoat-6100 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6100)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그는 친수 도막의 표면장력을 제어해 응축수가 바람에 흩날리거나 튀는 현상(Water Carrying)을 줄이는 것을 특성으로 안내합니다. 먼지와 유분이 표면에 달라붙는 것을 막는 내오염 성능도 함께 안내되어 있습니다. 앞에서 본 HPAC 해설도 핀 표면의 청결도를 물이 날리는 조건으로 꼽습니다. 카탈로그에는 항균 99.9%도 표기되어 있는데, 이는 카탈로그 표기 값이며 물 튐과는 별개의 항목입니다. [Biocoat-5800 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5800)는 친수성이 오래 유지되도록 한 2-Coat 도료로, 에어컨 실외기와 실내기 열교환기에 함께 쓸 수 있습니다.
+케미존 카탈로그의 [Biocoat-6100 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6100)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그는 친수 도막의 표면장력을 제어해 응축수가 바람에 흩날리거나 튀는 현상(Water Carrying)을 줄이는 것을 특성으로 안내합니다. 먼지와 유분이 표면에 달라붙는 것을 막는 내오염 성능도 함께 안내되어 있습니다. 앞에서 본 것처럼 핀 표면의 청결도도 물이 날리는 조건 가운데 하나입니다.[1](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-1)  카탈로그에는 항균 99.9%도 표기되어 있는데, 이는 카탈로그 표기 값이며 물 튐과는 별개의 항목입니다. [Biocoat-5800 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5800)는 친수성이 오래 유지되도록 한 2-Coat 도료로, 에어컨 실외기와 실내기 열교환기에 함께 쓸 수 있습니다.
 
 코팅이 있다고 관리가 필요 없어지는 것은 아닙니다. 필터가 막히거나 배수가 되지 않으면 어떤 표면에서도 물이 튈 수 있습니다. 친수성을 접촉각으로 어떻게 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 열교환기 핀이 부식되는 환경과 내식 코팅은 [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
 #### 참고 자료
 
-- LG전자 고객지원 — [LG 에어컨 누수][벽걸이형] 에어컨에 토출구에 물방울 또는 이슬이 맺혀요
+- [HPAC Engineering — The Case of the Wet Filters](https://www.hpac.com/air-conditioning/article/20926058/the-case-of-the-wet-filters): Gerald J. Williams, 2008
 
-- LG전자 고객지원 — [LG 에어컨 누수][점검 사항] 에어컨에서 물이 새요
+- [Applied Sciences — The Effect of Hydrophilic Surface Coating of Fins on the Performance of Fin-and-Tube Heat Exchangers](https://www.mdpi.com/2076-3417/13/18/10450): Jung-Shun Chen, Shou-Yen Chao, Ching-Che Chen, Applied Sciences 13(18), 10450, 2023
 
-- LG전자 고객지원 — [LG 에어컨] 에어컨에서 물이 떨어져요. 이슬이 맺혀요
+- [LG전자 고객지원 — [LG 에어컨 누수][벽걸이형] 에어컨에 토출구에 물방울 또는 이슬이 맺혀요](https://www.lge.co.kr/support/solutions-20150464916109)
 
-- Samsung UAE Support — What to do if water drips from my air conditioner?
+- [LG전자 고객지원 — [LG 에어컨 누수][점검 사항] 에어컨에서 물이 새요](https://www.lge.co.kr/support/solutions-20150358970933)
 
-- Gerald J. Williams, The Case of the Wet Filters, HPAC Engineering, 2008
+- [LG전자 고객지원 — [LG 에어컨] 에어컨에서 물이 떨어져요. 이슬이 맺혀요](https://www.lge.co.kr/support/solutions-20154870943281)
 
-- Jung-Shun Chen, Shou-Yen Chao, Ching-Che Chen, The Effect of Hydrophilic Surface Coating of Fins on the Performance of Fin-and-Tube Heat Exchangers, Applied Sciences 13(18), 10450, 2023
+- [Samsung UAE Support — What to do if water drips from my air conditioner?](https://www.samsung.com/ae/support/home-appliances/what-to-do-when-water-drops-fall-from-my-air-conditioner/)
 
 - [케미존 BIOCOAT 카탈로그 — Biocoat-6100 Series·5800 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
 

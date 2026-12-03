@@ -31,13 +31,13 @@
 
 ## 1. 하얀 물때의 정체는 물속 미네랄입니다
 
-수돗물과 지하수에는 칼슘과 마그네슘이 녹아 있습니다. 미국 지질조사국(USGS)은 물에 녹아 있는 칼슘과 마그네슘의 양을 물의 **경도**라고 정의하고, 이 성분이 많은 물을 센물(경수)이라고 [물의 경도 자료](https://www.usgs.gov/special-topics/water-science-school/science/hardness-water)에서 설명합니다. 같은 자료는 경도가 건강 문제는 아니지만 생활에서는 성가신 존재가 될 수 있다고 덧붙입니다.
+수돗물과 지하수에는 칼슘과 마그네슘이 녹아 있습니다. 물에 녹아 있는 칼슘과 마그네슘의 양을 물의 **경도**라고 하고, 이 성분이 많은 물을 센물(경수)이라고 합니다. 경도가 건강 문제는 아니지만 생활에서는 성가신 존재가 될 수 있습니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)
 
 ![물이 끓고 있는 유리 전기 주전자](http://www.chemizone.co.kr/assets/blog/blog-white-scale-deposits-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/electric-glass-kettle-with-water-10965749/)
 
-USGS가 소개하는 일반적인 구분은 아래와 같습니다. 숫자는 물 1리터에 든 양을 탄산칼슘으로 환산한 값입니다.
+물의 경도는 보통 아래처럼 구분합니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)  숫자는 물 1리터에 든 양을 탄산칼슘으로 환산한 값입니다.
 
 | 구분 | 경도(mg/L, 탄산칼슘 환산) |
 | --- | --- |
@@ -48,17 +48,17 @@ USGS가 소개하는 일반적인 구분은 아래와 같습니다. 숫자는 �
 
 ## 2. 물을 데우면 왜 굳어서 나올까요?
 
-미네랄은 평소에는 물에 녹아 있어 눈에 보이지 않습니다. 그런데 USGS 자료에 따르면 센물을 데우면 고체 상태의 **탄산칼슘**이 생겨 가라앉을 수 있습니다. 주전자, 커피 메이커, 온수기처럼 물을 데우는 기기에 물때가 유독 잘 끼는 이유입니다. 영국 소비자 단체 Which?도 주전자의 물때를 주로 탄산칼슘으로 이루어진 딱딱한 백악질 물질이라고 [주전자 물때 제거 안내](https://www.which.co.uk/reviews/kettles/article/how-to-descale-a-kettle-adngc4n16jz2)에서 설명합니다.
+미네랄은 평소에는 물에 녹아 있어 눈에 보이지 않습니다. 그런데 센물을 데우면 고체 상태의 **탄산칼슘**이 생겨 가라앉을 수 있습니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)  주전자, 커피 메이커, 온수기처럼 물을 데우는 기기에 물때가 유독 잘 끼는 이유입니다. 주전자의 물때는 주로 탄산칼슘으로 이루어진 딱딱한 백악질 물질입니다.[2](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-2)
 
-물이 마르면서 남는 경우도 있습니다. 식기세척기에서 꺼낸 그릇과 유리컵에 남는 얼룩과 뿌연 막을 USGS는 센물이 남긴 잔여물이라고 설명합니다. 위험하지는 않지만 보기에 좋지 않을 뿐입니다.
+물이 마르면서 남는 경우도 있습니다. 식기세척기에서 꺼낸 그릇과 유리컵에 남는 얼룩과 뿌연 막은 센물이 남긴 잔여물입니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)  위험하지는 않지만 보기에 좋지 않을 뿐입니다.
 
 ## 3. 세제로는 안 지워지고 식초로는 지워지는 이유
 
-주방 세제는 기름때를 물에 풀어 주는 제품입니다. 하얀 물때는 기름이 아니라 굳은 미네랄이어서 세제로 문질러도 그대로 남습니다. 대신 산성 물질에는 녹습니다. USGS 자료는 커피 메이커에 낀 미네랄을 없애려고 식초(산)를 넣어 돌리는 사람들이 있으며, 식초의 산성이 미네랄 입자를 녹이는 데 도움이 된다고 소개합니다. 식초와 구연산이 물때 청소에 쓰이는 까닭입니다.
+주방 세제는 기름때를 물에 풀어 주는 제품입니다. 하얀 물때는 기름이 아니라 굳은 미네랄이어서 세제로 문질러도 그대로 남습니다. 대신 산성 물질에는 녹습니다. 커피 메이커에 낀 미네랄을 없애려고 식초(산)를 넣어 돌리는 사람들도 있는데, 식초의 산성이 미네랄 입자를 녹이는 데 도움이 됩니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)  식초와 구연산이 물때 청소에 쓰이는 까닭입니다.
 
 ## 4. 집에서 물때를 없애는 방법
 
-Which?가 안내하는 전기 주전자 물때 제거 방법은 다음과 같습니다.
+전기 주전자의 물때는 다음 방법으로 없앨 수 있습니다.[2](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-2)
 
 - **식초:** 흰 식초와 수돗물을 같은 양으로 섞어 주전자의 4분의 3 정도를 채웁니다. 끓인 뒤 완전히 식을 때까지 두었다가 여러 번 헹굽니다. 그다음 깨끗한 물을 끓여 버리기를 두세 번 반복해 식초 냄새를 없앱니다.
 
@@ -66,19 +66,19 @@ Which?가 안내하는 전기 주전자 물때 제거 방법은 다음과 같습
 
 - **레몬즙:** 레몬즙과 물을 반반 섞어 끓인 뒤 30분 정도 두고, 완전히 식으면 비우고 잘 헹굽니다.
 
-어느 방법이든 다시 물을 끓여 마시기 전에 충분히 헹굽니다. 잘 떨어지지 않는 부분은 자루가 긴 솔로 문지릅니다. Which?는 주전자를 한 달에 한 번 정도 청소하고, 쓰고 난 물을 비워 두면 물때가 덜 쌓인다고 안내합니다. 기기마다 재질이 다르므로 사용 설명서의 세척 방법이 있으면 그것을 먼저 따릅니다.
+어느 방법이든 다시 물을 끓여 마시기 전에 충분히 헹굽니다. 잘 떨어지지 않는 부분은 자루가 긴 솔로 문지릅니다. 주전자는 한 달에 한 번 정도 청소하고, 쓰고 난 물을 비워 두면 물때가 덜 쌓입니다.[2](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-2)  기기마다 재질이 다르므로 사용 설명서의 세척 방법이 있으면 그것을 먼저 따릅니다.
 
 ## 5. 공장에서는 물때가 비용 문제가 됩니다
 
-집에서는 보기 싫은 정도지만, 물을 많이 데우는 설비에서는 사정이 다릅니다. 산업 현장에서는 이렇게 굳어 붙은 층을 **스케일**이라고 부릅니다. USGS는 스케일이 물을 데우는 비용을 높이고 전기 온수기의 효율을 떨어뜨리며 배관을 막을 수 있다고 설명합니다.
+집에서는 보기 싫은 정도지만, 물을 많이 데우는 설비에서는 사정이 다릅니다. 산업 현장에서는 이렇게 굳어 붙은 층을 **스케일**이라고 부릅니다. 스케일은 물을 데우는 비용을 높이고 전기 온수기의 효율을 떨어뜨리며 배관을 막을 수 있습니다.[1](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-1)
 
 ![배관으로 이어진 공장의 대형 금속 탱크](http://www.chemizone.co.kr/assets/blog/blog-white-scale-deposits-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/industrial-architecture-of-zollverein-in-essen-30321822/)
 
-미국 에너지부(DOE)의 [증기 보일러 관리 자료](https://www.energy.gov/sites/prod/files/2014/05/f16/steam7_surfaces.pdf)는 그 이유를 열전달로 설명합니다. 물속의 칼슘, 마그네슘, 실리카가 반응해 보일러 관의 물 쪽 표면에 층을 만드는데, 이 층은 강철보다 열을 훨씬 덜 전달해 얇아도 단열재처럼 작용합니다. 같은 자료의 표에 따르면 일반적인 조성의 스케일이 1/32인치(약 0.8mm) 두께로 쌓이면 연료 손실이 2%이고, 스케일 때문에 연료 사용량이 최대 5%까지 늘 수 있습니다. 관이 과열되어 손상되는 원인도 됩니다.
+그 이유는 열전달에 있습니다. 물속의 칼슘, 마그네슘, 실리카가 반응해 보일러 관의 물 쪽 표면에 층을 만드는데, 이 층은 강철보다 열을 훨씬 덜 전달해 얇아도 단열재처럼 작용합니다.[3](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-3)  일반적인 조성의 스케일이 1/32인치(약 0.8mm) 두께로 쌓이면 연료 손실이 2%이고, 스케일 때문에 연료 사용량이 최대 5%까지 늘 수 있습니다. 관이 과열되어 손상되는 원인도 됩니다.[3](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-3)
 
-그래서 현장에서는 생긴 뒤에 없애기보다 생기지 않게 하는 쪽을 먼저 택합니다. DOE 자료는 연수기 등으로 보충수에서 미네랄을 미리 빼는 전처리, 급수에 약품을 넣는 처리, 적절한 블로다운(농축된 물 배출)을 예방 방법으로 들고, 이미 생긴 스케일은 기계적인 방법이나 산 세정으로 제거한다고 설명합니다. 주전자에 식초를 쓰는 것과 같은 원리가 설비 규모로 커진 셈입니다.
+그래서 현장에서는 생긴 뒤에 없애기보다 생기지 않게 하는 쪽을 먼저 택합니다. 예방 방법으로는 연수기 등으로 보충수에서 미네랄을 미리 빼는 전처리, 급수에 약품을 넣는 처리, 적절한 블로다운(농축된 물 배출)이 있고, 이미 생긴 스케일은 기계적인 방법이나 산 세정으로 제거합니다.[3](http://www.chemizone.co.kr/blog-white-scale-deposits.html#source-3)  주전자에 식초를 쓰는 것과 같은 원리가 설비 규모로 커진 셈입니다.
 
 ## 6. ‘스케일’이라는 말은 현장마다 뜻이 다릅니다
 
@@ -92,11 +92,11 @@ Which?가 안내하는 전기 주전자 물때 제거 방법은 다음과 같습
 
 #### 참고 자료
 
-- USGS Water Science School — Hardness of Water
+- [USGS Water Science School — Hardness of Water](https://www.usgs.gov/special-topics/water-science-school/science/hardness-water)
 
-- Which? — How to descale a kettle: top tips to remove limescale
+- [Which? — How to descale a kettle: top tips to remove limescale](https://www.which.co.uk/reviews/kettles/article/how-to-descale-a-kettle-adngc4n16jz2)
 
-- U.S. Department of Energy — Steam Tip Sheet #7, Clean Firetube Boiler Waterside Heat Transfer Surfaces (2012)
+- [U.S. Department of Energy — Steam Tip Sheet #7, Clean Firetube Boiler Waterside Heat Transfer Surfaces](https://www.energy.gov/sites/prod/files/2014/05/f16/steam7_surfaces.pdf) (2012)
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-860·63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

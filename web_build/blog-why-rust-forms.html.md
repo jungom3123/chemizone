@@ -29,13 +29,13 @@
 
 ## 1. 녹은 철이 물과 산소를 만나 생깁니다
 
-녹은 철이 공기 중의 산소, 그리고 물과 만나 만들어지는 붉은 갈색 물질입니다. 화학에서는 물을 품은 산화철이라고 부릅니다. 중요한 점은 **물과 산소가 둘 다 있어야** 한다는 것입니다. [Chemguide의 녹 설명](https://www.chemguide.co.uk/14to16/metals/rusting.html)도 녹이 생기려면 공기와 물이 함께 있어야 한다고 설명합니다.
+녹은 철이 공기 중의 산소, 그리고 물과 만나 만들어지는 붉은 갈색 물질입니다. 화학에서는 물을 품은 산화철이라고 부릅니다. 중요한 점은 **물과 산소가 둘 다 있어야** 한다는 것입니다. 녹이 생기려면 공기와 물이 함께 있어야 합니다.[1](http://www.chemizone.co.kr/blog-why-rust-forms.html#source-1)
 
 ![녹이 슬어 붉게 변한 쇠사슬 더미](http://www.chemizone.co.kr/assets/blog/blog-why-rust-forms-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/brown-chains-114108/)
 
-이 과정은 아주 작은 건전지처럼 전기가 흐르는 반응입니다. 부식 분야 국제 단체인 AMPP는 금속이 수분과 닿으면 전기화학 반응이 일어나 금속이 줄어든다고 [부식 해설](https://www.ampp.org/technical-research/what-is-corrosion)에서 설명합니다. 그래서 눈에 보이는 물방울이 없어도, 습한 공기가 표면에 얇은 물막을 만들면 녹은 시작될 수 있습니다.
+이 과정은 아주 작은 건전지처럼 전기가 흐르는 반응입니다. 금속이 수분과 닿으면 전기화학 반응이 일어나 금속이 줄어듭니다.[2](http://www.chemizone.co.kr/blog-why-rust-forms.html#source-2)  그래서 눈에 보이는 물방울이 없어도, 습한 공기가 표면에 얇은 물막을 만들면 녹은 시작될 수 있습니다.
 
 ## 2. 소금기가 있으면 더 빨리 녹습니다
 
@@ -49,7 +49,7 @@
 
 알루미늄도 공기와 만나면 표면이 산화됩니다. 하지만 알루미늄의 산화막은 매우 얇고 단단해서 안쪽 금속을 보호합니다. 철의 녹은 다릅니다. 구멍이 많고 잘 부스러져서 물과 공기가 안쪽으로 계속 들어갑니다. 그래서 한번 생긴 녹은 스스로 멈추지 않고 안으로 번집니다.
 
-스테인리스강이 잘 녹슬지 않는 이유도 여기에 있습니다. 스테인리스강에는 크롬이 10% 이상 들어 있고, 이 크롬이 산소와 반응해 아주 얇고 안정한 막을 만듭니다. 이 막이 물과 산소가 안쪽 금속에 닿는 것을 막는다고 [Scientific American의 해설](https://www.scientificamerican.com/article/why-doesnt-stainless-stee/)은 설명합니다.
+스테인리스강이 잘 녹슬지 않는 이유도 여기에 있습니다. 스테인리스강에는 크롬이 10% 이상 들어 있고, 이 크롬이 산소와 반응해 아주 얇고 안정한 막을 만듭니다. 이 막이 물과 산소가 안쪽 금속에 닿는 것을 막습니다.[3](http://www.chemizone.co.kr/blog-why-rust-forms.html#source-3)
 
 | 금속 | 표면에 생기는 것 | 안쪽 금속 보호 | 생활 속 예 |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@
 
 ## 4. 집에서 녹을 막는 방법
 
-녹을 막는 가장 중요한 방법은 보호막으로 물과 산소를 차단하는 것입니다. 기름칠, 그리스, 페인트, 도금이 모두 이 원리를 씁니다. [LibreTexts의 부식 단원](https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/22%3A_Metals/22.07%3A_Corrosion)은 아연 도금의 경우 도금이 긁혀도 아연이 먼저 산화되어 철을 지킨다고 설명합니다. 이 원리를 생활에 옮기면 다음과 같습니다.
+녹을 막는 가장 중요한 방법은 보호막으로 물과 산소를 차단하는 것입니다. 기름칠, 그리스, 페인트, 도금이 모두 이 원리를 씁니다. 아연 도금은 도금이 긁혀도 아연이 먼저 산화되어 철을 지킵니다.[4](http://www.chemizone.co.kr/blog-why-rust-forms.html#source-4)  이 원리를 생활에 옮기면 다음과 같습니다.
 
 - **물기를 바로 없앱니다:** 비 맞은 자전거와 씻은 공구는 마른 천으로 닦습니다. 무쇠 팬은 약한 불에 올려 물기를 날립니다.
 
@@ -84,13 +84,13 @@
 
 #### 참고 자료
 
-- Chemguide — The rusting of iron
+- [Chemguide — The rusting of iron](https://www.chemguide.co.uk/14to16/metals/rusting.html)
 
-- AMPP — What is Corrosion?
+- [AMPP — What is Corrosion?](https://www.ampp.org/technical-research/what-is-corrosion)
 
-- Scientific American — Why doesn’t stainless steel rust? (2001)
+- [Scientific American — Why doesn’t stainless steel rust?](https://www.scientificamerican.com/article/why-doesnt-stainless-stee/) (2001)
 
-- LibreTexts Chemistry (ChemPRIME) — 22.7 Corrosion
+- [LibreTexts Chemistry (ChemPRIME) — 22.7 Corrosion](https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_(Moore_et_al.)/22%3A_Metals/22.07%3A_Corrosion)
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR·860](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

@@ -33,7 +33,7 @@
 
 ## 1. 알칼리 세척제는 어떻게 오염을 제거할까요?
 
-수계 알칼리 세척제는 물을 바탕으로 알칼리 성분, 계면활성제, 세정 보조 성분 등을 조합한 제품입니다. 계면활성제는 물이 오염된 표면을 적시고 유분을 분리·분산하는 데 도움을 줍니다. 제거할 오염이 가공유인지, 그리스인지, 미세 금속분인지에 따라 필요한 조합이 달라집니다. [Alconox의 수계 세정 핸드북](https://www.alconox.com/wp-content/uploads/2024/02/Aqueous-Cleaning-Handbook-5th-Edition-Online-Protected-20240223.pdf)도 세척제를 계면활성제와 보조 성분, 공정 조건을 함께 고려하는 시스템으로 설명합니다.
+수계 알칼리 세척제는 물을 바탕으로 알칼리 성분, 계면활성제, 세정 보조 성분 등을 조합한 제품입니다. 계면활성제는 물이 오염된 표면을 적시고 유분을 분리·분산하는 데 도움을 줍니다. 제거할 오염이 가공유인지, 그리스인지, 미세 금속분인지에 따라 필요한 조합이 달라집니다. 세척제는 계면활성제와 보조 성분, 공정 조건을 함께 고려하는 시스템입니다.[1](http://www.chemizone.co.kr/blog-industrial-cleaners.html#source-1)
 
 ![가공을 마친 황동 금속 부품](http://www.chemizone.co.kr/assets/blog/blog-industrial-cleaners-1.webp)
 
@@ -45,7 +45,7 @@
 
 유기알칼리 계열은 제품에 따라 유기계 알칼리 성분과 계면활성제 등을 활용해 세정성과 잔류 특성을 조절합니다. 다만 이 명칭만으로 전체 조성이나 모든 금속에 대한 적합성을 알 수는 없습니다. 어떤 제품은 유기·무기 성분을 함께 사용하므로 제품별 설명과 기술자료를 확인해야 합니다.
 
-**유기알칼리라는 분류가 모든 성분의 휘발, 무잔류 또는 수세 생략을 보장하지는 않습니다.** 수세 없는 라인에 적합하게 설계한 제품이라도 투입 오염, 희석 농도, 건조 방식과 후공정 허용 기준을 맞춰야 합니다. ‘잘 씻겨 나가는 제품’과 ‘씻어낼 필요가 없는 제품’도 다른 개념입니다. [Alconox의 수세 설명](https://technotes.alconox.com/detergents/pharmaceutical-cleaning-rinsing/)은 free-rinsing이 물로 헹굴 필요가 없다는 뜻은 아니라고 구분합니다.
+**유기알칼리라는 분류가 모든 성분의 휘발, 무잔류 또는 수세 생략을 보장하지는 않습니다.** 수세 없는 라인에 적합하게 설계한 제품이라도 투입 오염, 희석 농도, 건조 방식과 후공정 허용 기준을 맞춰야 합니다. ‘잘 씻겨 나가는 제품’과 ‘씻어낼 필요가 없는 제품’도 다른 개념입니다. free-rinsing이라는 표현도 물로 헹굴 필요가 없다는 뜻은 아닙니다.[2](http://www.chemizone.co.kr/blog-industrial-cleaners.html#source-2)
 
 ## 3. 스프레이·침지·초음파는 관리하는 지점이 다릅니다
 
@@ -63,7 +63,7 @@
 
 ## 4. 농도·온도·시간을 소재와 함께 맞춥니다
 
-농도와 온도, 접촉 시간은 서로 연결되어 있습니다. 가온이 유분 제거에 도움을 줄 수 있지만, 온도를 올리면 수분 증발과 소재에 미치는 영향도 달라집니다. [Alconox의 세정 온도 기술 문답](https://technotes.alconox.com/uncategorized/recommended-liquinox-cleaning-temperature/) 역시 세척 속도뿐 아니라 기재에 미치는 영향을 고려하도록 설명합니다. 한 제품의 온도별 성능 수치를 다른 제품에 그대로 적용할 수는 없습니다.
+농도와 온도, 접촉 시간은 서로 연결되어 있습니다. 가온이 유분 제거에 도움을 줄 수 있지만, 온도를 올리면 수분 증발과 소재에 미치는 영향도 달라집니다. 그래서 세정 온도는 세척 속도뿐 아니라 기재에 미치는 영향까지 고려해 정합니다.[3](http://www.chemizone.co.kr/blog-industrial-cleaners.html#source-3)  한 제품의 온도별 성능 수치를 다른 제품에 그대로 적용할 수는 없습니다.
 
 철강에 적합한 조건을 알루미늄·구리·아연 부품에 그대로 적용하지 않습니다. 합금 종류와 표면 상태, 접촉 시간에 따라 변색이나 표면 손상이 나타날 수 있습니다. 소재가 다른 부품을 같은 조에서 처리한다면 가장 민감한 소재를 포함한 시험편으로 외관과 필요한 후공정 품질을 확인해야 합니다.
 
@@ -71,7 +71,7 @@
 
 ## 5. 건조 후 얼룩은 수세·배수까지 이어서 봅니다
 
-흰 얼룩이 생겼다는 사실만으로 원인을 특정 성분이나 세척제 계열로 단정할 수는 없습니다. 잔류 약제, 수세수에 포함된 용존 성분, 고인 액이 마른 흔적 등을 구분해 살펴야 합니다. 수세수 자체가 건조 후 잔류물을 남길 수 있다는 점은 앞서 인용한 Alconox의 수세 자료에서도 설명합니다.
+흰 얼룩이 생겼다는 사실만으로 원인을 특정 성분이나 세척제 계열로 단정할 수는 없습니다. 잔류 약제, 수세수에 포함된 용존 성분, 고인 액이 마른 흔적 등을 구분해 살펴야 합니다. 수세수 자체도 건조 후 잔류물을 남길 수 있습니다.[2](http://www.chemizone.co.kr/blog-industrial-cleaners.html#source-2)
 
 수세를 사용하는 공정이라면 최종 수세수의 상태와 교환 주기, 부품의 배수 자세를 확인합니다. 수세를 생략하는 공정이라면 건조 후 남는 피막을 포함해 후공정에서 허용할 수 있는지를 검토합니다. 세정 후 방청 처리를 추가하는 경우에도 방청제의 역할과 세척제의 역할을 나누어 판단해야 합니다.
 
@@ -97,9 +97,11 @@
 
 #### 참고 자료
 
-- Alconox — The Aqueous Cleaning Handbook, 5th Edition.
+- [Alconox — The Aqueous Cleaning Handbook, 5th Edition](https://www.alconox.com/wp-content/uploads/2024/02/Aqueous-Cleaning-Handbook-5th-Edition-Online-Protected-20240223.pdf).
 
-- Alconox TechNotes — Pharmaceutical Cleaning & Rinsing; Recommended Liquinox cleaning temperature.
+- [Alconox TechNotes — Pharmaceutical Cleaning & Rinsing](https://technotes.alconox.com/detergents/pharmaceutical-cleaning-rinsing/).
+
+- [Alconox TechNotes — Recommended Liquinox cleaning temperature](https://technotes.alconox.com/uncategorized/recommended-liquinox-cleaning-temperature/).
 
 - [케미존 BIOCLE 제품 카탈로그 — 용도·처리 방법·소재별 주의사항](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

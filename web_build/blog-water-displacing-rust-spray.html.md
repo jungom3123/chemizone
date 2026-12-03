@@ -29,27 +29,27 @@
 
 ## 1. 물은 서로 뭉치려는 힘이 유난히 셉니다
 
-물 분자는 서로를 강하게 끌어당깁니다. 물 표면에 있는 분자는 바깥쪽에 붙잡을 분자가 없어서 옆의 분자와 더 단단히 붙고, 이 때문에 표면이 얇은 막처럼 팽팽해집니다. 이 힘을 표면장력이라고 합니다. [미국 지질조사국(USGS)의 표면장력 해설](https://www.usgs.gov/water-science-school/science/surface-tension-and-water)은 수은을 빼면 물의 표면장력이 액체 가운데 가장 크다고 설명합니다.
+물 분자는 서로를 강하게 끌어당깁니다. 물 표면에 있는 분자는 바깥쪽에 붙잡을 분자가 없어서 옆의 분자와 더 단단히 붙고, 이 때문에 표면이 얇은 막처럼 팽팽해집니다. 이 힘을 표면장력이라고 합니다. 수은을 빼면 물의 표면장력은 액체 가운데 가장 큽니다.[1](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-1)
 
 ![금속 표면 위에 맺힌 물방울](http://www.chemizone.co.kr/assets/blog/blog-water-displacing-rust-spray-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/close-up-shot-of-water-droplets-on-a-gold-surface-9821737/)
 
-그래서 물은 금속 위에서 얇게 퍼지기보다 방울로 뭉쳐 있고, 좁은 틈에 한번 들어가면 잘 나오지 않습니다. 같은 자료는 비누와 세제가 물의 표면장력을 낮춘다고도 설명합니다. 표면장력이 낮아지면 액체는 더 잘 퍼지고 더 잘 스며듭니다.
+그래서 물은 금속 위에서 얇게 퍼지기보다 방울로 뭉쳐 있고, 좁은 틈에 한번 들어가면 잘 나오지 않습니다. 비누와 세제는 물의 표면장력을 낮춥니다.[1](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-1)  표면장력이 낮아지면 액체는 더 잘 퍼지고 더 잘 스며듭니다.
 
 ## 2. 더 잘 퍼지는 액체가 금속 표면을 차지합니다
 
-액체가 표면 위에서 방울로 남을지, 얇게 퍼질지는 표면과 액체 사이에서 당기는 힘들의 균형으로 정해집니다. [MIT 공개강의의 퍼짐 단원](https://ocw.mit.edu/courses/18-357-interfacial-phenomena-fall-2010/8f6722ae7b440e9c312e141cd470419e_MIT18_357F10_Lecture18.pdf)은 이 균형을 퍼짐 계수라는 값으로 나타내고, 값이 양수이면 액체가 표면을 완전히 적시며 퍼지고 음수이면 일부만 적신다고 설명합니다.
+액체가 표면 위에서 방울로 남을지, 얇게 퍼질지는 표면과 액체 사이에서 당기는 힘들의 균형으로 정해집니다. 이 균형은 퍼짐 계수라는 값으로 나타내는데, 값이 양수이면 액체가 표면을 완전히 적시며 퍼지고 음수이면 일부만 적십니다.[2](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-2)
 
 물을 밀어내는 방청 스프레이는 이 차이를 이용합니다. 물보다 금속 표면에 훨씬 잘 퍼지는 액체를 뿌리면, 그 액체가 금속을 따라 번지면서 물이 차지하던 자리를 대신 차지합니다. 자리를 잃은 물은 방울로 뭉쳐 밀려나거나 흘러내립니다. 이렇게 물을 다른 액체로 바꿔 놓는 것을 **수치환**이라고 합니다. 물을 말리는 것이 아니라 물의 자리를 빼앗는 방식입니다.
 
-이런 제품은 따로 분류가 있을 만큼 널리 쓰입니다. 미국 국방 규격 [MIL-PRF-81309](https://everyspec.com/MIL-PRF/MIL-PRF-080000-99999/MIL-PRF-81309H_55967/)는 물을 밀어내고 아주 얇은 막을 남기는 방청제를 다루며, 담그기·분사·붓질·자체 가압 용기 분사로 바를 수 있다고 적고 있습니다.
+이런 제품은 따로 분류가 있을 만큼 널리 쓰입니다. 미국 국방 규격 MIL-PRF-81309는 물을 밀어내고 아주 얇은 막을 남기는 방청제를 다루며, 이 방청제는 담그기·분사·붓질·자체 가압 용기 분사로 바를 수 있습니다.[3](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-3)
 
 ## 3. 물이 나간 자리에는 얇은 막이 남습니다
 
-물을 밀어내기만 하고 끝나면 공기 중의 습기가 다시 금속에 닿습니다. 그래서 방청 스프레이에는 막을 만드는 성분이 함께 들어 있습니다. 윤활 분야 학회 STLE의 기술지 [TLT의 방청제 해설](https://www.stle.org/files/TLTArchives/2015/08_August/Feature.aspx)은 오늘날 방청제 대부분이 산화 왁스와 석유 술폰산염을 오일이나 탄화수소 용제에 녹인 것이라고 설명합니다. 용제형은 묽고 휘발 성분이 날아가서 얇은 막을 남기며, 표면이 끈적이지 않는 장점이 있다고 합니다.
+물을 밀어내기만 하고 끝나면 공기 중의 습기가 다시 금속에 닿습니다. 그래서 방청 스프레이에는 막을 만드는 성분이 함께 들어 있습니다. 오늘날 방청제 대부분은 산화 왁스와 석유 술폰산염을 오일이나 탄화수소 용제에 녹인 것입니다. 용제형은 묽고 휘발 성분이 날아가서 얇은 막을 남기며, 표면이 끈적이지 않는 장점이 있습니다.[4](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-4)
 
-다만 막이 얇은 만큼 보호 기간도 짧습니다. 같은 글에서 전문가들은 막이 얇은 방청제는 공정 사이의 단기 보호에 쓰이고, 맑은 용액형 제품은 실내 단기 보관에 한정되는 편이라고 말합니다.
+다만 막이 얇은 만큼 보호 기간도 짧습니다. 막이 얇은 방청제는 공정 사이의 단기 보호에 쓰이고, 맑은 용액형 제품은 실내 단기 보관에 한정되는 편입니다.[4](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-4)
 
 | 방법 | 물기를 없애는 방식 | 남는 보호막 | 맞는 상황 |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@
 
 - **오래 둘 공구에는 막을 더합니다:** 스프레이가 남기는 막은 얇습니다. 계절을 넘겨 보관하거나 습한 창고에 둘 공구는 오일이나 그리스를 덧바릅니다.
 
-- **불 가까이에서 쓰지 않습니다:** 스프레이 제품에는 불이 붙는 가스가 분사제로 들어 있는 경우가 많습니다. 한국소비자원도 가연성 가스가 든 어린이용 버블 클렌저를 조사하면서, 이런 제품은 불꽃을 향하거나 화기 부근에서 쓰지 말고 밀폐된 실내에서는 환기하라고 [당부했습니다](https://biz.sbs.co.kr/amp/article/20000204194). 분사제가 든 방청 스프레이에도 같은 주의가 필요합니다.
+- **불 가까이에서 쓰지 않습니다:** 스프레이 제품에는 불이 붙는 가스가 분사제로 들어 있는 경우가 많습니다. 한국소비자원도 가연성 가스가 든 어린이용 버블 클렌저를 조사하면서, 이런 제품은 불꽃을 향하거나 화기 부근에서 쓰지 말고 밀폐된 실내에서는 환기하라고 당부했습니다.[5](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html#source-5)  분사제가 든 방청 스프레이에도 같은 주의가 필요합니다.
 
 - **제품 표시를 확인합니다:** 제품마다 성분과 용도가 다릅니다. 물을 밀어내는 기능이 있는지, 어떤 재질에 쓸 수 있는지는 용기의 표시를 따릅니다.
 
@@ -83,15 +83,15 @@
 
 #### 참고 자료
 
-- USGS Water Science School — Surface Tension and Water
+- [USGS Water Science School — Surface Tension and Water](https://www.usgs.gov/water-science-school/science/surface-tension-and-water)
 
-- MIT OpenCourseWare 18.357 Interfacial Phenomena (Fall 2010) — Lecture 18: Spreading
+- [MIT OpenCourseWare — 18.357 Interfacial Phenomena (Fall 2010), Lecture 18: Spreading](https://ocw.mit.edu/courses/18-357-interfacial-phenomena-fall-2010/8f6722ae7b440e9c312e141cd470419e_MIT18_357F10_Lecture18.pdf)
 
-- MIL-PRF-81309 — Corrosion Preventive Compounds, Water Displacing, Ultra-Thin Film
+- [EverySpec — MIL-PRF-81309 Corrosion Preventive Compounds, Water Displacing, Ultra-Thin Film](https://everyspec.com/MIL-PRF/MIL-PRF-080000-99999/MIL-PRF-81309H_55967/)
 
-- STLE TLT — Metal Corrosion Preventives: Protect Metal and Specific Applications (2015)
+- [STLE TLT — Metal Corrosion Preventives: Protect Metal and Specific Applications](https://www.stle.org/files/TLTArchives/2015/08_August/Feature.aspx) (2015)
 
-- SBS Biz — 소비자원 “어린이용 버블 클렌저에 LPG 사용…폭발·화재 위험” (2024)
+- [SBS Biz — 소비자원 “어린이용 버블 클렌저에 LPG 사용…폭발·화재 위험”](https://biz.sbs.co.kr/amp/article/20000204194) (2024)
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

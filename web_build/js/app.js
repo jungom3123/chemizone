@@ -44,7 +44,55 @@ document.addEventListener('DOMContentLoaded', () => {
     initReveal();
     initAddressCopy();
     initArticleToc();
+    initFootnotes();
 });
+
+// Each footnote gets a bookmark card for its citation, shown while the footnote is hovered or focused.
+// Without JS the footnote still jumps to the citation list.
+function initFootnotes() {
+    const notes = document.querySelectorAll('.post-content sup > a[href^="#source-"]');
+
+    for (const [index, note] of notes.entries()) {
+        const source = document.querySelector(`${note.getAttribute('href')} a[href^="http"]`);
+
+        if (!source) continue;
+        // Citation link text is "Site — Page title"; a title may itself contain dashes, so cut at the first one only.
+        const label = source.textContent;
+        const cut = label.indexOf(' — ');
+        const site = cut < 0 ? label : label.slice(0, cut);
+        const title = cut < 0 ? '' : label.slice(cut + 3);
+        const card = document.createElement('span');
+        card.className = 'source-card';
+        card.id = `source-card-${index + 1}`;
+        card.setAttribute('role', 'tooltip');
+        const siteLine = document.createElement('span');
+        siteLine.className = 'source-card-site';
+        siteLine.textContent = title ? site : '';
+        const link = document.createElement('a');
+        link.className = 'source-card-title';
+        link.href = source.href;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = title || site;
+        const host = document.createElement('span');
+        host.className = 'source-card-host';
+        host.textContent = new URL(source.href).hostname.replace(/^www\./, '');
+        card.append(siteLine, link, host);
+        note.after(card);
+        note.setAttribute('aria-describedby', card.id);
+
+        // Keep the card inside the viewport on narrow screens.
+        const place = () => {
+            card.style.left = '';
+            const overflow = card.getBoundingClientRect().right - (document.documentElement.clientWidth - 16);
+
+            if (overflow > 0) card.style.left = `${-overflow}px`;
+        };
+
+        note.parentElement.addEventListener('mouseenter', place);
+        note.parentElement.addEventListener('focusin', place);
+    }
+}
 
 // Section titles and list rows rise into place once as they enter the viewport.
 // The hidden start state comes only from this class, so content stays visible without JS or with reduced motion.

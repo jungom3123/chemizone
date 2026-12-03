@@ -207,5 +207,26 @@ class BuildPublicationTests(unittest.TestCase):
         build_site.build_site(self.root)
         self.assertEqual(before,hashes(self.root/'web_build'))
 
+class FootnoteRuleTests(unittest.TestCase):
+    def check(self, body, sources):
+        sys.path.insert(0, str(ROOT/'scripts'))
+        import build_blog
+        items = ''.join(f'<li><a href="{url}">Site — Page</a></li>' if url else '<li>Site — Page</li>' for url in sources)
+        build_blog.validate_footnotes({'slug': 'blog-test', 'bodyHtml': body, 'citationsHtml': f'<ol>{items}</ol>'})
+
+    def test_footnotes(self):
+        note = lambda n: f'<sup><a href="#source-{n}">{n}</a></sup>'
+        self.check(f'<p>A.{note(1)} B.{note(2)} A again.{note(1)} <a href="blog-x.html">x</a></p>'
+                   '<figure><figcaption><a href="https://pexels.com/p">Pexels</a></figcaption></figure>',
+                   ['https://a.example', 'https://b.example'])
+        bad = [('<p><a href="https://a.example">a</a></p>', ['https://a.example']),
+               (f'<p>B.{note(2)} A.{note(1)}</p>', ['https://a.example', 'https://b.example']),
+               (f'<p>A.{note(1)}</p>', [None]),
+               (f'<p>A.{note(2)}</p>', ['https://a.example']),
+               ('<p>A.<a href="#source-1">1</a></p>', ['https://a.example'])]
+        for body, sources in bad:
+            with self.assertRaises(ValueError, msg=body):
+                self.check(body, sources)
+
 if __name__ == '__main__':
     unittest.main()

@@ -53,7 +53,7 @@
 
 ## 3. 표면 조정, 화성피막, 도막은 어떤 차이가 있을까요?
 
-**표면 조정**은 다음 처리가 균일하게 진행되도록 바탕을 정돈하는 단계입니다. 예를 들어 일부 인산염 처리에서는 미세한 피막 생성의 시작점을 만들도록 조정합니다. **화성피막**은 금속 표면과 처리액의 반응으로 형성되는 층이며, 인산염계·지르코늄계 등이 있습니다. 적합한 피막은 후속 도장의 밀착성과 내식성에 기여합니다. [일본페인트 서프케미컬즈의 도장 전처리 자료](https://www.nipponpaint-surf.com/products/groundwork/)에서도 탈지·표면 조정·화성처리의 역할을 구분합니다.
+**표면 조정**은 다음 처리가 균일하게 진행되도록 바탕을 정돈하는 단계입니다. 예를 들어 일부 인산염 처리에서는 미세한 피막 생성의 시작점을 만들도록 조정합니다. **화성피막**은 금속 표면과 처리액의 반응으로 형성되는 층이며, 인산염계·지르코늄계 등이 있습니다. 적합한 피막은 후속 도장의 밀착성과 내식성에 기여합니다. 도장 전처리에서 탈지·표면 조정·화성처리는 각각 역할이 다릅니다.[1](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#source-1)
 
 반면 **도막**은 도료를 도포하고 건조·경화해 얻는 층입니다. 프라이머는 도장계의 바탕과 보호 기능을, 상도는 외관과 용도별 표면 기능을 맡습니다. ‘피막’이라는 말은 넓게는 코팅층 전체를 뜻하기도 하므로, 기술 협의에서는 화성피막인지 수지계 프라이머 도막인지 분명히 하는 편이 좋습니다. 프라이머를 바른다는 사실만으로 화성처리를 했다고 볼 수는 없습니다.
 
@@ -65,7 +65,7 @@
 
 사진: [Pexels](https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/)
 
-코일 소재를 먼저 코팅하고 나중에 성형하는 경우에는 도장 직후 외관뿐 아니라 굽힘·가공 후 도막 상태도 살핍니다. 연속 코일 코팅의 세정·전처리·프라이머·상도·경화 흐름은 [미국 코일코팅협회(NCCA)의 공정 설명](https://www.coilcoating.org/process)에서 확인할 수 있습니다.
+코일 소재를 먼저 코팅하고 나중에 성형하는 경우에는 도장 직후 외관뿐 아니라 굽힘·가공 후 도막 상태도 살핍니다. 연속 코일 코팅은 세정·전처리·프라이머·상도·경화의 흐름으로 이어집니다.[2](http://www.chemizone.co.kr/blog-metal-surface-treatment.html#source-2)
 
 ## 5. 사례로 보는 공정 점검 순서
 
@@ -89,9 +89,9 @@
 
 #### 참고 자료
 
-- Nippon Paint Surf Chemicals — 도장 전처리제와 단계별 역할
+- [Nippon Paint Surf Chemicals — 도장 전처리제와 단계별 역할](https://www.nipponpaint-surf.com/products/groundwork/)
 
-- National Coil Coating Association — Coil Coating Process
+- [National Coil Coating Association — Coil Coating Process](https://www.coilcoating.org/process)
 
 - [케미존 표면처리제 카탈로그 — BIOCLE·BIOCOAT의 용도와 처리 방법](http://www.chemizone.co.kr/products.html?category=surface)
 

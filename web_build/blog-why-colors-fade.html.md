@@ -29,19 +29,19 @@
 
 ## 1. 색을 내는 분자가 빛에 깨집니다
 
-물건의 색은 그 안에 든 착색제 분자가 만듭니다. [위키백과의 내광성(Lightfastness) 항목](https://en.wikipedia.org/wiki/Lightfastness)은 분자에서 색을 담당하는 부분을 발색단이라고 부르며, 빛이 착색제의 화학 결합을 바꾸거나 끊을 수 있다고 설명합니다. 결합이 끊기면 그 분자는 더 이상 원래 색을 내지 못합니다. 이런 분자가 하나둘 늘어나면서 우리 눈에는 색이 옅어지는 것으로 보입니다.
+물건의 색은 그 안에 든 착색제 분자가 만듭니다. 분자에서 색을 담당하는 부분을 발색단이라고 부르며, 빛은 착색제의 화학 결합을 바꾸거나 끊을 수 있습니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)  결합이 끊기면 그 분자는 더 이상 원래 색을 내지 못합니다. 이런 분자가 하나둘 늘어나면서 우리 눈에는 색이 옅어지는 것으로 보입니다.
 
 ![페인트가 벗겨지고 색이 바랜 가게 간판](http://www.chemizone.co.kr/assets/blog/blog-why-colors-fade-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/rustic-abandoned-video-audio-studio-frontage-33611095/)
 
-햇빛 가운데 특히 자외선이 문제입니다. 같은 항목은 자외선의 높은 에너지가 색 바램을 빠르게 한다고 설명합니다. 자외선은 눈에 보이지 않지만 분자의 결합을 끊을 만큼 에너지가 큽니다.
+햇빛 가운데 특히 자외선이 문제입니다. 자외선의 높은 에너지는 색 바램을 빠르게 합니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)  자외선은 눈에 보이지 않지만 분자의 결합을 끊을 만큼 에너지가 큽니다.
 
-다만 자외선만 막으면 된다는 뜻은 아닙니다. 캐나다 보존연구소(CCI)의 [빛·자외선·적외선 안내](https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html)는 눈에 보이는 빛도 색을 바래게 하며, 자외선이 색 바램에서 차지하는 몫은 보통 절반에 못 미치고 흔히 10분의 1 정도라고 설명합니다. 자외선의 몫이 커지는 것은 빛에 잘 견디는 색의 경우입니다. 같은 자료는 자외선이 재료를 누렇게 만들고 약하게 한다고도 설명합니다. 결국 색을 지키려면 자외선과 밝은 빛을 함께 줄여야 합니다.
+다만 자외선만 막으면 된다는 뜻은 아닙니다. 눈에 보이는 빛도 색을 바래게 하며, 자외선이 색 바램에서 차지하는 몫은 보통 절반에 못 미치고 흔히 10분의 1 정도입니다. 자외선의 몫이 커지는 것은 빛에 잘 견디는 색의 경우입니다. 자외선은 재료를 누렇게 만들고 약하게 하기도 합니다.[2](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-2)  결국 색을 지키려면 자외선과 밝은 빛을 함께 줄여야 합니다.
 
 ## 2. 안료와 염료는 무엇이 다를까요?
 
-색을 내는 재료는 크게 안료와 염료로 나눕니다. [위키백과의 안료(Pigment) 항목](https://en.wikipedia.org/wiki/Pigment)에 따르면 안료는 물이나 다른 매질에 거의 또는 전혀 녹지 않는 물질이고, 염료는 녹거나 사용 과정의 어느 단계에서 용액이 되는 색 물질입니다. 같은 항목은 염료는 유기 화합물인 경우가 많고 안료는 무기 화합물인 경우가 많다고 덧붙입니다.
+색을 내는 재료는 크게 안료와 염료로 나눕니다. 안료는 물이나 다른 매질에 거의 또는 전혀 녹지 않는 물질이고, 염료는 녹거나 사용 과정의 어느 단계에서 용액이 되는 색 물질입니다. 염료는 유기 화합물인 경우가 많고 안료는 무기 화합물인 경우가 많습니다.[3](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-3)
 
 쉽게 말해 안료는 고운 가루로 재료 속에 퍼져서 색을 내고, 염료는 녹아서 스며들어 색을 냅니다. 간판의 페인트와 플라스틱에는 주로 안료가, 옷감에는 주로 염료가 떠오르는 이유입니다.
 
@@ -51,31 +51,31 @@
 | 색을 내는 모습 | 가루 입자가 재료 속에 퍼집니다 | 녹아서 재료에 스며듭니다 |
 | 흔한 종류 | 무기 화합물이 많고, 유기안료도 있습니다 | 유기 화합물이 많습니다 |
 
-빛에 견디는 정도도 다릅니다. 위키백과의 내광성 항목은 무기 착색제가 유기 착색제보다 빛에 더 잘 견디는 것으로 여겨진다고 설명합니다. 다만 이것은 큰 경향입니다. 같은 무기안료나 유기안료 안에서도 제품마다 차이가 있으므로 종류 이름만으로 판단하지 않고 제품별 자료를 확인해야 합니다.
+빛에 견디는 정도도 다릅니다. 무기 착색제는 유기 착색제보다 빛에 더 잘 견디는 것으로 여겨집니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)  다만 이것은 큰 경향입니다. 같은 무기안료나 유기안료 안에서도 제품마다 차이가 있으므로 종류 이름만으로 판단하지 않고 제품별 자료를 확인해야 합니다.
 
 ## 3. 내광성은 등급으로 비교합니다
 
-빛을 받아도 색이 변하지 않고 버티는 성질을 **내광성**이라고 합니다. 널리 쓰이는 기준은 블루 울 스케일입니다. 위키백과의 내광성 항목에 따르면 이 척도는 1에서 8까지이며 1이 매우 약함, 8이 매우 우수함입니다.
+빛을 받아도 색이 변하지 않고 버티는 성질을 **내광성**이라고 합니다. 널리 쓰이는 기준은 블루 울 스케일입니다. 이 척도는 1에서 8까지이며 1이 매우 약함, 8이 매우 우수함입니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)
 
-등급을 매기는 방법은 단순합니다. [위키백과의 블루 울 스케일 항목](https://en.wikipedia.org/wiki/Blue_Wool_Scale)에 따르면 빛에 견디는 정도가 서로 다른 파란 양모 띠 여덟 개가 붙은 표준 카드를 시험할 시료와 같은 빛 아래에 두고, 시료가 여덟 띠 가운데 어느 것과 같은 정도로 바랬는지를 찾아 등급을 정합니다. 내광성 항목은 이런 시험이 보통 햇빛이나 제논 아크 램프의 인공 빛에 일정하게 노출하는 방식으로 이루어진다고 설명합니다.
+등급을 매기는 방법은 단순합니다. 빛에 견디는 정도가 서로 다른 파란 양모 띠 여덟 개가 붙은 표준 카드를 시험할 시료와 같은 빛 아래에 두고, 시료가 여덟 띠 가운데 어느 것과 같은 정도로 바랬는지를 찾아 등급을 정합니다.[4](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-4)  이런 시험은 보통 햇빛이나 제논 아크 램프의 인공 빛에 일정하게 노출하는 방식으로 이루어집니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)
 
-등급이 같아도 실제로 버티는 기간은 장소에 따라 달라집니다. 같은 항목은 실제 내광성이 햇빛의 세기에 달려 있어 지역, 계절, 빛을 받는 방향에 따라 상대적이라고 설명합니다. 남향 간판이 북향 간판보다 먼저 바래는 이유입니다.
+등급이 같아도 실제로 버티는 기간은 장소에 따라 달라집니다. 실제 내광성은 햇빛의 세기에 달려 있어 지역, 계절, 빛을 받는 방향에 따라 상대적입니다.[1](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-1)  남향 간판이 북향 간판보다 먼저 바래는 이유입니다.
 
 ## 4. 집에서 색 바램을 줄이는 방법
 
-CCI 자료에 따르면 빛에 의한 손상 속도는 빛의 세기에 비례하고, 받은 빛의 총량은 세기와 시간을 곱한 값입니다. 따라서 할 일은 두 가지입니다. 빛을 약하게 하고, 빛을 받는 시간을 줄이는 것입니다.
+빛에 의한 손상 속도는 빛의 세기에 비례하고, 받은 빛의 총량은 세기와 시간을 곱한 값입니다.[2](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-2)  따라서 할 일은 두 가지입니다. 빛을 약하게 하고, 빛을 받는 시간을 줄이는 것입니다.
 
 ![햇볕 아래 빨랫줄에 널린 옷](http://www.chemizone.co.kr/assets/blog/blog-why-colors-fade-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/towels-hanging-on-a-clothesline-10156021/)
 
-- **색이 있는 옷은 그늘에서 말립니다:** 영국 소비자 단체 Which?의 [여름 세탁 안내](https://www.which.co.uk/news/article/summer-laundry-hacks-for-fresher-brighter-clothes-a68OH1a5ihLf)는 햇빛이 어두운 옷감과 데님의 색을 바래게 할 수 있으므로 그늘에서, 어려우면 실내 건조대에서 말리라고 권합니다.
+- **색이 있는 옷은 그늘에서 말립니다:** 햇빛은 어두운 옷감과 데님의 색을 바래게 할 수 있으므로 그늘에서, 어려우면 실내 건조대에서 말리는 것이 좋습니다.[5](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-5)
 
-- **밖에 널 때는 뒤집어서 넙니다:** 같은 안내는 옷을 뒤집어 널면 겉면이 직사광선을 덜 받는다고 설명합니다.
+- **밖에 널 때는 뒤집어서 넙니다:** 옷을 뒤집어 널면 겉면이 직사광선을 덜 받습니다.[5](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-5)
 
-- **창가에는 커튼이나 블라인드를 씁니다:** CCI 자료는 창으로 들어오는 빛을 줄이는 방법으로 덧문, 커튼, 블라인드를 듭니다. 햇빛이 강한 낮 시간에만 쳐 두어도 받는 빛의 총량이 줄어듭니다.
+- **창가에는 커튼이나 블라인드를 씁니다:** 창으로 들어오는 빛은 덧문, 커튼, 블라인드로 줄일 수 있습니다.[2](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-2)  햇빛이 강한 낮 시간에만 쳐 두어도 받는 빛의 총량이 줄어듭니다.
 
-- **유리창만 믿지 않습니다:** CCI 자료에 따르면 창유리는 파장이 짧은 자외선을 걸러 주지만 충분하지는 않습니다. 앞에서 본 것처럼 눈에 보이는 빛도 색을 바래게 하므로, 아끼는 그림이나 사진은 직사광선이 닿지 않는 벽에 거는 편이 좋습니다.
+- **유리창만 믿지 않습니다:** 창유리는 파장이 짧은 자외선을 걸러 주지만 충분하지는 않습니다.[2](http://www.chemizone.co.kr/blog-why-colors-fade.html#source-2)  앞에서 본 것처럼 눈에 보이는 빛도 색을 바래게 하므로, 아끼는 그림이나 사진은 직사광선이 닿지 않는 벽에 거는 편이 좋습니다.
 
 ## 5. 산업 현장에서는 이 원리를 이렇게 씁니다
 
@@ -89,15 +89,15 @@ CCI 자료에 따르면 빛에 의한 손상 속도는 빛의 세기에 비례�
 
 #### 참고 자료
 
-- Wikipedia — Lightfastness: 발색단, 자외선에 의한 결합 절단, 블루 울 스케일 1~8등급, 무기·유기 착색제 비교.
+- [Wikipedia — Lightfastness](https://en.wikipedia.org/wiki/Lightfastness): 발색단, 자외선에 의한 결합 절단, 블루 울 스케일 1~8등급, 무기·유기 착색제 비교.
 
-- Wikipedia — Blue Wool Scale: 표준 카드의 여덟 띠와 비교하는 시험 방법.
+- [Canadian Conservation Institute — Light, ultraviolet and infrared](https://www.canada.ca/en/conservation-institute/services/agents-deterioration/light.html): 빛의 세기·시간과 손상, 자외선의 몫, 창유리와 커튼·블라인드.
 
-- Wikipedia — Pigment: 안료와 염료의 구분.
+- [Wikipedia — Pigment](https://en.wikipedia.org/wiki/Pigment): 안료와 염료의 구분.
 
-- Canadian Conservation Institute — Light, ultraviolet and infrared: 빛의 세기·시간과 손상, 자외선의 몫, 창유리와 커튼·블라인드.
+- [Wikipedia — Blue Wool Scale](https://en.wikipedia.org/wiki/Blue_Wool_Scale): 표준 카드의 여덟 띠와 비교하는 시험 방법.
 
-- Which? — 8 summer laundry hacks for fresher, brighter clothes (2026): 색 있는 옷의 그늘 건조와 뒤집어 널기.
+- [Which? — 8 summer laundry hacks for fresher, brighter clothes](https://www.which.co.uk/news/article/summer-laundry-hacks-for-fresher-brighter-clothes-a68OH1a5ihLf) (2026): 색 있는 옷의 그늘 건조와 뒤집어 널기.
 
 - [케미존 무기안료 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=inorganic) — HYB-0560·HYCB-1030 사양.
 

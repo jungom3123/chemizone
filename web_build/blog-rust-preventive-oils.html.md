@@ -31,7 +31,7 @@
 
 ## 1. 녹은 왜 생길까요?
 
-철강 표면에 수분이 있으면 전기화학적 반응이 일어날 수 있는 환경이 만들어집니다. 일반적인 대기 환경에서는 철이 용출되는 반응과 산소가 관여하는 반응이 연결되고, 철의 산화물·수산화물 등이 생성되면서 우리가 보는 녹으로 발전합니다. 염분과 표면 오염은 이 과정을 촉진할 수 있습니다. 부식의 기본 원리와 환경 요인은 [AMPP의 부식 해설](https://www.ampp.org/technical-research/what-is-corrosion)에서 설명합니다.
+철강 표면에 수분이 있으면 전기화학적 반응이 일어날 수 있는 환경이 만들어집니다. 일반적인 대기 환경에서는 철이 용출되는 반응과 산소가 관여하는 반응이 연결되고, 철의 산화물·수산화물 등이 생성되면서 우리가 보는 녹으로 발전합니다. 염분과 표면 오염은 이 과정을 촉진할 수 있습니다.[1](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#source-1)
 
 ![녹이 슨 너트와 볼트 더미](http://www.chemizone.co.kr/assets/blog/blog-rust-preventive-oils-1.webp)
 
@@ -47,7 +47,7 @@
 
 사진: [Pexels](https://www.pexels.com/photo/close-up-view-of-auto-mechanical-gears-7568428/)
 
-젖은 부품에는 표면의 물을 밀어내는 **수치환성**이 중요한 선택 기준이 될 수 있습니다. 다만 모든 방청유가 수치환형은 아니며, 떨어져 나온 물이 처리조에 계속 축적되지 않도록 분리·배출 상태도 관리해야 합니다. 건조된 부품인지 젖은 부품인지, 침지인지 순환 스프레이인지에 따라 필요한 물성이 달라집니다. [FUCHS의 공정 간 방청 가이드](https://www.fuchs.com/us/en/part-2-how-to-keep-your-parts-in-good-condition-with-in-process-corrosion-protection/)도 투입 부품의 수분, 도포 방법과 다음 공정을 함께 검토하도록 설명합니다.
+젖은 부품에는 표면의 물을 밀어내는 **수치환성**이 중요한 선택 기준이 될 수 있습니다. 다만 모든 방청유가 수치환형은 아니며, 떨어져 나온 물이 처리조에 계속 축적되지 않도록 분리·배출 상태도 관리해야 합니다. 건조된 부품인지 젖은 부품인지, 침지인지 순환 스프레이인지에 따라 필요한 물성이 달라집니다. 투입 부품의 수분, 도포 방법과 다음 공정도 함께 검토해야 합니다.[2](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#source-2)
 
 ## 3. 방청유와 수용성 방청제는 어떻게 선택할까요?
 
@@ -85,7 +85,7 @@
 
 ### 사례 B. 방청유를 바른 채 포장했는데 운송 후 녹이 생기는 부품
 
-이 경우에는 수치환이 필요한 표면에 적합한 제품을 썼는지, 포장 전에 수분이 남았는지, 적재하면서 보호막이 손상됐는지부터 확인합니다. 실제 운송의 온습도 변화와 포장 상태를 반영한 검증이 필요합니다. 염수분무 시험 시간만으로 운송·보관 가능 기간을 환산해서는 안 됩니다. [ASTM B117](https://store.astm.org/b0117-26.html)도 시험 결과만으로 자연환경 성능을 예측하는 데 한계가 있음을 설명합니다.
+이 경우에는 수치환이 필요한 표면에 적합한 제품을 썼는지, 포장 전에 수분이 남았는지, 적재하면서 보호막이 손상됐는지부터 확인합니다. 실제 운송의 온습도 변화와 포장 상태를 반영한 검증이 필요합니다. 염수분무 시험 시간만으로 운송·보관 가능 기간을 환산해서는 안 됩니다. 염수분무 시험 규격인 ASTM B117의 결과만으로는 자연환경 성능을 예측하는 데 한계가 있습니다.[3](http://www.chemizone.co.kr/blog-rust-preventive-oils.html#source-3)
 
 ## 6. 케미존의 세정·공정 방청 제품과 연결하기
 
@@ -97,11 +97,11 @@
 
 #### 참고 자료
 
-- AMPP — What is Corrosion?
+- [AMPP — What is Corrosion?](https://www.ampp.org/technical-research/what-is-corrosion)
 
-- FUCHS — In-Process Corrosion Protection, Part 2
+- [FUCHS — In-Process Corrosion Protection, Part 2](https://www.fuchs.com/us/en/part-2-how-to-keep-your-parts-in-good-condition-with-in-process-corrosion-protection/)
 
-- ASTM B117-26 — 염수분무 시험의 용도와 해석 한계
+- [ASTM — ASTM B117-26](https://store.astm.org/b0117-26.html): 염수분무 시험의 용도와 해석 한계
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR·341·42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

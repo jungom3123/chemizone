@@ -33,13 +33,13 @@
 
 ## 1. PB29의 청색은 결정 안의 황 성분에서 시작된다
 
-**울트라마린 블루의 색 지수명은 C.I. Pigment Blue 29, 줄여서 PB29**입니다. [Vibrantz의 무기 안료 설명](https://vibrantz.com/expertise-and-solutions/organic-and-inorganic-pigments/inorganic-pigments)에서는 이를 나트륨 알루미노설포실리케이트 계열로 소개합니다. 알루미늄·실리콘·산소가 이루는 입체적인 골격 안에 황을 포함한 발색종이 자리 잡는 구조입니다.
+**울트라마린 블루의 색 지수명은 C.I. Pigment Blue 29, 줄여서 PB29**입니다. PB29는 나트륨 알루미노설포실리케이트 계열에 속합니다.[1](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#source-1)  알루미늄·실리콘·산소가 이루는 입체적인 골격 안에 황을 포함한 발색종이 자리 잡는 구조입니다.
 
 ![그릇에 담긴 파란색과 여러 색의 안료 가루](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-pigments-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/different-colors-of-holi-powder-7176723/)
 
-그중 청색 발색에 중요한 것은 **삼황 라디칼 음이온(S3 •− )**입니다. [Chivers와 Elder의 화학 리뷰](https://pubs.rsc.org/en/content/articlehtml/2013/cs/c3cs60119f)는 이 발색종이 울트라마린의 결정 골격 안에 갇혀 청색을 나타낸다고 설명합니다. 쉽게 말해, 결정의 틀과 그 안의 황 발색종이 함께 안료의 색을 만들어 냅니다. 따라서 울트라마린을 단순히 파란 분말로 보기보다 구조와 환경에 영향을 받는 착색 재료로 이해할 필요가 있습니다.
+그중 청색 발색에 중요한 것은 **삼황 라디칼 음이온(S3 •− )**입니다. 이 발색종은 울트라마린의 결정 골격 안에 갇혀 청색을 나타냅니다.[2](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#source-2)  쉽게 말해, 결정의 틀과 그 안의 황 발색종이 함께 안료의 색을 만들어 냅니다. 따라서 울트라마린을 단순히 파란 분말로 보기보다 구조와 환경에 영향을 받는 착색 재료로 이해할 필요가 있습니다.
 
 ## 2. 색조와 착색력: 진한 색과 원하는 색을 구분한다
 
@@ -59,7 +59,7 @@
 
 ## 4. 내산성과 내열성: 조건이 있는 성능으로 읽는다
 
-울트라마린은 산과 접촉하는 환경에서 색 안정성을 확인해야 합니다. 내산성 등급은 이러한 요구에 맞춰 검토할 수 있는 선택지이며, [Vibrantz의 안료 가이드](https://vibrantz.com/wp-content/uploads/2023/02/Vibrantz-pigments-product-guide.pdf)도 울트라마린 제품군에 내산성 등급이 있음을 제시합니다. 다만 “내산성”은 모든 산에 영향을 받지 않는다는 의미가 아닙니다. 접촉하는 산의 종류와 농도, 온도·시간을 실제 사용 조건에 맞게 정하고 색 변화를 비교해야 합니다.
+울트라마린은 산과 접촉하는 환경에서 색 안정성을 확인해야 합니다. 내산성 등급은 이러한 요구에 맞춰 검토할 수 있는 선택지이며, 한 안료 제조사의 울트라마린 제품군에도 내산성 등급이 있습니다.[3](http://www.chemizone.co.kr/blog-ultramarine-pigments.html#source-3)  다만 “내산성”은 모든 산에 영향을 받지 않는다는 의미가 아닙니다. 접촉하는 산의 종류와 농도, 온도·시간을 실제 사용 조건에 맞게 정하고 색 변화를 비교해야 합니다.
 
 가공 온도를 검토할 때도 단일 숫자만으로 판단하지 않습니다. 원료 자료의 융점이나 분해 관련 값은 특정 수지에서 사용할 수 있는 최대 가공 온도와 같은 개념이 아닙니다. 설정 온도뿐 아니라 체류 시간, 반복 가공 여부와 다른 첨가제의 영향을 포함해 확인하고, 가공 전후의 색과 외관을 비교하는 것이 좋습니다.
 
@@ -91,11 +91,11 @@
 
 #### 참고 자료
 
-- Vibrantz — Inorganic Pigments: PB29의 분류와 조성.
+- [Vibrantz — Inorganic Pigments](https://vibrantz.com/expertise-and-solutions/organic-and-inorganic-pigments/inorganic-pigments): PB29의 분류와 조성.
 
-- Chivers & Elder, Chemical Society Reviews 42 (2013), 5996–6005 — Ubiquitous trisulfur radical anion.
+- [Chemical Society Reviews — Ubiquitous trisulfur radical anion](https://pubs.rsc.org/en/content/articlehtml/2013/cs/c3cs60119f): Chivers & Elder, 42 (2013), 5996–6005.
 
-- Vibrantz — Pigments Product Guide: 울트라마린 적용 제품군과 내산성 등급.
+- [Vibrantz — Pigments Product Guide](https://vibrantz.com/wp-content/uploads/2023/02/Vibrantz-pigments-product-guide.pdf): 울트라마린 적용 제품군과 내산성 등급.
 
 - [케미존 무기 안료 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=inorganic) — 등급별 사양 및 Nubiola 내산성 제품군.
 

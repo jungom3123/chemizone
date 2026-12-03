@@ -54,8 +54,9 @@ with sync_playwright() as p:
   citations=page.locator('.post-citations'); citations.scroll_into_view_if_needed()
   assert 'background_catalog' not in citations.inner_text()
   source=json.loads((root/'content/blog/blog-industrial-cleaners.json').read_text(encoding='utf-8'))
-  expected_citations=BeautifulSoup(source['citationsHtml'],'html.parser').get_text(' ',strip=True)
-  assert ' '.join(citations.inner_text().split())==expected_citations
+  # Citation items now hold links; compare without whitespace so tag boundaries do not add spaces.
+  expected_citations=''.join(BeautifulSoup(source['citationsHtml'],'html.parser').get_text().split())
+  assert ''.join(citations.inner_text().split())==expected_citations
   page.screenshot(path=f'production_artifacts/design-qa/citations-cleaned-{width}.png')
  assert not errors
  browser.close()

@@ -248,6 +248,15 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .post-content blockquote {border-left:3px solid var(--border-color);padding:0 0 0 24px;margin-block:32px;background:none}
 .post-content blockquote p:last-child {margin-bottom:0}
 .post-content figure {margin-block:32px}
+.post-content sup {position:relative;line-height:0;font-size:12px}
+.post-content sup > a {padding-inline:2px;color:var(--color-brand);font-weight:600;text-decoration:none}
+.source-card {display:none;position:absolute;top:calc(100% + 14px);left:0;z-index:20;width:max-content;min-width:200px;max-width:min(320px,calc(100vw - 32px));padding:12px 14px;border:1px solid var(--border-color);border-radius:var(--radius-action);background:var(--color-bg-base);font-size:13px;line-height:1.5;text-align:left;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+.post-content sup:hover .source-card,.post-content sup:focus-within .source-card {display:flex;flex-direction:column;gap:2px}
+.source-card::before {content:'';position:absolute;top:-15px;left:0;right:0;height:15px}
+.source-card-site {color:var(--color-text-secondary);font-size:12px}
+.source-card-site:empty {display:none}
+.source-card-title {color:var(--color-text-main);font-weight:600}
+.source-card-host {color:var(--color-text-secondary);font-size:12px}
 .table-scroll {width:100%;overflow-x:auto;margin-block:28px}
 .post-content table,.modal-table {width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
 .post-content table {min-width:540px}

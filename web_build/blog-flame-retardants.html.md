@@ -37,17 +37,17 @@ APP는 Ammonium Polyphosphate의 약자로 인을 포함하는 난연 소재입�
 
 사진: [Pexels](https://www.pexels.com/photo/colorful-plastic-pellets-on-white-background-38741337/)
 
-[Clariant의 Exolit AP 422 기술 자료](https://www.clariant.com/en/Solutions/Products/2014/03/18/16/31/Exolit-AP-422)도 APP를 팽창형 도료의 산 공급원으로 설명하며, 탄소 공급원·발포제·바인더를 함께 제시합니다. 이는 APP 하나가 모든 수지에서 동일한 보호층을 만든다는 뜻이 아닙니다. 수지의 탄화 특성과 다른 성분의 조합을 검토해야 하며, 외부 제조사의 특정 배합 성능을 다른 APP 제품에 그대로 적용할 수도 없습니다.
+한 난연제 제조사의 팽창형 도료용 APP도 산 공급원 역할을 하며, 탄소 공급원·발포제·바인더와 함께 쓰입니다.[1](http://www.chemizone.co.kr/blog-flame-retardants.html#source-1)  이는 APP 하나가 모든 수지에서 동일한 보호층을 만든다는 뜻이 아닙니다. 수지의 탄화 특성과 다른 성분의 조합을 검토해야 하며, 외부 제조사의 특정 배합 성능을 다른 APP 제품에 그대로 적용할 수도 없습니다.
 
 APP를 선정할 때는 등급별 인 함량, 입도와 수용성 등을 확인합니다. 분말이 액상 배합에 들어가는지, 용융 수지에 들어가는지에 따라 분산과 가공 관리의 관점이 달라집니다. 입도가 작다는 이유만으로 난연성이나 기계적 물성이 항상 좋아진다고 판단하지 말고, 실제 혼련 조건에서 평가해야 합니다.
 
 ## 2. MCA: 분해 과정과 수지의 용융 거동을 함께 본다
 
-MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루어진 질소계 난연 소재입니다. 열을 받으면 흡열 분해가 일어나며, 분해·휘발 과정과 기체 방출이 연소에 영향을 줍니다. 폴리아미드에 대한 [열분해 연구](https://www.sciencedirect.com/science/article/abs/pii/S0165237012001660)에서는 MCA의 흡열 분해와 수지 분해물의 상호작용을 다룹니다.
+MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루어진 질소계 난연 소재입니다. 열을 받으면 흡열 분해가 일어나며, 분해·휘발 과정과 기체 방출이 연소에 영향을 줍니다. 폴리아미드에서는 MCA의 흡열 분해와 수지 분해물의 상호작용도 함께 봐야 합니다.[2](http://www.chemizone.co.kr/blog-flame-retardants.html#source-2)
 
-또한 [Sut 등의 난연 배합 연구](https://d-nb.info/117680345X/34)는 MCA에서 발생하는 암모니아에 의한 가연성 기체 희석과 폴리아미드에서의 용융물 적하 거동을 설명합니다. 이처럼 MCA의 작용을 “질소 가스를 내보내 산소를 차단한다”는 한 문장으로만 설명하기는 어렵습니다. 어떤 수지와 함께 사용되는지에 따라 연소와 적하 양상을 함께 관찰해야 합니다.
+또한 MCA에서 발생하는 암모니아는 가연성 기체를 희석하며, 폴리아미드에서는 용융물 적하 거동도 함께 봐야 합니다.[3](http://www.chemizone.co.kr/blog-flame-retardants.html#source-3)  이처럼 MCA의 작용을 “질소 가스를 내보내 산소를 차단한다”는 한 문장으로만 설명하기는 어렵습니다. 어떤 수지와 함께 사용되는지에 따라 연소와 적하 양상을 함께 관찰해야 합니다.
 
-특히 유리섬유 보강 여부는 중요한 구분입니다. [BASF의 Melapur MC 기술 자료](https://plastics-rubber.basf.com/dam/jcr%3A78b706ea-31b9-38da-b9ff-619fd3fdcd68/basf/plastics-rubber/sd-plastic-additives/products/files/TI_Melapur_MC_EVF_1038%20e_V8-2019.pdf)는 비보강·무기 충전 배합과 유리섬유 보강 배합에서 서로 다른 난연 시험 결과를 제시합니다. 따라서 한 폴리아미드 배합의 결과를 모든 나일론이나 보강 수지에 확대해서는 안 됩니다. MCA와 인을 포함한 멜라민계 소재인 MPP도 서로 다른 물질이므로 약어와 제품명을 정확히 확인해야 합니다.
+특히 유리섬유 보강 여부는 중요한 구분입니다. 한 MCA 제조사의 제품도 비보강·무기 충전 배합과 유리섬유 보강 배합에서 난연 시험 결과가 서로 다릅니다.[4](http://www.chemizone.co.kr/blog-flame-retardants.html#source-4)  따라서 한 폴리아미드 배합의 결과를 모든 나일론이나 보강 수지에 확대해서는 안 됩니다. MCA와 인을 포함한 멜라민계 소재인 MPP도 서로 다른 물질이므로 약어와 제품명을 정확히 확인해야 합니다.
 
 ## 3. APP와 MCA를 비교할 때의 핵심 항목
 
@@ -63,7 +63,7 @@ MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루
 
 ## 4. 난연 시험 결과는 시편과 조건을 포함해 읽는다
 
-[UL Solutions의 플라스틱 연소 시험 안내](https://www.ul.com/services/combustion-fire-tests-plastics)는 수평·수직 시험의 차이와 연소 시간, 적하물의 착화 여부 등 평가 항목을 설명합니다. 난연 등급을 비교할 때는 시험 방법과 시편 두께, 상태 조절 조건을 함께 확인해야 합니다. 다른 두께에서 얻은 결과를 얇은 부품에 그대로 적용하거나 원료 자체의 성능표처럼 읽으면 잘못된 선정으로 이어질 수 있습니다.
+플라스틱 연소 시험에는 수평 시험과 수직 시험이 있고, 연소 시간과 적하물의 착화 여부 등을 평가합니다.[5](http://www.chemizone.co.kr/blog-flame-retardants.html#source-5)  난연 등급을 비교할 때는 시험 방법과 시편 두께, 상태 조절 조건을 함께 확인해야 합니다. 다른 두께에서 얻은 결과를 얇은 부품에 그대로 적용하거나 원료 자체의 성능표처럼 읽으면 잘못된 선정으로 이어질 수 있습니다.
 
 ![실험실에서 버너 불꽃 위에 시험관을 대는 손](http://www.chemizone.co.kr/assets/blog/blog-flame-retardants-2.webp)
 
@@ -85,15 +85,15 @@ MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루
 
 #### 참고 자료
 
-- Clariant — Exolit AP 422 기술 자료: APP와 팽창형 배합의 구성.
+- [Clariant — Exolit AP 422 기술 자료](https://www.clariant.com/en/Solutions/Products/2014/03/18/16/31/Exolit-AP-422): APP와 팽창형 배합의 구성.
 
-- BASF — Melapur MC Technical Information: 소재와 수지·충전재에 따른 적용 조건.
+- [ScienceDirect — Investigation of thermal degradation characteristics of polyamide-6 containing melamine or melamine cyanurate via direct pyrolysis mass spectrometry](https://www.sciencedirect.com/science/article/abs/pii/S0165237012001660): 폴리아미드 및 MCA 열분해 연구.
 
-- Investigation of thermal degradation characteristics of polyamide-6 containing melamine or melamine cyanurate via direct pyrolysis mass spectrometry — 폴리아미드 및 MCA 열분해 연구.
+- [Deutsche Nationalbibliothek — Sut et al., Polymer Testing 74 (2019), 196–204](https://d-nb.info/117680345X/34): MCA·MPP·AlPi의 TPU 배합 연구.
 
-- Sut et al., Polymer Testing 74 (2019), 196–204 — MCA·MPP·AlPi의 TPU 배합 연구.
+- [BASF — Melapur MC Technical Information](https://plastics-rubber.basf.com/dam/jcr%3A78b706ea-31b9-38da-b9ff-619fd3fdcd68/basf/plastics-rubber/sd-plastic-additives/products/files/TI_Melapur_MC_EVF_1038%20e_V8-2019.pdf): 소재와 수지·충전재에 따른 적용 조건.
 
-- UL Solutions — Combustion (Fire) Tests for Plastics.
+- [UL Solutions — Combustion (Fire) Tests for Plastics](https://www.ul.com/services/combustion-fire-tests-plastics).
 
 - [케미존 난연제 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=flame)
 

@@ -39,13 +39,13 @@
 
 사진: [Pexels](https://www.pexels.com/photo/modern-power-bank-and-multi-connector-cable-on-grey-surface-34338614/)
 
-파우치 배터리의 부풂을 다룬 [2022년 연구 논문](https://www.frontiersin.org/journals/chemical-engineering/articles/10.3389/fceng.2022.828375/full)은 부풂이 주로 배터리 내부에서 생긴 가스 때문이며, 이 가스는 배터리 안에서 일어나는 화학 반응의 부산물이라고 설명합니다.
+파우치 배터리가 부푸는 것은 주로 배터리 내부에서 생긴 가스 때문이며, 이 가스는 배터리 안에서 일어나는 화학 반응의 부산물입니다.[1](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-1)
 
 ## 2. 가스는 전해액이 분해되면서 생깁니다
 
-가스의 주된 출처는 전해액입니다. 같은 논문에 따르면 전해액은 음극 표면에서 분해되어 얇은 보호막(SEI)을 만들면서 가스를 내놓고, 양극에서도 전해액이 산화되면서 가스가 생길 수 있습니다. 이 보호막이 무엇이고 배터리 수명과 어떤 관계인지는 [휴대폰 배터리 수명 글](http://www.chemizone.co.kr/blog-phone-battery-lifespan.html)에서 자세히 다룹니다.
+가스의 주된 출처는 전해액입니다. 전해액은 음극 표면에서 분해되어 얇은 보호막(SEI)을 만들면서 가스를 내놓고, 양극에서도 전해액이 산화되면서 가스가 생길 수 있습니다.[1](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-1)  이 보호막이 무엇이고 배터리 수명과 어떤 관계인지는 [휴대폰 배터리 수명 글](http://www.chemizone.co.kr/blog-phone-battery-lifespan.html)에서 자세히 다룹니다.
 
-논문은 가스 발생이 배터리를 쓰는 동안에도, 그냥 보관하는 동안에도 조금씩 이어지며, 수명이 끝나 갈 무렵에는 어느 정도의 부풂이 예상된다고 설명합니다. 문제는 이 반응을 빠르게 만드는 조건입니다.
+가스 발생은 배터리를 쓰는 동안에도, 그냥 보관하는 동안에도 조금씩 이어지며, 수명이 끝나 갈 무렵에는 어느 정도의 부풂이 예상됩니다.[1](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-1)  문제는 이 반응을 빠르게 만드는 조건입니다.
 
 | 조건 | 연구 논문의 설명 | 생활 속 예 | 할 수 있는 일 |
 | --- | --- | --- | --- |
@@ -57,9 +57,9 @@
 
 ## 3. 부푼 배터리를 쓰면 안 되는 이유
 
-미국 환경보호청(EPA)은 [리튬이온 배터리 안내](https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries)에서 부풂이 배터리가 손상되었다는 표시이며 잠재적인 화재 위험이라고 설명합니다.
+부풂은 배터리가 손상되었다는 표시이며 잠재적인 화재 위험입니다.[2](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-2)
 
-안에 찬 가스도 문제입니다. 앞의 논문은 부푼 배터리에 구멍이 나면 폭발, 화재, 유독 가스의 위험이 있고, 안에 든 휘발성 물질이 불에 잘 붙고 독성이 있다고 설명합니다. 부푼 배터리가 주변 회로 기판이나 화면 같은 부품을 눌러 망가뜨릴 수 있다고도 지적합니다. 바람을 빼겠다고 바늘로 찌르거나 손으로 눌러 펴면 안 되는 이유입니다.
+안에 찬 가스도 문제입니다. 부푼 배터리에 구멍이 나면 폭발, 화재, 유독 가스의 위험이 있고, 안에 든 휘발성 물질은 불에 잘 붙고 독성이 있습니다. 부푼 배터리는 주변 회로 기판이나 화면 같은 부품을 눌러 망가뜨릴 수도 있습니다.[1](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-1)  바람을 빼겠다고 바늘로 찌르거나 손으로 눌러 펴면 안 되는 이유입니다.
 
 ## 4. 부푼 배터리, 이렇게 하세요
 
@@ -67,21 +67,21 @@
 
 - **찌르거나 누르지 않습니다:** 구멍을 내거나 눌러 펴지 않고, 떨어뜨리거나 무거운 물건을 올려 두지 않습니다.
 
-- **불에 탈 물건과 떨어뜨려 둡니다:** EPA는 처리 방법을 찾을 때까지 배터리를 안전한 곳에 두라고 안내합니다. 모래나 고양이 화장실용 모래를 채운 양동이, 또는 불에 타는 물건에서 떨어진 곳을 예로 듭니다.
+- **불에 탈 물건과 떨어뜨려 둡니다:** 처리 방법을 찾을 때까지 배터리를 안전한 곳에 둡니다. 모래나 고양이 화장실용 모래를 채운 양동이, 또는 불에 타는 물건에서 떨어진 곳이 그 예입니다.[2](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-2)
 
-- **제조사나 판매처에 문의합니다:** EPA는 당장 불이 날 위험이 없어 보이면 제조사, 구입한 판매처, 지역의 폐기물 담당 기관에 처리 방법을 문의하라고 권합니다.
+- **제조사나 판매처에 문의합니다:** 당장 불이 날 위험이 없어 보이면 제조사, 구입한 판매처, 지역의 폐기물 담당 기관에 처리 방법을 문의합니다.[2](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-2)
 
 - **연기나 열이 나면 신고합니다:** 불이 날 것 같으면 직접 해결하려 하지 말고 자리를 피한 뒤 119에 신고합니다.
 
 ## 5. 버릴 때는 전용 수거함에
 
-부풀었든 아니든 보조배터리는 일반 쓰레기로 버리면 안 됩니다. 정책브리핑의 [보조배터리 배출 안내 기사](https://www.korea.kr/news/policyNewsView.do?newsId=148973278)는 보조배터리를 종량제 봉투나 다른 재활용품과 섞어 버리면 수거·처리 과정에서 눌리거나 부서져 폭발과 큰 화재로 이어질 위험이 크다고 설명합니다. 집 근처 전용 수거함 위치는 '분리배출' 누리집에서 찾을 수 있다고 안내합니다.
+부풀었든 아니든 보조배터리는 일반 쓰레기로 버리면 안 됩니다. 보조배터리를 종량제 봉투나 다른 재활용품과 섞어 버리면 수거·처리 과정에서 눌리거나 부서져 폭발과 큰 화재로 이어질 위험이 큽니다. 집 근처 전용 수거함 위치는 '분리배출' 누리집에서 찾을 수 있습니다.[3](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-3)
 
 ![상자에 가지런히 모아 둔 원통형 배터리](http://www.chemizone.co.kr/assets/blog/blog-power-bank-swelling-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/collection-of-batteries-in-a-box-on-blue-background-38040016/)
 
-서울시의 [2차 전지 분리배출 안내](https://news.seoul.go.kr/env/archives/565185)는 다음과 같이 안내합니다.
+서울시의 2차 전지 분리배출 방법은 다음과 같습니다.[4](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-4)
 
 - 종량제 봉투나 일반 재활용품에 섞어 버리지 않습니다.
 
@@ -97,15 +97,15 @@
 
 ## 6. 부풀지 않게 쓰는 습관
 
-- **차 안에 두지 않습니다:** EPA는 리튬이온 배터리를 실온에 보관하고, 직사광선을 받는 자동차 대시보드처럼 아주 덥거나 추운 곳에 오래 두지 말라고 안내합니다.
+- **차 안에 두지 않습니다:** 리튬이온 배터리는 실온에 보관하고, 직사광선을 받는 자동차 대시보드처럼 아주 덥거나 추운 곳에 오래 두지 않습니다.[2](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-2)
 
-- **충전이 끝나면 뽑습니다:** 국가기술표준원·국립소방연구원·한국소비자원은 [보조배터리 안전 사용 캠페인](https://www.korea.kr/news/policyNewsView.do?newsId=148942009)에서 충전 완료 후 신속하게 전원을 분리하라고 당부했습니다.
+- **충전이 끝나면 뽑습니다:** 국가기술표준원·국립소방연구원·한국소비자원은 보조배터리 안전 사용 캠페인에서 충전 완료 후 신속하게 전원을 분리하라고 당부했습니다.[5](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-5)
 
-- **충격을 피하고 금속과 따로 보관합니다:** 같은 캠페인의 안전 수칙입니다. 가방 안에서 열쇠나 동전과 섞이지 않게 합니다.
+- **충격을 피하고 금속과 따로 보관합니다:** 같은 캠페인의 안전 수칙입니다.[5](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-5)  가방 안에서 열쇠나 동전과 섞이지 않게 합니다.
 
-- **KC 인증 제품을 씁니다:** 이 역시 같은 캠페인이 당부한 수칙입니다.
+- **KC 인증 제품을 씁니다:** 이 역시 같은 캠페인이 당부한 수칙입니다.[5](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-5)
 
-- **가득 채운 채 더운 곳에 오래 두지 않습니다:** 앞의 논문은 가득(100%) 충전해 보관한 배터리가 0%로 보관한 배터리보다 보관 온도의 영향을 훨씬 크게 받는다고 설명합니다.
+- **가득 채운 채 더운 곳에 오래 두지 않습니다:** 가득(100%) 충전해 보관한 배터리는 0%로 보관한 배터리보다 보관 온도의 영향을 훨씬 크게 받습니다.[1](http://www.chemizone.co.kr/blog-power-bank-swelling.html#source-1)
 
 겨울에 배터리가 빨리 닳는 것은 부풂과는 다른, 대부분 일시적인 현상입니다. [겨울철 배터리 글](http://www.chemizone.co.kr/blog-battery-cold-weather.html)에서 따로 설명합니다.
 
@@ -119,15 +119,15 @@
 
 #### 참고 자료
 
-- R. Aalund, B. Endreddy, M. Pecht — How Gas Generates in Pouch Cells and Affects Consumer Products, Frontiers in Chemical Engineering 4, 828375 (2022)
+- [Frontiers in Chemical Engineering — How Gas Generates in Pouch Cells and Affects Consumer Products](https://www.frontiersin.org/journals/chemical-engineering/articles/10.3389/fceng.2022.828375/full): R. Aalund, B. Endreddy, M. Pecht, Frontiers in Chemical Engineering 4, 828375 (2022)
 
-- 미국 환경보호청(EPA) — Frequent Questions on Lithium-Ion Batteries
+- [미국 환경보호청(EPA) — Frequent Questions on Lithium-Ion Batteries](https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries)
 
-- 대한민국 정책브리핑 — 무심코 버린 보조배터리가 화재 위험으로…어떻게 버려야할까?! (2026.10.13)
+- [대한민국 정책브리핑 — 무심코 버린 보조배터리가 화재 위험으로…어떻게 버려야할까?!](https://www.korea.kr/news/policyNewsView.do?newsId=148973278) (2026.10.13)
 
-- 서울특별시 기후환경본부 — 폐전자제품(2차 전지) 분리배출 방법은?
+- [서울특별시 기후환경본부 — 폐전자제품(2차 전지) 분리배출 방법은?](https://news.seoul.go.kr/env/archives/565185)
 
-- 대한민국 정책브리핑(산업통상자원부) — "보조배터리 과충전시 화재 위험 증가"…안전수칙 꼭 확인하세요! (2025.04.17)
+- [대한민국 정책브리핑(산업통상자원부) — "보조배터리 과충전시 화재 위험 증가"…안전수칙 꼭 확인하세요!](https://www.korea.kr/news/policyNewsView.do?newsId=148942009) (2025.04.17)
 
 - [케미존 이차전지 소재 카탈로그 — MMDS·LiBOB·LiDFOB](http://www.chemizone.co.kr/products.html?category=battery)
 

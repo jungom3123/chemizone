@@ -33,7 +33,7 @@
 
 **MCC는 Microchannel Condenser, 즉 마이크로채널 응축기**이고, **MCE는 Microchannel Evaporator, 즉 마이크로채널 증발기**입니다. 응축기는 냉매의 열을 방출하고, 증발기는 냉매가 증발하면서 열을 흡수하는 역할을 합니다. 명칭은 열교환기의 구조와 역할을 가리키며 코팅액을 바르는 방법을 뜻하지 않습니다.
 
-따라서 “MCC 코팅을 한다”는 말 다음에는 처리할 면, 조립 전후의 시점과 사용할 도포 방식을 더 확인해야 합니다. 응축기로 사용하는지, 응축수가 발생하는 증발기로 사용하는지에 따라 요구 성능의 우선순위도 달라집니다. [Kaltra의 마이크로채널 코팅 기술 설명](https://www.kaltra.com/single-post/2022/09/12/hydrophilic-coating-microchannel-coil)은 응축수가 존재하는 환경에서 배수와 친수성이 중요한 검토 항목임을 보여 줍니다.
+따라서 “MCC 코팅을 한다”는 말 다음에는 처리할 면, 조립 전후의 시점과 사용할 도포 방식을 더 확인해야 합니다. 응축기로 사용하는지, 응축수가 발생하는 증발기로 사용하는지에 따라 요구 성능의 우선순위도 달라집니다. 응축수가 존재하는 환경에서는 배수와 친수성이 중요한 검토 항목입니다.[1](http://www.chemizone.co.kr/blog-coating-methods.html#source-1)
 
 | 용어 | 구분 | 실무에서 확인할 질문 |
 | --- | --- | --- |
@@ -46,7 +46,7 @@
 
 ## 2. Dipping: 담그기와 꺼내기, 배액을 함께 설계한다
 
-Dipping은 부품을 코팅액에 담갔다가 꺼내 표면에 액막을 형성하는 침적 방식입니다. 단순히 일정 시간 담가 두는 것으로 끝나지 않습니다. 젖음, 인출, 과잉 액의 배출과 건조가 도막 형성에 연결됩니다. [C. Jeffrey Brinker의 Dip Coating 기술 자료](https://brinkerlab.unm.edu/assets/publications/2013-publications/dip-coating-brinkerdipcoating2013.pdf)는 침지·유지, 인출·배액, 증발을 주요 단계로 설명합니다.
+Dipping은 부품을 코팅액에 담갔다가 꺼내 표면에 액막을 형성하는 침적 방식입니다. 단순히 일정 시간 담가 두는 것으로 끝나지 않습니다. 젖음, 인출, 과잉 액의 배출과 건조가 도막 형성에 연결됩니다. 침적 코팅의 주요 단계는 침지·유지, 인출·배액, 증발입니다.[2](http://www.chemizone.co.kr/blog-coating-methods.html#source-2)
 
 검토할 때는 목표 면이 액에 충분히 젖는지, 기포가 갇히는 곳이 있는지, 꺼낸 뒤 액이 고이는 곳이 있는지를 먼저 확인합니다. 액의 상태와 인출 속도, 부품의 자세를 바꾸면 도포 결과가 달라질 수 있으므로 시험편과 실제 부품을 단계적으로 비교해야 합니다. 모든 틈새에 균일한 도막이 자동으로 생긴다고 가정해서는 안 됩니다.
 
@@ -54,7 +54,7 @@ Dipping은 부품을 코팅액에 담갔다가 꺼내 표면에 액막을 형성
 
 ## 3. Spray: 분사 패턴과 부품 형상의 관계를 본다
 
-Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니다. 노즐과 부품 사이의 거리, 분사 각도, 이동 속도와 패턴의 겹침이 균일성에 영향을 줍니다. [Nordson의 스프레이 건 설명서](https://emanuals.nordson.com/finishing/files/Cont-Liq/1601053.pdf)도 건의 자세와 일정한 이동이 균일한 도포에 중요하다고 설명합니다. 설명서의 장비별 설정값을 다른 노즐이나 약제에 그대로 적용하지 말고 해당 시스템의 조건을 확인해야 합니다.
+Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니다. 노즐과 부품 사이의 거리, 분사 각도, 이동 속도와 패턴의 겹침이 균일성에 영향을 줍니다. 스프레이 건의 자세와 일정한 이동도 균일한 도포에 중요합니다.[3](http://www.chemizone.co.kr/blog-coating-methods.html#source-3)  다만 장비 설명서의 장비별 설정값을 다른 노즐이나 약제에 그대로 적용하지 말고 해당 시스템의 조건을 확인해야 합니다.
 
 ![보호복을 입은 작업자가 철골 부재에 도료를 분사하는 모습](http://www.chemizone.co.kr/assets/blog/blog-coating-methods-1.webp)
 
@@ -64,7 +64,7 @@ Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니
 
 ## 4. PCM과 Roll coat: 성형 전에 코팅하는 생산 흐름
 
-**PCM(Pre-Coated Metal)은 금속 원판에 미리 코팅한 뒤 필요한 형상으로 가공하는 선도장 금속**을 뜻합니다. 연속 코일 코팅은 이를 생산하는 대표적인 흐름입니다. [미국 코일코팅협회 NCCA의 공정 설명](https://www.coilcoating.org/process)에서는 코일을 풀어 세정·전처리하고, 프라이머 도포·경화와 상도 도포·경화를 거쳐 다시 감는 과정을 제시합니다.
+**PCM(Pre-Coated Metal)은 금속 원판에 미리 코팅한 뒤 필요한 형상으로 가공하는 선도장 금속**을 뜻합니다. 연속 코일 코팅은 이를 생산하는 대표적인 흐름입니다. 연속 코일 코팅은 코일을 풀어 세정·전처리하고, 프라이머 도포·경화와 상도 도포·경화를 거쳐 다시 감는 과정으로 이루어집니다.[4](http://www.chemizone.co.kr/blog-coating-methods.html#source-4)
 
 ![공장 바닥에 줄지어 놓인 강판 코일](http://www.chemizone.co.kr/assets/blog/blog-coating-methods-2.webp)
 
@@ -72,7 +72,7 @@ Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니
 
 이때 **Roll coat는 롤을 통해 코팅액을 소재에 전달하는 도포 방법**입니다. PCM이 “언제 코팅하는가”를 설명한다면 Roll coat는 “어떻게 바르는가”를 설명합니다. 두 용어를 동의어로 쓰기보다 생산 단계와 도포 방식을 각각 명시하는 것이 설비·약제 사양을 협의하기에 좋습니다.
 
-선도장은 평탄한 소재 상태에서 코팅을 관리할 수 있지만, 후속 절단·절곡·성형을 거친 도막 상태까지 확인해야 합니다. 초기 외관만 검사하면 가공 후 생기는 손상이나 절단면의 상태를 놓칠 수 있습니다. 반대로 조립 후 코팅을 검토한다면 조립체의 복잡한 형상에 대한 도달성과 배액이 중요한 점검 항목이 됩니다. 열교환기용 친수화 처리에도 조립 전 처리와 조립 후 처리 방식이 있음을 [Nippon Paint Surf Chemicals의 기술 안내](https://www.nipponpaint-surf.com/products/functional_film/)에서 확인할 수 있습니다.
+선도장은 평탄한 소재 상태에서 코팅을 관리할 수 있지만, 후속 절단·절곡·성형을 거친 도막 상태까지 확인해야 합니다. 초기 외관만 검사하면 가공 후 생기는 손상이나 절단면의 상태를 놓칠 수 있습니다. 반대로 조립 후 코팅을 검토한다면 조립체의 복잡한 형상에 대한 도달성과 배액이 중요한 점검 항목이 됩니다. 열교환기용 친수화 처리에도 조립 전 처리와 조립 후 처리 방식이 있습니다.[5](http://www.chemizone.co.kr/blog-coating-methods.html#source-5)
 
 ## 5. 가상 사례로 보는 공정 선택
 
@@ -90,15 +90,15 @@ MCC·MCE라는 적용 대상만으로 이 제품들의 침적·분사 적합성�
 
 #### 참고 자료
 
-- Kaltra — 마이크로채널 열교환기의 친수성 코팅과 배수
+- [Kaltra — 마이크로채널 열교환기의 친수성 코팅과 배수](https://www.kaltra.com/single-post/2022/09/12/hydrophilic-coating-microchannel-coil)
 
-- C. Jeffrey Brinker — Dip Coating, 2013 (PDF)
+- [C. Jeffrey Brinker — Dip Coating](https://brinkerlab.unm.edu/assets/publications/2013-publications/dip-coating-brinkerdipcoating2013.pdf) (2013, PDF)
 
-- Nordson — Trilogy GP Air Spray 및 LVLP 스프레이 건 설명서 (PDF)
+- [Nordson — Trilogy GP Air Spray 및 LVLP 스프레이 건 설명서](https://emanuals.nordson.com/finishing/files/Cont-Liq/1601053.pdf) (PDF)
 
-- NCCA — 연속 코일 코팅 공정
+- [NCCA — 연속 코일 코팅 공정](https://www.coilcoating.org/process)
 
-- Nippon Paint Surf Chemicals — 친수화 처리의 precoat·postcoat
+- [Nippon Paint Surf Chemicals — 친수화 처리의 precoat·postcoat](https://www.nipponpaint-surf.com/products/functional_film/)
 
 - [케미존 BIOCOAT 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
 

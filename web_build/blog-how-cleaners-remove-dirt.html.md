@@ -39,23 +39,23 @@
 
 ## 2. 계면활성제는 물과 기름을 이어 줍니다
 
-비누나 세제 분자는 한쪽 끝은 물을 좋아하고, 반대쪽 긴 꼬리는 물을 싫어하고 기름과 잘 어울립니다. 세제를 푼 물이 기름때에 닿으면 꼬리 쪽이 기름에 달라붙어 기름방울을 둘러쌉니다. 물을 좋아하는 머리는 바깥을 향하므로, 기름방울은 물속에 떠 있는 작은 공 모양(미셀)이 됩니다. [OpenStax 유기화학 교재](https://openstax.org/books/organic-chemistry/pages/27-2-soap)는 이렇게 둘러싸인 기름과 때가 물에 풀려 헹굼물과 함께 씻겨 나간다고 설명합니다.
+비누나 세제 분자는 한쪽 끝은 물을 좋아하고, 반대쪽 긴 꼬리는 물을 싫어하고 기름과 잘 어울립니다. 세제를 푼 물이 기름때에 닿으면 꼬리 쪽이 기름에 달라붙어 기름방울을 둘러쌉니다. 물을 좋아하는 머리는 바깥을 향하므로, 기름방울은 물속에 떠 있는 작은 공 모양(미셀)이 됩니다. 이렇게 둘러싸인 기름과 때는 물에 풀려 헹굼물과 함께 씻겨 나갑니다.[1](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-1)
 
 계면활성제는 물의 표면장력도 낮춥니다. 물방울이 동그랗게 맺히지 않고 넓게 퍼져, 좁은 틈과 때 밑으로 스며들기 쉬워집니다.
 
 ## 3. 손 씻기에 비누가 필요한 이유
 
-손 씻기도 같은 원리입니다. 미국 질병통제예방센터(CDC)는 비누 속 계면활성제가 피부에서 때와 미생물을 들어 올리고, 문지르는 마찰이 더해져 물로 헹궈 낼 수 있게 된다고 [손 씻기 자료](https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html)에서 설명합니다. 같은 자료는 여러 나라와 국제기구가 약 20초 동안 손을 씻도록 권고한다고 소개합니다.
+손 씻기도 같은 원리입니다. 비누 속 계면활성제는 피부에서 때와 미생물을 들어 올리고, 문지르는 마찰이 더해져 물로 헹궈 낼 수 있게 됩니다.[2](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-2)  여러 나라와 국제기구는 약 20초 동안 손을 씻도록 권고합니다.[2](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-2)
 
 ![비누 거품으로 손을 씻는 모습](http://www.chemizone.co.kr/assets/blog/blog-how-cleaners-remove-dirt-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/)
 
-비누 분자는 일부 세균과 바이러스를 감싼 기름 성분의 막에 끼어들어 막을 벌려 놓기도 합니다. [예일대 의과대학에 실린 글](https://medicine.yale.edu/news-article/why-soap-works/)은 비누가 쇠지레처럼 작용한다고 표현합니다. 비누칠만 하고 바로 헹구기보다 충분히 문지르는 것이 중요한 이유입니다.
+비누 분자는 일부 세균과 바이러스를 감싼 기름 성분의 막에 끼어들어 막을 벌려 놓기도 합니다. 비누가 쇠지레처럼 작용하는 셈입니다.[3](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-3)  비누칠만 하고 바로 헹구기보다 충분히 문지르는 것이 중요한 이유입니다.
 
 ## 4. 잘 닦이게 하는 네 가지 요소
 
-세척은 세제 혼자 하는 일이 아닙니다. 청소 분야에서는 시간, 물리적인 힘, 세제(화학), 온도 네 가지가 함께 작용한다고 설명하며, 한두 가지를 늘리면 나머지를 줄일 수 있다고 봅니다. 청소 장비 회사 Kärcher의 [세척 원리 해설](https://www.kaercher.com/int/home-garden/know-how/the-sinner-s-circle.html)은 기름지고 끈적한 때는 따뜻한 물에서 더 쉽게 풀리고, 냄비를 오래 불려 두면 훨씬 쉽게 떨어진다고 예를 듭니다.
+세척은 세제 혼자 하는 일이 아닙니다. 세척에는 시간, 물리적인 힘, 세제(화학), 온도 네 가지가 함께 작용하며, 한두 가지를 늘리면 나머지를 줄일 수 있습니다.[4](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-4)  예를 들어 기름지고 끈적한 때는 따뜻한 물에서 더 쉽게 풀리고, 냄비를 오래 불려 두면 훨씬 쉽게 떨어집니다.[4](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-4)
 
 | 요소 | 하는 일 | 집에서 | 산업 현장에서 |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@
 
 - **세제 양:** 많이 쓴다고 계속 더 잘 닦이는 것은 아닙니다. 세제를 늘리기 전에 물 온도와 불리는 시간을 먼저 바꿔 봅니다.
 
-비누를 쓴 뒤 욕조나 세면대에 남는 뿌연 찌꺼기는 물속 칼슘·마그네슘 성분이 비누와 만나 물에 녹지 않는 물질로 바뀐 것입니다. 합성 세제는 이런 찌꺼기를 만들지 않도록 만들어졌다고 앞의 OpenStax 교재는 설명합니다.
+비누를 쓴 뒤 욕조나 세면대에 남는 뿌연 찌꺼기는 물속 칼슘·마그네슘 성분이 비누와 만나 물에 녹지 않는 물질로 바뀐 것입니다. 합성 세제는 이런 찌꺼기를 만들지 않도록 만들어졌습니다.[1](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html#source-1)
 
 ## 6. 산업 현장에서는 이 원리를 이렇게 씁니다
 
@@ -86,13 +86,13 @@
 
 #### 참고 자료
 
-- OpenStax — Organic Chemistry, 27.2 Soap
+- [OpenStax — Organic Chemistry, 27.2 Soap](https://openstax.org/books/organic-chemistry/pages/27-2-soap)
 
-- CDC — Handwashing Facts (Clean Hands)
+- [CDC — Handwashing Facts (Clean Hands)](https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html)
 
-- Yale School of Medicine — Why soap works (2020)
+- [Yale School of Medicine — Why soap works](https://medicine.yale.edu/news-article/why-soap-works/) (2020)
 
-- Kärcher — The Sinner’s Circle explained
+- [Kärcher — The Sinner’s Circle explained](https://www.kaercher.com/int/home-garden/know-how/the-sinner-s-circle.html)
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-341·42LD·44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

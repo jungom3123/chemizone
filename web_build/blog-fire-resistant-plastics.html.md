@@ -39,7 +39,7 @@
 
 ## 2. 난연제가 불을 늦추는 네 가지 방법
 
-[위키백과의 난연제 항목](https://en.wikipedia.org/wiki/Flame_retardant)은 난연제의 작용을 크게 네 가지로 정리합니다. 열을 흡수하며 분해되는 방식, 타는 부분과 타지 않은 부분 사이에 단열층을 만드는 방식, 타지 않는 기체로 타는 기체를 묽히는 방식, 불꽃 속의 연쇄 반응을 멈추는 방식입니다.
+난연제의 작용은 크게 네 가지로 나뉩니다. 열을 흡수하며 분해되는 방식, 타는 부분과 타지 않은 부분 사이에 단열층을 만드는 방식, 타지 않는 기체로 타는 기체를 묽히는 방식, 불꽃 속의 연쇄 반응을 멈추는 방식입니다.[1](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html#source-1)
 
 | 방법 | 일어나는 일 | 약해지는 고리 |
 | --- | --- | --- |
@@ -48,19 +48,19 @@
 | 묽히기 | 물이나 이산화탄소처럼 타지 않는 기체가 나와 타는 기체를 묽힙니다 | 타는 기체 |
 | 불꽃 반응 끊기 | 불꽃 속에서 반응을 이어 가는 입자를 붙잡아 반응을 멈춥니다 | 불꽃의 연쇄 반응 |
 
-하나의 난연제가 여러 방법을 함께 쓰기도 합니다. 수산화알루미늄이 좋은 예입니다. [Hollingbery와 Hull의 총설](https://knowledge.lancashire.ac.uk/1139/1/1._The_thermal_decomposition_of_huntite_and_hydromagnesite_-_A_review.pdf)에 따르면 수산화알루미늄은 약 180~200℃에서 분해되기 시작해 수증기를 내놓습니다. 이 분해가 열을 흡수하고(식히기), 나온 수증기가 타는 기체를 묽히며(묽히기), 남은 산화물은 표면에서 열을 막는 층이 됩니다(막 씌우기).
+하나의 난연제가 여러 방법을 함께 쓰기도 합니다. 수산화알루미늄이 좋은 예입니다. 수산화알루미늄은 약 180~200℃에서 분해되기 시작해 수증기를 내놓습니다.[2](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html#source-2)  이 분해가 열을 흡수하고(식히기), 나온 수증기가 타는 기체를 묽히며(묽히기), 남은 산화물은 표면에서 열을 막는 층이 됩니다(막 씌우기).
 
-같은 총설은 난연제가 플라스틱을 가공하는 온도에서는 견디고, 플라스틱이 분해되기 전에 작용해야 한다고 설명합니다. 그래서 난연제는 재료마다 맞는 종류가 따로 있습니다.
+난연제는 플라스틱을 가공하는 온도에서는 견디고, 플라스틱이 분해되기 전에 작용해야 합니다.[2](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html#source-2)  그래서 난연제는 재료마다 맞는 종류가 따로 있습니다.
 
 ## 3. ‘난연’은 ‘불에 안 탄다’가 아닙니다
 
 난연 플라스틱도 불 속에 계속 두면 탑니다. 난연은 불이 붙기 어렵게 하고, 붙더라도 번지는 속도를 늦춰 대피하고 불을 끌 시간을 벌어 주는 성질입니다.
 
-이 성질은 시험으로 확인합니다. [UL Solutions의 플라스틱 연소 시험 안내](https://www.ul.com/services/combustion-fire-tests-plastics)에 따르면 수직 연소 시험의 V-0·V-1·V-2 등급은 세워 둔 시편에서 불꽃을 뗀 뒤 정해진 시간 안에 스스로 꺼지는지를 봅니다. 시편 하나가 타는 시간은 V-0이 10초 이내, V-1과 V-2는 30초 이내입니다. 불붙은 방울이 떨어져 아래에 둔 솜에 불을 붙이는지도 함께 확인하며, 이것이 허용되는 등급은 V-2뿐입니다.
+이 성질은 시험으로 확인합니다. 수직 연소 시험의 V-0·V-1·V-2 등급은 세워 둔 시편에서 불꽃을 뗀 뒤 정해진 시간 안에 스스로 꺼지는지를 봅니다. 시편 하나가 타는 시간은 V-0이 10초 이내, V-1과 V-2는 30초 이내입니다. 불붙은 방울이 떨어져 아래에 둔 솜에 불을 붙이는지도 함께 확인하며, 이것이 허용되는 등급은 V-2뿐입니다.[3](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html#source-3)
 
 ## 4. 집에서 할 수 있는 일
 
-난연 플라스틱은 마지막 안전장치입니다. 애초에 과열이 생기지 않게 쓰는 것이 먼저입니다. 미국 소방청(USFA)의 [전기·가전 화재 안전 안내](https://www.usfa.fema.gov/downloads/pdf/publications/electrical_appliance_fire_safety_card.pdf)는 다음을 권합니다.
+난연 플라스틱은 마지막 안전장치입니다. 애초에 과열이 생기지 않게 쓰는 것이 먼저입니다. 미국 소방청(USFA)은 다음을 권합니다.[4](http://www.chemizone.co.kr/blog-fire-resistant-plastics.html#source-4)
 
 - **콘센트와 멀티탭에 너무 많이 꽂지 않습니다:** 멀티탭은 과부하 차단 기능이 있는 것을 씁니다.
 
@@ -88,13 +88,13 @@ APP와 MCA가 각각 어떻게 작용하는지, 수지와 시험편 두께에 �
 
 #### 참고 자료
 
-- Wikipedia — Flame retardant (Mechanisms of function)
+- [Wikipedia — Flame retardant](https://en.wikipedia.org/wiki/Flame_retardant) (Mechanisms of function)
 
-- L.A. Hollingbery, T.R. Hull — The Thermal Decomposition of Huntite and Hydromagnesite: A Review, Thermochimica Acta 509 (2010) 1–11
+- [L.A. Hollingbery, T.R. Hull — The Thermal Decomposition of Huntite and Hydromagnesite: A Review](https://knowledge.lancashire.ac.uk/1139/1/1._The_thermal_decomposition_of_huntite_and_hydromagnesite_-_A_review.pdf), Thermochimica Acta 509 (2010) 1–11
 
-- UL Solutions — Combustion (Fire) Tests for Plastics
+- [UL Solutions — Combustion (Fire) Tests for Plastics](https://www.ul.com/services/combustion-fire-tests-plastics)
 
-- U.S. Fire Administration — Electrical Fire Safety / Appliance Fire Safety
+- [U.S. Fire Administration — Electrical Fire Safety / Appliance Fire Safety](https://www.usfa.fema.gov/downloads/pdf/publications/electrical_appliance_fire_safety_card.pdf)
 
 - [케미존 난연제 제품 카탈로그 — 수산화알루미늄·APP·MCA](http://www.chemizone.co.kr/products.html?category=flame)
 

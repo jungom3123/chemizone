@@ -37,21 +37,21 @@
 
 사진: [Pexels](https://www.pexels.com/photo/a-person-holding-a-mobile-phone-while-taking-picture-13092014/)
 
-화학 반응은 추우면 느려집니다. 배터리도 마찬가지입니다. 배터리 기술 자료인 [Battery University의 저온 방전 설명](https://batteryuniversity.com/article/bu-502-discharging-at-high-and-low-temperatures)은 낮은 온도가 배터리의 내부 저항을 높이고 용량을 낮춘다고 설명합니다. 내부 저항은 전기가 나오는 길이 좁아지는 정도라고 생각하면 됩니다. 같은 자료는 27℃에서 용량을 100% 내는 배터리가 영하 18℃에서는 보통 50% 정도만 낸다고 안내합니다.
+화학 반응은 추우면 느려집니다. 배터리도 마찬가지입니다. 낮은 온도는 배터리의 내부 저항을 높이고 용량을 낮춥니다.[1](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-1)  내부 저항은 전기가 나오는 길이 좁아지는 정도라고 생각하면 됩니다. 27℃에서 용량을 100% 내는 배터리는 영하 18℃에서 보통 50% 정도만 냅니다.[1](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-1)
 
 전기가 다 떨어진 것이 아니라, 있는 전기를 꺼내 쓰기 어려워진 상태입니다. 그래서 휴대폰은 잔량이 남아 있어도 필요한 힘을 내지 못해 꺼질 수 있습니다.
 
 ## 2. 따뜻해지면 대부분 돌아옵니다
 
-다행히 이 현상은 일시적입니다. Battery University는 저온에서 줄어든 용량이 그 온도에 있는 동안에만 해당하고 실온에서 회복된다고 설명합니다.
+다행히 이 현상은 일시적입니다. 저온에서 줄어든 용량은 그 온도에 있는 동안에만 해당하고, 실온에서 회복됩니다.[1](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-1)
 
-휴대폰 제조사의 안내도 같습니다. Apple은 [기기 온도 안내](https://support.apple.com/ko-kr/118431)에서 iPhone과 iPad가 주변 온도 0~35℃에서 사용하도록 설계되었고, 이 범위를 벗어난 매우 추운 환경에서는 배터리 사용 시간이 일시적으로 짧아져 기기가 꺼질 수 있다고 설명합니다. 주변 온도가 더 높은 곳으로 가져오면 배터리 사용 시간이 정상으로 돌아온다고도 안내합니다. [Apple의 배터리 안내](https://www.apple.com/kr/batteries/maximizing-performance/)도 추운 환경에서 사용 시간이 줄어드는 것은 일시적인 현상이라고 설명합니다.
+휴대폰 제조사의 안내도 같습니다. iPhone과 iPad는 주변 온도 0~35℃에서 사용하도록 설계되었고, 이 범위를 벗어난 매우 추운 환경에서는 배터리 사용 시간이 일시적으로 짧아져 기기가 꺼질 수 있습니다.[2](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-2)  주변 온도가 더 높은 곳으로 가져오면 배터리 사용 시간이 정상으로 돌아옵니다.[2](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-2)  추운 환경에서 사용 시간이 줄어드는 것은 일시적인 현상입니다.[3](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-3)
 
 ## 3. 추울 때 충전은 조심해야 합니다
 
-쓰는 것과 달리 충전은 사정이 다릅니다. [Battery University의 저온 충전 설명](https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures)은 일반 소비자용 리튬이온 배터리를 0℃ 아래에서 충전할 수 없다고 안내합니다. 영하에서 충전하면 리튬이 전극 안으로 들어가지 못하고 음극 표면에 금속으로 쌓이는데, 이것이 성능과 안전성을 영구적으로 떨어뜨리기 때문입니다. 같은 자료가 제시하는 리튬이온 배터리의 충전 온도는 0~45℃이고, 가장 좋은 결과를 내는 범위는 10~30℃입니다.
+쓰는 것과 달리 충전은 사정이 다릅니다. 일반 소비자용 리튬이온 배터리는 0℃ 아래에서 충전할 수 없습니다. 영하에서 충전하면 리튬이 전극 안으로 들어가지 못하고 음극 표면에 금속으로 쌓이는데, 이것이 성능과 안전성을 영구적으로 떨어뜨리기 때문입니다.[4](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-4)  리튬이온 배터리의 충전 온도는 0~45℃이고, 가장 좋은 결과를 내는 범위는 10~30℃입니다.[4](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-4)
 
-그래서 기기가 스스로 충전을 멈추기도 합니다. Apple은 기기 온도가 지나치게 낮아지면 충전되지 않거나 충전이 중단될 수 있고, 온도가 정상으로 돌아오면 충전이 자동으로 다시 시작된다고 안내합니다. 추운 곳에서 충전이 안 되는 것은 배터리를 지키는 동작입니다.
+그래서 기기가 스스로 충전을 멈추기도 합니다. iPhone과 iPad는 기기 온도가 지나치게 낮아지면 충전되지 않거나 충전이 중단될 수 있고, 온도가 정상으로 돌아오면 충전이 자동으로 다시 시작됩니다.[2](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-2)  추운 곳에서 충전이 안 되는 것은 배터리를 지키는 동작입니다.
 
 | 상황 | 배터리에 생기는 일 | 따뜻해지면 | 할 일 |
 | --- | --- | --- | --- |
@@ -68,7 +68,7 @@
 
 사진: [Pexels](https://www.pexels.com/photo/close-up-of-a-the-process-of-charging-an-electric-car-10800215/)
 
-미국자동차협회(AAA)는 2019년 전기차 5종을 시험한 [결과](https://newsroom.aaa.com/2019/02/cold-weather-reduces-electric-vehicle-range/)에서, 기온이 화씨 20도(약 영하 7℃)이고 난방을 켰을 때 평균 주행거리가 41% 줄었다고 발표했습니다. 미국 정부의 연비 정보 사이트 [fueleconomy.gov](https://fueleconomy.gov/feg/coldweather.shtml)는 이 연구를 바탕으로, 난방을 쓰지 않으면 화씨 20도에서의 주행거리가 화씨 75도(약 24℃) 때보다 약 12% 짧고, 추가로 쓰는 에너지의 약 3분의 2가 실내 난방에 들어간다고 설명합니다. 줄어든 주행거리의 큰 부분은 배터리 자체보다 난방 때문인 셈입니다.
+미국자동차협회(AAA)는 2019년 전기차 5종을 시험한 결과, 기온이 화씨 20도(약 영하 7℃)이고 난방을 켰을 때 평균 주행거리가 41% 줄었다고 발표했습니다.[5](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-5)  이 연구 결과를 보면, 난방을 쓰지 않으면 화씨 20도에서의 주행거리가 화씨 75도(약 24℃) 때보다 약 12% 짧고, 추가로 쓰는 에너지의 약 3분의 2가 실내 난방에 들어갑니다.[6](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-6)  줄어든 주행거리의 큰 부분은 배터리 자체보다 난방 때문인 셈입니다.
 
 ## 5. 겨울철 배터리 사용 요령
 
@@ -78,13 +78,13 @@
 
 - **충전은 따뜻한 곳에서 합니다:** 영하의 야외나 차 안에 둔 채 충전하지 않습니다. 차가워진 기기는 실내에서 온도가 돌아온 뒤 충전합니다.
 
-- **추운 차 안에 오래 두지 않습니다:** Apple이 안내하는 보관 온도는 영하 20~45℃입니다. 한겨울 밤새 세워 둔 차 안은 사용 온도 범위를 벗어나기 쉽습니다.
+- **추운 차 안에 오래 두지 않습니다:** iPhone과 iPad의 보관 온도는 영하 20~45℃입니다.[2](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-2)  한겨울 밤새 세워 둔 차 안은 사용 온도 범위를 벗어나기 쉽습니다.
 
-- **전기차는 충전기에 연결한 채 예열합니다:** AAA와 fueleconomy.gov 모두 출발 전 충전기에 연결된 상태에서 실내를 데우라고 권합니다. 주행에 쓸 전기를 아낄 수 있습니다.
+- **전기차는 충전기에 연결한 채 예열합니다:** 출발 전 충전기에 연결된 상태에서 실내를 데우는 것이 좋습니다.[5](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-5) [6](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-6)  주행에 쓸 전기를 아낄 수 있습니다.
 
-- **열선 시트를 활용합니다:** fueleconomy.gov는 실내 히터 대신 열선 시트를 쓰면 에너지를 아끼고 주행거리를 늘릴 수 있다고 안내합니다.
+- **열선 시트를 활용합니다:** 실내 히터 대신 열선 시트를 쓰면 에너지를 아끼고 주행거리를 늘릴 수 있습니다.[6](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-6)
 
-- **가능하면 실내에 주차하고 충전 계획을 넉넉히 잡습니다:** AAA는 차고 주차와 더 잦은 충전 계획을 권합니다.
+- **가능하면 실내에 주차하고 충전 계획을 넉넉히 잡습니다:** 차고에 주차하고, 충전을 더 자주 하도록 계획하는 것이 좋습니다.[5](http://www.chemizone.co.kr/blog-battery-cold-weather.html#source-5)
 
 충전을 반복하면서 배터리 수명이 서서히 줄어드는 것은 추위로 인한 일시적 현상과는 다른 문제입니다. 이 글에서는 추위의 영향만 다룹니다.
 
@@ -98,17 +98,17 @@
 
 #### 참고 자료
 
-- Battery University — BU-502: Discharging at High and Low Temperatures
+- [Battery University — BU-502: Discharging at High and Low Temperatures](https://batteryuniversity.com/article/bu-502-discharging-at-high-and-low-temperatures)
 
-- Battery University — BU-410: Charging at High and Low Temperatures
+- [Apple 지원 — iPhone 또는 iPad가 너무 뜨거워지거나 너무 차가워지는 경우](https://support.apple.com/ko-kr/118431)
 
-- Apple 지원 — iPhone 또는 iPad가 너무 뜨거워지거나 너무 차가워지는 경우
+- [Apple — 배터리 사용 시간 및 수명 최대화](https://www.apple.com/kr/batteries/maximizing-performance/)
 
-- Apple — 배터리 사용 시간 및 수명 최대화
+- [Battery University — BU-410: Charging at High and Low Temperatures](https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures)
 
-- AAA Newsroom — Icy Temperatures Cut Electric Vehicle Range Nearly in Half (2019)
+- [AAA Newsroom — Icy Temperatures Cut Electric Vehicle Range Nearly in Half](https://newsroom.aaa.com/2019/02/cold-weather-reduces-electric-vehicle-range/) (2019)
 
-- fueleconomy.gov (미국 에너지부·환경보호청) — Fuel Economy in Cold Weather
+- [fueleconomy.gov (미국 에너지부·환경보호청) — Fuel Economy in Cold Weather](https://fueleconomy.gov/feg/coldweather.shtml)
 
 - [케미존 이차전지 소재 카탈로그 — LiFSI·VC·FEC](http://www.chemizone.co.kr/products.html?category=battery)
 

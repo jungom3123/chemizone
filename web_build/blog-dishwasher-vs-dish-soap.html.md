@@ -41,23 +41,23 @@
 
 ## 2. 식기세척기에서는 거품이 방해가 됩니다
 
-주방 세제는 거품이 풍성하게 나도록 만들어집니다. 손 설거지에서는 문제가 없지만, 물을 세게 뿌리고 순환시키는 기계 안에서는 거품이 순식간에 불어납니다. 주택 관리 매체 This Old House는 [식기세척기 세제 해설](https://www.thisoldhouse.com/plumbing/why-dishwasher-soap-matters)에서 주방 세제를 넣었을 때의 가장 큰 문제로 지나친 거품을 꼽고, 거품이 많으면 물과 세제가 고르게 퍼지지 못해 그릇이 덜 닦인다고 설명합니다. 거품과 물이 문틈으로 새어 바닥에 흐르고, 반복되면 센서·밸브·분사 날개에 문제가 생길 수 있다고도 적고 있습니다.
+주방 세제는 거품이 풍성하게 나도록 만들어집니다. 손 설거지에서는 문제가 없지만, 물을 세게 뿌리고 순환시키는 기계 안에서는 거품이 순식간에 불어납니다. 주방 세제를 넣었을 때의 가장 큰 문제는 지나친 거품입니다. 거품이 많으면 물과 세제가 고르게 퍼지지 못해 그릇이 덜 닦입니다. 거품과 물이 문틈으로 새어 바닥에 흐르고, 반복되면 센서·밸브·분사 날개에 문제가 생길 수 있습니다.[1](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-1)
 
 ![거품이 묻은 수세미를 흐르는 물 아래에서 든 손](http://www.chemizone.co.kr/assets/blog/blog-dishwasher-vs-dish-soap-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/woman-holding-an-eco-friendly-dish-sponge-5237879/)
 
-그래서 식기세척기 세제는 거품이 적게 나도록 만듭니다. 같은 글은 식기세척기 세제가 거품이 적어 분사 날개가 제대로 작동할 수 있다고 설명합니다. [위키백과의 식기세척기 세제 항목](https://en.wikipedia.org/wiki/Dishwasher_detergent)도 거품이 세척 작용을 방해하고 수위 센서 작동에 영향을 줄 수 있어, 거품을 억제하는 성분을 넣기도 한다고 소개합니다.
+그래서 식기세척기 세제는 거품이 적게 나도록 만듭니다. 식기세척기 세제는 거품이 적어 분사 날개가 제대로 작동할 수 있습니다.[1](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-1)  거품은 세척 작용을 방해하고 수위 센서 작동에 영향을 줄 수 있어, 거품을 억제하는 성분을 넣기도 합니다.[2](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-2)
 
 ## 3. 거품 대신 일하는 세 가지: 알칼리, 효소, 온도
 
 거품과 수세미가 없는 대신 식기세척기 세제는 다른 방법으로 때를 풉니다.
 
-- **알칼리:** 위키백과 항목은 식기세척기 세제가 대체로 강한 알칼리성이며, 알칼리성 염이 기름때를 공격해 녹인다고 설명합니다. 같은 항목은 이런 성분이 삼키면 매우 위험하다는 점도 함께 적고 있습니다.
+- **알칼리:** 식기세척기 세제는 대체로 강한 알칼리성이며, 알칼리성 염이 기름때를 공격해 녹입니다. 이런 성분은 삼키면 매우 위험합니다.[2](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-2)
 
-- **효소:** 주택 관리 매체 Bob Vila의 [해설 글](https://www.bobvila.com/articles/can-you-use-dish-soap-in-a-dishwasher/)은 식기세척기 세제가 거품 대신 효소에 기대어 때를 없애며, 효소가 단백질과 전분의 긴 사슬을 점점 더 작은 조각으로 끊는다고 설명합니다. 말라붙은 밥풀이나 달걀 자국이 문지르지 않아도 떨어지는 이유입니다.
+- **효소:** 식기세척기 세제는 거품 대신 효소에 기대어 때를 없앱니다. 효소는 단백질과 전분의 긴 사슬을 점점 더 작은 조각으로 끊습니다.[3](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-3)  말라붙은 밥풀이나 달걀 자국이 문지르지 않아도 떨어지는 이유입니다.
 
-- **온도:** 가전 회사 Whirlpool의 [제품 도움말](https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Tips_and_Tricks/How_Water_Temperature_Affects_Cycle_Time)은 뜨거운 물이 세제를 잘 녹이고 기름때와 눌어붙은 때를 푸는 데 도움이 된다고 설명합니다. 다만 물이 지나치게 뜨거우면 일부 때가 오히려 떼기 어려워지고 세제 성분 일부가 제 기능을 못 할 수 있다고 덧붙입니다.
+- **온도:** 뜨거운 물은 세제를 잘 녹이고 기름때와 눌어붙은 때를 푸는 데 도움이 됩니다. 다만 물이 지나치게 뜨거우면 일부 때가 오히려 떼기 어려워지고 세제 성분 일부가 제 기능을 못 할 수 있습니다.[4](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-4)
 
 | 구분 | 주방 세제(손 설거지) | 식기세척기 세제 |
 | --- | --- | --- |
@@ -69,13 +69,13 @@
 
 ## 4. 주방 세제를 넣어 버렸다면
 
-실수로 주방 세제를 넣고 돌렸다면 다음 순서로 수습합니다. This Old House와 Bob Vila의 안내를 정리한 것입니다.
+실수로 주방 세제를 넣고 돌렸다면 다음 순서로 수습합니다.[1](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-1) [3](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-3)
 
 - **바로 멈춥니다.** 거품이나 물이 새는 것이 보이면 즉시 작동을 중단합니다.
 
 - **문을 천천히 엽니다.** 안에 거품이 가득 차 있을 수 있습니다.
 
-- **거품과 물을 걷어 냅니다.** This Old House는 습식 겸용 청소기로 바닥에 고인 물과 거품을 최대한 빨아내라고 안내합니다.
+- **거품과 물을 걷어 냅니다.** 습식 겸용 청소기로 바닥에 고인 물과 거품을 최대한 빨아냅니다.[1](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-1)
 
 - **빈 상태로 헹굽니다.** 세제 없이 헹굼을 돌리고, 거품이 사라질 때까지 반복합니다. 거품이 없어진 뒤에도 남은 세제를 빼기 위해 한 번 더 헹굽니다.
 
@@ -83,7 +83,7 @@
 
 - **전용 세제만 씁니다.** 주방 세제는 적은 양이라도 기계 안에서 거품이 크게 불어납니다.
 
-- **시작 전에 온수를 틀어 둡니다.** 온수 배관에 연결된 식기세척기라면, 가까운 싱크대 수전에서 뜨거운 물이 나올 때까지 틀어 둔 뒤 시작합니다. Whirlpool은 들어오는 물이 화씨 120도(49℃) 정도일 때 결과가 가장 좋다고 안내하고, GE Appliances의 [지원 문서](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18924)도 같은 방법을 권합니다. 급수 조건은 제품마다 다르므로 사용 설명서를 먼저 확인합니다.
+- **시작 전에 온수를 틀어 둡니다.** 온수 배관에 연결된 식기세척기라면, 가까운 싱크대 수전에서 뜨거운 물이 나올 때까지 틀어 둔 뒤 시작합니다. 한 가전 회사는 들어오는 물이 화씨 120도(49℃) 정도일 때 결과가 가장 좋다고 안내합니다.[4](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-4)  다른 가전 회사도 같은 방법을 권합니다.[5](http://www.chemizone.co.kr/blog-dishwasher-vs-dish-soap.html#source-5)  급수 조건은 제품마다 다르므로 사용 설명서를 먼저 확인합니다.
 
 - **세제는 아이 손이 닿지 않는 곳에 둡니다.** 식기세척기 세제는 강한 알칼리성이라 삼키면 위험합니다.
 
@@ -97,15 +97,15 @@
 
 #### 참고 자료
 
-- This Old House — Why Dishwasher Soap Matters
+- [This Old House — Why Dishwasher Soap Matters](https://www.thisoldhouse.com/plumbing/why-dishwasher-soap-matters)
 
-- Wikipedia — Dishwasher detergent
+- [Wikipedia — Dishwasher detergent](https://en.wikipedia.org/wiki/Dishwasher_detergent)
 
-- Bob Vila — Solved! Can You Use Regular Liquid Dish Soap in a Dishwasher?
+- [Bob Vila — Solved! Can You Use Regular Liquid Dish Soap in a Dishwasher?](https://www.bobvila.com/articles/can-you-use-dish-soap-in-a-dishwasher/)
 
-- Whirlpool Product Help — How Water Temperature Affects Cycle Time
+- [Whirlpool Product Help — How Water Temperature Affects Cycle Time](https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Tips_and_Tricks/How_Water_Temperature_Affects_Cycle_Time)
 
-- GE Appliances — Dishwasher - Correct Water Temperature
+- [GE Appliances — Dishwasher - Correct Water Temperature](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18924)
 
 - [케미존 BIOCLE 카탈로그 — BIOCLE-44SB·63SB·341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
 

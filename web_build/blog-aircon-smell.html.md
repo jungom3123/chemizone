@@ -29,7 +29,7 @@
 
 ## 1. 에어컨 안에는 늘 젖는 부품이 있습니다
 
-찬 음료를 담은 컵 겉면에는 물방울이 맺힙니다. 공기 중의 수증기가 차가운 표면에 닿아 물로 바뀌기 때문입니다. 에어컨 실내기 안에서도 같은 일이 일어납니다. 실내기에는 얇은 알루미늄 판(핀)을 촘촘히 겹친 **열교환기**가 있고, 냉방 중에는 이 부품이 차가워집니다. LG전자는 [에어컨 냄새 안내](https://www.lge.co.kr/support/solutions-1433234757142)에서 냉방 운전을 하면 열교환기에서 공기 중의 수분이 냉각되어 응축수가 생긴다고 설명합니다.
+찬 음료를 담은 컵 겉면에는 물방울이 맺힙니다. 공기 중의 수증기가 차가운 표면에 닿아 물로 바뀌기 때문입니다. 에어컨 실내기 안에서도 같은 일이 일어납니다. 실내기에는 얇은 알루미늄 판(핀)을 촘촘히 겹친 **열교환기**가 있고, 냉방 중에는 이 부품이 차가워집니다. 냉방 운전을 하면 열교환기에서 공기 중의 수분이 냉각되어 응축수가 생깁니다.[1](http://www.chemizone.co.kr/blog-aircon-smell.html#source-1)
 
 ![벽에 설치된 흰색 벽걸이 에어컨 실내기](http://www.chemizone.co.kr/assets/blog/blog-aircon-smell-1.webp)
 
@@ -39,13 +39,13 @@
 
 ## 2. 물기에 먼지가 더해지면 곰팡이와 세균이 자랍니다
 
-곰팡이 포자는 어디에나 있습니다. 미국 환경보호청(EPA)은 [곰팡이와 습기 안내서](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)에서 실내의 곰팡이와 포자를 모두 없애는 것은 불가능하고, 포자는 공기와 집 먼지 속에 떠다닌다고 설명합니다. 그래서 곰팡이를 막는 핵심은 포자를 없애는 것이 아니라 **습기를 관리하는 것**이라고 강조합니다.
+곰팡이 포자는 어디에나 있습니다. 실내의 곰팡이와 포자를 모두 없애는 것은 불가능하고, 포자는 공기와 집 먼지 속에 떠다닙니다.[2](http://www.chemizone.co.kr/blog-aircon-smell.html#source-2)  그래서 곰팡이를 막는 핵심은 포자를 없애는 것이 아니라 **습기를 관리하는 것**입니다.[2](http://www.chemizone.co.kr/blog-aircon-smell.html#source-2)
 
-에어컨은 방 안 공기를 빨아들이므로 먼지도 함께 들어옵니다. 필터를 지나친 먼지가 젖은 핀에 붙으면 물과 먹이가 한곳에 모입니다. 삼성전자서비스는 [에어컨 곰팡이 냄새 안내](https://www.samsungsvc.co.kr/solution/39827)에서 냉방 운전 때 생긴 수분 때문에 실내기 내부에 곰팡이나 세균이 번식해 냄새가 날 수 있다고 설명합니다. 에어컨 제조사 Carrier의 [냄새 원인 해설](https://www.carrier.com/us/en/residential/hvac-resources/air-conditioners/why-does-my-ac-smell.html)도 시큼한 냄새는 대체로 열교환기나 물받이에서 자란 세균을 가리킨다고 설명합니다.
+에어컨은 방 안 공기를 빨아들이므로 먼지도 함께 들어옵니다. 필터를 지나친 먼지가 젖은 핀에 붙으면 물과 먹이가 한곳에 모입니다. 냉방 운전 때 생긴 수분 때문에 실내기 내부에 곰팡이나 세균이 번식해 냄새가 날 수 있습니다.[3](http://www.chemizone.co.kr/blog-aircon-smell.html#source-3)  시큼한 냄새는 대체로 열교환기나 물받이에서 자란 세균을 가리킵니다.[4](http://www.chemizone.co.kr/blog-aircon-smell.html#source-4)
 
 ## 3. 곰팡이가 없어도 냄새가 밸 수 있습니다
 
-냄새의 원인이 곰팡이 하나만은 아닙니다. LG전자의 같은 안내는 열교환기가 축축하게 젖어 있으면 주변 환경의 냄새가 표면에 침착될 수 있다고 설명합니다. 삼성전자서비스도 [음식·담배 냄새 안내](https://www.samsungsvc.co.kr/solution/145390)에서 실내에 있던 냄새가 필터나 열교환기에 흡착되어 날 수 있다고 안내합니다. 고기를 구운 날 에어컨을 틀었다면, 그 냄새가 다음에 켤 때 다시 나올 수 있다는 뜻입니다.
+냄새의 원인이 곰팡이 하나만은 아닙니다. 열교환기가 축축하게 젖어 있으면 주변 환경의 냄새가 표면에 침착될 수 있습니다.[1](http://www.chemizone.co.kr/blog-aircon-smell.html#source-1)  실내에 있던 냄새가 필터나 열교환기에 흡착되어 날 수도 있습니다.[5](http://www.chemizone.co.kr/blog-aircon-smell.html#source-5)  고기를 구운 날 에어컨을 틀었다면, 그 냄새가 다음에 켤 때 다시 나올 수 있다는 뜻입니다.
 
 | 원인 | 생기는 곳 | 집에서 할 일 |
 | --- | --- | --- |
@@ -57,15 +57,15 @@
 
 ## 4. 집에서 할 수 있는 관리
 
-- **끄기 전에 말립니다:** LG전자는 냉방 뒤 운전 모드를 송풍으로 바꿔 약 5분 정도 돌리면 열교환기의 수분이 말라 냄새가 줄어든다고 안내합니다. 자동건조 기능이 있는 제품은 이 기능을 켜 둡니다. 삼성전자서비스는 자동건조가 사용을 마친 뒤 송풍 운전으로 내부에 남은 수분을 말려 주는 기능이라고 설명합니다. 끈 뒤에도 바람이 한동안 나오는 것은 고장이 아닙니다.
+- **끄기 전에 말립니다:** 냉방 뒤 운전 모드를 송풍으로 바꿔 약 5분 정도 돌리면 열교환기의 수분이 말라 냄새가 줄어듭니다.[1](http://www.chemizone.co.kr/blog-aircon-smell.html#source-1)  자동건조 기능이 있는 제품은 이 기능을 켜 둡니다. 자동건조는 사용을 마친 뒤 송풍 운전으로 내부에 남은 수분을 말려 주는 기능입니다.[3](http://www.chemizone.co.kr/blog-aircon-smell.html#source-3)  끈 뒤에도 바람이 한동안 나오는 것은 고장이 아닙니다.
 
-- **먼지 필터를 청소합니다:** 삼성전자서비스는 먼지거름필터를 2주에 1회 정도 청소하도록 안내합니다. LG전자는 필터를 물로 씻은 뒤 그늘에서 말리라고 안내합니다.
+- **먼지 필터를 청소합니다:** 먼지거름필터는 2주에 1회 정도 청소합니다.[3](http://www.chemizone.co.kr/blog-aircon-smell.html#source-3)  필터는 물로 씻은 뒤 그늘에서 말립니다.[1](http://www.chemizone.co.kr/blog-aircon-smell.html#source-1)
 
-- **실내 습도를 낮춥니다:** EPA는 가능하면 실내 상대습도를 60% 아래로, 이상적으로는 30~50%로 유지하라고 권합니다. 장마철에 창문을 열어 둔 채 냉방을 하면 에어컨이 처리해야 할 물이 늘어납니다.
+- **실내 습도를 낮춥니다:** 미국 환경보호청(EPA)은 가능하면 실내 상대습도를 60% 아래로, 이상적으로는 30~50%로 유지하라고 권합니다.[2](http://www.chemizone.co.kr/blog-aircon-smell.html#source-2)  장마철에 창문을 열어 둔 채 냉방을 하면 에어컨이 처리해야 할 물이 늘어납니다.
 
-- **배수 호스를 확인합니다:** EPA는 에어컨 물받이를 깨끗하게 유지하고 배수관이 막히지 않게 하라고 안내합니다. 삼성전자서비스는 [악취 안내](https://www.samsungsvc.co.kr/solution/37531)에서 배수 호스 끝이 하수구나 고인 물 근처에 있으면 냄새가 거꾸로 올라와 실내기로 들어올 수 있다고 설명합니다.
+- **배수 호스를 확인합니다:** 에어컨 물받이는 깨끗하게 유지하고 배수관이 막히지 않게 합니다.[2](http://www.chemizone.co.kr/blog-aircon-smell.html#source-2)  배수 호스 끝이 하수구나 고인 물 근처에 있으면 냄새가 거꾸로 올라와 실내기로 들어올 수 있습니다.[6](http://www.chemizone.co.kr/blog-aircon-smell.html#source-6)
 
-- **냄새가 계속되면 세척을 맡깁니다:** LG전자는 필터를 청소해도 냄새가 이어지면 내부 분해 세척이 필요하다고 안내합니다. 열교환기 핀은 얇은 금속판이므로 직접 긁거나 솔로 세게 문지르지 않습니다.
+- **냄새가 계속되면 세척을 맡깁니다:** 필터를 청소해도 냄새가 이어지면 내부 분해 세척이 필요합니다.[1](http://www.chemizone.co.kr/blog-aircon-smell.html#source-1)  열교환기 핀은 얇은 금속판이므로 직접 긁거나 솔로 세게 문지르지 않습니다.
 
 방향제를 뿌리는 것은 냄새를 덮을 뿐입니다. 물기와 먼지가 그대로라면 냄새는 다시 납니다.
 
@@ -83,17 +83,17 @@
 
 #### 참고 자료
 
-- LG전자 고객지원 — [LG 에어컨 냄새] 갑자기 에어컨에서 불쾌한 냄새가 나요
+- [LG전자 고객지원 — [LG 에어컨 냄새] 갑자기 에어컨에서 불쾌한 냄새가 나요](https://www.lge.co.kr/support/solutions-1433234757142)
 
-- 삼성전자서비스 — 벽걸이(창문형), 에어컨을 켜면 곰팡이 냄새가 나요
+- [US EPA — A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)
 
-- 삼성전자서비스 — 홈멀티, 에어컨에서 음식 냄새나 담배 냄새가 나요
+- [삼성전자서비스 — 벽걸이(창문형), 에어컨을 켜면 곰팡이 냄새가 나요](https://www.samsungsvc.co.kr/solution/39827)
 
-- 삼성전자서비스 — 홈멀티 에어컨을 켜면 악취가 나요
+- [Carrier — Why Does My AC Smell?](https://www.carrier.com/us/en/residential/hvac-resources/air-conditioners/why-does-my-ac-smell.html)
 
-- US EPA — A Brief Guide to Mold, Moisture and Your Home
+- [삼성전자서비스 — 홈멀티, 에어컨에서 음식 냄새나 담배 냄새가 나요](https://www.samsungsvc.co.kr/solution/145390)
 
-- Carrier — Why Does My AC Smell?
+- [삼성전자서비스 — 홈멀티 에어컨을 켜면 악취가 나요](https://www.samsungsvc.co.kr/solution/37531)
 
 - [케미존 BIOCOAT 카탈로그 — Biocoat-6000 Series·1300D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
 

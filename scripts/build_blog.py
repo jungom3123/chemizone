@@ -29,9 +29,10 @@ def validate_post(post):
         if not isinstance(post[key],expected):raise ValueError(f'{key}: expected {rule["type"]}')
     if not re.fullmatch(r'blog-[a-z0-9]+(?:-[a-z0-9]+)*',post['slug']):raise ValueError('Invalid blog slug')
     datetime.fromisoformat(post['publishedAt'])
-    if re.search(r'(?:background_catalog|production_artifacts|web_build)[/\\]|file://|[A-Za-z]:[/\\]',post['citationsHtml']):
+    if re.search(r'(?:background_catalog|production_artifacts|web_build)[/\\]|file://|(?<![A-Za-z])[A-Za-z]:[/\\]',post['citationsHtml']):
         raise ValueError('Citations must use public source names or URLs, not internal file locations')
     if not all(isinstance(x,str) for x in post['keywords']):raise ValueError('Keywords must be strings')
+    validate_footnotes(post)
     for related in post['relatedProducts']:
         if not isinstance(related,dict) or set(related)!={'label','href'}:raise ValueError('Related product allows label and href only')
         if not all(isinstance(v,str) and v.strip() for v in related.values()):raise ValueError('Empty related product')
@@ -40,6 +41,27 @@ def validate_post(post):
         for key in ['title','description','category','excerpt','bodyHtml']:
             if not post[key].strip():raise ValueError(f'{key} is required before publishing')
     return post
+
+
+def validate_footnotes(post):
+    """External sources appear in the body only as <sup><a href="#source-N">N</a></sup>, N being the Nth item of the
+    citations list, which must carry the public URL. Photo credits in figcaption are exempt."""
+    sources=BeautifulSoup(post['citationsHtml'],'html.parser').select('ol > li')
+    expected=1
+    for link in BeautifulSoup(post['bodyHtml'],'html.parser').find_all('a',href=True):
+        if link.find_parent('figcaption'):continue
+        href=link['href'].strip()
+        if re.match(r'(?i)https?:|//',href):
+            raise ValueError(f'{post["slug"]}: cite external sources as footnotes, not body links: {href}')
+        match=re.fullmatch(r'#source-(\d+)',href)
+        if not match:continue
+        number=int(match[1])
+        if link.parent.name!='sup' or link.get_text(strip=True)!=str(number):
+            raise ValueError(f'{post["slug"]}: footnote {number} must be <sup><a href="#source-{number}">{number}</a></sup>')
+        if not 0<number<=len(sources) or not sources[number-1].find('a',href=re.compile(r'^https?://')):
+            raise ValueError(f'{post["slug"]}: footnote {number} needs citation item {number} with a public URL link')
+        if number>expected:raise ValueError(f'{post["slug"]}: footnote {number} is used before footnote {expected}')
+        if number==expected:expected+=1
 
 
 def save_draft(slug,title,published_at):
@@ -98,6 +120,7 @@ def render_post(post,origin,template=None):
             item.append(link); links.append(item)
         toc.append(links)
         soup.select_one('.post-content').insert_before(toc)
+    for index,item in enumerate(soup.select('.post-citations ol > li'),1):item['id']=f'source-{index}'
     if not post['citationsHtml'].strip():soup.select_one('.post-citations').decompose()
     if not related:soup.select_one('.sidebar-widget').decompose()
     return str(soup).strip()+'\n'

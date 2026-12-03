@@ -65,7 +65,13 @@ def main():
                         if file.stem.startswith('blog-'):
                             expect(page.locator('.post-summary')).to_be_visible()
                             assert page.locator('.post-toc a').count() == page.locator('.post-content h2').count()
-                            assert page.evaluate("[...document.querySelectorAll('.post-content a')].every(a => getComputedStyle(a).textDecorationLine.includes('underline'))"), f'{file.name}: body link without underline'
+                            assert page.evaluate("[...document.querySelectorAll('.post-content a:not(sup > a)')].every(a => getComputedStyle(a).textDecorationLine.includes('underline'))"), f'{file.name}: body link without underline'
+                            footnote = page.locator('.post-content sup > a[href^="#source-"]').first
+                            if footnote.count() and width >= 850:
+                                footnote.hover()
+                                expect(footnote.locator('xpath=following-sibling::*[@role="tooltip"]')).to_be_visible()
+                                page.mouse.move(0, 0)
+                                expect(footnote.locator('xpath=following-sibling::*[@role="tooltip"]')).to_be_hidden()
                         if file.stem == 'contact':
                             notice = page.locator('.contact-form-card > .form-note')
                             expect(notice).to_contain_text('자동 전송되지 않습니다')

@@ -23,10 +23,12 @@
 - `draft`는 true, `publishedAt`은 "{{DATE}}".
 - category는 기존 글들의 값 중 맞는 것을 쓰고, 없으면 짧게 새로 정한다.
 - 작성자·기관 정보를 넣지 않는다. 출처에 내부 폴더·파일 경로를 쓰지 않는다.
-- 사실 주장(수치, 기관, 사례)은 실제로 확인한 공개 출처만 쓰고 본문 링크 + citationsHtml에 적는다. 확인 못 한 내용은 쓰지 않는다.
+- 사실 주장(수치, 기관, 사례)은 실제로 확인한 공개 출처만 쓴다. 확인 못 한 내용은 쓰지 않는다.
+- 출처는 각주로 단다. 본문은 우리가 직접 설명하는 말투로 쓰고 "○○ 사이트의 △△ 항목에 따르면", "~라고 설명합니다" 같은 간접 인용을 쓰지 않는다. 그 사실을 말한 문장의 마침표 바로 뒤에 `<sup><a href="#source-N">N</a></sup>`을 붙인다. N은 citationsHtml `<ol>`의 N번째 `<li>`이고, 그 항목은 `<li><a href="공개 URL">사이트 이름 — 페이지 제목</a>: 메모</li>` 형식이다(가운데 ` — `). 번호는 본문에 처음 나오는 순서대로 1부터 매기고, 같은 출처를 다시 쓰면 같은 번호를 단다. 예시: `content/blog/blog-candle-dyes.json`.
+- 본문에 외부(`http`) 링크를 넣지 않는다. 사진 캡션의 Pexels 링크와 우리 사이트의 다른 글·제품 페이지 링크(`blog-….html`, `products.html?...`)는 지금처럼 본문 링크로 쓴다.
 - 제품 수치(농도·온도)는 products.json 값 그대로 쓴다.
 - 비교표는 `<div class="table-scroll" role="region" aria-label="..." tabindex="0">` 안에 넣는다.
 - 분량은 기존 글과 비슷하게. relatedProducts는 2~3개, href는 `products.html?category=...&subcategory=...&product=<실제ID>`(하위 분류가 없으면 subcategory 생략).
 
 ## 끝나면
-`python -X utf8 -c "import json;json.load(open('content/blog/{{SLUG}}.json',encoding='utf-8'))"`로 JSON이 열리는지 확인하고, 제목·사용한 출처·관련 제품·원문 대조가 필요한 수치를 짧게 보고한 뒤 멈춘다.
+`python -X utf8 -c "import json,sys;sys.path.insert(0,'scripts');import build_blog;build_blog.validate_post(json.load(open('content/blog/{{SLUG}}.json',encoding='utf-8')))"`로 JSON과 각주 규칙을 검사하고(실패하면 고친다), 제목·사용한 출처·관련 제품·원문 대조가 필요한 수치를 짧게 보고한 뒤 멈춘다.

@@ -31,27 +31,27 @@
 
 ## 1. 새 소재 찾기: 후보를 먼저 걸러 줍니다
 
-새로운 소재를 찾는 일은 넓은 도서관에서 책 한 권을 찾는 것과 비슷합니다. 가능한 원소 조합이 너무 많아 하나씩 만들어 보기 어렵기 때문입니다. 구글 딥마인드는 2023년 GNoME이라는 AI로 새로운 결정 구조 220만 개를 예측했고, 그중 38만 개가 안정적일 가능성이 높은 후보라고 발표했습니다. 발표 당시 외부 연구자들이 이 가운데 736개를 실험으로 만들어 냈다고 [딥마인드의 발표문](https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/)은 설명합니다.
+새로운 소재를 찾는 일은 넓은 도서관에서 책 한 권을 찾는 것과 비슷합니다. 가능한 원소 조합이 너무 많아 하나씩 만들어 보기 어렵기 때문입니다. 구글 딥마인드는 2023년 GNoME이라는 AI로 새로운 결정 구조 220만 개를 예측했고, 그중 38만 개가 안정적일 가능성이 높은 후보라고 발표했습니다. 발표 당시 외부 연구자들이 이 가운데 736개를 실험으로 만들어 냈습니다.[1](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-1)
 
 ![장갑을 낀 손으로 다채널 피펫을 써서 시료를 나누는 실험실 작업](http://www.chemizone.co.kr/assets/blog/blog-ai-chemical-industry-1.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/close-up-of-a-lab-worker-distributing-medication-into-capsules-8940509/)
 
-배터리 분야의 사례도 있습니다. 마이크로소프트와 미국 퍼시픽 노스웨스트 국립연구소(PNNL)는 AI와 계산으로 3,200만 개가 넘는 후보 물질을 걸러 18개로 좁혔고, 연구소가 그중 가장 유망한 후보를 실제로 합성해 구조와 전도도를 측정했습니다. 이 물질은 기존 리튬이온 배터리보다 리튬을 약 70% 적게 쓰는 고체 전해질 후보로 소개됐습니다. 다만 [마이크로소프트의 설명](https://azure.microsoft.com/en-us/blog/quantum/2024/01/09/unlocking-a-new-era-for-scientific-discovery-with-ai-how-microsofts-ai-screened-over-32-million-candidates-to-find-a-better-battery/)에도 추가 검증과 최적화가 진행 중이라는 단서가 붙어 있습니다.
+배터리 분야의 사례도 있습니다. 마이크로소프트와 미국 퍼시픽 노스웨스트 국립연구소(PNNL)는 AI와 계산으로 3,200만 개가 넘는 후보 물질을 걸러 18개로 좁혔고, 연구소가 그중 가장 유망한 후보를 실제로 합성해 구조와 전도도를 측정했습니다. 이 물질은 기존 리튬이온 배터리보다 리튬을 약 70% 적게 쓰는 고체 전해질 후보로 소개됐습니다. 다만 이 물질은 아직 추가 검증과 최적화가 진행 중입니다.[2](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-2)
 
 ## 2. 공장 운전: 조건을 스스로 맞춥니다
 
-화학 공장의 증류탑은 온도·압력·액체 높이를 계속 맞춰야 하는 설비입니다. 비나 눈으로 바깥 기온이 바뀌면 숙련된 운전원이 밸브를 조금씩 손봐야 합니다. 일본 요코가와전기와 ENEOS 머티리얼즈는 이 조작을 AI에 맡기는 시험을 했습니다. [요코가와의 2023년 발표](https://www.yokogawa.com/news/press-releases/2023/2023-03-30/)에 따르면 AI는 2022년 초 35일(840시간) 동안 증류탑을 연속으로 제어했고, 이후 거의 1년에 걸친 현장 시험을 거쳐 공장에 정식 채택됐습니다.
+화학 공장의 증류탑은 온도·압력·액체 높이를 계속 맞춰야 하는 설비입니다. 비나 눈으로 바깥 기온이 바뀌면 숙련된 운전원이 밸브를 조금씩 손봐야 합니다. 일본 요코가와전기와 ENEOS 머티리얼즈는 이 조작을 AI에 맡기는 시험을 했습니다. AI는 2022년 초 35일(840시간) 동안 증류탑을 연속으로 제어했고, 이후 거의 1년에 걸친 현장 시험을 거쳐 공장에 정식 채택됐습니다.[3](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-3)
 
 ![해 질 무렵 불이 켜진 석유화학 공장의 탑과 배관](http://www.chemizone.co.kr/assets/blog/blog-ai-chemical-industry-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/industrial-refinery-at-twilight-in-rotterdam-32399141/)
 
-회사 측은 기존 수동 제어와 비교해 액위 유지에 쓰던 증기 사용량과 이산화탄소 배출을 40% 줄였다고 밝혔습니다. 이 수치는 설비 공급사의 자체 발표이고 특정 증류탑 한 곳의 결과이므로, 다른 공장에서도 같은 효과가 난다는 뜻으로 읽어서는 안 됩니다.
+회사 측은 기존 수동 제어와 비교해 액위 유지에 쓰던 증기 사용량과 이산화탄소 배출을 40% 줄였다고 밝혔습니다.[3](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-3)  이 수치는 설비 공급사의 자체 발표이고 특정 증류탑 한 곳의 결과이므로, 다른 공장에서도 같은 효과가 난다는 뜻으로 읽어서는 안 됩니다.
 
 ## 3. 품질과 안전: 이상을 먼저 알아챕니다
 
-AI는 사진과 센서 값에서 평소와 다른 모습을 찾아내는 데도 쓰입니다. 국내에서는 LG화학이 여수 공장의 플레어 스택(남는 가스를 태워 내보내는 굴뚝 설비) 공정에 딥러닝 영상 분석 시스템을 적용해 이상을 감지하고, 기저귀 등에 쓰이는 고흡수성 수지의 물성을 AI로 예측하고 있다고 소개했습니다. 이 내용은 [코리아타임스에 실린 기업 소개 기사](https://www.koreatimes.co.kr/business/tech-science/20251124/lg-chem-deploys-ai-across-all-business-areas)(광고성 기사로 표기됨)에 나온 것으로, 회사가 직접 밝힌 사례입니다.
+AI는 사진과 센서 값에서 평소와 다른 모습을 찾아내는 데도 쓰입니다. 국내에서는 LG화학이 여수 공장의 플레어 스택(남는 가스를 태워 내보내는 굴뚝 설비) 공정에 딥러닝 영상 분석 시스템을 적용해 이상을 감지하고, 기저귀 등에 쓰이는 고흡수성 수지의 물성을 AI로 예측하고 있다고 소개했습니다. 이 내용은 광고성으로 표기된 신문의 기업 소개 기사에 나온 것으로, 회사가 직접 밝힌 사례입니다.[4](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-4)
 
 사람이 24시간 화면을 지켜보기 어려운 일을 AI가 대신 살피고, 판단과 조치는 사람이 맡는 방식입니다. 품질 검사에서도 측정값이 나오기 전에 결과를 미리 예측해 조건을 조정하는 데 활용됩니다.
 
@@ -65,7 +65,7 @@ AI는 사진과 센서 값에서 평소와 다른 모습을 찾아내는 데도 
 
 ## 5. AI가 대신하지 못하는 것
 
-AI가 예측했다고 해서 곧바로 쓸 수 있는 소재가 되는 것은 아닙니다. 딥마인드 발표문은 협력 연구소가 로봇 실험실로 새 물질 41종 이상을 합성했다고 소개했지만, 이후 다른 연구자들이 이 결과를 다시 분석해 “새로운 물질은 발견되지 않았다”고 결론 내린 비판이 나왔습니다. [영국 왕립화학회의 Chemistry World](https://www.chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article)가 이 논쟁을 보도했습니다.
+AI가 예측했다고 해서 곧바로 쓸 수 있는 소재가 되는 것은 아닙니다. 딥마인드는 협력 연구소가 로봇 실험실로 새 물질 41종 이상을 합성했다고 소개했습니다.[1](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-1)  그러나 이후 다른 연구자들이 이 결과를 다시 분석해 “새로운 물질은 발견되지 않았다”고 결론 내린 비판이 나왔습니다.[5](http://www.chemizone.co.kr/blog-ai-chemical-industry.html#source-5)
 
 이 사례가 보여 주는 것은 분명합니다. AI의 예측은 출발점이고, 실제로 만들어 분석하고 다른 사람이 다시 확인하는 과정은 여전히 필요합니다. 실험실에서 만든 소량의 물질을 공장에서 톤 단위로, 일정한 품질로 만드는 일도 별개의 과제입니다. 화학제품은 안전성 평가와 규제 확인도 거쳐야 합니다.
 
@@ -77,15 +77,15 @@ AI가 예측했다고 해서 곧바로 쓸 수 있는 소재가 되는 것은 �
 
 #### 참고 자료
 
-- Google DeepMind — Millions of new materials discovered with deep learning (2023)
+- [Google DeepMind — Millions of new materials discovered with deep learning](https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/) (2023)
 
-- Microsoft Azure Quantum Blog — How Microsoft’s AI screened over 32 million candidates to find a better battery (2024)
+- [Microsoft Azure Quantum Blog — How Microsoft’s AI screened over 32 million candidates to find a better battery](https://azure.microsoft.com/en-us/blog/quantum/2024/01/09/unlocking-a-new-era-for-scientific-discovery-with-ai-how-microsofts-ai-screened-over-32-million-candidates-to-find-a-better-battery/) (2024)
 
-- Yokogawa Electric — Autonomous Control AI Is Officially Adopted for Use at an ENEOS Materials Chemical Plant (2023)
+- [Yokogawa Electric — Autonomous Control AI Is Officially Adopted for Use at an ENEOS Materials Chemical Plant](https://www.yokogawa.com/news/press-releases/2023/2023-03-30/) (2023)
 
-- The Korea Times — LG Chem deploys AI across all business areas (2025, 광고성 기사)
+- [The Korea Times — LG Chem deploys AI across all business areas](https://www.koreatimes.co.kr/business/tech-science/20251124/lg-chem-deploys-ai-across-all-business-areas) (2025, 광고성 기사)
 
-- Chemistry World — New analysis raises doubts over autonomous lab’s materials ‘discoveries’ (2024)
+- [Chemistry World — New analysis raises doubts over autonomous lab’s materials ‘discoveries’](https://www.chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article) (2024)
 
 - [케미존 이차전지 소재 카탈로그 — VC·FEC·LiFSI](http://www.chemizone.co.kr/products.html?category=battery)
 

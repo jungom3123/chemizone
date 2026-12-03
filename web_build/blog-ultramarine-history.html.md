@@ -33,7 +33,7 @@
 
 ## 1. 바다 건너에서 온 파란 돌
 
-옛 울트라마린의 원료는 청금석(라피스 라줄리)이라는 푸른 돌입니다. 색채 자료를 모은 [WebExhibits의 울트라마린 개요](https://www.webexhibits.org/pigments/indiv/overview/ultramarine.html)에 따르면 청금석은 아프가니스탄 코크차 계곡에서 수백 년 동안 캐 왔고, 이 광산은 지금도 쓰입니다. 유럽 사람들은 이 돌을 갈아 만든 비싼 가루를 울트라마린이라고 불렀습니다. 라틴어로 ‘바다 너머’라는 뜻입니다. 멀리서 배를 타고 온 색이라는 이름인 셈입니다.
+옛 울트라마린의 원료는 청금석(라피스 라줄리)이라는 푸른 돌입니다. 청금석은 아프가니스탄 코크차 계곡에서 수백 년 동안 캐 왔고, 이 광산은 지금도 쓰입니다.[1](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-1)  유럽 사람들은 이 돌을 갈아 만든 비싼 가루를 울트라마린이라고 불렀습니다. 라틴어로 ‘바다 너머’라는 뜻입니다. 멀리서 배를 타고 온 색이라는 이름인 셈입니다.
 
 ![짙은 파란색에 금빛 무늬가 섞인 청금석 원석](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-history-1.webp)
 
@@ -41,27 +41,27 @@
 
 ## 2. 왜 금보다 비쌌을까요?
 
-이유는 두 가지입니다. 원료가 먼 곳에서 왔고, 돌에서 파란색만 골라내는 일이 까다로웠습니다. 같은 자료의 [역사 편](https://www.webexhibits.org/pigments/indiv/history/ultramarine.html)은 이 안료가 베네치아를 거쳐 유럽에 들어왔고, 르네상스 시대에는 금보다 비쌌다고 설명합니다.
+이유는 두 가지입니다. 원료가 먼 곳에서 왔고, 돌에서 파란색만 골라내는 일이 까다로웠습니다. 이 안료는 베네치아를 거쳐 유럽에 들어왔고, 르네상스 시대에는 금보다 비쌌습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)
 
 ![파란색이 많이 쓰인 르네상스 시대 천장 벽화](http://www.chemizone.co.kr/assets/blog/blog-ultramarine-history-2.webp)
 
 사진: [Pexels](https://www.pexels.com/photo/vibrant-frescoes-in-a-historic-roman-chapel-35708935/)
 
-청금석을 곱게 간다고 바로 선명한 파란 가루가 되지는 않습니다. [제조법 편](https://www.webexhibits.org/pigments/indiv/recipe/ultramarine.html)에 따르면 간 돌가루를 밀랍과 섞어 반죽한 뒤 묽은 잿물 속에서 주물러야 파란 결정이 먼저 씻겨 나옵니다. 사람 손이 많이 가는 작업이었습니다.
+청금석을 곱게 간다고 바로 선명한 파란 가루가 되지는 않습니다. 간 돌가루를 밀랍과 섞어 반죽한 뒤 묽은 잿물 속에서 주물러야 파란 결정이 먼저 씻겨 나옵니다.[3](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-3)  사람 손이 많이 가는 작업이었습니다.
 
-그래서 화가들은 이 색을 아껴 썼습니다. 역사 편은 울트라마린이 예수와 성모 마리아의 옷에 주로 쓰였다고 전합니다. 옛 그림 속 성모의 옷이 유난히 깊은 파란색인 데는 물감 값이 숨어 있습니다.
+그래서 화가들은 이 색을 아껴 썼습니다. 울트라마린은 예수와 성모 마리아의 옷에 주로 쓰였습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)  옛 그림 속 성모의 옷이 유난히 깊은 파란색인 데는 물감 값이 숨어 있습니다.
 
 ## 3. 가마 벽의 파란 얼룩과 6,000프랑의 상금
 
-싼 울트라마린을 만들 실마리는 뜻밖의 곳에서 나왔습니다. 역사 편에 따르면 작가 괴테는 1787년 무렵 이탈리아 팔레르모 근처의 석회 가마 벽에 파란 물질이 붙어 있는 것을 보았습니다. 프랑스의 유리 공장 소다 가마에서도 같은 얼룩이 나왔습니다. 1814년 화학자 보클랭은 이 파란 덩어리의 성분이 비싼 청금석과 비슷하다고 발표했습니다. 돌을 캐지 않고 가마에서 구워 만들 수 있다는 뜻이었습니다.
+싼 울트라마린을 만들 실마리는 뜻밖의 곳에서 나왔습니다. 작가 괴테는 1787년 무렵 이탈리아 팔레르모 근처의 석회 가마 벽에 파란 물질이 붙어 있는 것을 보았습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)  프랑스의 유리 공장 소다 가마에서도 같은 얼룩이 나왔습니다. 1814년 화학자 보클랭은 이 파란 덩어리의 성분이 비싼 청금석과 비슷하다고 발표했습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)  돌을 캐지 않고 가마에서 구워 만들 수 있다는 뜻이었습니다.
 
 1824년 프랑스의 산업장려협회는 상금 6,000프랑을 걸었습니다. 조건은 1kg에 300프랑을 넘지 않는 합성 울트라마린을 만드는 것이었습니다. 4년 동안은 수상자가 없었습니다. 제출된 것이 모두 다른 파란 안료로 만든 모조품이었기 때문입니다.
 
-1828년 2월 4일, 상은 장 바티스트 기메에게 돌아갔습니다. 그가 1826년에 몰래 완성해 둔 제조법이었습니다. 독일 튀빙겐대학의 화학 교수 크리스티안 그멜린도 따로 조금 다른 방법을 찾아 한 달 뒤에 발표했습니다. 역사 편이 전하는 당시 값은 기메의 울트라마린이 1파운드에 400프랑, 파리의 청금석이 1파운드에 3,000~5,000프랑이었습니다.
+1828년 2월 4일, 상은 장 바티스트 기메에게 돌아갔습니다. 그가 1826년에 몰래 완성해 둔 제조법이었습니다. 독일 튀빙겐대학의 화학 교수 크리스티안 그멜린도 따로 조금 다른 방법을 찾아 한 달 뒤에 발표했습니다. 당시 값은 기메의 울트라마린이 1파운드에 400프랑, 파리의 청금석이 1파운드에 3,000~5,000프랑이었습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)
 
 ## 4. 흙과 소다, 황으로 굽는 파란색
 
-합성 울트라마린의 원료는 귀한 돌이 아닙니다. 제조법 편에 따르면 고령토(도자기 흙), 소다회, 숯, 규석, 황을 곱게 갈아 섞은 뒤 닫힌 가마에서 달굽니다. 식힌 덩어리를 씻고 말려서 다시 곱게 갈면 파란 가루가 됩니다. 이렇게 만든 안료는 ‘프렌치 울트라마린’이라는 이름으로 퍼졌습니다.
+합성 울트라마린의 원료는 귀한 돌이 아닙니다. 고령토(도자기 흙), 소다회, 숯, 규석, 황을 곱게 갈아 섞은 뒤 닫힌 가마에서 달굽니다. 식힌 덩어리를 씻고 말려서 다시 곱게 갈면 파란 가루가 됩니다.[3](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-3)  이렇게 만든 안료는 ‘프렌치 울트라마린’이라는 이름으로 퍼졌습니다.
 
 | 구분 | 천연 울트라마린 | 합성 울트라마린 |
 | --- | --- | --- |
@@ -71,17 +71,17 @@
 | 색의 인상 | 밝은 하늘빛 파랑 | 천연보다 어둡고 하늘빛이 덜함 |
 | 빛에 대한 안정성 | 오래 유지됨 | 천연만큼 오래 유지됨 |
 
-역사 편은 프렌치 울트라마린이 독성이 없고 천연만큼 오래가지만 색은 더 어둡다고 적고 있습니다. 물감 회사 [윈저앤뉴튼의 해설](https://eu.winsornewton.com/blogs/articles/winsor-newton-archive-the-colour-once-more-valuable-than-gold)은 이 색이 지금도 화가들의 팔레트에서 가장 많이 쓰이는 파랑이라고 소개합니다.
+프렌치 울트라마린은 독성이 없고 천연만큼 오래가지만 색은 더 어둡습니다.[2](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-2)  물감 회사 윈저앤뉴튼은 이 색을 지금도 화가들의 팔레트에서 가장 많이 쓰이는 파랑으로 꼽습니다.[4](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-4)
 
 ## 5. 지금은 생활 곳곳에 있습니다
 
-값이 내려가자 울트라마린은 그림 밖으로 나왔습니다. [위키백과의 울트라마린 항목](https://en.wikipedia.org/wiki/Ultramarine)은 합성 울트라마린이 마스카라나 아이섀도 같은 화장품에 쓰이고, 흰 빨래에 넣는 청분에도 쓰인다고 설명합니다. 천이나 종이처럼 희어야 하는 물건이 누렇게 보일 때 파란색을 아주 조금 더하면 눈에는 더 희게 보입니다. 누런 기를 파란 기가 가려 주는 원리입니다.
+값이 내려가자 울트라마린은 그림 밖으로 나왔습니다. 합성 울트라마린은 마스카라나 아이섀도 같은 화장품에 쓰이고, 흰 빨래에 넣는 청분에도 쓰입니다.[5](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-5)  천이나 종이처럼 희어야 하는 물건이 누렇게 보일 때 파란색을 아주 조금 더하면 눈에는 더 희게 보입니다. 누런 기를 파란 기가 가려 주는 원리입니다.
 
 ## 6. 집에서 알아 둘 것
 
 - **물감 튜브의 표기를 읽어 봅니다:** 울트라마린의 색 지수명은 Pigment Blue 29, 줄여서 PB29입니다. 튜브 뒷면에 이 표기가 있으면 같은 종류의 안료입니다.
 
-- **식초 같은 산을 멀리합니다:** [기술 정보 편](https://www.webexhibits.org/pigments/indiv/technical/ultramarine.html)에 따르면 울트라마린은 빛에는 매우 강하지만 약한 산에도 금방 색이 바랩니다. 식초에도 변색한다고 적혀 있습니다. 울트라마린으로 칠한 그림이나 공예품을 산성 세제나 식초로 닦지 않는 편이 안전합니다.
+- **식초 같은 산을 멀리합니다:** 울트라마린은 빛에는 매우 강하지만 약한 산에도 금방 색이 바랩니다. 식초에도 변색합니다.[6](http://www.chemizone.co.kr/blog-ultramarine-history.html#source-6)  울트라마린으로 칠한 그림이나 공예품을 산성 세제나 식초로 닦지 않는 편이 안전합니다.
 
 - **흰옷의 누런 기는 색으로도 가릴 수 있습니다:** 청분은 때를 빼는 것이 아니라 누런 기를 파란 기로 가리는 방법입니다. 얼룩은 먼저 세탁으로 없애야 합니다.
 
@@ -95,17 +95,17 @@
 
 #### 참고 자료
 
-- WebExhibits, Pigments through the Ages — Ultramarine: Overview
+- [WebExhibits, Pigments through the Ages — Ultramarine: Overview](https://www.webexhibits.org/pigments/indiv/overview/ultramarine.html)
 
-- WebExhibits, Pigments through the Ages — Ultramarine: History
+- [WebExhibits, Pigments through the Ages — Ultramarine: History](https://www.webexhibits.org/pigments/indiv/history/ultramarine.html)
 
-- WebExhibits, Pigments through the Ages — Ultramarine: Making the pigment
+- [WebExhibits, Pigments through the Ages — Ultramarine: Making the pigment](https://www.webexhibits.org/pigments/indiv/recipe/ultramarine.html)
 
-- WebExhibits, Pigments through the Ages — Ultramarine: Technical details
+- [Winsor & Newton — The colour once more valuable than gold](https://eu.winsornewton.com/blogs/articles/winsor-newton-archive-the-colour-once-more-valuable-than-gold)
 
-- Winsor & Newton — The colour once more valuable than gold
+- [Wikipedia — Ultramarine](https://en.wikipedia.org/wiki/Ultramarine)
 
-- Wikipedia — Ultramarine
+- [WebExhibits, Pigments through the Ages — Ultramarine: Technical details](https://www.webexhibits.org/pigments/indiv/technical/ultramarine.html)
 
 - [케미존 무기 안료 제품 카탈로그 — India Ultramarine Pigment](http://www.chemizone.co.kr/products.html?category=inorganic)
 

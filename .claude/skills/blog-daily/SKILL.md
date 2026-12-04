@@ -5,7 +5,7 @@ description: 케미존 기술 블로그의 새 주제 5개를 제안하고, 사�
 
 # 블로그 주제 제안 → Fable 작성 → 로컬 게시
 
-한국어로 답한다. 운영 배포(Netlify)는 하지 않는다. 프로젝트 설정이 금지한다.
+한국어로 답한다. Netlify CLI 배포는 따로 하지 않는다. main 푸시로 Netlify가 자동 배포한다.
 
 ## 1. 주제 5개 제안
 
@@ -60,4 +60,4 @@ description: 케미존 기술 블로그의 새 주제 5개를 제안하고, 사�
 4. `python -m http.server`로 `web_build`를 띄우고 Playwright로 새 글을 390px·1440px에서 열어 가로 넘침·콘솔 오류가 없는지, 사진 2장이 보이는지, 스크린샷이 기존 글과 같은 틀인지 확인한다.
 5. `CHANGELOG.md` 맨 위 오늘 날짜에 한 줄 추가.
 6. 커밋 하나: `feat: publish blog post on <주제 영문 요약>` (글 JSON, web_build 변경과 사진, `docs/ui-assets.md`, CHANGELOG만). `git push origin main`. 제안 기록의 상태를 `게시 <커밋 해시>`로 고친다(기록 파일은 git 제외라 커밋하지 않는다).
-7. 보고: 글 제목, 커밋 해시, 검증 결과, 확인한 출처와 고친 문장, 넣은 사진 2장(위치와 Pexels 주소). 운영 반영은 사용자가 직접 `npx netlify-cli deploy --prod --dir web_build`를 실행해야 한다고 알린다.
+7. 보고: 글 제목, 커밋 해시, 검증 결과, 확인한 출처와 고친 문장, 넣은 사진 2장(위치와 Pexels 주소). 푸시 후 몇 분 뒤 `https://chemizone.netlify.app/<slug>.html`이 열리는지 확인해 운영 반영 여부를 함께 알린다. 404면 Netlify 사용량 소진 등으로 배포되지 않았을 수 있다고 알린다.

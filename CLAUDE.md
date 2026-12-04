@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드하고, 로컬 Python 관리자(CMS)로 콘텐츠를 편집한다. 프레임워크·번들러 없음. 공개 페이지 14개(고정 7 + 기술 글 7, 사이트맵 제외 404 별도), 제품 438개.
 
 - 저장소: `github.com/jungom3123/chemizone`. 작업 이력은 Notion `바이브 코딩` DB의 "케미존 홈페이지" 페이지와 `CHANGELOG.md`에 기록한다.
-- 운영: Netlify `chemizone.netlify.app`(수동 CLI 배포, 자동 빌드 꺼짐). 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
+- 운영: Netlify `chemizone.netlify.app`. main에 푸시해 `web_build`가 바뀌면 자동 배포된다(따로 CLI 배포하지 않는다). Netlify 사용량이 소진되면 푸시해도 반영되지 않는다. 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
 - 이 PC의 `.git`은 다른 계정(CodexSandboxOffline) 소유라 전역 git 설정에 `safe.directory`로 등록해 두었다. `dubious ownership` 오류가 다시 나면 `git config --global --add safe.directory "C:/Users/Administrator/Desktop/c/케미존 홈페이지"`를 실행한다.
 
 ## 자주 쓰는 명령
@@ -61,7 +61,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 
 **관리자** `scripts/admin_server.py` + `admin/`은 127.0.0.1에만 바인딩되는 로컬 CMS다. 인증·CSRF/Origin 검사·리비전 충돌(409)·저장 전 백업(`production_artifacts/admin-backups/`)·생성 실패 시 바이트 단위 복구를 서버가 수행한다. 초기 계정은 admin/0000이며 `CHEMIZONE_ADMIN_PASSWORD`로 대체할 수 있다. 관리자 파일과 백업은 배포 ZIP에 포함되지 않는다. 관리자가 참조하는 공개 HTML의 요소 ID를 바꾸면 `verify_admin.py` 회귀를 함께 돌린다.
 
-**배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Netlify 배포는 `web_build`만 CLI로 올렸고, 배포 커밋은 Notion 페이지에 기록한다.
+**배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Netlify는 main의 `web_build` 변경을 자동 배포하므로 main 푸시가 곧 운영 반영이다. 배포 커밋은 Notion 페이지에 기록한다.
 
 `production_artifacts/`는 git 제외이며 검증 로그·백업·ZIP·감사 자료가 모인다. `.netlify/`, `research-2026-09-07/`(사업 조사 메모), 루트 `debug.log`는 빌드와 무관한 로컬 전용 파일로 git에서 제외한다.
 

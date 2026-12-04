@@ -49,6 +49,7 @@
 - [APP·MCA 난연제 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html.md): 해당 기술 글의 본문과 비교표.
 - [형광펜과 안전 조끼는 왜 유난히 밝을까요?](http://www.chemizone.co.kr/blog-fluorescent-colors-glow.html.md): 해당 기술 글의 본문과 비교표.
 - [주유소 휘발유는 왜 노란색일까요?](http://www.chemizone.co.kr/blog-gasoline-yellow-color.html.md): 해당 기술 글의 본문과 비교표.
+- [겨울에 안경 김은 왜 서릴까요?](http://www.chemizone.co.kr/blog-glasses-fog.html.md): 해당 기술 글의 본문과 비교표.
 - [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html.md): 해당 기술 글의 본문과 비교표.
@@ -57,6 +58,8 @@
 - [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html.md): 해당 기술 글의 본문과 비교표.
 - [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html.md): 해당 기술 글의 본문과 비교표.
 - [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html.md): 해당 기술 글의 본문과 비교표.
+- [보라색은 왜 귀한 색이었을까요?](http://www.chemizone.co.kr/blog-purple-royal-color.html.md): 해당 기술 글의 본문과 비교표.
+- [눈 녹이는 염화칼슘은 왜 차를 녹슬게 할까요?](http://www.chemizone.co.kr/blog-road-salt-car-rust.html.md): 해당 기술 글의 본문과 비교표.
 - [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html.md): 해당 기술 글의 본문과 비교표.
 - [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html.md): 해당 기술 글의 본문과 비교표.
 - [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html.md): 해당 기술 글의 본문과 비교표.

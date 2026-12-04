@@ -87,6 +87,8 @@
 | `blog-fluorescent-colors-glow-2.webp` | https://www.pexels.com/photo/orange-safety-vests-and-blue-helmets-hanging-34442873/ |
 | `blog-gasoline-yellow-color-1.webp` | https://www.pexels.com/photo/colorful-fuel-pumps-at-a-gas-station-31161428/ |
 | `blog-gasoline-yellow-color-2.webp` | https://www.pexels.com/photo/light-aircraft-filling-station-in-open-field-36894444/ |
+| `blog-glasses-fog-1.webp` | https://www.pexels.com/photo/close-up-photo-of-black-framed-eyeglasses-14214639/ |
+| `blog-glasses-fog-2.webp` | https://www.pexels.com/photo/clear-glass-panel-with-water-droplets-531768/ |
 | `blog-how-cleaners-remove-dirt-1.webp` | https://www.pexels.com/photo/abstract-close-up-of-oil-and-water-bubbles-33967141/ |
 | `blog-how-cleaners-remove-dirt-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/ |
 | `blog-industrial-cleaners-1.webp` | https://www.pexels.com/photo/close-up-of-precision-machined-metal-parts-28752153/ |
@@ -103,6 +105,10 @@
 | `blog-power-bank-swelling-2.webp` | https://www.pexels.com/photo/collection-of-batteries-in-a-box-on-blue-background-38040016/ |
 | `blog-printer-four-colors-1.webp` | https://www.pexels.com/photo/23534042/ |
 | `blog-printer-four-colors-2.webp` | https://www.pexels.com/photo/9550363/ |
+| `blog-purple-royal-color-1.webp` | https://www.pexels.com/photo/close-up-of-murex-shell-held-indoors-32965905/ |
+| `blog-purple-royal-color-2.webp` | https://www.pexels.com/photo/close-up-photo-of-person-s-hand-4631973/ |
+| `blog-road-salt-car-rust-1.webp` | https://www.pexels.com/photo/cars-on-city-street-in-winter-10720194/ |
+| `blog-road-salt-car-rust-2.webp` | https://www.pexels.com/photo/rusty-vintage-car-wreck-16254081/ |
 | `blog-rust-preventive-oils-1.webp` | https://www.pexels.com/photo/full-shot-of-rusty-screws-5571776/ |
 | `blog-rust-preventive-oils-2.webp` | https://www.pexels.com/photo/close-up-view-of-auto-mechanical-gears-7568428/ |
 | `blog-seaside-aircon-corrosion-1.webp` | https://www.pexels.com/photo/3964341/ |

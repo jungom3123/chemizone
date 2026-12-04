@@ -4,6 +4,24 @@
 
 ## 분류
 
+2026년 12월 4일 세척 및 방청 가이드
+
+## [눈 녹이는 염화칼슘은 왜 차를 녹슬게 할까요?](http://www.chemizone.co.kr/blog-road-salt-car-rust.html)
+
+제설제가 눈을 녹이는 원리와 그 소금물이 차 하부를 빨리 녹슬게 하는 이유, 겨울철 세차로 할 수 있는 관리를 알아봅니다.
+
+2026년 12월 4일 안료 & 염료 분석
+
+## [보라색은 왜 귀한 색이었을까요?](http://www.chemizone.co.kr/blog-purple-royal-color.html)
+
+고둥 염료 티리안 퍼플이 비쌌던 이유와 합성 염료 모브의 등장, 오늘날 보라색을 내는 안료를 알아봅니다.
+
+2026년 12월 4일 코팅 기술 가이드
+
+## [겨울에 안경 김은 왜 서릴까요?](http://www.chemizone.co.kr/blog-glasses-fog.html)
+
+차가운 렌즈에 작은 물방울이 맺혀 빛을 흩뜨리는 원리와 비눗물·김서림 방지제가 통하는 이유, 집에서 할 수 있는 방법을 알아봅니다.
+
 2026년 12월 3일 안료 & 염료 분석
 
 ## [플라스틱 반찬통에 밴 김치·카레 물은 왜 안 빠질까요?](http://www.chemizone.co.kr/blog-plastic-container-stains.html)

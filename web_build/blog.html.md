@@ -4,6 +4,18 @@
 
 ## 분류
 
+2026년 12월 7일 안료 & 염료 분석
+
+## [같은 색 페인트를 다시 샀는데 왜 색이 달라 보일까요?](http://www.chemizone.co.kr/blog-paint-color-mismatch.html)
+
+같은 이름의 페인트로 덧칠했는데 얼룩처럼 보이는 네 가지 이유와 집에서 색 차이를 줄이는 방법을 알아봅니다.
+
+2026년 12월 7일 세척 및 방청 가이드
+
+## [새 공구와 무쇠 팬에는 왜 기름이 발라져 있을까요?](http://www.chemizone.co.kr/blog-new-tools-oil-coating.html)
+
+새 공구와 무쇠 팬에 기름을 발라 보내는 이유, 공구의 기름을 닦는 방법, 새 팬을 처음 쓰기 전에 확인하고 할 일을 알아봅니다.
+
 2026년 12월 4일 세척 및 방청 가이드
 
 ## [눈 녹이는 염화칼슘은 왜 차를 녹슬게 할까요?](http://www.chemizone.co.kr/blog-road-salt-car-rust.html)

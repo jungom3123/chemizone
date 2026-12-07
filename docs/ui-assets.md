@@ -95,6 +95,10 @@
 | `blog-industrial-cleaners-2.webp` | https://www.pexels.com/photo/a-person-wiping-a-part-of-a-metal-engine-7565174/ |
 | `blog-metal-surface-treatment-1.webp` | https://www.pexels.com/photo/industrial-factory-floor-with-machinery-31352672/ |
 | `blog-metal-surface-treatment-2.webp` | https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/ |
+| `blog-new-tools-oil-coating-1.webp` | https://www.pexels.com/photo/5583081/ |
+| `blog-new-tools-oil-coating-2.webp` | https://www.pexels.com/photo/1435909/ |
+| `blog-paint-color-mismatch-1.webp` | https://www.pexels.com/photo/4616238/ |
+| `blog-paint-color-mismatch-2.webp` | https://www.pexels.com/photo/5583126/ |
 | `blog-phone-battery-lifespan-1.webp` | https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/ |
 | `blog-phone-battery-lifespan-2.webp` | https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/ |
 | `blog-plastic-container-stains-1.webp` | https://www.pexels.com/photo/homemade-chicken-stew-in-plastic-container-38003491/ |

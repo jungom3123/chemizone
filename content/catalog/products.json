@@ -6317,15 +6317,12 @@
     "id": "fl-1191",
     "category": "paper",
     "grade": "FL-1191",
-    "name": "- 일반적 특성",
-    "description": "<h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">일반적 특성</h5>",
+    "name": "방염 벽지·목재용 투명 수용성 방염액",
+    "description": "<p>Chemfila FL-1191은 종이와 목재 표면에 발라 불이 잘 붙지 않게 하는 수용성 방염액입니다. 방염 성능이 뛰어나면서도 투명성과 선명성이 좋아, 바른 뒤에도 바탕의 색과 무늬가 그대로 보입니다. 작업성이 좋고 고르게 도포됩니다.</p><h5 class=\"desc-heading\">용도</h5><p>방염 벽지용 제지, 목재 등 방염 성능이 필요한 곳에 적용합니다.</p><h5 class=\"desc-heading\">보관·취급</h5><p>사용 전에 충분히 교반해 주십시오. 10℃ 이하에서는 액의 일부가 고체로 가라앉을(석출) 수 있으므로 반드시 10℃ 이상에서 보관해야 합니다.</p>",
     "specs": {
       "품명": "Chemfila FL-1191 (켐피라 FL-1191)",
       "계통": "수용성 방염액",
-      "특징": "탁월한 방염 성능, 우수한 투명성 및 선명성, 우수한 작업성과 양호한 균일성을 지니고 있습니다.",
-      "사용 용도 및 적용 소재": "방염성을 필요로 하는 제지(방염 벽지용), 목재 및 기타 방염성이 필요한 곳에 적용됩니다.",
       "도장 방법": "Roll Coating, Spray, Painting",
-      "주의 사항": "사용 시 충분히 교반해야 하며, 10℃ 이하에서는 액이 일부 석출될 수 있으므로 반드시 10℃ 이상에서 보관해야 합니다.",
       "포장 단위": "20kg, 1000kg 플라스틱 용기",
       "외관": "투명한 액상",
       "수소 이온 농도(pH) (25℃)": "6.5 이상",
@@ -6339,16 +6336,14 @@
     "id": "fp-119",
     "category": "paper",
     "grade": "FP-119",
-    "name": "- 일반적 특성",
-    "description": "<h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">일반적 특성</h5>",
+    "name": "PVC 비닐 벽지용 비브롬계 분말 방염제",
+    "description": "<p>Chemfila FP-119는 PVC졸에 섞어 비닐 벽지에 방염 성능을 주는 백색 분말 방염제입니다. 벽지처럼 세탁하지 않는 제품에 쓰는 비세탁성 방염 물질이며, 브롬계 난연제를 넣지 않았습니다. 백색도가 높아 벽지 색을 해치지 않고 작업성이 좋습니다.</p><h5 class=\"desc-heading\">용도</h5><p>PVC졸을 이용한 비닐 벽지(PVC 방염 벽지)와 그 밖에 방염 성능이 필요한 곳에 사용합니다.</p><h5 class=\"desc-heading\">배합</h5><p>추천 혼합량은 PVC졸과 함께 쓰는 첨가물에 따라 조절합니다.</p>",
     "specs": {
       "품명": "Chemfila FP-119 (켐피라 FP-119)",
       "형식승인번호": "염08-9",
       "계통": "고상의 방염성 물질",
-      "특징": "비 세탁성 방염성 물질로 우수한 백색도와 작업성을 가지며, 특히 브롬계 난연제가 미함유된 제품입니다.",
-      "사용 용도 및 적용 소재": "PVC졸을 이용한 비닐 벽지(PVC 방염 벽지) 및 기타 방염성을 필요로 하는 곳에 사용됩니다.",
       "도장 방법": "Roll Coating 및 기타",
-      "추천 혼합량": "10~20% (PVC졸 및 기타 첨가물에 의해 조절 됨)",
+      "추천 혼합량": "10~20%",
       "추천 도막량": "230g/㎡ (생지 110g/㎡ 포함)",
       "포장 단위": "20kg 지대",
       "외관": "백색의 분말",
@@ -6364,7 +6359,7 @@
     "category": "battery",
     "grade": "VC",
     "name": "SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가제",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Vinylene Carbonate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">음극 SEI 피막 형성의 핵심 첨가제로, 전지의 수명과 효율을 개선하는 대표 전해액 첨가제입니다. 국가 표준 주도 규격 제품으로 연간 9,000톤을 생산하며 60,000톤 규모로 설비를 증설하고 있습니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>음극 표면에 SEI 피막(전해액 분해를 막는 얇은 보호막)을 만들어 전지의 수명과 효율을 개선하는 대표 전해액 첨가제입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산",
       "생산 능력": "연간 9,000톤 (60,000톤 증설 중)",
@@ -6372,14 +6367,15 @@
     },
     "formula": "C3H2O3",
     "casNo": "872-36-6",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Vinylene Carbonate"
   },
   {
     "id": "fec-fluoroethylene-carbonate",
     "category": "battery",
     "grade": "FEC",
     "name": "고전압 및 실리콘 음극용 고성능 피막 형성 첨가제",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Fluoroethylene Carbonate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">고전압 및 실리콘 음극을 포함한 전해액에 쓰이는 필수 피막 형성 첨가제입니다. 산업 표준 주도 규격 제품으로 연간 5,000톤을 생산하며 15,000톤 규모로 설비를 증설하고 있습니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>고전압 전지와 실리콘 음극을 포함한 전해액에 쓰이는 필수 피막 형성 첨가제입니다. 충방전 때 부피 변화가 큰 실리콘 음극에서도 안정적인 피막을 만들어 줍니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산",
       "생산 능력": "연간 5,000톤 (15,000톤 증설 중)",
@@ -6387,81 +6383,88 @@
     },
     "formula": "C3H3FO3",
     "casNo": "114435-02-8",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Fluoroethylene Carbonate"
   },
   {
     "id": "lifsi-lithium-bis-fluorosulfonyl-imide",
     "category": "battery",
     "grade": "LiFSI",
     "name": "저온 출력, 고온 안정성, 급속 충전 성능 향상 첨가제",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Lithium Bis(fluorosulfonyl)imide</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">출력과 저온 성능을 높이는 차세대 리튬염/첨가제로, 저저항·고전압 전해액에 쓰입니다. 저온 출력, 고온 안정성, 급속 충전 성능을 개선하며 연간 3,000톤을 생산합니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>저저항·고전압 전해액에 쓰이는 차세대 리튬염이자 첨가제입니다. 저온 출력, 고온 안정성, 급속 충전 성능을 함께 개선합니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산",
       "생산 능력": "연간 3,000톤"
     },
     "formula": "LiN(SO2F)2",
     "casNo": "171611-11-3",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Lithium Bis(fluorosulfonyl)imide"
   },
   {
     "id": "lidfob-lithium-difluoro-oxalato-borate",
     "category": "battery",
     "grade": "LiDFOB",
     "name": "피막 형성, 고온·고전압 수명 특성 개선",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Lithium Difluoro(oxalato)borate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">전극 표면에 피막을 형성해 고온·고전압 조건의 수명 특성을 개선하는 전해액 첨가제입니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>전극 표면에 피막을 형성해 고온·고전압 조건의 수명 특성을 개선하는 전해액 첨가제입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산"
     },
     "casNo": "409071-16-5",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Lithium Difluoro(oxalato)borate"
   },
   {
     "id": "libob-lithium-bis-oxalato-borate",
     "category": "battery",
     "grade": "LiBOB",
     "name": "SEI 피막 안정화, 고온 저장 특성 개선",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Lithium Bis(oxalato)borate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">SEI 피막을 안정화하고 고온 저장 특성을 개선하는 전해액 첨가제입니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>SEI 피막(음극 표면의 보호막)을 안정화하고 고온 저장 특성을 개선하는 전해액 첨가제입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산"
     },
     "casNo": "244761-29-3",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Lithium Bis(oxalato)borate"
   },
   {
     "id": "mmds-methylene-methanedisulfonate",
     "category": "battery",
     "grade": "MMDS",
     "name": "가스 발생 억제, 고온 안정성 향상",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Methylene Methanedisulfonate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">전지 내부의 가스 발생을 억제하고 고온 안정성을 높이는 전해액 첨가제입니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>전지 내부의 가스 발생을 억제하고 고온 안정성을 높이는 전해액 첨가제입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산"
     },
     "casNo": "99591-74-9",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Methylene Methanedisulfonate"
   },
   {
     "id": "tmsp-tris-trimethylsilyl-phosphate",
     "category": "battery",
     "grade": "TMSP",
     "name": "고전압 안정성 향상 첨가제",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Tris(trimethylsilyl) Phosphate</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">고전압 조건에서 전해액의 안정성을 높이는 첨가제입니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>고전압 조건에서 전해액의 안정성을 높이는 첨가제입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "양산"
     },
     "casNo": "10497-05-9",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Tris(trimethylsilyl) Phosphate"
   },
   {
     "id": "litfsi-lithium-bis-trifluoromethanesulfonyl-imide",
     "category": "battery",
     "grade": "LiTFSI",
     "name": "열안정성 향상 및 차세대 전해액/고체전해질용 리튬염",
-    "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">정식 명칭: Lithium Bis(trifluoromethanesulfonyl)imide</p><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">열안정성을 높이는 리튬염으로, 차세대 전해액과 고체전해질 개발에 쓰입니다. 소량·맞춤 시제품으로 공급합니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
+    "description": "<p>열안정성을 높이는 리튬염으로, 차세대 전해액과 고체전해질 개발에 쓰입니다.</p><p>케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점(Official Agent)으로 수급·통관·물류를 지원합니다. TDS·MSDS·CoA는 문의 시 제공합니다.</p>",
     "specs": {
       "양산 단계": "소량·맞춤 시제품"
     },
     "casNo": "90076-65-6",
-    "recordType": "product"
+    "recordType": "product",
+    "chemicalName": "Lithium Bis(trifluoromethanesulfonyl)imide"
   },
   {
     "id": "bddp",

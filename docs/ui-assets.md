@@ -93,12 +93,16 @@
 | `blog-how-cleaners-remove-dirt-2.webp` | https://www.pexels.com/photo/close-up-shot-of-a-hand-washing-9871625/ |
 | `blog-industrial-cleaners-1.webp` | https://www.pexels.com/photo/close-up-of-precision-machined-metal-parts-28752153/ |
 | `blog-industrial-cleaners-2.webp` | https://www.pexels.com/photo/a-person-wiping-a-part-of-a-metal-engine-7565174/ |
+| `blog-lfp-vs-ncm-battery-1.webp` | https://www.pexels.com/photo/close-up-photo-of-batteries-698485/ |
+| `blog-lfp-vs-ncm-battery-2.webp` | https://www.pexels.com/photo/charging-of-a-vehicle-i-9799743/ |
 | `blog-metal-surface-treatment-1.webp` | https://www.pexels.com/photo/industrial-factory-floor-with-machinery-31352672/ |
 | `blog-metal-surface-treatment-2.webp` | https://www.pexels.com/photo/industrial-powder-coating-process-in-action-36215204/ |
 | `blog-new-tools-oil-coating-1.webp` | https://www.pexels.com/photo/5583081/ |
 | `blog-new-tools-oil-coating-2.webp` | https://www.pexels.com/photo/1435909/ |
 | `blog-paint-color-mismatch-1.webp` | https://www.pexels.com/photo/4616238/ |
 | `blog-paint-color-mismatch-2.webp` | https://www.pexels.com/photo/5583126/ |
+| `blog-painting-over-rust-1.webp` | https://www.pexels.com/photo/rusty-green-metal-gate-in-natural-setting-36875595/ |
+| `blog-painting-over-rust-2.webp` | https://www.pexels.com/photo/woman-painting-a-metal-railing-13779227/ |
 | `blog-phone-battery-lifespan-1.webp` | https://www.pexels.com/photo/black-android-smartphones-on-brown-wooden-surface-4387770/ |
 | `blog-phone-battery-lifespan-2.webp` | https://www.pexels.com/photo/silhouette-photo-of-woman-taking-photo-of-sunset-1491025/ |
 | `blog-plastic-container-stains-1.webp` | https://www.pexels.com/photo/homemade-chicken-stew-in-plastic-container-38003491/ |
@@ -111,6 +115,8 @@
 | `blog-printer-four-colors-2.webp` | https://www.pexels.com/photo/9550363/ |
 | `blog-purple-royal-color-1.webp` | https://www.pexels.com/photo/close-up-of-murex-shell-held-indoors-32965905/ |
 | `blog-purple-royal-color-2.webp` | https://www.pexels.com/photo/close-up-photo-of-person-s-hand-4631973/ |
+| `blog-range-hood-grease-1.webp` | https://www.pexels.com/photo/stainless-steel-cooking-pots-on-stove-11179240/ |
+| `blog-range-hood-grease-2.webp` | https://www.pexels.com/photo/person-spraying-all-purpose-cleaner-to-a-cloth-9462314/ |
 | `blog-road-salt-car-rust-1.webp` | https://www.pexels.com/photo/cars-on-city-street-in-winter-10720194/ |
 | `blog-road-salt-car-rust-2.webp` | https://www.pexels.com/photo/rusty-vintage-car-wreck-16254081/ |
 | `blog-rust-preventive-oils-1.webp` | https://www.pexels.com/photo/full-shot-of-rusty-screws-5571776/ |

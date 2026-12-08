@@ -52,15 +52,18 @@
 - [겨울에 안경 김은 왜 서릴까요?](http://www.chemizone.co.kr/blog-glasses-fog.html.md): 해당 기술 글의 본문과 비교표.
 - [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html.md): 해당 기술 글의 본문과 비교표.
+- [LFP 배터리와 삼원계 배터리는 무엇이 다를까요?](http://www.chemizone.co.kr/blog-lfp-vs-ncm-battery.html.md): 해당 기술 글의 본문과 비교표.
 - [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html.md): 해당 기술 글의 본문과 비교표.
 - [새 공구와 무쇠 팬에는 왜 기름이 발라져 있을까요?](http://www.chemizone.co.kr/blog-new-tools-oil-coating.html.md): 해당 기술 글의 본문과 비교표.
 - [같은 색 페인트를 다시 샀는데 왜 색이 달라 보일까요?](http://www.chemizone.co.kr/blog-paint-color-mismatch.html.md): 해당 기술 글의 본문과 비교표.
+- [녹슨 철문, 바로 페인트를 칠해도 될까요?](http://www.chemizone.co.kr/blog-painting-over-rust.html.md): 해당 기술 글의 본문과 비교표.
 - [휴대폰 배터리 수명은 왜 줄어들까요?](http://www.chemizone.co.kr/blog-phone-battery-lifespan.html.md): 해당 기술 글의 본문과 비교표.
 - [플라스틱 반찬통에 밴 김치·카레 물은 왜 안 빠질까요?](http://www.chemizone.co.kr/blog-plastic-container-stains.html.md): 해당 기술 글의 본문과 비교표.
 - [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html.md): 해당 기술 글의 본문과 비교표.
 - [보조배터리는 왜 부풀어 오를까요?](http://www.chemizone.co.kr/blog-power-bank-swelling.html.md): 해당 기술 글의 본문과 비교표.
 - [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html.md): 해당 기술 글의 본문과 비교표.
 - [보라색은 왜 귀한 색이었을까요?](http://www.chemizone.co.kr/blog-purple-royal-color.html.md): 해당 기술 글의 본문과 비교표.
+- [주방 후드 기름때는 왜 잘 안 지워질까요?](http://www.chemizone.co.kr/blog-range-hood-grease.html.md): 해당 기술 글의 본문과 비교표.
 - [눈 녹이는 염화칼슘은 왜 차를 녹슬게 할까요?](http://www.chemizone.co.kr/blog-road-salt-car-rust.html.md): 해당 기술 글의 본문과 비교표.
 - [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html.md): 해당 기술 글의 본문과 비교표.
 - [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html.md): 해당 기술 글의 본문과 비교표.

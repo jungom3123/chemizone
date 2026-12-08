@@ -92,6 +92,6 @@
   - "아이디어에서 현장 적용까지" 파이프라인 그림(`rnd-pipeline-section`)과 생성 파일 `assets/rnd-pipeline-{desktop,mobile}.svg`, 이를 만드는 `build_research.py` 코드
   - 각 연구 항목의 단계 배지(`rnd-stage`, 예: "04 Pilot", "05 고객평가")
   - 본문 속 단계 언급(예: "현재 Pilot 단계에서", "현재 고객 평가를 진행하고") 문장과 meta description의 "현재 단계" 표현
-  - 위 요소를 검사하는 검증 코드(`verify_ui.py` 등)의 해당 단언
+  - 위 요소를 참조하는 코드: `scripts/build_research.py`, `scripts/build_llm_resources.py`, `scripts/verify_admin.py`(홈 `hero-search`도 여기서 참조)
 - 연구 항목 3개(PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제)의 소개 문장은 남긴다.
 - 완료 기준: `rnd.html`에 단계 그림·배지·단계 문구가 없고, 재빌드 후에도 다시 생기지 않으며, `verify_site.py`가 통과한다.

@@ -70,7 +70,7 @@ def clean_html(value):
 def read_state():
     return {'posts': [json.loads(p.read_text(encoding='utf-8')) for p in sorted(blog.CONTENT.glob('blog-*.json'))],
             'products': catalog.load_products(), 'research': research.load(),
-            'researchStages': research.STAGES, 'researchLimits': research.LIMITS, 'revision': revision()}
+            'researchLimits': research.LIMITS, 'revision': revision()}
 
 
 def revision():

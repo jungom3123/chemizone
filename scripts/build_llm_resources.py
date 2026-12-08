@@ -140,7 +140,7 @@ def render(root, web, origin, products):
     for filename in PAGES+['404.html']:
         path=WEB/filename
         soup=BeautifulSoup(path.read_text(encoding='utf-8-sig'),'html.parser')
-        # Version shared assets and pipeline images for returning visitors.
+        # Version shared assets for returning visitors.
         asset_attributes = (
             [(tag, 'src') for tag in soup.select('script[src], img[src]')]
             + [(tag, 'href') for tag in soup.select('link[rel="stylesheet"]')]
@@ -148,7 +148,6 @@ def render(root, web, origin, products):
         )
         versioned_assets = {
             'js/app.js', 'js/catalog.js', 'js/catalog-search.js', 'js/products_data.js', 'css/style.css',
-            'assets/rnd-pipeline-desktop.svg', 'assets/rnd-pipeline-mobile.svg',
         }
         for tag,attr in asset_attributes:
             asset=urlsplit(tag[attr]).path
@@ -352,7 +351,7 @@ def render(root, web, origin, products):
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
         *category_links,'', '## 연구개발','',
-        f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 진행 단계.','',
+        f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 개발 방향.','',
         '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',
     ]

@@ -98,31 +98,21 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .about-hero p {max-width:680px}
 /* Research: established capabilities lead into the next application. */
 .page-rnd {--rnd-blue-ink:var(--color-brand);--rnd-lavender-ink:var(--color-brand)}
-.rnd-pipeline-section {padding-bottom:56px}
-.rnd-pipeline-heading {margin-bottom:24px}
-.rnd-pipeline picture,.rnd-pipeline img {display:block;width:100%;height:auto}
 .rnd-projects {padding-top:0}
 .rnd-projects .section-title-wrap {margin-bottom:32px}
 .rnd-projects .section-title-wrap p {margin-top:12px}
 .rnd-project {border-top:1px solid var(--border-color);padding-block:40px}
 .rnd-project:last-child {padding-bottom:0}
+.rnd-project:first-of-type {border-top:0;padding-top:0}
 .rnd-project-heading {display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
 .rnd-project-heading h3 {font-size:28px}
-.rnd-stage {display:inline-flex;align-items:center;gap:8px;padding:0;color:var(--color-brand);font-size:15px;font-weight:700;white-space:nowrap}
-.rnd-stage-customer {color:var(--color-brand)}
 .rnd-project-copy > p {max-width:860px;line-height:1.85}
 .rnd-project-copy > p + p {margin-top:10px}
-.rnd-project-status {flex-shrink:0}
-.rnd-progress {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;max-width:480px;margin:0 0 20px}
-.rnd-progress span {height:6px;background:var(--border-color)}
-.rnd-progress .is-done {background:var(--color-brand)}
 @media (max-width:850px) {
- .rnd-pipeline picture {max-width:360px;margin-inline:auto}
  .rnd-project {padding-block:32px}
  .rnd-project-heading h3 {font-size:24px}
 }
 @media (max-width:560px) {
- .rnd-pipeline-section {padding-bottom:40px}
  .rnd-project-heading {align-items:start;flex-direction:column}
  .rnd-projects .section-title-wrap {margin-bottom:24px}
 }
@@ -528,7 +518,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .no-results p {margin-bottom:20px}
 .no-results .text-link {margin-left:16px}
 .footer a:hover {text-decoration:underline}
-.rnd-stage > span {color:var(--color-text-muted);font-weight:400}
 @media(max-width:850px) {
  .hero {padding-block:32px}
  .hero-layout {min-height:0}

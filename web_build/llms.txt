@@ -27,7 +27,7 @@
 
 ## 연구개발
 
-- [연구개발](http://www.chemizone.co.kr/rnd.html.md): 연구개발 소개와 개발 부문별 진행 단계.
+- [연구개발](http://www.chemizone.co.kr/rnd.html.md): 연구개발 소개와 개발 부문별 개발 방향.
 
 ## 기술 블로그
 

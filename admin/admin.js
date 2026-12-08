@@ -324,7 +324,7 @@ function researchProject(project = {}) {
     const card = document.createElement('section');
     card.className = 'research-project-editor';
     card.dataset.id = project.id || '';
-    card.innerHTML = `<div class="research-project-tools"><h3>개발 부문 <span class="research-project-number"></span></h3><div class="actions"><button type="button" data-move="up" aria-label="개발 부문 위로 이동">위로</button><button type="button" data-move="down" aria-label="개발 부문 아래로 이동">아래로</button><button type="button" class="danger" data-remove>부문 삭제</button></div></div><div class="field-grid"><label>개발 부문명 *<input data-field="name" required maxlength="80" value="${esc(project.name || '')}"></label><label>개발 단계 *<select data-field="stage">${state.researchStages.map((label, index) => `<option value="${index + 1}" ${index + 1 === (project.stage || 1) ? 'selected' : ''}>${String(index + 1).padStart(2, '0')} ${esc(label)}</option>`).join('')}</select></label><label class="wide">개발 부문 설명 *<textarea data-field="description" required maxlength="6000">${esc(project.description || '')}</textarea><span class="hint">빈 줄로 문단을 나눕니다. 단계 배지와 파이프라인은 자동 갱신됩니다. 설명에 적은 단계는 함께 수정해 주세요.</span></label></div>`;
+    card.innerHTML = `<div class="research-project-tools"><h3>개발 부문 <span class="research-project-number"></span></h3><div class="actions"><button type="button" data-move="up" aria-label="개발 부문 위로 이동">위로</button><button type="button" data-move="down" aria-label="개발 부문 아래로 이동">아래로</button><button type="button" class="danger" data-remove>부문 삭제</button></div></div><div class="field-grid"><label>개발 부문명 *<input data-field="name" required maxlength="80" value="${esc(project.name || '')}"></label><label class="wide">개발 부문 설명 *<textarea data-field="description" required maxlength="6000">${esc(project.description || '')}</textarea><span class="hint">빈 줄로 문단을 나눕니다.</span></label></div>`;
     card.onclick = (e) => {
         const button = e.target.closest('button');
 
@@ -358,13 +358,12 @@ function openResearchEditor(item) {
     const p = current;
 
     let html =
-        '<p class="muted">저장하면 본문, 단계 배지, PC·모바일 파이프라인과 검색용 문서가 함께 갱신됩니다.</p><h3>페이지 소개</h3><div class="field-grid">';
+        '<p class="muted">저장하면 본문과 검색용 문서가 함께 갱신됩니다.</p><h3>페이지 소개</h3><div class="field-grid">';
 
     html += input('title', '페이지 제목', p.title, true) + input('eyebrow', '상단 영문 문구', p.eyebrow);
     html +=
         area('intro', '페이지 소개 문구 (비우면 숨김)', p.intro) +
         area('description', '검색 설명', p.description, true);
-    html += input('pipelineTitle', '파이프라인 제목 (비우면 숨김)', p.pipelineTitle, false, 'text', true);
     html += '</div><h3>개발 부문 소개</h3><div class="field-grid">';
     html += input('projectsEyebrow', '개발 부문 영문 문구', p.projectsEyebrow, false, 'text', true);
     html +=
@@ -500,7 +499,6 @@ function collect() {
         item.projects = [...$('research-projects').children].map((card) => ({
             id: card.dataset.id,
             name: card.querySelector('[data-field="name"]').value,
-            stage: Number(card.querySelector('[data-field="stage"]').value),
             description: card.querySelector('[data-field="description"]').value
         }));
 

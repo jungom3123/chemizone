@@ -70,18 +70,3 @@
 
 - https://www.lgchemon.com/s/productSearch?language=ko
 - https://products.basf.com/global/en
-
-## 3. 연구개발 페이지 단계 표시 삭제 (2026-12-08 등록)
-
-> ### 연구개발
-> * 개발 프로세스 그래프 삭제
-> * 연구 아이템별 어느 개발 단계에 위치해 있는지는 알려줄 필요없음
-
-- 원본은 `content/research/page.json`과 `templates/pages/rnd.html`이다. 생성 결과를 직접 고치지 않는다.
-- 삭제 대상:
-  - "아이디어에서 현장 적용까지" 파이프라인 그림(`rnd-pipeline-section`)과 생성 파일 `assets/rnd-pipeline-{desktop,mobile}.svg`, 이를 만드는 `build_research.py` 코드
-  - 각 연구 항목의 단계 배지(`rnd-stage`, 예: "04 Pilot", "05 고객평가")
-  - 본문 속 단계 언급(예: "현재 Pilot 단계에서", "현재 고객 평가를 진행하고") 문장과 meta description의 "현재 단계" 표현
-  - 위 요소를 참조하는 코드: `scripts/build_research.py`, `scripts/build_llm_resources.py`, `scripts/verify_admin.py`
-- 연구 항목 3개(PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제)의 소개 문장은 남긴다.
-- 완료 기준: `rnd.html`에 단계 그림·배지·단계 문구가 없고, 재빌드 후에도 다시 생기지 않으며, `verify_site.py`가 통과한다.

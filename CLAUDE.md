@@ -49,7 +49,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 |---|---|
 | `content/blog/blog-*.json` (스키마 `post.schema.json`, 추가 필드 금지) | `web_build/blog-*.html`, `blog.html`, 홈 최신 글 3개 |
 | `content/catalog/products.json`, `categories.json` | `web_build/js/products_data.js`(검색 요약, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 카드 438개 |
-| `content/research/page.json` | `web_build/rnd.html`, `assets/rnd-pipeline-{desktop,mobile}.svg` |
+| `content/research/page.json` | `web_build/rnd.html` |
 | `templates/pages/*.html`, `templates/partials/{header,footer}.html`, `templates/blog-post.html` | 모든 공개 HTML |
 | `web_build/css/style.css`, `web_build/js/{app,catalog,catalog-search}.js` | 직접 편집하는 유일한 web_build 파일 (해시 버전은 빌드가 붙임) |
 

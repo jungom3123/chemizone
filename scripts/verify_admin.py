@@ -62,26 +62,20 @@ def run():
                 changed=json.loads(json.dumps(baseline))
                 changed['title']='연구개발 QA'
                 changed['projects'][0]['name']='PAM <script>QA</script> & 시험'
-                changed['projects'][0]['stage']=6
-                changed['projects'][1]['stage']=1
-                changed['projects'][2]['stage']=3
                 changed['projects'].reverse()
-                changed['projects'].append({'id':'','name':'추가 개발 부문','description':'첫 문단\n\n둘째 문단','stage':5})
+                changed['projects'].append({'id':'','name':'추가 개발 부문','description':'첫 문단\n\n둘째 문단'})
                 result=request('/api/research/save',{'id':'research','revision':initial['revision'],'item':changed})
                 saved=result['item']
                 assert len(saved['projects'])==4 and saved['projects'][-1]['id'].startswith('project-')
                 assert [p['id'] for p in saved['projects'][:3]]==[p['id'] for p in reversed(baseline['projects'])]
                 assert '연구개발 QA' in request('/rnd.html') and '추가 개발 부문' in request('/rnd.html.md')
                 assert '<script>QA</script>' not in request('/rnd.html')
-                assert '&lt;script&gt;QA&lt;/script&gt;' in request('/assets/rnd-pipeline-mobile.svg')
-                assert '06 양산' in request('/assets/rnd-pipeline-desktop.svg')
+                assert '&lt;script&gt;QA&lt;/script&gt;' in request('/rnd.html')
+                assert 'rnd-stage' not in request('/rnd.html') and 'rnd-pipeline' not in request('/rnd.html')
                 assert request('/api/content')['research']==saved
                 request('/api/research/save',{'id':'research','revision':initial['revision'],'item':saved},expected=409)
                 request('/api/products/save',{'revision':initial['revision'],'item':{}},expected=409)
                 before={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ['content','web_build'] for p in (root/folder).rglob('*') if p.is_file()}
-                for invalid_stage in [0,7,True,'4']:
-                    invalid=json.loads(json.dumps(saved));invalid['projects'][0]['stage']=invalid_stage
-                    request('/api/research/save',{'id':'research','revision':result['revision'],'item':invalid},expected=400)
                 invalid=json.loads(json.dumps(saved));invalid['projects'].append(dict(invalid['projects'][0]))
                 request('/api/research/save',{'id':'research','revision':result['revision'],'item':invalid},expected=400)
                 request('/api/research/delete',{'id':'research','revision':result['revision']},expected=400)
@@ -144,7 +138,7 @@ def run():
                 assert '등록된 글이 없습니다.' in request('/blog.html')
                 request('/api/logout',{})
                 request('/api/content',expected=401)
-                print('PASS: research edit/add/reorder/empty/stages/escaping/rollback; authentication, CSRF/origin, private paths, CRUD/persistence, stale revision, HTML sanitation, draft/unpublish, byte-exact rollback, last-post delete, logout.')
+                print('PASS: research edit/add/reorder/empty/no-stages/escaping/rollback; authentication, CSRF/origin, private paths, CRUD/persistence, stale revision, HTML sanitation, draft/unpublish, byte-exact rollback, last-post delete, logout.')
             finally:
                 server.shutdown();server.server_close()
 

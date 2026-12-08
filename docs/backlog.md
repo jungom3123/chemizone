@@ -71,16 +71,6 @@
 - https://www.lgchemon.com/s/productSearch?language=ko
 - https://products.basf.com/global/en
 
-## 2. 홈 화면 검색 버튼 삭제 (2026-12-08 등록)
-
-> ### 홈 화면
-> * 검색 관련 버튼들 삭제
-
-- 대상: `templates/pages/index.html`의 히어로 검색 양식(`form.hero-search`, 입력창 + "검색" 버튼). 착수 시 홈의 다른 검색 진입 요소도 함께 찾아 지운다.
-- 관련 CSS(`.hero-search`, `.search-input-wrap` 등)는 제품 페이지 검색이 같은 클래스를 쓰는지 확인한 뒤 홈 전용만 지운다.
-- 메뉴 이름 "제품 찾기"→"제품" 변경(1절)과 홈 문구가 어긋나지 않게 같이 본다.
-- 완료 기준: 홈에 검색 입력·버튼이 없고, `verify_ui.py`와 `verify_site.py`가 통과한다.
-
 ## 3. 연구개발 페이지 단계 표시 삭제 (2026-12-08 등록)
 
 > ### 연구개발
@@ -92,6 +82,6 @@
   - "아이디어에서 현장 적용까지" 파이프라인 그림(`rnd-pipeline-section`)과 생성 파일 `assets/rnd-pipeline-{desktop,mobile}.svg`, 이를 만드는 `build_research.py` 코드
   - 각 연구 항목의 단계 배지(`rnd-stage`, 예: "04 Pilot", "05 고객평가")
   - 본문 속 단계 언급(예: "현재 Pilot 단계에서", "현재 고객 평가를 진행하고") 문장과 meta description의 "현재 단계" 표현
-  - 위 요소를 참조하는 코드: `scripts/build_research.py`, `scripts/build_llm_resources.py`, `scripts/verify_admin.py`(홈 `hero-search`도 여기서 참조)
+  - 위 요소를 참조하는 코드: `scripts/build_research.py`, `scripts/build_llm_resources.py`, `scripts/verify_admin.py`
 - 연구 항목 3개(PAM 지력증강제, LFP 양극재 슬러리, 오븐용 세척제)의 소개 문장은 남긴다.
 - 완료 기준: `rnd.html`에 단계 그림·배지·단계 문구가 없고, 재빌드 후에도 다시 생기지 않으며, `verify_site.py`가 통과한다.

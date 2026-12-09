@@ -135,6 +135,12 @@
 | `blog-water-displacing-rust-spray-2.webp` | https://www.pexels.com/photo/hands-cleaning-bicycle-gears-with-cloth-outdoors-38597828/ |
 | `blog-white-scale-deposits-1.webp` | https://www.pexels.com/photo/electric-glass-kettle-with-water-10965749/ |
 | `blog-white-scale-deposits-2.webp` | https://www.pexels.com/photo/industrial-architecture-of-zollverein-in-essen-30321822/ |
+| `blog-aluminum-pot-dishwasher-1.webp` | https://www.pexels.com/photo/3829559/ |
+| `blog-aluminum-pot-dishwasher-2.webp` | https://www.pexels.com/photo/31523404/ |
+| `blog-stainless-sink-rust-1.webp` | https://www.pexels.com/photo/9462311/ |
+| `blog-stainless-sink-rust-2.webp` | https://www.pexels.com/photo/34295405/ |
+| `blog-tv-monitor-screen-cleaning-1.webp` | https://www.pexels.com/photo/6980724/ |
+| `blog-tv-monitor-screen-cleaning-2.webp` | https://www.pexels.com/photo/11370616/ |
 | `blog-why-colors-fade-1.webp` | https://www.pexels.com/photo/rustic-abandoned-video-audio-studio-frontage-33611095/ |
 | `blog-why-colors-fade-2.webp` | https://www.pexels.com/photo/towels-hanging-on-a-clothesline-10156021/ |
 | `blog-why-rust-forms-1.webp` | https://www.pexels.com/photo/brown-chains-114108/ |

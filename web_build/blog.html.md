@@ -4,6 +4,24 @@
 
 ## 분류
 
+2026년 12월 9일 세척 및 방청 가이드
+
+## [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html)
+
+알코올·유리 세정제·물티슈가 화면 코팅을 상하게 하는 이유와, 마른 극세사 천과 물로 화면을 닦는 순서를 알아봅니다.
+
+2026년 12월 9일 세척 및 방청 가이드
+
+## [스테인리스 싱크대에도 녹이 슬까요?](http://www.chemizone.co.kr/blog-stainless-sink-rust.html)
+
+스테인리스 싱크대에 갈색 녹 자국이 생기는 이유와 집에서 지우고 막는 방법을 알아봅니다.
+
+2026년 12월 9일 세척 및 방청 가이드
+
+## [알루미늄 냄비는 왜 식기세척기에 넣으면 까매질까요?](http://www.chemizone.co.kr/blog-aluminum-pot-dishwasher.html)
+
+알루미늄을 지키는 얇은 막과 알칼리성 세제의 관계, 변색된 냄비를 손질하는 방법을 알아봅니다.
+
 2026년 12월 8일 세척 및 방청 가이드
 
 ## [주방 후드 기름때는 왜 잘 안 지워질까요?](http://www.chemizone.co.kr/blog-range-hood-grease.html)

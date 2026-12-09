@@ -66,23 +66,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026년 12월 8일 세척 및 방청 가이드
+2026년 12월 9일 세척 및 방청 가이드
 
-### [주방 후드 기름때는 왜 잘 안 지워질까요?](http://www.chemizone.co.kr/blog-range-hood-grease.html)
+### [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html)
 
-후드의 기름때가 열과 공기를 만나 끈적한 막으로 굳는 원리와, 알칼리와 따뜻한 물이 도움이 되는 이유, 필터를 청소할 때 주의할 점을 알아봅니다.
+알코올·유리 세정제·물티슈가 화면 코팅을 상하게 하는 이유와, 마른 극세사 천과 물로 화면을 닦는 순서를 알아봅니다.
 
-2026년 12월 8일 세척 및 방청 가이드
+2026년 12월 9일 세척 및 방청 가이드
 
-### [녹슨 철문, 바로 페인트를 칠해도 될까요?](http://www.chemizone.co.kr/blog-painting-over-rust.html)
+### [스테인리스 싱크대에도 녹이 슬까요?](http://www.chemizone.co.kr/blog-stainless-sink-rust.html)
 
-녹 위에 바로 칠한 페인트가 금방 들뜨는 이유와, 녹슨 철문·난간을 칠하기 전에 거쳐야 할 순서를 알아봅니다.
+스테인리스 싱크대에 갈색 녹 자국이 생기는 이유와 집에서 지우고 막는 방법을 알아봅니다.
 
-2026년 12월 8일 이차전지 가이드
+2026년 12월 9일 세척 및 방청 가이드
 
-### [LFP 배터리와 삼원계 배터리는 무엇이 다를까요?](http://www.chemizone.co.kr/blog-lfp-vs-ncm-battery.html)
+### [알루미늄 냄비는 왜 식기세척기에 넣으면 까매질까요?](http://www.chemizone.co.kr/blog-aluminum-pot-dishwasher.html)
 
-LFP와 삼원계(NCM) 배터리의 차이를 주행거리·가격·수명·충전 습관으로 비교하고 고르는 기준을 알아봅니다.
+알루미늄을 지키는 얇은 막과 알칼리성 세제의 관계, 변색된 냄비를 손질하는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

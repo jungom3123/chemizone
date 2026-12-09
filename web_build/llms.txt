@@ -35,6 +35,7 @@
 - [AI가 화학산업에 가져오는 변화](http://www.chemizone.co.kr/blog-ai-chemical-industry.html.md): 해당 기술 글의 본문과 비교표.
 - [에어컨에서 왜 쉰내가 날까요?](http://www.chemizone.co.kr/blog-aircon-smell.html.md): 해당 기술 글의 본문과 비교표.
 - [에어컨 바람에 왜 물방울이 튈까요?](http://www.chemizone.co.kr/blog-aircon-water-spray.html.md): 해당 기술 글의 본문과 비교표.
+- [알루미늄 냄비는 왜 식기세척기에 넣으면 까매질까요?](http://www.chemizone.co.kr/blog-aluminum-pot-dishwasher.html.md): 해당 기술 글의 본문과 비교표.
 - [겨울에는 왜 배터리가 빨리 닳을까요?](http://www.chemizone.co.kr/blog-battery-cold-weather.html.md): 해당 기술 글의 본문과 비교표.
 - [여름에 검은 차는 왜 더 뜨거울까요?](http://www.chemizone.co.kr/blog-black-car-summer-heat.html.md): 해당 기술 글의 본문과 비교표.
 - [검은 플라스틱은 왜 재활용이 어려울까요?](http://www.chemizone.co.kr/blog-black-plastic-recycling.html.md): 해당 기술 글의 본문과 비교표.
@@ -67,7 +68,9 @@
 - [눈 녹이는 염화칼슘은 왜 차를 녹슬게 할까요?](http://www.chemizone.co.kr/blog-road-salt-car-rust.html.md): 해당 기술 글의 본문과 비교표.
 - [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html.md): 해당 기술 글의 본문과 비교표.
 - [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html.md): 해당 기술 글의 본문과 비교표.
+- [스테인리스 싱크대에도 녹이 슬까요?](http://www.chemizone.co.kr/blog-stainless-sink-rust.html.md): 해당 기술 글의 본문과 비교표.
 - [노란 장난감, 중금속 걱정은 없을까요?](http://www.chemizone.co.kr/blog-toy-pigment-heavy-metals.html.md): 해당 기술 글의 본문과 비교표.
+- [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html.md): 해당 기술 글의 본문과 비교표.
 - [파란 물감은 왜 금보다 비쌌을까요?](http://www.chemizone.co.kr/blog-ultramarine-history.html.md): 해당 기술 글의 본문과 비교표.
 - [울트라마린 PB29 안료 선택 기준](http://www.chemizone.co.kr/blog-ultramarine-pigments.html.md): 해당 기술 글의 본문과 비교표.
 - [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html.md): 해당 기술 글의 본문과 비교표.

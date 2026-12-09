@@ -418,7 +418,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .content-tag:hover,.content-tag[aria-pressed="true"] {color:var(--color-brand);background:none;border-color:var(--color-brand);text-decoration:underline;text-underline-offset:4px}
 .catalog-tags{margin:0 0 22px}
 .blog-card[hidden]{display:none!important}
-.post-header h1,.blog-title,.product-grade,
+.post-header h1,.blog-title,.product-grade,.modal-grade,.modal-subtitle,.modal-table th,.modal-table td,.post-content{overflow-wrap:anywhere}
 .post-content img,.modal-description img{max-width:100%;height:auto}
 .post-content table,.modal-description table{max-width:100%}
 .modal-table{table-layout:fixed;width:100%}

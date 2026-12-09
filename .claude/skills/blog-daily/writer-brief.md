@@ -28,7 +28,7 @@
 - 본문에 외부(`http`) 링크를 넣지 않는다. 사진 캡션의 Pexels 링크와 우리 사이트의 다른 글·제품 페이지 링크(`blog-….html`, `products.html?...`)는 지금처럼 본문 링크로 쓴다.
 - 제품 수치(농도·온도)는 products.json 값 그대로 쓴다.
 - 비교표는 `<div class="table-scroll" role="region" aria-label="..." tabindex="0">` 안에 넣는다.
-- 분량은 기존 글과 비슷하게. relatedProducts는 2~3개, href는 `products.html?category=...&subcategory=...&product=<실제ID>`(하위 분류가 없으면 subcategory 생략).
+- 분량은 기존 글과 비슷하게. relatedProducts는 2~3개, href는 `products.html?category=<분류>&product=<실제ID>`. 분류는 `cleaner`(Biocle), `coating`(Biocoat), `inorganic`, `organic`, `dye`, `paper`, `battery`, `flame` 중 하나이고 `subcategory`는 쓰지 않는다. ID는 `content/catalog/products.json`에 있는 것만(`product-aliases.json`의 옛 ID 금지).
 
 ## 끝나면
 `python -X utf8 -c "import json,sys;sys.path.insert(0,'scripts');import build_blog;build_blog.validate_post(json.load(open('content/blog/{{SLUG}}.json',encoding='utf-8')))"`로 JSON과 각주 규칙을 검사하고(실패하면 고친다), 제목·사용한 출처·관련 제품·원문 대조가 필요한 수치를 짧게 보고한 뒤 멈춘다.

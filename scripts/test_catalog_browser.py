@@ -5,12 +5,99 @@ from pathlib import Path
 from threading import Thread
 from urllib.parse import quote, urlsplit, parse_qs
 import json
+import math
 import os
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT/'content'/'catalog'
+PRODUCTS = json.loads((CATALOG/'products.json').read_text(encoding='utf-8'))
+ALIASES = json.loads((CATALOG/'product-aliases.json').read_text(encoding='utf-8'))
+BY_ID = {item['id']:item for item in PRODUCTS}
+TOTAL = len(PRODUCTS)
+LAST_PAGE = math.ceil(TOTAL/24)
+LAST_COUNT = TOTAL-24*(LAST_PAGE-1)
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *args): pass
+
+def query(page):
+    return parse_qs(urlsplit(page.url).query)
+
+def count_of(rule):
+    return sum(1 for item in PRODUCTS if rule(item))
+
+def verify_table(page, origin):
+    """Table columns, three-level filters, addresses, aliases, merged products and swatches."""
+    page.goto(origin+'/products.html')
+    heads=[t.strip() for t in page.locator('.catalog-table thead th').all_inner_texts()]
+    assert heads==['제품 코드(제품명)','주요 용도(Application)','CAS No.','화학식','포장 단위','색상 견본'],heads
+    page.goto(origin+'/products.html?q=BIOCLE+341')
+    row=page.locator('.product-row[data-id="biocle-341"]')
+    expect(row).to_have_count(1)
+    expect(row.locator('td').nth(2)).to_have_text('-')
+    expect(row.locator('.swatch-cell')).to_be_empty()
+    expect(row.locator('.swatch-list')).to_have_count(0)
+    page.goto(origin+'/products.html?q=100ED')
+    swatches=page.locator('.product-row[data-id="toda-japan-100ed"] .swatch-list .swatch')
+    expect(swatches).to_have_count(2)
+    assert swatches.first.get_attribute('title').startswith('Full shade #')
+    # Filters: the first filter appears with the category, the second after the first is chosen.
+    page.goto(origin+'/products.html?category=inorganic')
+    expect(page.locator('.filter-group')).to_have_count(1)
+    page.locator('[data-filter=color][data-value=red]').click()
+    assert query(page)['color']==['red']
+    expect(page.locator('.filter-group')).to_have_count(2)
+    page.locator('[data-filter=series][data-value=iron-oxide]').click()
+    assert query(page)['series']==['iron-oxide']
+    expected=count_of(lambda i:i['category']=='inorganic' and 'red' in i.get('color',[]) and 'iron-oxide' in i.get('series',[]))
+    assert expected>0
+    expect(page.locator('.product-row')).to_have_count(min(expected,24))
+    expect(page.locator('#catalog-result-count')).to_contain_text(f'{expected}개')
+    page.reload()
+    for key,value in (('color','red'),('series','iron-oxide')):
+        expect(page.locator(f'[data-filter={key}][data-value={value}]')).to_have_attribute('aria-pressed','true')
+    page.go_back()
+    assert 'series' not in query(page)
+    for bad in ('?category=inorganic&color=nope&series=iron-oxide','?category=paper&color=red','?color=red'):
+        page.goto(origin+'/products.html'+bad)
+        expect(page.locator('#catalog-result-count')).to_contain_text('개')
+        assert not {'color','series'}&set(query(page)),bad
+    page.goto(origin+'/products.html?category=cleaner&process=immersion')
+    expect(page.locator('.product-row[data-id="biocle-44sb"]')).to_have_count(1)
+    # Old addresses and aliases are rewritten to the new form.
+    page.goto(origin+'/products.html?category=surface&subcategory=biocoat&product=biocoat-6000')
+    assert query(page)['category']==['coating'] and 'subcategory' not in query(page)
+    expect(page.get_by_role('dialog')).to_be_visible()
+    page.goto(origin+'/products.html?category=surface')
+    assert 'category' not in query(page)
+    expect(page.locator('.product-row')).to_have_count(24)
+    gone,kept=next(iter(ALIASES.items()))
+    page.goto(origin+'/products.html?product='+quote(gone))
+    assert query(page)['product']==[kept]
+    expect(page.get_by_role('dialog')).to_be_visible()
+    # A merged product opens one specification table holding both former records' keys.
+    merged=BY_ID['yellow-5000']
+    assert 'Cd (ppm)' in merged['specs'] and 'TSR measured range [400-2100 nm]' in merged['specs']
+    page.goto(origin+'/products.html?product=yellow-5000')
+    dialog=page.get_by_role('dialog')
+    expect(dialog.locator('.modal-grade')).to_have_text(merged['grade'])
+    names=dialog.locator('.modal-table').first.locator('th')
+    expect(names.filter(has_text='Cd (ppm)')).to_have_count(1)
+    expect(names.filter(has_text='TSR measured range [400-2100 nm]')).to_have_count(1)
+    expect(dialog.locator('.modal-swatches li')).to_have_count(len(merged['swatches']))
+    page.goto(origin+'/products.html?product=biocle-341')
+    expect(page.get_by_role('dialog')).to_be_visible()
+    expect(page.locator('.modal-swatches')).to_have_count(0)
+    # Former grade names stay searchable.
+    former=[i for i in PRODUCTS if any('IRR' in g for g in i.get('formerGrades',[]))]
+    assert former
+    page.goto(origin+'/products.html?q=IRR')
+    assert page.locator(f'.product-row[data-id="{former[0]["id"]}"]').count()==1
+    # Any cell opens the dialog.
+    page.goto(origin+'/products.html')
+    page.locator('.product-row').first.locator('td').nth(1).click()
+    expect(page.get_by_role('dialog')).to_be_visible()
+    page.keyboard.press('Escape')
 
 def verify(browser, origin):
     page = browser.new_page(viewport={'width':1440,'height':960})
@@ -19,7 +106,7 @@ def verify(browser, origin):
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.on('request',lambda r:requests.append(r.url))
     page.goto(origin+'/products.html')
-    expect(page.locator('.product-card')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(24)
     assert not any('products-details.json' in u for u in requests)
     search=page.locator('#product-search')
     search.fill('BIOCLE341'); search.press('Enter')
@@ -31,8 +118,8 @@ def verify(browser, origin):
     page.goto(origin+'/products.html')
     for query in ['BIOCLE341','BIOCLE 341','BIOCLE-341','ＢＩＯＣＬＥ－３４１']:
         search.fill(query)
-        expect(page.locator('.product-card')).to_have_count(1)
-        expect(page.locator('.product-grade')).to_have_text('BIOCLE - 341')
+        expect(page.locator('.product-row')).to_have_count(1)
+        expect(page.locator('.product-detail-btn')).to_have_text('BIOCLE - 341')
     assert parse_qs(urlsplit(page.locator('.product-detail-btn').get_attribute('href')).query)['q']==['ＢＩＯＣＬＥ－３４１']
     search.fill('BIOCLE')
     search.press('ArrowUp')
@@ -85,19 +172,21 @@ def verify(browser, origin):
     expect(page.locator('.no-results')).to_be_visible()
     page.get_by_role('button',name='검색·필터 모두 초기화',exact=True).click()
     expect(search).to_have_value('')
-    expect(page.locator('.product-card')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(24)
     page.locator('#catalog-pagination').get_by_role('button',name='2 페이지',exact=True).click()
     assert 'page=2' in page.url
-    second=page.locator('.product-grade').first.inner_text()
-    page.reload();expect(page.locator('.product-grade').first).to_have_text(second)
+    second=page.locator('.product-detail-btn').first.inner_text()
+    page.reload();expect(page.locator('.product-detail-btn').first).to_have_text(second)
     page.goto(origin+'/products.html?page=9999')
-    expect(page.locator('.product-card')).to_have_count(6)
-    assert 'page=19' in page.url
+    expect(page.locator('.product-row')).to_have_count(LAST_COUNT)
+    assert f'page={LAST_PAGE}' in page.url
+    verify_table(page, origin)
     page.goto(origin+'/products.html?category=coating&q=Top-3080')
-    expect(page.locator('.product-card')).to_have_count(1)
+    expect(page.locator('.product-row')).to_have_count(1)
     page.goto(origin+'/products.html?product=missing')
     expect(page.locator('#catalog-notice')).to_contain_text('찾을 수 없습니다')
-    expect(page.locator('.product-card')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(24)
+    page.goto(origin+'/products.html')
     # Failed detail requests can be retried without losing the selected product.
     page.route('**/products-details.json*',lambda r:r.abort())
     page.locator('.product-detail-btn').first.click()
@@ -137,6 +226,9 @@ def verify(browser, origin):
         expect(page.get_by_role('dialog')).to_contain_text('12±0.5')
         assert page.get_by_role('dialog').evaluate('(e)=>e.scrollWidth<=e.clientWidth')
         page.keyboard.press('Escape')
+        page.goto(origin+'/products.html?product=biocoat-6000')
+        expect(page.locator('.modal-swatches li')).to_have_count(4)
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,'modal')
     # A slow response for a closed product cannot replace the newly selected one.
     page.goto(origin+'/products.html')
     delayed=[]
@@ -160,17 +252,17 @@ def verify(browser, origin):
     mobile.locator('#product-search').fill('BIOCLE 341')
     mobile.locator('#product-suggestions [role=option]').first.tap()
     expect(mobile.locator('#product-search')).to_have_value('BIOCLE - 341')
-    expect(mobile.locator('.product-card')).to_have_count(1)
+    expect(mobile.locator('.product-row')).to_have_count(1)
     expect(mobile.locator('[role=dialog]')).to_have_count(0)
     touch.close()
     context=browser.new_context(java_script_enabled=False)
     plain=context.new_page()
     plain.goto(origin+'/products.html')
-    expect(plain.locator('.product-card')).to_have_count(438)
-    assert plain.locator('.product-card a').first.get_attribute('href').startswith('contact.html?product=')
+    expect(plain.locator('.product-row')).to_have_count(TOTAL)
+    assert plain.locator('.product-row a').first.get_attribute('href').startswith('contact.html?product=')
     context.close()
     page.close()
-    print('PASS: autocomplete, spelling, pagination, share/history, lazy details/retry, 1440/390/320px, no-JS catalog')
+    print('PASS: autocomplete, spelling, pagination, share/history, lazy details/retry, table, three-level filters, aliases, swatches, 1440/390/320px, no-JS catalog')
 
 def main():
     server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(ROOT/'web_build')))

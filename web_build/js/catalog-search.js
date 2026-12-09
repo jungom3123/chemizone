@@ -40,7 +40,9 @@
 
     function eligible(product, state, categories) {
         return (
-            inCategory(product, state.category, categories) && (!state.tag || (product.tags || []).includes(state.tag))
+            inCategory(product, state.category, categories) &&
+            (!state.tag || (product.tags || []).includes(state.tag)) &&
+            ['color', 'series', 'process'].every((key) => !state[key] || (product[key] || []).includes(state[key]))
         );
     }
 

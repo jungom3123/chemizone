@@ -84,4 +84,37 @@ assert.deepEqual(
 
 assert.equal(search.filter(ranked, { q: 'ABC', category: 'dye', tag: 'sample' }, categories).length, 3);
 
-console.log('PASS: spelling variants, NFKC, CAS, ranking, filters, duplicate identities, 24-item page boundaries');
+// Product-field filters (color, series, process) are counted straight from the source records.
+const countOf = (rule) => products.filter(rule).length;
+
+assert.equal(
+    search.filter(records, { category: 'coating', process: '2coat-rtr' }, categories).length,
+    countOf((p) => p.category === 'coating' && (p.process || []).includes('2coat-rtr'))
+);
+
+assert.equal(
+    search.filter(records, { category: 'inorganic', color: 'red', series: 'iron-oxide' }, categories).length,
+    countOf(
+        (p) => p.category === 'inorganic' && (p.color || []).includes('red') && (p.series || []).includes('iron-oxide')
+    )
+);
+
+for (const process of ['spray', 'ultrasonic', 'immersion']) {
+    assert.ok(
+        search.filter(records, { category: 'cleaner', process }, categories).some((p) => p.id === 'biocle-44sb'),
+        process
+    );
+}
+
+assert.equal(
+    search.filter(records, { category: 'inorganic' }, categories).length,
+    search.filter(records, { category: 'inorganic', color: '', series: '', process: '' }, categories).length
+);
+
+const reds = search.suggest(records, { q: 'a', category: 'inorganic', color: 'red' }, categories);
+
+assert.ok(reds.length > 0 && reds.every((p) => p.color.includes('red')));
+
+console.log(
+    'PASS: spelling variants, NFKC, CAS, ranking, filters, filter fields, duplicate identities, 24-item page boundaries'
+);

@@ -12,7 +12,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "40~60℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "각종 SUS, 동 합금 부품 등의 Spray 세정 / 기계가공 후의 세정 / 금속 가공유, 열처리유, 소성가공유 등의 세정"
   },
   {
     "id": "biocle-20ld",
@@ -28,7 +32,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic"
+    ],
+    "application": "초음파 세정기에 사용할 수 있는 무색 투명 액체 알카리성 탈지 세정제입니다"
   },
   {
     "id": "biocle-842ld",
@@ -44,7 +52,12 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~80℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic",
+      "immersion"
+    ],
+    "application": "침지용 또는 초음파 세정기 등에 사용할 수 있는 무색 투명 액체 알카리성 탈지 세정제 입니다"
   },
   {
     "id": "biocle-340",
@@ -60,7 +73,11 @@
       "권장 농도": "2 ~ 5%",
       "권장 사용 온도": "50~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "무수세 세척 라인 전용 유기 알칼리 세척제"
   },
   {
     "id": "biocle-878nr",
@@ -75,7 +92,11 @@
       "사용용도(농도)": "2~3%",
       "사용온도": "50~60℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "탈지 세정 후 의 공정간 방청 / 조립공정 및 도장 전 공정의 방청"
   },
   {
     "id": "biocle-341",
@@ -91,7 +112,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "스프레이 세정기에 사용 가능한 무색 투명의 알카리성 세척제이며 종래의 무기 알카리 세척제와 달리 세척 후에 얼룩을 남기지 않는 유기 알카리 세척제입니다"
   },
   {
     "id": "biocle-42ld",
@@ -107,7 +132,12 @@
       "사용농도": "1~5%",
       "사용온도": "상온~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic",
+      "immersion"
+    ],
+    "application": "BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활성제, 부식방지제와 유화, 분산제가 첨가 되어 강력한 유화, 분산이 우수한 세척제 입니다"
   },
   {
     "id": "biocle-44sb",
@@ -123,7 +153,13 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray",
+      "ultrasonic",
+      "immersion"
+    ],
+    "application": "철강용의 알카리 탈지제로서 소재 가공중에 사용된 절삭유 및 압연유에 대한 탈지성능이 우수하고 SPRAY 및 DIP, 초음파 탈지라인에 모두 사용 가능하며 거품의 발생이 적습니다"
   },
   {
     "id": "biocle-830ls",
@@ -139,7 +175,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "상온~50℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "스프레이 세정기에 사용 가능한 미황색 투명의 알카리성 세척제이며 종래의 무기 알카리 세척제와 달리 세척 후에 얼룩을 남기지 않는 유기 알카리 세척제입니다"
   },
   {
     "id": "biocle-832ld",
@@ -155,7 +195,12 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~80℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic",
+      "immersion"
+    ],
+    "application": "침지용 또는 초음파 세정기 등에 사용할 수 있는 무색 투명 액체 알카리성 탈지 세척제입니다"
   },
   {
     "id": "biocle-87nr",
@@ -170,7 +215,11 @@
       "사용용도(농도)": "1~3%",
       "사용온도": "상온~60℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "탈지 세정 후 의 공정간 방청 / 조립공정 및 도장 전 공정의 방청"
   },
   {
     "id": "biocle-221dc",
@@ -186,7 +235,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "상온~50℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic"
+    ],
+    "application": "초음파 세정기에 사용 가능한 연노랑 투명의 알카리성 세척제이며 종래의 무기 알카리 세척제와 달리 세척 후에 얼룩을 남기지 않는 유기 알카리 세척제입니다"
   },
   {
     "id": "biocle-30ld",
@@ -202,7 +255,11 @@
       "사용용도(농도)": "3~5%",
       "사용온도": "50~65℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic"
+    ],
+    "application": "초음파 세정기에 사용할 수 있는 무색 투명 액체 알카리성 탈지 세정제입니다"
   },
   {
     "id": "biocle-860",
@@ -218,7 +275,11 @@
       "사용용도(농도)": "15~20%",
       "사용온도": "50~60℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "immersion"
+    ],
+    "application": "침적 방식 세정기에 사용할 수 있는 연황색 액상 강알카리성 탈청 스케일 제거제입니다"
   },
   {
     "id": "biocle-b52",
@@ -233,7 +294,11 @@
       "사용용도(농도)": "원액사용",
       "사용온도": "50~60℃"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "약알카리성 액상 세정제로서 특수한 계면활성제의 조합으로 세정 하고자 하는 오일성분을 분리 이탈 시켜 수용액과의 분리를 이루어 대상 오일을 회수하고자 할 때 사용하는 세척제입니다"
   },
   {
     "id": "biocle-7d",
@@ -242,7 +307,11 @@
     "name": "알루미늄 등의 비철금속 전용의 알카리 탈지제로서 탈지성능이 우수하고 SPRAY 탈지라인에 적합하며 거품이 적어 사용이 편리한 탈지제 입니다",
     "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">알루미늄 등의 비철금속 전용의 알카리 탈지제로서 탈지성능이 우수하고 SPRAY 탈지라인에 적합하며 거품이 적어 사용이 편리한 탈지제 입니다.</p><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">특성</h5><ol style=\"margin-bottom: 12px; padding-left: 20px; color: var(--color-text-muted);\"><li style=\"margin-bottom: 4px; line-height: 1.5;\">알루미늄 전용 비철금속 분말 탈지제입니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">적은 농도의 사용으로도 탈지력이 우수합니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">알루미늄 합금이나, 비철금속에 대해서 변색이나 부식이 없으므로 이들 부품을 동시에 처리해도 지장 없습니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">비교적 물에 쉽게 녹는 분말 세척제로 작업액의 조정이 매우 간단합니다.</li></ol><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">건욕시 처리액 제조방법(1000L기준)</h5><ol style=\"margin-bottom: 12px; padding-left: 20px; color: var(--color-text-muted);\"><li style=\"margin-bottom: 4px; line-height: 1.5;\">물을 처리조의 70 - 80% 정도 채웁니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">본조를 50도까지 가온 합니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">BIOCLE-7D를 10 - 30kg 가한 후 완전히 용해 합니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">나머지를 물로 채웁니다.</li><li style=\"margin-bottom: 4px; line-height: 1.5;\">본조를 처리온도 까지 올립니다.</li></ol>",
     "specs": {},
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "알루미늄 등의 비철금속 전용의 알카리 탈지제로서 탈지성능이 우수하고 SPRAY 탈지라인에 적합하며 거품이 적어 사용이 편리한 탈지제 입니다"
   },
   {
     "id": "biocle-g200",
@@ -251,7 +320,11 @@
     "name": "전자산업의 LCD 생산 공정에서 액정유리에 액정 투입 후 액정유리 표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 초음파용 세정제로서 다양한 크기의 액정세정이 모두 가능합니다",
     "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">전자산업의 LCD 생산 공정에서 액정유리에 액정 투입 후 액정유리 표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 초음파용 세정제로서 다양한 크기의 액정세정이 모두 가능합니다.</p><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">용도 및 특성</h5><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">고순도 저기포성 계면활성제 및 글리콜에테르를 주성분으로 하며 염소 및 황산 이온, 알카리 금속이온(K, Na)의 함량이 낮아 액정유리에 전혀 부식을 발생시키지 않습니다. 액정표면의 기름 성분, 지문, 수지 및 파티클 제거능력이 우수합니다. 부식성이 없으며 세척 후 재오염이 발생하지 않습니다.</p><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">사용방법</h5>",
     "specs": {},
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "ultrasonic"
+    ],
+    "application": "전자산업의 LCD 생산 공정에서 액정유리에 액정 투입 후 액정유리 표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 초음파용 세정제로서 다양한 크기의 액정세정이 모두 가능합니다"
   },
   {
     "id": "biocle-lc350s",
@@ -260,7 +333,11 @@
     "name": "전자산업의 LCD 생산 공정에서 액정유리에 액정 투입후 액정 유리표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 Spray용 세정제이며 오존층 파괴 물질이 함유되어 있지 않고 생분해도가 우수한 친환경적인 제품입니다",
     "description": "<p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">전자산업의 LCD 생산 공정에서 액정유리에 액정 투입후 액정 유리표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 Spray용 세정제이며 오존층 파괴 물질이 함유되어 있지 않고 생분해도가 우수한 친환경적인 제품입니다.</p><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">용도 및 특성</h5><p style=\"margin-bottom: 12px; text-align: justify; line-height: 1.6; color: var(--color-text-main);\">고순도 저기포성 계면활성제 및 글리콜에테르를 주성분으로 하며 염소 및 황산 이온, 알카리 금속이온(K, Na)의 함량이 낮아 액정유리에 전혀 부식을 발생시키지 않습니다. 액정표면의 기름 성분, 지문, 수지 및 파티클 제거능력이 우수합니다. 부식성이 없으며 세척 후 재오염이 발생하지 않습니다.</p><h5 class=\"desc-heading\" style=\"margin-top: 18px; margin-bottom: 8px; color: var(--color-primary); font-weight: 700; font-size: 15px;\">사용방법</h5>",
     "specs": {},
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "spray"
+    ],
+    "application": "전자산업의 LCD 생산 공정에서 액정유리에 액정 투입후 액정 유리표면에 묻어있는 액정(Liquid Crystal) 및 유/무기 불순물 제거를 위한 Spray용 세정제이며 오존층 파괴 물질이 함유되어 있지 않고 생분해도가 우수한 친환경적인 제품입니다"
   },
   {
     "id": "biocoat-5608g",
@@ -275,7 +352,17 @@
       "컬러": "골드",
       "내식성": "SST 2,000h+"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "에어컨 실외기 열교환기 (Fin / Tube)",
+    "swatches": [
+      {
+        "label": "금색",
+        "hex": "#C29F53"
+      }
+    ]
   },
   {
     "id": "biocoat-5800",
@@ -289,7 +376,29 @@
       "적용 부위": "에어컨 실외기 & 실내기 열교환기 전 부품",
       "컬러": "골드 · 그린 · 블루 · 블랙"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "에어컨 실외기 & 실내기 열교환기 전 부품",
+    "swatches": [
+      {
+        "label": "금색",
+        "hex": "#C29F53"
+      },
+      {
+        "label": "녹색",
+        "hex": "#1F5C47"
+      },
+      {
+        "label": "청색",
+        "hex": "#1F4E8B"
+      },
+      {
+        "label": "검정",
+        "hex": "#222222"
+      }
+    ]
   },
   {
     "id": "biocoat-3308w",
@@ -303,7 +412,17 @@
       "적용 부위": "에어컨 실내기 열교환기 전용",
       "컬러": "유백색 (Off-White)"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "1coat-rtr"
+    ],
+    "application": "에어컨 실내기 열교환기 전용",
+    "swatches": [
+      {
+        "label": "유백색",
+        "hex": "#FFF1CC"
+      }
+    ]
   },
   {
     "id": "biocoat-6000",
@@ -318,7 +437,29 @@
       "컬러": "골드 · 그린 · 블루 · 블랙",
       "항균": "99.9%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "프리미엄 에어컨 실내기 & 실외기 열교환기",
+    "swatches": [
+      {
+        "label": "금색",
+        "hex": "#C29F53"
+      },
+      {
+        "label": "녹색",
+        "hex": "#1F5C47"
+      },
+      {
+        "label": "청색",
+        "hex": "#1F4E8B"
+      },
+      {
+        "label": "검정",
+        "hex": "#222222"
+      }
+    ]
   },
   {
     "id": "biocoat-6100",
@@ -333,7 +474,29 @@
       "컬러": "골드 · 그린 · 블루 · 블랙",
       "항균": "99.9%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "프리미엄 에어컨 실내기 & 실외기 열교환기",
+    "swatches": [
+      {
+        "label": "금색",
+        "hex": "#C29F53"
+      },
+      {
+        "label": "녹색",
+        "hex": "#1F5C47"
+      },
+      {
+        "label": "청색",
+        "hex": "#1F4E8B"
+      },
+      {
+        "label": "검정",
+        "hex": "#222222"
+      }
+    ]
   },
   {
     "id": "biocoat-3308d",
@@ -347,7 +510,17 @@
       "적용 부위": "에어컨 실외기 마이크로채널 콘덴서(MCC)",
       "타입": "유무기 복합 하이브리드 1-Coat"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "1coat-dipping"
+    ],
+    "application": "에어컨 실외기 마이크로채널 콘덴서(MCC)",
+    "swatches": [
+      {
+        "label": "흰색",
+        "hex": "#FFFFFF"
+      }
+    ]
   },
   {
     "id": "biocoat-1300d",
@@ -361,7 +534,17 @@
       "적용 부위": "에어컨 실내기 마이크로채널 에바포레이터(MCE)",
       "타입": "유무기 복합 하이브리드 1-Coat"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "1coat-dipping"
+    ],
+    "application": "에어컨 실내기 마이크로채널 에바포레이터(MCE)",
+    "swatches": [
+      {
+        "label": "흰색",
+        "hex": "#FFFFFF"
+      }
+    ]
   },
   {
     "id": "biocoat-primer-1080",
@@ -381,7 +564,11 @@
       "건조조건": "240~250℃ (PMT 기준)",
       "Primer- 1080 품질 보증 기간": "제조 후 3개월"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "알루미늄용 내식성 부여약제"
   },
   {
     "id": "biocoat-primer-2080",
@@ -401,7 +588,11 @@
       "건조조건": "240~250℃ (PMT 기준)",
       "Primer- 2080 품질 보증 기간": "제조 후 3개월"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "알루미늄용 내식성 부여약제"
   },
   {
     "id": "biocoat-primer-3733",
@@ -421,7 +612,11 @@
       "건조조건": "240~250℃ (PMT 기준)",
       "Primer- 3733 품질 보증 기간": "제조 후 3개월"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "알루미늄용 내식성 부여약제"
   },
   {
     "id": "biocoat-top-3080",
@@ -441,7 +636,11 @@
       "보관 조건": "직사광선을 피하고, 액체온도가 40℃를 넘지 않게 유지하며, 동절기 동결에 주의하여 밀폐 후 옥내 보관해야 합니다.",
       "품질 보증 기간": "제조 후 3개월"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "알루미늄용 내식성 부여약제 (친수성 부여제)"
   },
   {
     "id": "biocoat-top-3708",
@@ -461,7 +660,11 @@
       "보관 조건": "직사광선을 피하고, 40℃ 이하로 온도를 유지하며, 동절기 동결을 피해 밀폐 옥내 보관해야 합니다.",
       "품질 보증 기간": "제조 후 3개월 이내"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "process": [
+      "2coat-rtr"
+    ],
+    "application": "알루미늄용 내식성 부여약제 (친수성 부여제)"
   },
   {
     "id": "india-ultramarine-pigment",
@@ -482,12 +685,18 @@
       "pH": "Alkaline",
       "Tinting strength": "± 5 %"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "yellow-5000",
     "category": "inorganic",
-    "grade": "Yellow 5000 (Cr Free)",
+    "grade": "Yellow 5000",
     "name": "inorganic 안료 등급: Ti-Ni-Sb",
     "description": "",
     "casNo": "8007-18-9",
@@ -499,49 +708,39 @@
       "Density [g/ml]": "4.3",
       "Bulking Value [ml/g]": "2.1",
       "Oil Abs. [ml/100g]": "13.5",
-      "Ave. Particle Size [㎛]": "1.1"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "yellow-5000-2",
-    "category": "inorganic",
-    "grade": "Yellow 5000",
-    "name": "inorganic 안료 등급: Ti-Ni-Sb",
-    "description": "",
-    "casNo": "8007-18-9",
-    "specs": {
-      "Composition": "Ti-Ni-Sb",
-      "CAS No.": "8007-18-9",
-      "Density [g/ml]": "4.3",
-      "Bulking Value [ml/g]": "2.1",
-      "Oil Abs. [ml/100g]": "13.5",
       "Ave. Particle Size [㎛]": "1.1",
       "Cd (ppm)": "<5",
       "Pb (ppm)": "<100",
       "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "yellow-5000-3",
-    "category": "inorganic",
-    "grade": "Yellow 5000",
-    "name": "inorganic 안료 등급: Ti-Ni-Sb",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Ti-Ni-Sb",
+      "Cr⁺⁶ (ppm)": "<5",
       "TSR measured range [400-2100 nm]": "68%",
       "TSR measured range [800-2100 nm]": "77%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#F7F238"
+      },
+      {
+        "label": "Tint",
+        "hex": "#FFFF99"
+      }
+    ],
+    "formerGrades": [
+      "Yellow 5000 (Cr Free)"
+    ]
   },
   {
     "id": "co-blue-1199",
     "category": "inorganic",
-    "grade": "Co Blue 1199 (Cr Free)",
+    "grade": "Co Blue 1199",
     "name": "inorganic 안료 등급: Co-Zn-Si",
     "description": "",
     "casNo": "68412-74-8",
@@ -553,14 +752,39 @@
       "Density [g/ml]": "4.0",
       "Bulking Value [ml/g]": "2.9",
       "Oil Abs. [ml/100g]": "16.2",
-      "Ave. Particle Size [㎛]": "1.4"
+      "Ave. Particle Size [㎛]": "1.4",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<20",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "32%",
+      "TSR measured range [800-2100 nm]": "45%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#1C296B"
+      },
+      {
+        "label": "Tint",
+        "hex": "#C4C2ED"
+      }
+    ],
+    "formerGrades": [
+      "Co Blue 1199 (Cr Free)"
+    ]
   },
   {
     "id": "co-blue-1024",
     "category": "inorganic",
-    "grade": "Co Blue 1024 (Cr Free)",
+    "grade": "Co Blue 1024",
     "name": "inorganic 안료 등급: Co-Al",
     "description": "",
     "casNo": "1345-16-0",
@@ -572,9 +796,34 @@
       "Density [g/ml]": "4.0",
       "Bulking Value [ml/g]": "4.3",
       "Oil Abs. [ml/100g]": "42.0",
-      "Ave. Particle Size [㎛]": "0.9"
+      "Ave. Particle Size [㎛]": "0.9",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<20",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "35%",
+      "TSR measured range [800-2100 nm]": "47%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#0000FF"
+      },
+      {
+        "label": "Tint",
+        "hex": "#82BFFF"
+      }
+    ],
+    "formerGrades": [
+      "Co Blue 1024 (Cr Free)"
+    ]
   },
   {
     "id": "co-blue-1024sa4",
@@ -593,7 +842,23 @@
       "Oil Abs. [ml/100g]": "39.5",
       "Ave. Particle Size [㎛]": "0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#2100FF"
+      },
+      {
+        "label": "Tint",
+        "hex": "#80BAFF"
+      }
+    ]
   },
   {
     "id": "co-blue-1033",
@@ -612,7 +877,23 @@
       "Oil Abs. [ml/100g]": "28.0",
       "Ave. Particle Size [㎛]": "0.7"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#401FFF"
+      },
+      {
+        "label": "Tint",
+        "hex": "#91C4FF"
+      }
+    ]
   },
   {
     "id": "co-blue-1201",
@@ -629,9 +910,27 @@
       "Density [g/ml]": "4.8",
       "Bulking Value [ml/g]": "3.5",
       "Oil Abs. [ml/100g]": "30.0",
-      "Ave. Particle Size [㎛]": "0.8"
+      "Ave. Particle Size [㎛]": "0.8",
+      "TSR measured range [400-2100 nm]": "34%",
+      "TSR measured range [800-2100 nm]": "47%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#0838D1"
+      },
+      {
+        "label": "Tint",
+        "hex": "#66D4EB"
+      }
+    ]
   },
   {
     "id": "co-blue-1201bm",
@@ -650,7 +949,23 @@
       "Oil Abs. [ml/100g]": "22.5",
       "Ave. Particle Size [㎛]": "0.6"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#0838D1"
+      },
+      {
+        "label": "Tint",
+        "hex": "#57D1E8"
+      }
+    ]
   },
   {
     "id": "cobluegreen-1250",
@@ -667,9 +982,27 @@
       "Density [g/ml]": "4.8",
       "Bulking Value [ml/g]": "2.4",
       "Oil Abs. [ml/100g]": "18.6",
-      "Ave. Particle Size [㎛]": "1.6"
+      "Ave. Particle Size [㎛]": "1.6",
+      "TSR measured range [400-2100 nm]": "30%",
+      "TSR measured range [800-2100 nm]": "45%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "green"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#052B26"
+      },
+      {
+        "label": "Tint",
+        "hex": "#57D6D4"
+      }
+    ]
   },
   {
     "id": "green-2500",
@@ -686,28 +1019,71 @@
       "Density [g/ml]": "5.2",
       "Bulking Value [ml/g]": "2.6",
       "Oil Abs. [ml/100g]": "14.3",
-      "Ave. Particle Size [㎛]": "2.1"
+      "Ave. Particle Size [㎛]": "2.1",
+      "TSR measured range [400-2100 nm]": "32%",
+      "TSR measured range [800-2100 nm]": "51%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "green"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#034524"
+      },
+      {
+        "label": "Tint",
+        "hex": "#75B08F"
+      }
+    ]
   },
   {
     "id": "green-2024",
     "category": "inorganic",
-    "grade": "Green 2024 (Cr Free)",
-    "name": "inorganic 안료 등급: Co-Al-Ni-Ti",
+    "grade": "Green 2024",
+    "name": "inorganic 안료 등급: Co-Zn-Ni-Ti",
     "description": "",
     "casNo": "68186-85-6",
     "specs": {
-      "Composition": "Co-Al-Ni-Ti",
+      "Composition": "Co-Zn-Ni-Ti",
       "CAS No.": "68186-85-6*",
       "CIGN": "Pigment Green 50",
       "CI No": "77377",
       "Density [g/ml]": "5.1",
       "Bulking Value [ml/g]": "2.7",
       "Oil Abs. [ml/100g]": "18.0",
-      "Ave. Particle Size [㎛]": "1.4"
+      "Ave. Particle Size [㎛]": "1.4",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<50",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "22%",
+      "TSR measured range [800-2100 nm]": "34%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "green"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#057A29"
+      },
+      {
+        "label": "Tint",
+        "hex": "#B5FFD1"
+      }
+    ],
+    "formerGrades": [
+      "Green 2024 (Cr Free)"
+    ]
   },
   {
     "id": "yellow-5150",
@@ -726,7 +1102,23 @@
       "Oil Abs. [ml/100g]": "23.4",
       "Ave. Particle Size [㎛]": "0.7"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#E38F08"
+      },
+      {
+        "label": "Tint",
+        "hex": "#E8B569"
+      }
+    ]
   },
   {
     "id": "yellow-5970",
@@ -743,14 +1135,32 @@
       "Density [g/ml]": "4.5",
       "Bulking Value [ml/g]": "2.7",
       "Oil Abs. [ml/100g]": "17.5",
-      "Ave. Particle Size [㎛]": "0.8"
+      "Ave. Particle Size [㎛]": "0.8",
+      "TSR measured range [400-2100 nm]": "61%",
+      "TSR measured range [800-2100 nm]": "83%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#D68008"
+      },
+      {
+        "label": "Tint",
+        "hex": "#E8A352"
+      }
+    ]
   },
   {
     "id": "brown-4128",
     "category": "inorganic",
-    "grade": "Brown 4128 (Cr Free)",
+    "grade": "Brown 4128",
     "name": "inorganic 안료 등급: Ti-Fe-Zn",
     "description": "",
     "casNo": "68187-51-9",
@@ -762,14 +1172,39 @@
       "Density [g/ml]": "5.2",
       "Bulking Value [ml/g]": "2.2",
       "Oil Abs. [ml/100g]": "13.4",
-      "Ave. Particle Size [㎛]": "0.6"
+      "Ave. Particle Size [㎛]": "0.6",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<20",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "50%",
+      "TSR measured range [800-2100 nm]": "64%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#A85C12"
+      },
+      {
+        "label": "Tint",
+        "hex": "#EB9E4A"
+      }
+    ],
+    "formerGrades": [
+      "Brown 4128 (Cr Free)"
+    ]
   },
   {
     "id": "brown-4110",
     "category": "inorganic",
-    "grade": "Brown 4110 (Cr Free)",
+    "grade": "Brown 4110",
     "name": "inorganic 안료 등급: Fe-Zn",
     "description": "",
     "casNo": "68187-51-9",
@@ -781,9 +1216,32 @@
       "Density [g/ml]": "5.2",
       "Bulking Value [ml/g]": "2.5",
       "Oil Abs. [ml/100g]": "22.0",
-      "Ave. Particle Size [㎛]": "0.5"
+      "Ave. Particle Size [㎛]": "0.5",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<20",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#69380D"
+      },
+      {
+        "label": "Tint",
+        "hex": "#C9915C"
+      }
+    ],
+    "formerGrades": [
+      "Brown 4110 (Cr Free)"
+    ]
   },
   {
     "id": "brown-4130",
@@ -800,14 +1258,32 @@
       "Density [g/ml]": "5.2",
       "Bulking Value [ml/g]": "1.9",
       "Oil Abs. [ml/100g]": "17.0",
-      "Ave. Particle Size [㎛]": "0.5"
+      "Ave. Particle Size [㎛]": "0.5",
+      "TSR measured range [400-2100 nm]": "30%",
+      "TSR measured range [800-2100 nm]": "50%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#472614"
+      },
+      {
+        "label": "Tint",
+        "hex": "#B58759"
+      }
+    ]
   },
   {
     "id": "brown-4123",
     "category": "inorganic",
-    "grade": "Brown 4123 (Cr Free)",
+    "grade": "Brown 4123",
     "name": "inorganic 안료 등급: Fe-Zn",
     "description": "",
     "casNo": "68187-51-9",
@@ -819,9 +1295,34 @@
       "Density [g/ml]": "5.3",
       "Bulking Value [ml/g]": "2.4",
       "Oil Abs. [ml/100g]": "23.8",
-      "Ave. Particle Size [㎛]": "1.8"
+      "Ave. Particle Size [㎛]": "1.8",
+      "Cd (ppm)": "<5",
+      "Pb (ppm)": "<20",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "29%",
+      "TSR measured range [800-2100 nm]": "47%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#591F0D"
+      },
+      {
+        "label": "Tint",
+        "hex": "#8A6161"
+      }
+    ],
+    "formerGrades": [
+      "Brown 4123 (Cr Free)"
+    ]
   },
   {
     "id": "black-3702",
@@ -840,7 +1341,23 @@
       "Oil Abs. [ml/100g]": "10.3",
       "Ave. Particle Size [㎛]": "0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#050308"
+      },
+      {
+        "label": "Tint",
+        "hex": "#5C6163"
+      }
+    ]
   },
   {
     "id": "black-3250lm",
@@ -859,7 +1376,23 @@
       "Oil Abs. [ml/100g]": "12.3",
       "Ave. Particle Size [㎛]": "0.7"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#030305"
+      },
+      {
+        "label": "Tint",
+        "hex": "#3D3D42"
+      }
+    ]
   },
   {
     "id": "black-3500",
@@ -878,7 +1411,23 @@
       "Oil Abs. [ml/100g]": "16.7",
       "Ave. Particle Size [㎛]": "2.1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#08030D"
+      },
+      {
+        "label": "Tint",
+        "hex": "#787D7A"
+      }
+    ]
   },
   {
     "id": "black-3835",
@@ -897,7 +1446,23 @@
       "Oil Abs. [ml/100g]": "12.7",
       "Ave. Particle Size [㎛]": "1.1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#050308"
+      },
+      {
+        "label": "Tint",
+        "hex": "#5C6163"
+      }
+    ]
   },
   {
     "id": "black-6350",
@@ -914,14 +1479,32 @@
       "Density [g/ml]": "5.1",
       "Bulking Value [ml/g]": "1.8",
       "Oil Abs. [ml/100g]": "9.0",
-      "Ave. Particle Size [㎛]": "0.5"
+      "Ave. Particle Size [㎛]": "0.5",
+      "TSR measured range [400-2100 nm]": "22%",
+      "TSR measured range [800-2100 nm]": "43%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#120505"
+      },
+      {
+        "label": "Tint",
+        "hex": "#786E6E"
+      }
+    ]
   },
   {
     "id": "black-6301-irrcr-free",
     "category": "inorganic",
-    "grade": "Black 6301 (IRR/Cr Free)",
+    "grade": "Black 6301",
     "name": "inorganic 안료 등급: Mn-Bi",
     "description": "",
     "casNo": "12232-96-1",
@@ -933,14 +1516,40 @@
       "Density [g/ml]": "7.0",
       "Bulking Value [ml/g]": "1.0",
       "Oil Abs. [ml/100g]": "7.0",
-      "Ave. Particle Size [㎛]": "1.4"
+      "Ave. Particle Size [㎛]": "1.4",
+      "Cd (ppm)": "<1",
+      "Pb (ppm)": "<50",
+      "Hg (ppm)": "<1",
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "19%",
+      "TSR measured range [800-2100 nm]": "38%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#000000"
+      },
+      {
+        "label": "Tint",
+        "hex": "#5C6163"
+      }
+    ],
+    "formerGrades": [
+      "Black 6301 (IRR/Cr Free)",
+      "Black 6301 (IRR)"
+    ]
   },
   {
     "id": "black-3300",
     "category": "inorganic",
-    "grade": "Black 3300 (Cr Free)",
+    "grade": "Black 3300",
     "name": "inorganic 안료 등급: Cu-Fe-Mn",
     "description": "",
     "casNo": "68186-94-7",
@@ -952,135 +1561,32 @@
       "Density [g/ml]": "4.7",
       "Bulking Value [ml/g]": "2.7",
       "Oil Abs. [ml/100g]": "16.8",
-      "Ave. Particle Size [㎛]": "0.5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "co-blue-1199-2",
-    "category": "inorganic",
-    "grade": "Co Blue 1199",
-    "name": "inorganic 안료 등급: Co-Zn-Si",
-    "description": "",
-    "casNo": "68412-74-8",
-    "specs": {
-      "Composition": "Co-Zn-Si",
-      "CAS No.": "68412-74-8*",
-      "Density [g/ml]": "4.0",
-      "Bulking Value [ml/g]": "2.9",
-      "Oil Abs. [ml/100g]": "16.2",
-      "Ave. Particle Size [㎛]": "1.4",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<20",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "co-blue-1024-2",
-    "category": "inorganic",
-    "grade": "Co Blue 1024",
-    "name": "inorganic 안료 등급: Co-Al",
-    "description": "",
-    "casNo": "1345-16-0",
-    "specs": {
-      "Composition": "Co-Al",
-      "CAS No.": "1345-16-0",
-      "Density [g/ml]": "4.0",
-      "Bulking Value [ml/g]": "4.3",
-      "Oil Abs. [ml/100g]": "42.0",
-      "Ave. Particle Size [㎛]": "0.9",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<20",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "green-2024-2",
-    "category": "inorganic",
-    "grade": "Green 2024",
-    "name": "inorganic 안료 등급: Co-Zn-Ni-Ti",
-    "description": "",
-    "casNo": "68186-85-6",
-    "specs": {
-      "Composition": "Co-Zn-Ni-Ti",
-      "CAS No.": "68186-85-6*",
-      "Density [g/ml]": "5.1",
-      "Bulking Value [ml/g]": "2.7",
-      "Oil Abs. [ml/100g]": "18.0",
-      "Ave. Particle Size [㎛]": "1.4",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<50",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4128-2",
-    "category": "inorganic",
-    "grade": "Brown 4128",
-    "name": "inorganic 안료 등급: Ti-Fe-Zn",
-    "description": "",
-    "casNo": "68187-51-9",
-    "specs": {
-      "Composition": "Ti-Fe-Zn",
-      "CAS No.": "68187-51-9*",
-      "Density [g/ml]": "5.2",
-      "Bulking Value [ml/g]": "2.2",
-      "Oil Abs. [ml/100g]": "13.4",
-      "Ave. Particle Size [㎛]": "0.6",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<20",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4110-2",
-    "category": "inorganic",
-    "grade": "Brown 4110",
-    "name": "inorganic 안료 등급: Fe-Zn",
-    "description": "",
-    "casNo": "68187-51-9",
-    "specs": {
-      "Composition": "Fe-Zn",
-      "CAS No.": "68187-51-9*",
-      "Density [g/ml]": "5.2",
-      "Bulking Value [ml/g]": "2.5",
-      "Oil Abs. [ml/100g]": "22.0",
       "Ave. Particle Size [㎛]": "0.5",
       "Cd (ppm)": "<5",
-      "Pb (ppm)": "<20",
+      "Pb (ppm)": "<100",
       "Hg (ppm)": "<1",
       "Cr⁺⁶ (ppm)": "<5"
     },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4123-2",
-    "category": "inorganic",
-    "grade": "Brown 4123",
-    "name": "inorganic 안료 등급: Fe-Zn",
-    "description": "",
-    "casNo": "68187-51-9",
-    "specs": {
-      "Composition": "Fe-Zn",
-      "CAS No.": "68187-51-9*",
-      "Density [g/ml]": "5.3",
-      "Bulking Value [ml/g]": "2.4",
-      "Oil Abs. [ml/100g]": "23.8",
-      "Ave. Particle Size [㎛]": "1.8",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<20",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#0A0D0D"
+      },
+      {
+        "label": "Tint",
+        "hex": "#696969"
+      }
+    ],
+    "formerGrades": [
+      "Black 3300 (Cr Free)"
+    ]
   },
   {
     "id": "violet-7000",
@@ -1099,35 +1605,32 @@
       "Cd (ppm)": "\\-",
       "Pb (ppm)": "\\-",
       "Hg (ppm)": "\\-",
-      "Cr⁺⁶ (ppm)": "\\- (Under consideration)"
+      "Cr⁺⁶ (ppm)": "\\- (Under consideration)",
+      "TSR measured range [400-2100 nm]": "43%",
+      "TSR measured range [800-2100 nm]": "72%"
     },
-    "recordType": "product"
-  },
-  {
-    "id": "black-6301-irr",
-    "category": "inorganic",
-    "grade": "Black 6301 (IRR)",
-    "name": "inorganic 안료 등급: Mn-Bi",
-    "description": "",
-    "casNo": "12232-96-1",
-    "specs": {
-      "Composition": "Mn-Bi",
-      "CAS No.": "12232-96-1",
-      "Density [g/ml]": "7.0",
-      "Bulking Value [ml/g]": "1.0",
-      "Oil Abs. [ml/100g]": "7.0",
-      "Ave. Particle Size [㎛]": "1.4",
-      "Cd (ppm)": "<1",
-      "Pb (ppm)": "<50",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#410087"
+      },
+      {
+        "label": "Tint",
+        "hex": "#E3DFFF"
+      }
+    ]
   },
   {
     "id": "black-6302-irr",
     "category": "inorganic",
-    "grade": "Black 6302 (IRR)",
+    "grade": "Black 6302",
     "name": "inorganic 안료 등급: Mn-Sr",
     "description": "",
     "casNo": "12163-45-0",
@@ -1141,14 +1644,35 @@
       "Cd (ppm)": "\\-",
       "Pb (ppm)": "\\-",
       "Hg (ppm)": "\\-",
-      "Cr⁺⁶ (ppm)": "\\- (Under consideration)"
+      "Cr⁺⁶ (ppm)": "\\- (Under consideration)",
+      "TSR measured range [400-2100 nm]": "32%",
+      "TSR measured range [800-2100 nm]": "62%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#0F0707"
+      },
+      {
+        "label": "Tint",
+        "hex": "#8D8D8D"
+      }
+    ],
+    "formerGrades": [
+      "Black 6302 (IRR)"
+    ]
   },
   {
     "id": "black-6303-irr",
     "category": "inorganic",
-    "grade": "Black 6303 (IRR)",
+    "grade": "Black 6303",
     "name": "inorganic 안료 등급: Mn-Y",
     "description": "",
     "casNo": "12032-75-6",
@@ -1162,9 +1686,30 @@
       "Cd (ppm)": "<1",
       "Pb (ppm)": "<20",
       "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
+      "Cr⁺⁶ (ppm)": "<5",
+      "TSR measured range [400-2100 nm]": "22%",
+      "TSR measured range [800-2100 nm]": "45%"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#00000C"
+      },
+      {
+        "label": "Tint",
+        "hex": "#6A8481"
+      }
+    ],
+    "formerGrades": [
+      "Black 6303 (IRR)"
+    ]
   },
   {
     "id": "black-3331",
@@ -1185,238 +1730,23 @@
       "Hg (ppm)": "\\-",
       "Cr⁺⁶ (ppm)": "\\- (Under consideration)"
     },
-    "recordType": "product"
-  },
-  {
-    "id": "black-3300-2",
-    "category": "inorganic",
-    "grade": "Black 3300",
-    "name": "inorganic 안료 등급: Cu-Fe-Mn",
-    "description": "",
-    "casNo": "68186-94-7",
-    "specs": {
-      "Composition": "Cu-Fe-Mn",
-      "CAS No.": "68186-94-7*",
-      "Density [g/ml]": "4.7",
-      "Bulking Value [ml/g]": "2.7",
-      "Oil Abs. [ml/100g]": "16.8",
-      "Ave. Particle Size [㎛]": "0.5",
-      "Cd (ppm)": "<5",
-      "Pb (ppm)": "<100",
-      "Hg (ppm)": "<1",
-      "Cr⁺⁶ (ppm)": "<5"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "black-6350-2",
-    "category": "inorganic",
-    "grade": "Black 6350",
-    "name": "inorganic 안료 등급: Fe-Cr",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Fe-Cr",
-      "TSR measured range [400-2100 nm]": "22%",
-      "TSR measured range [800-2100 nm]": "43%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "black-6301",
-    "category": "inorganic",
-    "grade": "Black 6301",
-    "name": "inorganic 안료 등급: Mn-Bi",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Mn-Bi",
-      "TSR measured range [400-2100 nm]": "19%",
-      "TSR measured range [800-2100 nm]": "38%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "black-6302",
-    "category": "inorganic",
-    "grade": "Black 6302",
-    "name": "inorganic 안료 등급: Mn-Sr",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Mn-Sr",
-      "TSR measured range [400-2100 nm]": "32%",
-      "TSR measured range [800-2100 nm]": "62%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "black-6303",
-    "category": "inorganic",
-    "grade": "Black 6303",
-    "name": "inorganic 안료 등급: Mn-Y",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Mn-Y",
-      "TSR measured range [400-2100 nm]": "22%",
-      "TSR measured range [800-2100 nm]": "45%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "co-blue-1199-3",
-    "category": "inorganic",
-    "grade": "Co Blue 1199",
-    "name": "inorganic 안료 등급: Co-Zn-Si",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Zn-Si",
-      "TSR measured range [400-2100 nm]": "32%",
-      "TSR measured range [800-2100 nm]": "45%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "co-blue-1024-3",
-    "category": "inorganic",
-    "grade": "Co Blue 1024",
-    "name": "inorganic 안료 등급: Co-Al",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Al",
-      "TSR measured range [400-2100 nm]": "35%",
-      "TSR measured range [800-2100 nm]": "47%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "co-blue-1201-2",
-    "category": "inorganic",
-    "grade": "Co Blue 1201",
-    "name": "inorganic 안료 등급: Co-Al-Cr",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Al-Cr",
-      "TSR measured range [400-2100 nm]": "34%",
-      "TSR measured range [800-2100 nm]": "47%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "cobluegreen-1250-2",
-    "category": "inorganic",
-    "grade": "CoBlueGreen 1250",
-    "name": "inorganic 안료 등급: Co-Cr-Zn-Al-Ti",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Cr-Zn-Al-Ti",
-      "TSR measured range [400-2100 nm]": "30%",
-      "TSR measured range [800-2100 nm]": "45%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "green-2500-2",
-    "category": "inorganic",
-    "grade": "Green 2500",
-    "name": "inorganic 안료 등급: Co-Cr-Zn-Ti",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Cr-Zn-Ti",
-      "TSR measured range [400-2100 nm]": "32%",
-      "TSR measured range [800-2100 nm]": "51%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "green-2024-3",
-    "category": "inorganic",
-    "grade": "Green 2024",
-    "name": "inorganic 안료 등급: Co-Zn-Ni-Ti",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Co-Zn-Ni-Ti",
-      "TSR measured range [400-2100 nm]": "22%",
-      "TSR measured range [800-2100 nm]": "34%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "yellow-5970-2",
-    "category": "inorganic",
-    "grade": "Yellow 5970",
-    "name": "inorganic 안료 등급: Ti-Cr-Sb",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Ti-Cr-Sb",
-      "TSR measured range [400-2100 nm]": "61%",
-      "TSR measured range [800-2100 nm]": "83%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4128-3",
-    "category": "inorganic",
-    "grade": "Brown 4128",
-    "name": "inorganic 안료 등급: Ti-Fe-Zn",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Ti-Fe-Zn",
-      "TSR measured range [400-2100 nm]": "50%",
-      "TSR measured range [800-2100 nm]": "64%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4130-2",
-    "category": "inorganic",
-    "grade": "Brown 4130",
-    "name": "inorganic 안료 등급: Fe-Zn-Cr",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Fe-Zn-Cr",
-      "TSR measured range [400-2100 nm]": "30%",
-      "TSR measured range [800-2100 nm]": "50%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "brown-4123-3",
-    "category": "inorganic",
-    "grade": "Brown 4123",
-    "name": "inorganic 안료 등급: Fe-Zn",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "Fe-Zn",
-      "TSR measured range [400-2100 nm]": "29%",
-      "TSR measured range [800-2100 nm]": "47%"
-    },
-    "recordType": "product"
-  },
-  {
-    "id": "violet-7000-2",
-    "category": "inorganic",
-    "grade": "Violet 7000",
-    "name": "inorganic 안료 등급: P-Ba-Sr",
-    "description": "",
-    "casNo": null,
-    "specs": {
-      "Composition": "P-Ba-Sr",
-      "TSR measured range [400-2100 nm]": "43%",
-      "TSR measured range [800-2100 nm]": "72%"
-    },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "complex-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Masstone",
+        "hex": "#000000"
+      },
+      {
+        "label": "Tint",
+        "hex": "#4B4B4B"
+      }
+    ]
   },
   {
     "id": "bp-10",
@@ -1433,7 +1763,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "cp-18",
@@ -1450,7 +1786,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-20",
@@ -1467,7 +1809,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "dp-25",
@@ -1484,7 +1832,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-37",
@@ -1501,7 +1855,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-38",
@@ -1518,7 +1878,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.0"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-40",
@@ -1535,7 +1901,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "fp-40",
@@ -1552,7 +1924,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "gp-58",
@@ -1569,7 +1947,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-62",
@@ -1586,7 +1970,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "fp-64",
@@ -1603,7 +1993,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "dp-70",
@@ -1620,7 +2016,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "fp-70",
@@ -1637,7 +2039,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ap-74",
@@ -1654,7 +2062,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ep-78",
@@ -1671,7 +2085,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "cp-84",
@@ -1688,7 +2108,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "bp-91",
@@ -1705,7 +2131,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-e-25",
@@ -1722,7 +2154,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-e-28",
@@ -1739,7 +2177,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-e-37",
@@ -1756,7 +2200,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-g-58",
@@ -1773,7 +2223,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-e-62",
@@ -1790,7 +2246,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-h-55",
@@ -1807,7 +2269,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-f-70",
@@ -1824,7 +2292,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-c-84",
@@ -1841,7 +2315,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-fg-75",
@@ -1858,7 +2338,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-h-53",
@@ -1875,7 +2361,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubiflow",
@@ -1892,7 +2384,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "MOISTURE(%)": "<0.05"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "rb-30",
@@ -1909,7 +2407,13 @@
       "FREE SULPHUR(%)": "<0.05",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "ra-30",
@@ -1926,7 +2430,13 @@
       "FREE SULPHUR(%)": "<0.05",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "rc-45",
@@ -1943,7 +2453,13 @@
       "FREE SULPHUR(%)": "<0.05",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "et-62",
@@ -1960,7 +2476,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "gt-58",
@@ -1977,7 +2499,13 @@
       "FREE SULPHUR(%)": "<0.02",
       "MOISTURE(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "v-2",
@@ -1993,7 +2521,13 @@
       "FREE SULPHUR(%)": "<0.10",
       "HUM.(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "v-5",
@@ -2009,7 +2543,13 @@
       "FREE SULPHUR(%)": "<0.10",
       "HUM.(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "v-8",
@@ -2025,7 +2565,13 @@
       "FREE SULPHUR(%)": "<0.10",
       "HUM.(%)": "<1.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-v-5",
@@ -2041,7 +2587,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "HUM.(%)": "<0.60"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-v-8",
@@ -2057,7 +2609,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "HUM.(%)": "<0.60"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-v-10",
@@ -2073,7 +2631,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "HUM.(%)": "<0.60"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "nubix-v-60",
@@ -2089,7 +2653,13 @@
       "FREE SULPHUR(%)": "<0.01",
       "HUM.(%)": "<0.60"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "ultramarine"
+    ]
   },
   {
     "id": "hycb-1030",
@@ -2109,7 +2679,27 @@
       "Heat resistance": "220",
       "Light fastness": "18"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FFCD52"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#F1E065"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#F3F19C"
+      }
+    ]
   },
   {
     "id": "hycb-0530",
@@ -2129,7 +2719,27 @@
       "Heat resistance": "200",
       "Light fastness": "24"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FFA145"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#FFB24A"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#FCCB82"
+      }
+    ]
   },
   {
     "id": "hycb-0032",
@@ -2149,7 +2759,27 @@
       "Heat resistance": "180",
       "Light fastness": "24"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FA6130"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#FE7D3B"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#F9B180"
+      }
+    ]
   },
   {
     "id": "hyb-0560",
@@ -2169,7 +2799,27 @@
       "Heat resistance": ">280",
       "Light fastness": ">120"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FEA943"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#FEC16D"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#F3EAA0"
+      }
+    ]
   },
   {
     "id": "hyb-0054",
@@ -2189,7 +2839,27 @@
       "Heat resistance": ">280",
       "Light fastness": ">120"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FC4D1F"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#F58862"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#FCBB92"
+      }
+    ]
   },
   {
     "id": "hyb-6410",
@@ -2209,7 +2879,27 @@
       "Heat resistance": "250",
       "Light fastness": ">120"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#EBDA74"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#ECEBA3"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#F3FBD8"
+      }
+    ]
   },
   {
     "id": "hob-3730",
@@ -2229,7 +2919,27 @@
       "Heat resistance": ">280",
       "Light fastness": ">120"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "hybrid"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#FF000E"
+      },
+      {
+        "label": "Tint 1/1",
+        "hex": "#F8505A"
+      },
+      {
+        "label": "Tint 1/9",
+        "hex": "#F6939E"
+      }
+    ]
   },
   {
     "id": "red-1100",
@@ -2246,7 +2956,23 @@
       "Oil absorption (Max. %)": "25",
       "Predominant particle (㎛)": "0.1-0.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#AF1605"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#EB8F95"
+      }
+    ]
   },
   {
     "id": "red-1300",
@@ -2263,7 +2989,23 @@
       "Oil absorption (Max. %)": "25",
       "Predominant particle (㎛)": "0.1-0.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#A20000"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#FF7575"
+      }
+    ]
   },
   {
     "id": "yellow-3130",
@@ -2280,7 +3022,23 @@
       "Oil absorption (Max. %)": "40",
       "Predominant particle (㎛)": "0.1*0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#B47708"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#FFCA65"
+      }
+    ]
   },
   {
     "id": "black-7230",
@@ -2297,7 +3055,23 @@
       "Oil absorption (Max. %)": "25",
       "Predominant particle (㎛)": "0.2"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#000000"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#90A2A4"
+      }
+    ]
   },
   {
     "id": "light-brown",
@@ -2314,7 +3088,23 @@
       "Oil absorption (Max. %)": "40",
       "Predominant particle (㎛)": "0.1-0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#AA6B04"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#FFD067"
+      }
+    ]
   },
   {
     "id": "mid-brown",
@@ -2331,7 +3121,23 @@
       "Oil absorption (Max. %)": "35",
       "Predominant particle (㎛)": "0.1-0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#503801"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#B89A86"
+      }
+    ]
   },
   {
     "id": "dark-brown",
@@ -2348,7 +3154,23 @@
       "Oil absorption (Max. %)": "30",
       "Predominant particle (㎛)": "0.1-0.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#660000"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#996666"
+      }
+    ]
   },
   {
     "id": "toda-china-100cr",
@@ -2370,7 +3192,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.09"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#A20304"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C05A63"
+      }
+    ]
   },
   {
     "id": "toda-china-120cr",
@@ -2392,7 +3230,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.10"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#940008"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BB5E68"
+      }
+    ]
   },
   {
     "id": "toda-china-130cr",
@@ -2414,7 +3268,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#8F000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BA6373"
+      }
+    ]
   },
   {
     "id": "toda-china-140cr",
@@ -2436,7 +3306,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#82000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BC7386"
+      }
+    ]
   },
   {
     "id": "toda-china-160cr",
@@ -2458,7 +3344,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.25"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#740109"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#B87E91"
+      }
+    ]
   },
   {
     "id": "toda-china-180cr",
@@ -2480,7 +3382,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.32"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#5E030C"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#B690A5"
+      }
+    ]
   },
   {
     "id": "toda-china-505r",
@@ -2502,7 +3420,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#74040B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C57983"
+      }
+    ]
   },
   {
     "id": "toda-china-y-50",
@@ -2524,7 +3458,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#B96631"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#E8AB8F"
+      }
+    ]
   },
   {
     "id": "toda-china-cb-502",
@@ -2546,7 +3496,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.23"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#000000"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#737186"
+      }
+    ]
   },
   {
     "id": "toda-china-100-eds",
@@ -2568,7 +3534,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.10"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#9A0106"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#CF727D"
+      }
+    ]
   },
   {
     "id": "toda-china-120-eds",
@@ -2590,7 +3572,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.12"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#93000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#CC7887"
+      }
+    ]
   },
   {
     "id": "toda-china-130-eds",
@@ -2612,7 +3610,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#8F000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C87C89"
+      }
+    ]
   },
   {
     "id": "toda-china-140-eds",
@@ -2634,7 +3648,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.21"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#87000C"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C38495"
+      }
+    ]
   },
   {
     "id": "toda-china-160-eds",
@@ -2656,7 +3686,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#7B000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BF889B"
+      }
+    ]
   },
   {
     "id": "toda-china-180-eds",
@@ -2678,7 +3724,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.55"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#6B020B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BE94A6"
+      }
+    ]
   },
   {
     "id": "toda-china-tsy-1",
@@ -2700,7 +3762,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#C1683A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F8C6A6"
+      }
+    ]
   },
   {
     "id": "toda-china-tsy-2",
@@ -2722,7 +3800,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#BE683A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F9C4A5"
+      }
+    ]
   },
   {
     "id": "toda-china-tsy-1h",
@@ -2744,7 +3838,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#BE673A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F7C2A3"
+      }
+    ]
   },
   {
     "id": "toda-china-tsy-2h",
@@ -2766,7 +3876,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#BA673D"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F5C1A2"
+      }
+    ]
   },
   {
     "id": "toda-china-tantop-100",
@@ -2788,7 +3914,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#B24C2F"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F6B7A6"
+      }
+    ]
   },
   {
     "id": "toda-china-cb-740",
@@ -2810,7 +3952,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#010101"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#676374"
+      }
+    ]
   },
   {
     "id": "toda-japan-100ed",
@@ -2833,7 +3991,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.10"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#960009"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#CC727C"
+      }
+    ]
   },
   {
     "id": "toda-japan-120ed",
@@ -2856,7 +4030,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#92000B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C47683"
+      }
+    ]
   },
   {
     "id": "toda-japan-130ed",
@@ -2879,7 +4069,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#92000B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C57B89"
+      }
+    ]
   },
   {
     "id": "toda-japan-140ed",
@@ -2902,7 +4108,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#89000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C28595"
+      }
+    ]
   },
   {
     "id": "toda-japan-160ed",
@@ -2925,7 +4147,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#7C0008"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C28A9C"
+      }
+    ]
   },
   {
     "id": "toda-japan-180ed",
@@ -2948,7 +4186,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.55"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#6B0105"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C298AA"
+      }
+    ]
   },
   {
     "id": "toda-japan-190ed",
@@ -2971,7 +4225,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.68"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#5A0105"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BC9BAC"
+      }
+    ]
   },
   {
     "id": "toda-japan-100rs",
@@ -2994,7 +4264,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.10"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#8A0109"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C86C77"
+      }
+    ]
   },
   {
     "id": "toda-japan-120rs",
@@ -3017,7 +4303,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#8A000B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#C36E7D"
+      }
+    ]
   },
   {
     "id": "toda-japan-130rs",
@@ -3040,7 +4342,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#7D0009"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BD788A"
+      }
+    ]
   },
   {
     "id": "toda-japan-505r",
@@ -3063,7 +4381,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#6F0107"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BD7580"
+      }
+    ]
   },
   {
     "id": "toda-japan-580r",
@@ -3086,7 +4420,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.18"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#700107"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#BD7A8B"
+      }
+    ]
   },
   {
     "id": "toda-japan-130pp",
@@ -3109,7 +4459,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#92000A"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#CB7F8C"
+      }
+    ]
   },
   {
     "id": "toda-japan-130ap",
@@ -3132,7 +4498,23 @@
       "Specific Gravity (g/ml)": "5.2",
       "Particle size (㎛)": "0.16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#92000B"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#CA7E8B"
+      }
+    ]
   },
   {
     "id": "toda-japan-tsy-1",
@@ -3155,7 +4537,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#C66A3C"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F8C7A7"
+      }
+    ]
   },
   {
     "id": "toda-japan-tsy-2",
@@ -3178,7 +4576,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#C76A3C"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F8C7A7"
+      }
+    ]
   },
   {
     "id": "toda-japan-tsy-1h",
@@ -3201,7 +4615,23 @@
       "Specific Gravity (g/ml)": "4.1",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#CB6B3D"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#F8C7A7"
+      }
+    ]
   },
   {
     "id": "toda-japan-tan-10s",
@@ -3224,7 +4654,23 @@
       "Specific Gravity (g/ml)": "5.1",
       "Particle size (㎛)": "0.13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#BD5130"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#FABDAB"
+      }
+    ]
   },
   {
     "id": "toda-japan-tan-20s",
@@ -3247,7 +4693,23 @@
       "Specific Gravity (g/ml)": "4.4",
       "Particle size (㎛)": "-"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#AD3614"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#EFB8B4"
+      }
+    ]
   },
   {
     "id": "toda-japan-kn-320",
@@ -3270,7 +4732,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#000001"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#979CB0"
+      }
+    ]
   },
   {
     "id": "toda-japan-kn-340",
@@ -3293,7 +4771,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.23"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#000000"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#9096AA"
+      }
+    ]
   },
   {
     "id": "toda-japan-kn-370",
@@ -3316,7 +4810,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#000000"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#87859A"
+      }
+    ]
   },
   {
     "id": "toda-japan-hr-390h",
@@ -3339,7 +4849,23 @@
       "Specific Gravity (g/ml)": "5.0",
       "Particle size (㎛)": "0.18"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "iron-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full shade",
+        "hex": "#000000"
+      },
+      {
+        "label": "TiO2 Reduction 1:3",
+        "hex": "#86889D"
+      }
+    ]
   },
   {
     "id": "chrome-oxide-nd-812-japan",
@@ -3358,7 +4884,23 @@
       "Density": "5.2g/cm³",
       "Average particle size": "Max. 1.0 ㎛"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "chrome-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#2E6622"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#AAD6B0"
+      }
+    ]
   },
   {
     "id": "chrome-oxide-green-hc-china",
@@ -3377,7 +4919,23 @@
       "Density": "5.2g/cm³",
       "Average particle size": "Max. 1.0 ㎛"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "chrome-oxide"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#2E6622"
+      },
+      {
+        "label": "Reduction 1:5",
+        "hex": "#AAD6B0"
+      }
+    ]
   },
   {
     "id": "fast-yellow-g",
@@ -3389,7 +4947,13 @@
       "품명": "Fast Yellow G",
       "계통/규격": "P.Y.1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "red-r",
@@ -3401,7 +4965,13 @@
       "품명": "Red R",
       "계통/규격": "P.R.49:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-yellow-10g",
@@ -3413,7 +4983,13 @@
       "품명": "Fast Yellow 10G",
       "계통/규격": "P.Y.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "red-rb",
@@ -3425,7 +5001,13 @@
       "품명": "Red RB",
       "계통/규격": "P.R.49:2"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "benzidine-yellow-g",
@@ -3437,7 +5019,13 @@
       "품명": "Benzidine Yellow G",
       "계통/규격": "P.Y.12"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "red-toner-c",
@@ -3449,7 +5037,13 @@
       "품명": "Red Toner C",
       "계통/규격": "P.R.53:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "benzidine-yellow-gx",
@@ -3461,7 +5055,13 @@
       "품명": "Benzidine Yellow GX",
       "계통/규격": "P.Y.12"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "rubine-4b",
@@ -3473,7 +5073,13 @@
       "품명": "Rubine 4B",
       "계통/규격": "P.R.57:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-yellow-gr",
@@ -3485,7 +5091,13 @@
       "품명": "Fast Yellow GR",
       "계통/규격": "P.Y.13"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "rubine-bk-w",
@@ -3497,7 +5109,13 @@
       "품명": "Rubine BK-W",
       "계통/규격": "P.R.57:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-yellow-2gs",
@@ -3509,7 +5127,13 @@
       "품명": "Fast Yellow 2GS",
       "계통/규격": "P.Y.14"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "rubine-a6b",
@@ -3521,7 +5145,13 @@
       "품명": "Rubine A6B",
       "계통/규격": "P.R.57:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-yellow-rn",
@@ -3533,7 +5163,13 @@
       "품명": "Fast Yellow RN",
       "계통/규격": "P.Y.65"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "rubine-8b",
@@ -3545,7 +5181,13 @@
       "품명": "Rubine 8B",
       "계통/규격": "P.R.57:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-yellow-5gx",
@@ -3557,7 +5199,13 @@
       "품명": "Fast Yellow 5GX",
       "계통/규격": "P.Y.74"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-bordeaux-2r",
@@ -3569,7 +5217,13 @@
       "품명": "Fast Bordeaux 2R",
       "계통/규격": "P.R.63:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "yellow-hr",
@@ -3581,7 +5235,13 @@
       "품명": "Yellow HR",
       "계통/규격": "P.Y.83"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-fgr",
@@ -3593,7 +5253,13 @@
       "품명": "Fast Red FGR",
       "계통/규격": "P.R.112"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "plastic-yellow-agr",
@@ -3605,7 +5271,13 @@
       "품명": "Plastic Yellow AGR",
       "계통/규격": "P.Y.147"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-pink-e",
@@ -3617,7 +5289,13 @@
       "품명": "Fast Pink E",
       "계통/규격": "P.R.122"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "yellow-orange-rn",
@@ -3629,7 +5307,13 @@
       "품명": "Yellow Orange RN",
       "계통/규격": "P.O.5"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-br",
@@ -3641,7 +5325,13 @@
       "품명": "Fast Red BR",
       "계통/규격": "P.R.144"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-orange-ty",
@@ -3653,7 +5343,13 @@
       "품명": "Fast Orange TY",
       "계통/규격": "P.O.13"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-fbb",
@@ -3665,7 +5361,13 @@
       "품명": "Fast Red FBB",
       "계통/규격": "P.R.146"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-orange-hl",
@@ -3677,7 +5379,13 @@
       "품명": "Fast Orange HL",
       "계통/규격": "P.O.36"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "novoperm-red-f3rk",
@@ -3689,7 +5397,13 @@
       "품명": "Novoperm Red F3RK",
       "계통/규격": "P.R.170"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-orange-rl",
@@ -3701,7 +5415,13 @@
       "품명": "Fast Orange RL",
       "계통/규격": "P.O.43"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "novoperm-red-f5rk",
@@ -3713,7 +5433,13 @@
       "품명": "Novoperm Red F5RK",
       "계통/규격": "P.R.170"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-f2r",
@@ -3725,7 +5451,13 @@
       "품명": "Fast Red F2R",
       "계통/규격": "P.R.2"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-carmine-hfm",
@@ -3737,7 +5469,13 @@
       "품명": "Fast Carmine HFM",
       "계통/규격": "P.R.171"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-rn",
@@ -3749,7 +5487,13 @@
       "품명": "Fast Red RN",
       "계통/규격": "P.R.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-carmine-hf3c",
@@ -3761,7 +5505,13 @@
       "품명": "Fast Carmine HF3C",
       "계통/규격": "P.R.176"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-carmine-fb",
@@ -3773,7 +5523,13 @@
       "품명": "Fast Carmine FB",
       "계통/규격": "P.R.5"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "permanent-red-a3b",
@@ -3785,7 +5541,13 @@
       "품명": "Permanent Red A3B",
       "계통/규격": "P.R.177"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-f4r",
@@ -3797,7 +5559,13 @@
       "품명": "Fast Red F4R",
       "계통/규격": "P.R.8"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-carmine-f6b",
@@ -3809,7 +5577,13 @@
       "품명": "Fast Carmine F6B",
       "계통/규격": "P.R.184"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "permanent-bordeaux-f2r",
@@ -3821,7 +5595,13 @@
       "품명": "Permanent Bordeaux F2R",
       "계통/규격": "P.R.12"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-blue-bx",
@@ -3833,7 +5613,13 @@
       "품명": "Fast Blue BX",
       "계통/규격": "P.B.15"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "bronze-red",
@@ -3845,7 +5631,13 @@
       "품명": "Bronze Red",
       "계통/규격": "P.R.21"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-blue-b",
@@ -3857,7 +5649,13 @@
       "품명": "Fast Blue B",
       "계통/규격": "P.B.15"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-2r",
@@ -3869,7 +5667,13 @@
       "품명": "Fast Red 2R",
       "계통/규격": "P.R.21"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-blue-bs",
@@ -3881,7 +5685,13 @@
       "품명": "Fast Blue BS",
       "계통/규격": "P.B.15:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-n",
@@ -3893,7 +5703,13 @@
       "품명": "Fast Red N",
       "계통/규격": "P.R.22"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-blue-bgs",
@@ -3905,7 +5721,13 @@
       "품명": "Fast Blue BGS",
       "계통/규격": "P.B.15:3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-rose",
@@ -3917,7 +5739,13 @@
       "품명": "Fast Rose",
       "계통/규격": "P.R.23"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-green-g",
@@ -3929,7 +5757,13 @@
       "품명": "Fast Green G",
       "계통/규격": "P.G.7"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "green"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "rubber-bordeaux-bf",
@@ -3941,7 +5775,13 @@
       "품명": "Rubber Bordeaux BF",
       "계통/규격": "P.R.31"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-rose-lake",
@@ -3953,7 +5793,13 @@
       "품명": "Fast Rose Lake",
       "계통/규격": "P.V.1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-bbn",
@@ -3965,7 +5811,13 @@
       "품명": "Fast Red BBN",
       "계통/규격": "P.R.48:1"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-violet-toner-r",
@@ -3977,7 +5829,13 @@
       "품명": "Fast Violet Toner R",
       "계통/규격": "P.V.3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "brilliant-red-bbc",
@@ -3989,7 +5847,13 @@
       "품명": "Brilliant Red BBC",
       "계통/규격": "P.R.48:2"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "quindao-violet",
@@ -4001,7 +5865,13 @@
       "품명": "Quindao Violet",
       "계통/규격": "P.V.19"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-bbs",
@@ -4013,7 +5883,13 @@
       "품명": "Fast Red BBS",
       "계통/규격": "P.R.48:3"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "permanent-violet-rl",
@@ -4025,7 +5901,13 @@
       "품명": "Permanent Violet RL",
       "계통/규격": "P.V.23"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "fast-red-bbm",
@@ -4037,7 +5919,13 @@
       "품명": "Fast Red BBM",
       "계통/규격": "P.R.48:4"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "red"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "permanent-violet-bl",
@@ -4049,7 +5937,13 @@
       "품명": "Permanent Violet BL",
       "계통/규격": "P.V.23"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "china"
+    ]
   },
   {
     "id": "india-organic-fast-yellow-g-pigment-yellow-1",
@@ -4062,7 +5956,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#FBFE6B"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F8D078"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-10g-pigment-yellow-3",
@@ -4075,7 +5985,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#FFA023"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F8D078"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-op-pigment-yellow-12",
@@ -4088,7 +6014,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 12"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#F37322"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFD877"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-tr-pigment-yellow-12",
@@ -4101,7 +6043,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 12"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#EB7529"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFD877"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-grx-pigment-yellow-13",
@@ -4114,7 +6072,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DF7150"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFD877"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-grt-pigment-yellow-14",
@@ -4127,7 +6101,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#D4611E"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFD877"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-gg-pigment-yellow-17",
@@ -4140,7 +6130,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DE6828"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFD877"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-brill-yellow-5gsc-pigment-yellow-74",
@@ -4153,7 +6159,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 74"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#EA732F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FFB820"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-yellow-sr-pigment-yellow-83",
@@ -4166,7 +6188,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Yellow 83"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DB422C"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FEA942"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-orange-5sc-pigment-orange-5",
@@ -4179,7 +6217,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Orange 5"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#D42F39"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#C52F34"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-orange-sc-pigment-orange-13",
@@ -4192,7 +6246,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Orange 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#D42B46"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#CA3939"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-orange-16-pigment-orange-16",
@@ -4205,7 +6275,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Orange 16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#B01104"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F33014"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-orange-gr-pigment-orange-34",
@@ -4218,7 +6304,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Orange 34"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#940E03"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F33014"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-f2r-pigment-red-2",
@@ -4231,7 +6333,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 2"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DB1502"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#D71C0D"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-sc-pigment-red-3",
@@ -4244,7 +6362,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#BE0F01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#D71C0D"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-signal-red-sc-pigment-red-4",
@@ -4257,7 +6391,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 4"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#AD0E01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#D71C0D"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-5-pigment-red-5",
@@ -4270,7 +6420,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 5"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#960D01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#BC037B"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-f4r-pigment-red-8",
@@ -4283,7 +6449,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 8"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#C51001"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#C51001"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-9-pigment-red-9",
@@ -4296,7 +6478,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 9"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#960D01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#C9033F"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-bordeaux-pigment-red-12",
@@ -4309,7 +6507,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 12"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#5F0122"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#391748"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-23-pigment-red-23",
@@ -4322,7 +6536,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 23"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-sbsp-pigment-red-48-1",
@@ -4335,7 +6565,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 48:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#880259"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-toner-2b-pigment-red-48-2",
@@ -4348,7 +6594,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 48:2"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-48-3-pigment-red-48-3",
@@ -4361,7 +6623,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 48:3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#820255"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-48-4-pigment-red-48-4",
@@ -4374,7 +6652,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 48:4"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-sc-pigment-red-49-1",
@@ -4387,7 +6681,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 49:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-red-sc-pigment-red-53-1",
@@ -4400,7 +6710,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 53:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#BE0F01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F26440"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-red-ct-pigment-red-53-1",
@@ -4413,7 +6739,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 53:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#A70E01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#EF3F12"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-red-sc-507-pigment-red-53-1",
@@ -4426,7 +6768,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 53:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DC1101"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F37A5C"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-red-scll-pigment-red-53-1",
@@ -4439,7 +6797,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 53:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#BC0344"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F20457"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-rubine-toner-sc-pigment-red-57-1",
@@ -4452,7 +6826,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 57:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-rubine-toner-dd-pigment-red-57-1",
@@ -4465,7 +6855,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 57:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-lake-rubine-toner-s7b-pigment-red-57-1",
@@ -4478,7 +6884,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 57:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-rubine-toner-sbc-pigment-red-63-1",
@@ -4491,7 +6913,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 63:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#990264"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-maroon-toner-pigment-red-63-1",
@@ -4504,7 +6942,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 63:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#650142"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#6D1644"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-sc-pigment-red-112",
@@ -4517,7 +6971,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 112"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#DC1101"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#FE5345"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-camine-sbb-pigment-red-146",
@@ -4530,7 +7000,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 146"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#82022F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#820255"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-s5rk-pigment-red-170",
@@ -4543,7 +7029,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 170"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#BA0F01"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#EE2640"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-red-m5rk-pigment-red-210",
@@ -4556,7 +7058,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Red 210"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#F51301"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#F36779"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-blue-690-pigment-blue-15",
@@ -4569,7 +7087,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Blue 15"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#273134"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#79ACA6"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-blue-692-pigment-blue-15-1",
@@ -4582,7 +7116,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Blue 15:1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#273134"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#79ACA6"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-blue-708-pigment-blue-15-3",
@@ -4595,7 +7145,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Blue 15:3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#150C54"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#639E97"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-green-873-y-pigment-green-7",
@@ -4608,7 +7174,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Green 7"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#2F553F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#66CC99"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-green-873-b-pigment-green-7",
@@ -4621,7 +7203,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Green 7"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#2F553F"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#3FBC7D"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-violet-rl-pigment-violet-23",
@@ -4634,7 +7232,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Violet 23"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#362D40"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#8B78A0"
+      }
+    ]
   },
   {
     "id": "india-organic-fast-violet-bl-pigment-violet-23",
@@ -4647,7 +7261,23 @@
       "제품군": "India Organic Pigment",
       "C.I. Name": "Pigment Violet 23"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "india"
+    ],
+    "swatches": [
+      {
+        "label": "Full Strength",
+        "hex": "#362D40"
+      },
+      {
+        "label": "Reduction 1:10",
+        "hex": "#B3A7C0"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-yellow-5001",
@@ -4660,7 +7290,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Yellow 16"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#FFFF00"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-orange-5101",
@@ -4673,7 +7315,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Yellow 14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#FFAA00"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-orange-5108",
@@ -4686,7 +7340,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Orange 80"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#FFCB00"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-red-5303",
@@ -4699,7 +7365,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Red 27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#DD003F"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-blue-5502",
@@ -4712,7 +7390,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Blue 35"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#341EFF"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-oil-color-oil-green-5602",
@@ -4725,7 +7415,19 @@
       "제품군": "Arimoto Chemical - Oil Color",
       "C.I. Name": "Solvent Green 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#007788"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-yellow-8000",
@@ -4738,7 +7440,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Yellow 93"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#DDFF32"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-yellow-8005",
@@ -4751,7 +7465,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Yellow 33"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#C4FF26"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-yellow-8040",
@@ -4764,7 +7490,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Yellow 54"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#EEFF05"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-yellow-8050",
@@ -4777,7 +7515,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Yellow 160"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#FFFF00"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-orange-8150",
@@ -4790,7 +7540,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Orange 60"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#FFB400"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8305",
@@ -4803,7 +7565,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 111"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#EF5855"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8315",
@@ -4816,7 +7590,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 135"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#EF6056"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8320",
@@ -4829,7 +7615,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 168"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#F06070"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8340",
@@ -4842,7 +7640,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 207"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#BA007A"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8350",
@@ -4855,7 +7665,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Red 22"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#E25175"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8360",
@@ -4868,7 +7690,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 52"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#AA0099"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8370",
@@ -4881,7 +7715,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Red 179"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#F2593F"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8375",
@@ -4894,7 +7740,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Red 60"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#EB3D71"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-red-8380",
@@ -4907,7 +7765,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Violet 31"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#990099"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8510",
@@ -4920,7 +7790,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 36"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#2702FD"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8514",
@@ -4933,7 +7815,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Violet 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#4525B5"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8516",
@@ -4946,7 +7840,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Blue 14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#3132EA"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8520",
@@ -4959,7 +7865,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 94"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#542CF7"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8540",
@@ -4972,7 +7890,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 63"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#0050B7"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8550",
@@ -4985,7 +7915,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "----"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "mixed"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#4733FF"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8560",
@@ -4998,7 +7940,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 59"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#3A2DFF"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8580",
@@ -5011,7 +7965,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 87"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#422DFF"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-blue-8590",
@@ -5024,7 +7990,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Blue 97"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#3F2DFF"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-green-8645",
@@ -5037,7 +8015,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Green 20"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#40B580"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-violet-8840",
@@ -5050,7 +8040,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Violet 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#6500CA"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-violet-8850",
@@ -5063,7 +8065,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Disperse Violet 28"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "disperse"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#9403D1"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-violet-8855",
@@ -5076,7 +8090,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "Solvent Violet 36"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#7C05B5"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-black-8950-n",
@@ -5089,7 +8115,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "dyes mixture"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "mixed"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#666666"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-plast-color-plast-black-8970",
@@ -5102,7 +8140,19 @@
       "제품군": "Arimoto Chemical - Plast Color",
       "C.I. Name": "dyes mixture"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "mixed"
+    ],
+    "swatches": [
+      {
+        "label": "Color",
+        "hex": "#5E6671"
+      }
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-yellow-8025",
@@ -5115,7 +8165,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Green 5"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-yellow-dy-436",
@@ -5128,7 +8184,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Yellow 98"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-orange-8160",
@@ -5141,7 +8203,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Orange 55"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-fluorescent-red-dr-345",
@@ -5154,7 +8222,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Orange 63"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-red-8355",
@@ -5167,7 +8241,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Red 149"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-red-8365",
@@ -5180,7 +8260,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Red 150"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-red-d-54",
@@ -5193,7 +8279,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Vat Red 41"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-red-dr-426",
@@ -5206,7 +8298,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Red 197"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-fluorescent-color-plast-red-dr-427",
@@ -5219,7 +8317,13 @@
       "제품군": "Arimoto Chemical - Fluorescent Color",
       "C.I. Name": "Solvent Red 196"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "arimoto-chemical-soluble-azo-pigments-red-212",
@@ -5232,7 +8336,13 @@
       "제품군": "Arimoto Chemical - Soluble Azo Pigments",
       "C.I. Name": "Pigment Red 68"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-soluble-azo-pigments-red-202",
@@ -5245,7 +8355,13 @@
       "제품군": "Arimoto Chemical - Soluble Azo Pigments",
       "C.I. Name": "Pigment Red 151"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-soluble-azo-pigments-scarlet-215",
@@ -5258,7 +8374,13 @@
       "제품군": "Arimoto Chemical - Soluble Azo Pigments",
       "C.I. Name": "Pigment Red 211"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-930",
@@ -5271,7 +8393,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-920",
@@ -5284,7 +8412,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-380",
@@ -5297,7 +8431,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 55"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-970",
@@ -5310,7 +8450,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 81"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-980",
@@ -5323,7 +8469,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 83"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-yellow-950",
@@ -5336,7 +8488,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Yellow 97"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-orange-501",
@@ -5349,7 +8507,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Orange 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-carmine-185",
@@ -5362,7 +8526,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Red 150"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-carmine-190",
@@ -5375,7 +8545,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Red 150"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-red-160",
@@ -5388,7 +8564,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Red 170"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-insoluble-azo-pigments-red-165",
@@ -5401,7 +8583,13 @@
       "제품군": "Arimoto Chemical - Insoluble Azo Pigments",
       "C.I. Name": "Pigment Red 170"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "arimoto-chemical-poly-cyclic-condense-pigments-orange-a-76",
@@ -5414,7 +8602,13 @@
       "제품군": "Arimoto Chemical - Poly-cyclic Condense Pigments",
       "C.I. Name": "Pigment Orange 43"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "pigment"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-21",
@@ -5427,7 +8621,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 21"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-179",
@@ -5440,7 +8640,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 179"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-43",
@@ -5453,7 +8659,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 43"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-195",
@@ -5466,7 +8678,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 195"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-82",
@@ -5479,7 +8697,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 82"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-197",
@@ -5492,7 +8716,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 197"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-93",
@@ -5505,7 +8735,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 93"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-207",
@@ -5518,7 +8754,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 207"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-114",
@@ -5531,7 +8773,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 114"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-violet-13",
@@ -5544,7 +8792,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent violet 13"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-163",
@@ -5557,7 +8811,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 163"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-violet-26",
@@ -5570,7 +8830,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent violet 26"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-167",
@@ -5583,7 +8849,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 167"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-violet-31",
@@ -5596,7 +8868,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent violet 31"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-189",
@@ -5609,7 +8887,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 189"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-violet-59",
@@ -5622,7 +8906,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent violet 59"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-yellow-185",
@@ -5635,7 +8925,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent yellow 185"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-black-3",
@@ -5648,7 +8944,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent black 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-orange-54",
@@ -5661,7 +8963,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent orange 54"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-black-27",
@@ -5674,7 +8982,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent black 27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-orange-60",
@@ -5687,7 +9001,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent orange 60"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-black-34",
@@ -5700,7 +9020,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent black 34"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-orange-62",
@@ -5713,7 +9039,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent orange 62"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-35",
@@ -5726,7 +9058,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 35"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-orange-63",
@@ -5739,7 +9077,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent orange 63"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-36",
@@ -5752,7 +9096,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 36"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-orange-86",
@@ -5765,7 +9115,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent orange 86"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "orange"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-59",
@@ -5778,7 +9134,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 59"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-8",
@@ -5791,7 +9153,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 8"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-63",
@@ -5804,7 +9172,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 63"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-52",
@@ -5817,7 +9191,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 52"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-68",
@@ -5830,7 +9210,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 68"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-111",
@@ -5843,7 +9229,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 111"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-70",
@@ -5856,7 +9248,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 70"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-122",
@@ -5869,7 +9267,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 122"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-78",
@@ -5882,7 +9286,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 78"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-135",
@@ -5895,7 +9305,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 135"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-97",
@@ -5908,7 +9324,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 97"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-146",
@@ -5921,7 +9343,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 146"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-104",
@@ -5934,7 +9362,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 104"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-149",
@@ -5947,7 +9381,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 149"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-blue-122",
@@ -5960,7 +9400,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent blue 122"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-150",
@@ -5973,7 +9419,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 150"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-green-3",
@@ -5986,7 +9438,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent green 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-151",
@@ -5999,7 +9457,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 151"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-green-5",
@@ -6012,7 +9476,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent green 5"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-168",
@@ -6025,7 +9495,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 168"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-green-28",
@@ -6038,7 +9514,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent green 28"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-red-169",
@@ -6051,7 +9533,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent red 169"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-solvent-green-602",
@@ -6064,7 +9552,13 @@
       "제품군": "Dyestuff (CHINA) · Solvent dyes",
       "C.I. Name": "Solvent green 602"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "green"
+    ],
+    "series": [
+      "solvent"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-yellow-82",
@@ -6077,7 +9571,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse yellow 82"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "yellow"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-blue-4",
@@ -6090,7 +9590,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat blue 4"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-red-4",
@@ -6103,7 +9609,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse red 4"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-blue-6",
@@ -6116,7 +9628,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat blue 6"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-red-9",
@@ -6129,7 +9647,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse red 9"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-brown-1",
@@ -6142,7 +9666,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat brown 1"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-red-11",
@@ -6155,7 +9685,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse red 11"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-brown-3",
@@ -6168,7 +9704,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat brown 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "brown"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-red-60",
@@ -6181,7 +9723,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse red 60"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-black-25",
@@ -6194,7 +9742,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat black 25"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-red-86",
@@ -6207,7 +9761,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse red 86"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "red"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-vat-black-27",
@@ -6220,7 +9780,13 @@
       "제품군": "Dyestuff (CHINA) · Vat dyes",
       "C.I. Name": "Vat black 27"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "black"
+    ],
+    "series": [
+      "vat"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-blue-3",
@@ -6233,7 +9799,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse blue 3"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-blue-14",
@@ -6246,7 +9818,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse blue 14"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-blue-60",
@@ -6259,7 +9837,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse blue 60"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-blue-72",
@@ -6272,7 +9856,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse blue 72"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-blue-359",
@@ -6285,7 +9875,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse blue 359"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "blue"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-purple-17",
@@ -6298,7 +9894,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse purple 17"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "dyestuff-china-disperse-purple-26",
@@ -6311,7 +9913,13 @@
       "제품군": "Dyestuff (CHINA) · Disperse dyes",
       "C.I. Name": "Disperse purple 26"
     },
-    "hasStructure": false
+    "hasStructure": false,
+    "color": [
+      "violet"
+    ],
+    "series": [
+      "disperse"
+    ]
   },
   {
     "id": "fl-1191",
@@ -6330,7 +9938,8 @@
       "고형분 (110℃x2hr, %)": "40.5 ± 0.5",
       "점도 (Ford Cup #4)": "14-17 sec"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "application": "방염 벽지·목재용 투명 수용성 방염액"
   },
   {
     "id": "fp-119",
@@ -6352,7 +9961,8 @@
       "고형분": "100",
       "점도": "해당 사항 없음"
     },
-    "recordType": "product"
+    "recordType": "product",
+    "application": "PVC 비닐 벽지용 비브롬계 분말 방염제"
   },
   {
     "id": "vc-vinylene-carbonate",
@@ -6368,7 +9978,8 @@
     "formula": "C3H2O3",
     "casNo": "872-36-6",
     "recordType": "product",
-    "chemicalName": "Vinylene Carbonate"
+    "chemicalName": "Vinylene Carbonate",
+    "application": "SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가제"
   },
   {
     "id": "fec-fluoroethylene-carbonate",
@@ -6384,7 +9995,8 @@
     "formula": "C3H3FO3",
     "casNo": "114435-02-8",
     "recordType": "product",
-    "chemicalName": "Fluoroethylene Carbonate"
+    "chemicalName": "Fluoroethylene Carbonate",
+    "application": "고전압 및 실리콘 음극용 고성능 피막 형성 첨가제"
   },
   {
     "id": "lifsi-lithium-bis-fluorosulfonyl-imide",
@@ -6399,7 +10011,8 @@
     "formula": "LiN(SO2F)2",
     "casNo": "171611-11-3",
     "recordType": "product",
-    "chemicalName": "Lithium Bis(fluorosulfonyl)imide"
+    "chemicalName": "Lithium Bis(fluorosulfonyl)imide",
+    "application": "저온 출력, 고온 안정성, 급속 충전 성능 향상 첨가제"
   },
   {
     "id": "lidfob-lithium-difluoro-oxalato-borate",
@@ -6412,7 +10025,8 @@
     },
     "casNo": "409071-16-5",
     "recordType": "product",
-    "chemicalName": "Lithium Difluoro(oxalato)borate"
+    "chemicalName": "Lithium Difluoro(oxalato)borate",
+    "application": "피막 형성, 고온·고전압 수명 특성 개선"
   },
   {
     "id": "libob-lithium-bis-oxalato-borate",
@@ -6425,7 +10039,8 @@
     },
     "casNo": "244761-29-3",
     "recordType": "product",
-    "chemicalName": "Lithium Bis(oxalato)borate"
+    "chemicalName": "Lithium Bis(oxalato)borate",
+    "application": "SEI 피막 안정화, 고온 저장 특성 개선"
   },
   {
     "id": "mmds-methylene-methanedisulfonate",
@@ -6438,7 +10053,8 @@
     },
     "casNo": "99591-74-9",
     "recordType": "product",
-    "chemicalName": "Methylene Methanedisulfonate"
+    "chemicalName": "Methylene Methanedisulfonate",
+    "application": "가스 발생 억제, 고온 안정성 향상"
   },
   {
     "id": "tmsp-tris-trimethylsilyl-phosphate",
@@ -6451,7 +10067,8 @@
     },
     "casNo": "10497-05-9",
     "recordType": "product",
-    "chemicalName": "Tris(trimethylsilyl) Phosphate"
+    "chemicalName": "Tris(trimethylsilyl) Phosphate",
+    "application": "고전압 안정성 향상 첨가제"
   },
   {
     "id": "litfsi-lithium-bis-trifluoromethanesulfonyl-imide",
@@ -6464,7 +10081,8 @@
     },
     "casNo": "90076-65-6",
     "recordType": "product",
-    "chemicalName": "Lithium Bis(trifluoromethanesulfonyl)imide"
+    "chemicalName": "Lithium Bis(trifluoromethanesulfonyl)imide",
+    "application": "열안정성 향상 및 차세대 전해액/고체전해질용 리튬염"
   },
   {
     "id": "bddp",
@@ -6486,7 +10104,11 @@
     "formula": "C21H20Br8O2",
     "molWeight": "943.6",
     "casNo": "21850-44-2",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "PP, HIPS, ABS, Thermoplastic Elastomers etc."
   },
   {
     "id": "bps",
@@ -6509,7 +10131,11 @@
     "chemicalName": "Brominated polystyrene",
     "formula": "(C8H5.3Br2.7)n",
     "casNo": "88497-56-7",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "Polyesters (PET, PBT, PCT), Polyamides (Nylons)"
   },
   {
     "id": "dbdpe",
@@ -6533,7 +10159,11 @@
     "formula": "C14Br10H4",
     "molWeight": "971.2",
     "casNo": "84852-53-9",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "ABS, PS, PP, PE, Polyamide, PC, PBT, PET, PVC, Thermoplastic Elastomers, Epoxy Resins, Unsaturated Polyester Resin, Adhesive & Coating, Textiles etc."
   },
   {
     "id": "dbdpo",
@@ -6557,7 +10187,11 @@
     "formula": "C12Br10O",
     "molWeight": "959.2",
     "casNo": "1163-19-5",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "HIPS, PBT/PET, PE, PP, Polyamide, ABS, PVC, Unsaturated polyester (UPE), Rubbers/Elastomers, Phenolic Resins, Textile, Wood Plastic Composites etc."
   },
   {
     "id": "ebtbp",
@@ -6579,7 +10213,11 @@
     "formula": "C18H4N2O4Br8",
     "molWeight": "951.5",
     "casNo": "32588-76-4",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "Polyolefins, HIPS, Thermoplastic polyesters (PBT, PET, etc.), Polycarbonate and elastomers"
   },
   {
     "id": "tbba",
@@ -6600,7 +10238,11 @@
     "formula": "C15H12Br4O2",
     "molWeight": "543.7",
     "casNo": "79-94-7",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "brominated"
+    ],
+    "application": "ABS, PS, PC, Epoxy Resins, Unsaturated Polyester Resins, Rigid Polyurethane Foam, Adhesives & Coatings etc."
   },
   {
     "id": "app-ammonium-polyphosphate",
@@ -6620,7 +10262,11 @@
     "chemicalName": "Ammonium Polyphosphate",
     "formula": "(NH₄PO₃)n",
     "casNo": "269-789-9",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "non-brominated"
+    ],
+    "application": "PP, Polyurethane, Epoxy resin, Fiber, Wood, Thermoplastics etc."
   },
   {
     "id": "gs-guanidine-sulphamate",
@@ -6641,7 +10287,11 @@
     "formula": "CH₅N₃HSO₃NH₂",
     "molWeight": "156.07",
     "casNo": "51528-20-2",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "non-brominated"
+    ],
+    "application": "Paper, Fiber, Wood etc."
   },
   {
     "id": "mca-melamine-cyanurate",
@@ -6667,7 +10317,11 @@
     "formula": "C₆H₉N₉O₃",
     "molWeight": "255.2",
     "casNo": "37640-57-6",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "non-brominated"
+    ],
+    "application": "Polyamide etc."
   },
   {
     "id": "mpp-melamine-polyphosphate",
@@ -6688,7 +10342,11 @@
     },
     "chemicalName": "Melamine polyphosphate",
     "casNo": "218768-84-4",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "non-brominated"
+    ],
+    "application": "Polyamide, PBT, Poly Urethane Rubber, PET, Thermosetting & Thermoplastic Plastics etc."
   },
   {
     "id": "tpp-triphenyl-phosphate",
@@ -6712,7 +10370,11 @@
     "formula": "C₁₈H₁₅O₄P",
     "molWeight": "326.29",
     "casNo": "115-86-6",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "non-brominated"
+    ],
+    "application": "PC/ABS, HIPS, PC, PVC, Cellulosics, Synthetic rubber, Phenolics, PPO etc."
   },
   {
     "id": "삼산화안티몬-antimony-trioxide",
@@ -6735,7 +10397,10 @@
     },
     "chemicalName": "Antimony Trioxide",
     "formula": "Sb₂O₃",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "inorganic"
+    ]
   },
   {
     "id": "수산화마그네슘-magnesium-hydroxide",
@@ -6759,7 +10424,11 @@
     },
     "chemicalName": "Magnesium Hydroxide",
     "formula": "Mg(OH)₂",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "inorganic"
+    ],
+    "application": "PP, PE, PVC, PS, ABS, Unsaturated polyester, Paint & coating etc."
   },
   {
     "id": "수산화알루미늄-aluminum-hydroxide",
@@ -6781,7 +10450,10 @@
     },
     "chemicalName": "Aluminum Hydroxide",
     "formula": "Al(OH)₃",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "inorganic"
+    ]
   },
   {
     "id": "zb-zinc-borate",
@@ -6802,6 +10474,9 @@
     "chemicalName": "Zinc Borate",
     "formula": "2ZnO·3B₂O₃·3.5H₂O",
     "molWeight": "434.68",
-    "recordType": "product"
+    "recordType": "product",
+    "series": [
+      "inorganic"
+    ]
   }
 ]

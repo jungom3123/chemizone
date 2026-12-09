@@ -21,12 +21,12 @@ globalThis.matchesCategory = function matchesCategory(product, category) {
 
 globalThis.resolveCategory = function resolveCategory(params) {
     const requested = params.get('category');
-    const parent = catalogCategories.find((item) => item.id === requested);
 
-    if (parent?.children) {
-        const child = parent.children.find((item) => item.slug === params.get('subcategory'));
+    // Links shared before Biocle and Biocoat became top-level categories: category=surface&subcategory=<slug>.
+    if (requested === 'surface') {
+        const legacy = catalogCategories.find((item) => item.slug && item.slug === params.get('subcategory'));
 
-        return child?.id || parent.id;
+        return legacy ? legacy.id : 'all';
     }
 
     return Object.hasOwn(CATEGORY_NAMES, requested) ? requested : 'all';

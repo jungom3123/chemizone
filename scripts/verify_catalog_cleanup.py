@@ -28,12 +28,12 @@ with sync_playwright() as p:
  for width in [1440,390]:
   page.set_viewport_size({'width':width,'height':960})
   page.goto(BASE+'/products.html',wait_until='networkidle')
-  expect(page.locator('.product-card')).to_have_count(min(24,len(products)))
+  expect(page.locator('.product-row')).to_have_count(min(24,len(products)))
   for button in page.locator('.filter-btn').all():
    button.click()
    category=button.get_attribute('data-category')
    expected=sum(matches(x,category) for x in products)
-   expect(page.locator('.product-card')).to_have_count(min(24,expected))
+   expect(page.locator('.product-row')).to_have_count(min(24,expected))
   page.locator('#filter-all').click()
   for grade in ['ND - 812 [JAPAN]','190ED','Oil Yellow 5001','BIOCLE - 7D']:
    page.locator('#product-search').fill(grade)

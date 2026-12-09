@@ -2,6 +2,7 @@
 from pathlib import Path
 from bs4 import BeautifulSoup
 import json
+import re
 from catalog_categories import TREE, LEAVES
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'content/catalog/products.json'
@@ -26,7 +27,51 @@ def load_products(source=None):
         specs=[str(value).strip() for key,value in p['specs'].items() if key not in ['제품군','제품 계통','제조원/구분','제조원','구분']]
         description=BeautifulSoup(p['description'],'html.parser').get_text(' ',strip=True)
         if not description and not any(value not in ['','-','\\-'] for value in specs):raise ValueError('Empty product record')
+        check_classification(p)
+    load_aliases(SOURCE.parent/'product-aliases.json',ids)
     return products
+
+
+def check_classification(p):
+    pid=p['id']
+    for flt in LEAVES[p['category']].get('filters',[]):
+        field=flt['field']
+        value=p.get(field)
+        allowed={option['id'] for option in flt['options']}
+        if not isinstance(value,list) or not value or not all(isinstance(v,str) and v in allowed for v in value) or len(set(value))!=len(value):
+            raise ValueError(f'{pid}: invalid {field}')
+        if field in ('color','series') and len(value)!=1:raise ValueError(f'{pid}: {field} must have exactly one value')
+    if 'application' in p and not (isinstance(p['application'],str) and 1<=len(p['application'])<=200):raise ValueError(f'{pid}: invalid application')
+    if 'swatches' in p:
+        swatches=p['swatches']
+        if not isinstance(swatches,list) or not 1<=len(swatches)<=4:raise ValueError(f'{pid}: invalid swatches')
+        for item in swatches:
+            if (not isinstance(item,dict) or set(item)!={'label','hex'} or not isinstance(item['label'],str) or not 1<=len(item['label'])<=40
+                    or not isinstance(item['hex'],str) or not re.fullmatch(r'#[0-9A-F]{6}',item['hex'])):
+                raise ValueError(f'{pid}: invalid swatches')
+    if 'formerGrades' in p:
+        former=p['formerGrades']
+        if (not isinstance(former,list) or not former or not all(isinstance(g,str) and g.strip() for g in former)
+                or len(set(former))!=len(former)):
+            raise ValueError(f'{pid}: invalid formerGrades')
+
+
+def load_aliases(path,ids):
+    if not path.exists():return {}
+    aliases=json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(aliases,dict):raise ValueError('Product aliases must be an object')
+    for key,value in aliases.items():
+        if not isinstance(key,str) or not isinstance(value,str) or key in ids or value not in ids:
+            raise ValueError(f'Invalid product alias: {key}')
+    return aliases
+
+
+def cas_no(p):
+    return p.get('casNo') or p['specs'].get('CAS No.') or ''
+
+
+def packaging(p):
+    return p['specs'].get('포장 단위') or p['specs'].get('Package') or ''
 
 
 def render(root, web):
@@ -38,11 +83,18 @@ def render(root, web):
     index = []
     for product in products:
         plain = ' '.join(BeautifulSoup(product['description'],'html.parser').get_text(' ',strip=True).split())
-        item = {key:product.get(key,'') for key in ['id','grade','name','category','chemicalName','casNo']}
-        item.update(summary=plain[:120]+('…' if len(plain)>120 else ''), searchText=plain, tags=product.get('tags',[]))
+        item = {key:product.get(key,'') for key in ['id','grade','name','category','chemicalName']}
+        item.update(casNo=cas_no(product), formula=product.get('formula') or '', packaging=packaging(product),
+                    application=product.get('application',''))
+        defined={f['field'] for f in LEAVES[product['category']].get('filters',[])}
+        for field in ['color','series','process']:
+            item[field]=product[field] if field in defined else []
+        item.update(swatches=product.get('swatches',[]), summary=plain[:120]+('…' if len(plain)>120 else ''),
+                    searchText=' '.join([plain,*product.get('formerGrades',[])]).strip(), tags=product.get('tags',[]))
         index.append(item)
     output = '// Generated catalog index; detailed specifications load on demand.\n'
-    output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n\n'
+    output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n'
+    output += 'globalThis.PRODUCT_ALIASES = '+json.dumps(load_aliases(root/'content/catalog/product-aliases.json',{p['id'] for p in products}),ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'
     (web/'js/products_data.js').write_text(output,encoding='utf-8',newline='\n')

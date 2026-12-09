@@ -11,6 +11,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from html import escape
+from build_product_catalog import cas_no, packaging
 from catalog_categories import TREE, LEAVES, LABELS, matches, category_url
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,20 +35,23 @@ def render_category_navigation(soup, products):
     navigation = soup.select_one('.filter-list')
     navigation.clear()
     markup = '<li>' + filter_button('all', '전체 제품', products) + '</li>'
-    for parent in TREE:
-        if parent.get('children'):
-            markup += '<li class="filter-parent" id="surface-category"><div class="filter-parent-row">'
-            markup += filter_button(parent['id'], parent['label'], products)
-            markup += ('<button type="button" class="filter-toggle" id="surface-toggle" aria-expanded="false" '
-                       'aria-controls="surface-subcategories" aria-label="표면처리제 하위 항목 펼치기">'
-                       '<span aria-hidden="true" class="icon icon-chevron"></span></button></div>'
-                       '<ul class="filter-children" id="surface-subcategories" hidden="">')
-            for child in parent['children']:
-                markup += '<li>' + filter_button(child['id'], child['label'], products, child['description']) + '</li>'
-            markup += '</ul></li>'
-        else:
-            markup += '<li>' + filter_button(parent['id'], parent['label'], products) + '</li>'
+    for category in TREE:
+        description = category['description'] if category.get('slug') else ''
+        markup += '<li>' + filter_button(category['id'], category['label'], products, description) + '</li>'
     navigation.append(BeautifulSoup(markup, 'html.parser'))
+
+
+def product_row(product):
+    def cell(value):
+        return '<td>' + (escape(value) if value else '-') + '</td>'
+    tags = ''.join(f'<a class="content-tag" href="products.html?tag={quote(t)}">#{escape(t)}</a>' for t in product.get('tags', []))
+    swatches = ''.join(f'<span class="swatch" style="background-color:{s["hex"]}" title="{escape(s["label"])} {s["hex"]}">'
+                       f'<span class="sr-only">{escape(s["label"])} {s["hex"]}</span></span>' for s in product.get('swatches', []))
+    return (f'<tr class="product-row" data-id="{escape(product["id"])}"><th class="product-grade" scope="row">'
+            f'<a class="product-detail-btn" href="contact.html?product={quote(product["grade"])}">{escape(product["grade"])}</a>'
+            + (f'<div class="content-tags">{tags}</div>' if tags else '') + '</th>'
+            + cell(product.get('application', '')) + cell(cas_no(product)) + cell(product.get('formula', '')) + cell(packaging(product))
+            + '<td class="swatch-cell">' + (f'<div class="swatch-list">{swatches}</div>' if swatches else '') + '</td></tr>')
 
 
 def render_home_categories(soup):
@@ -241,47 +245,14 @@ def render(root, web, origin, products):
         if filename=='products.html':
             render_category_navigation(soup, products)
             grid=soup.select_one('#products-grid')
+            scroll=soup.select_one('.table-scroll')
             grid.clear()
-            fallback=soup.new_tag('noscript',attrs={'class':'catalog-fallback'})
-            for product_index,product in enumerate(products):
-                card=soup.new_tag('article',attrs={'class':'product-card','data-id':product['id']})
-                header=soup.new_tag('div',attrs={'class':'product-header'})
-                label=soup.new_tag('span',attrs={'class':'product-tag'})
-                label.string=CATEGORIES[product['category']]
-                header.append(label)
-                card.append(header)
-                tag=soup.new_tag('h3',attrs={'class':'product-grade'})
-                tag.string=product['grade']
-                card.append(tag)
-                summary=plain(product.get('description',''))
-                name=product.get('name','')
-                if name and not summary.startswith(name):
-                    tag=soup.new_tag('div',attrs={'class':'product-name'})
-                    tag.string=name
-                    card.append(tag)
-                if summary:
-                    tag=soup.new_tag('p',attrs={'class':'product-summary'})
-                    tag.string=summary[:120]+('…' if len(summary)>120 else '')
-                    card.append(tag)
-                if product.get('casNo'):
-                    tag=soup.new_tag('div',attrs={'class':'product-meta-row'})
-                    label=soup.new_tag('strong')
-                    label.string='CAS No: '
-                    tag.append(label)
-                    tag.append(product['casNo'])
-                    card.append(tag)
-                if product.get('tags'):
-                    tag_list=soup.new_tag('div',attrs={'class':'content-tags'})
-                    for label in product['tags']:
-                        tag=soup.new_tag('a',href='products.html?tag='+quote(label),attrs={'class':'content-tag'})
-                        tag.string='#'+label;tag_list.append(tag)
-                    card.append(tag_list)
-                # Without JS this contact link remains usable. JS enhances the same cards.
-                link=soup.new_tag('a',href='contact.html?product='+quote(product['grade']),attrs={'class':'product-detail-btn'})
-                link.append(BeautifulSoup('<span class="product-detail-label">이 제품 문의하기</span><span class="icon icon-arrow" aria-hidden="true"></span>','html.parser'))
-                card.append(link)
-                (grid if product_index < 24 else fallback).append(card)
-            grid.append(fallback)
+            head=str(scroll.select_one('thead'))
+            rows=[product_row(product) for product in products]
+            grid.append(BeautifulSoup(''.join(rows[:24]),'html.parser'))
+            if len(rows)>24:
+                scroll.insert_after(BeautifulSoup('<noscript class="catalog-fallback"><div class="table-scroll"><table class="catalog-table">'
+                    +head+'<tbody>'+''.join(rows[24:])+'</tbody></table></div></noscript>','html.parser'))
             soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
             for button in soup.select('.filter-btn'):
                 category=button['data-category']
@@ -289,7 +260,7 @@ def render(root, web, origin, products):
             if not soup.select_one('#catalog-noscript'):
                 notice=soup.new_tag('noscript',id='catalog-noscript')
                 notice.append(BeautifulSoup('<p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p>','html.parser'))
-                grid.insert_before(notice)
+                scroll.insert_before(notice)
         path.write_text(str(BeautifulSoup(str(soup),'html.parser')).strip()+'\n',encoding='utf-8',newline='\n')
 
         if filename!='products.html':
@@ -331,7 +302,7 @@ def render(root, web, origin, products):
         (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8',newline='\n')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
 
-    index=['# 케미존 제품 카탈로그','',f'> {len(TREE)}개 상위 제품군, {len(products)}개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.','',
+    index=['# 케미존 제품 카탈로그','',f'> {len(TREE)}개 상위 제품군, {len(products)}개 공개 제품의 사양 자료.','',
            f'원문: [제품 소개]({urljoin(origin,"products.html")})','',
            '## 제품군별 전체 자료','',*category_links,'',
            '## 문의','',f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 본사·공장 연락처와 제품 문의 안내.','']
@@ -346,7 +317,7 @@ def render(root, web, origin, products):
         f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.',
         f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
-        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.',
+        f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록.',
         *category_links,'', '## 연구개발','',
         f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 개발 방향.','',
         '## 기술 블로그','',

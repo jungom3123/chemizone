@@ -17,7 +17,7 @@
 <section class="about-hero catalog-hero">
 <div class="container">
 
-<h1>제품 찾기</h1>
+<h1>제품</h1>
 </div>
 </section>
 <!-- Interactive Catalog Section -->
@@ -27,6 +27,7 @@
 <aside aria-label="제품 카테고리" class="catalog-sidebar">
 <div class="sidebar-head"><h3 class="sidebar-title">제품군</h3><button class="catalog-reset" hidden="" id="catalog-reset" type="button">검색·필터 초기화</button></div>
 <ul class="filter-list"></ul>
+<div id="catalog-filters"></div>
 </aside>
 <!-- Main Catalog Grid Area -->
 <div class="catalog-content">
@@ -38,7 +39,15 @@
 </div>
 <ul aria-label="추천 제품" hidden="" id="product-suggestions" role="listbox"></ul></div>
 <!-- Products Grid -->
-<p class="catalog-notice" id="catalog-notice" role="status"></p><p aria-live="polite" class="sr-only" id="catalog-result-count" role="status" tabindex="-1">제품 422개</p><noscript id="catalog-noscript"><p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p></noscript><div aria-label="제품 태그 필터" class="content-tags catalog-tags" hidden="" id="catalog-tags"></div><div class="products-grid" id="products-grid"></div><nav aria-label="제품 목록 페이지" class="catalog-pagination" id="catalog-pagination"></nav>
+<p class="catalog-notice" id="catalog-notice" role="status"></p><p aria-live="polite" class="sr-only" id="catalog-result-count" role="status" tabindex="-1">제품 422개</p><noscript id="catalog-noscript"><p>검색·필터·상세창은 JavaScript를 사용합니다. 전체 사양은 <a href="products.html.md">텍스트 카탈로그</a>에서 확인할 수 있습니다.</p></noscript><div aria-label="제품 태그 필터" class="content-tags catalog-tags" hidden="" id="catalog-tags"></div><div aria-label="제품 표 (좌우로 스크롤)" class="table-scroll" role="region" tabindex="0">
+<table class="catalog-table">
+<thead><tr>
+<th scope="col">제품 코드(제품명)</th><th scope="col">주요 용도(Application)</th>
+<th scope="col">CAS No.</th><th scope="col">화학식</th><th scope="col">포장 단위</th><th scope="col">색상 견본</th>
+</tr></thead>
+<tbody id="products-grid"></tbody>
+</table>
+</div><nav aria-label="제품 목록 페이지" class="catalog-pagination" id="catalog-pagination"></nav>
 </div>
 </div>
 </section>

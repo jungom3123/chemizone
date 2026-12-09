@@ -40,8 +40,17 @@ class BuildPublicationTests(unittest.TestCase):
                          'Failed builds must leave every previous output byte unchanged')
 
     def test_invalid_product_and_blog_keep_output(self):
+        first=json.loads((self.root/'content/catalog/products.json').read_text(encoding='utf-8'))[0]
+        categories=json.loads((self.root/'content/catalog/categories.json').read_text(encoding='utf-8'))
+        self.assertEqual(first['id'],'biocle-63sb')
+        self.assertIn('process',[f['field'] for c in categories if c['id']==first['category'] for f in c.get('filters',[])])
         for relative, change in [
             ('content/catalog/products.json', lambda data: data[0].update(grade='')),
+            ('content/catalog/products.json', lambda data: data[0].pop('process')),
+            ('content/catalog/products.json', lambda data: data[0].update(process=['nope'])),
+            ('content/catalog/products.json', lambda data: data[0].update(swatches=[{'label':'x','hex':'red'}])),
+            ('content/catalog/products.json', lambda data: data[0].update(formerGrades=[''])),
+            ('content/catalog/product-aliases.json', lambda data: data.update(ghost='missing-product')),
             ('content/catalog/applications.json', lambda data: data[0].update(category='unknown')),
             ('content/blog/blog-flame-retardants.json', lambda data: data.update(title=''))]:
             with self.subTest(relative=relative):
@@ -181,7 +190,68 @@ class BuildPublicationTests(unittest.TestCase):
         source.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
         build_site.build_site(self.root)
         soup=BeautifulSoup((self.root/'web_build/products.html').read_text(encoding='utf-8'),'html.parser')
-        self.assertEqual(soup.select_one('.product-card .content-tag').get_text(),'#검토용 태그')
+        self.assertEqual(soup.select_one('.product-row .content-tag').get_text(),'#검토용 태그')
+
+    def test_catalog_index_and_static_table(self):
+        import build_site
+        from bs4 import BeautifulSoup
+        build_site.build_site(self.root)
+        web=self.root/'web_build'
+        source=self.root/'content/catalog'
+        products=json.loads((source/'products.json').read_text(encoding='utf-8'))
+        categories=json.loads((source/'categories.json').read_text(encoding='utf-8'))
+        aliases=json.loads((source/'product-aliases.json').read_text(encoding='utf-8'))
+        values={}
+        for line in (web/'js/products_data.js').read_text(encoding='utf-8').splitlines():
+            if line.startswith('globalThis.'):
+                name,_,payload=line[len('globalThis.'):].partition(' = ')
+                values[name]=json.loads(payload.rstrip(';'))
+        self.assertEqual(list(values),['PRODUCT_CATEGORIES','PRODUCT_ALIASES','PRODUCTS_DATA','PRODUCT_DETAILS_URL'])
+        self.assertEqual(values['PRODUCT_CATEGORIES'],categories)
+        self.assertEqual(values['PRODUCT_ALIASES'],aliases)
+        keys=['id','grade','name','category','chemicalName','casNo','formula','packaging','application',
+              'color','series','process','swatches','summary','searchText','tags']
+        fields={c['id']:{f['field'] for f in c.get('filters',[])} for c in categories}
+        index=values['PRODUCTS_DATA']
+        self.assertEqual(len(index),len(products))
+        former=0
+        for item,product in zip(index,products):
+            self.assertEqual(list(item),keys)
+            for field in ['color','series','process']:
+                self.assertEqual(item[field],product[field] if field in fields[product['category']] else [])
+            self.assertEqual(item['swatches'],product.get('swatches',[]))
+            self.assertEqual(item['application'],product.get('application',''))
+            for text in product.get('formerGrades',[]):
+                self.assertIn(text,item['searchText'])
+            former+=bool(product.get('formerGrades'))
+        self.assertGreaterEqual(former,1)
+        details=json.loads((web/'js/products-details.json').read_text(encoding='utf-8'))
+        self.assertEqual(details,{p['id']:p for p in products})
+        soup=BeautifulSoup((web/'products.html').read_text(encoding='utf-8'),'html.parser')
+        self.assertEqual(len(soup.select('#products-grid > tr.product-row')),min(24,len(products)))
+        self.assertEqual(len(soup.select('.product-row')),len(products))
+        for table in soup.select('table.catalog-table'):
+            self.assertEqual(len(table.select('thead th')),6)
+        self.assertIsNone(soup.select_one('noscript tbody[id]'))
+        def row(product):
+            return soup.select_one(f'.product-row[data-id="{product["id"]}"]')
+        with_swatches=next(p for p in products if p.get('swatches'))
+        cells=row(with_swatches).select('td.swatch-cell > .swatch-list > .swatch')
+        self.assertEqual(len(cells),len(with_swatches['swatches']))
+        for cell,expected in zip(cells,with_swatches['swatches']):
+            self.assertEqual(cell['title'],expected['label']+' '+expected['hex'])
+        self.assertTrue(row(with_swatches).select_one('a')['href'].startswith('contact.html?product='))
+        without=next(p for p in products if not p.get('swatches') and not p.get('application'))
+        self.assertEqual(row(without).select_one('td.swatch-cell').contents,[])
+        self.assertEqual(row(without).select('td')[0].get_text(),'-')
+        alias=next(iter(aliases.values()))
+        merged=next(p for p in products if p['id']==alias)
+        text=(web/f'catalog/{merged["category"]}.md').read_text(encoding='utf-8')
+        start=text.index('## '+merged['grade']+'\n')
+        section=text[start:text.find('\n## ',start+1) if '\n## ' in text[start+1:] else len(text)]
+        for value in merged['specs'].values():
+            if str(value).strip():
+                self.assertIn(str(value).replace('|','\\|'),section)
 
     def test_committed_cleanup_failure_does_not_report_build_failure(self):
         import build_site

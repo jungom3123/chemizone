@@ -2,7 +2,7 @@
 
 원문: [공정에 맞는 화학 제품을 찾으세요](http://www.chemizone.co.kr/index.html)
 
-![케미존 로고가 부착된 건물 외관](http://www.chemizone.co.kr/assets/chemizone-building-1200.webp)
+![](http://www.chemizone.co.kr/assets/hero-molecules-1200.webp)
 
 ## 어떤 제품이 필요하세요?
 

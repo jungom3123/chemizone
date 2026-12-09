@@ -17,6 +17,12 @@ globalThis.initProductCatalog = function initProductCatalog() {
     const tags = document.getElementById('catalog-tags');
     const FILTER_KEYS = ['color', 'series', 'process'];
     const HEX = /^#[0-9A-F]{6}$/;
+    // Mixtures (Biocle, Biocoat) have no single CAS No. or formula.
+    const MIXTURE_CATEGORIES = new Set(['cleaner', 'coating']);
+
+    const swatchCategories = new Set(
+        records.flatMap((product) => (product.swatches?.length ? [product.category] : []))
+    );
 
     let state,
         composing = false,
@@ -388,9 +394,9 @@ globalThis.initProductCatalog = function initProductCatalog() {
             (product.tags?.length ? productTags(product) : '') +
             '</th><td>' +
             cell(product.application) +
-            '</td><td>' +
+            '</td><td class="chemistry-cell">' +
             cell(product.casNo) +
-            '</td><td>' +
+            '</td><td class="chemistry-cell">' +
             cell(product.formula) +
             '</td><td>' +
             cell(product.packaging) +
@@ -625,6 +631,11 @@ globalThis.initProductCatalog = function initProductCatalog() {
         clearButton.hidden =
             !state.q && state.category === 'all' && !state.tag && FILTER_KEYS.every((key) => !state[key]);
         renderFilters();
+        tableWrap.firstElementChild.classList.toggle(
+            'no-swatches',
+            state.category !== 'all' && !swatchCategories.has(state.category)
+        );
+        tableWrap.firstElementChild.classList.toggle('no-chemistry', MIXTURE_CATEGORIES.has(state.category));
         renderRows(paged.items);
         renderPagination(paged);
 

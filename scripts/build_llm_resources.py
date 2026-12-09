@@ -42,15 +42,15 @@ def render_category_navigation(soup, products):
 
 
 def product_row(product):
-    def cell(value):
-        return '<td>' + (escape(value) if value else '-') + '</td>'
+    def cell(value, cls=''):
+        return (f'<td class="{cls}">' if cls else '<td>') + (escape(value) if value else '-') + '</td>'
     tags = ''.join(f'<a class="content-tag" href="products.html?tag={quote(t)}">#{escape(t)}</a>' for t in product.get('tags', []))
     swatches = ''.join(f'<span class="swatch" style="background-color:{s["hex"]}" title="{escape(s["label"])} {s["hex"]}">'
                        f'<span class="sr-only">{escape(s["label"])} {s["hex"]}</span></span>' for s in product.get('swatches', []))
     return (f'<tr class="product-row" data-id="{escape(product["id"])}"><th class="product-grade" scope="row">'
             f'<a class="product-detail-btn" href="contact.html?product={quote(product["grade"])}">{escape(product["grade"])}</a>'
             + (f'<div class="content-tags">{tags}</div>' if tags else '') + '</th>'
-            + cell(product.get('application', '')) + cell(cas_no(product)) + cell(product.get('formula', '')) + cell(packaging(product))
+            + cell(product.get('application', '')) + cell(cas_no(product), 'chemistry-cell') + cell(product.get('formula', ''), 'chemistry-cell') + cell(packaging(product))
             + '<td class="swatch-cell">' + (f'<div class="swatch-list">{swatches}</div>' if swatches else '') + '</td></tr>')
 
 

@@ -171,6 +171,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .catalog-table {width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
 .catalog-table th,.catalog-table td {text-align:left;vertical-align:top;border-top:1px solid var(--border-color);padding:14px 16px;overflow-wrap:anywhere}
 .catalog-table th,.catalog-table td:not(.swatch-cell) {white-space:nowrap}
+.catalog-table.no-swatches .swatch-cell,.catalog-table.no-chemistry .chemistry-cell {display:none}
 .catalog-table td:nth-child(2) {min-width:240px;white-space:normal}
 .catalog-table thead th {background:var(--color-bg-surface);font-weight:600}
 .catalog-table tbody tr:last-child > * {border-bottom:1px solid var(--border-color)}

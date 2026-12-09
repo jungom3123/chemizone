@@ -31,6 +31,13 @@ def verify_table(page, origin):
     page.goto(origin+'/products.html')
     heads=[t.strip() for t in page.locator('.catalog-table thead th').all_inner_texts()]
     assert heads==['제품 코드(제품명)','주요 용도(Application)','CAS No.','화학식','포장 단위','색상 견본'],heads
+    # Mixture categories drop CAS No. and formula; categories without swatches drop the swatch column.
+    for category,shown in (('cleaner',['제품 코드(제품명)','주요 용도(Application)','포장 단위']),
+                           ('coating',['제품 코드(제품명)','주요 용도(Application)','포장 단위','색상 견본']),
+                           ('flame',['제품 코드(제품명)','주요 용도(Application)','CAS No.','화학식','포장 단위'])):
+        page.goto(origin+f'/products.html?category={category}')
+        expect(page.locator('.catalog-table thead th:visible')).to_have_text(shown)
+        expect(page.locator('.product-row').first.locator(':scope > :visible')).to_have_count(len(shown))
     page.goto(origin+'/products.html?q=BIOCLE+341')
     row=page.locator('.product-row[data-id="biocle-341"]')
     expect(row).to_have_count(1)

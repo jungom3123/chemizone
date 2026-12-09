@@ -15,7 +15,7 @@
 
 ## 제품 카탈로그
 
-- [전체 제품 안내](http://www.chemizone.co.kr/products.html.md): 8개 상위 제품군의 공개 자료 목록. 표면처리제 아래 Biocle·Biocoat 포함.
+- [전체 제품 안내](http://www.chemizone.co.kr/products.html.md): 8개 상위 제품군의 공개 자료 목록.
 - [Biocle](http://www.chemizone.co.kr/catalog/cleaner.md): 18개 제품의 등급명, 설명 및 공개 사양.
 - [Biocoat](http://www.chemizone.co.kr/catalog/coating.md): 12개 제품의 등급명, 설명 및 공개 사양.
 - [무기안료](http://www.chemizone.co.kr/catalog/inorganic.md): 128개 제품의 등급명, 설명 및 공개 사양.

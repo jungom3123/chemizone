@@ -84,9 +84,9 @@
 
 산업 현장에서 스케일은 물때만 가리키지 않습니다. 금속 가공에서는 용접이나 열로 표면에 생긴 단단한 층도 스케일이라고 부릅니다. 이름은 같아도 성분이 다르므로 제거하는 약품도 다릅니다.
 
-케미존 카탈로그의 [BIOCLE-860](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-860)은 이 가운데 용접 등으로 탄화된 스케일을 침적 방식으로 제거하는 강알칼리성 탈청·스케일 제거제입니다. 카탈로그의 사용 조건은 농도 15~20%, 50~60℃이며, 강알칼리성이므로 산과 섞이지 않게 해야 한다고 안내되어 있습니다. 주전자의 석회 물때를 녹이는 산성 세정과는 대상도 방식도 다른 제품입니다.
+케미존 카탈로그의 [BIOCLE-860](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-860)은 이 가운데 용접 등으로 탄화된 스케일을 침적 방식으로 제거하는 강알칼리성 탈청·스케일 제거제입니다. 카탈로그의 사용 조건은 농도 15~20%, 50~60℃이며, 강알칼리성이므로 산과 섞이지 않게 해야 한다고 안내되어 있습니다. 주전자의 석회 물때를 녹이는 산성 세정과는 대상도 방식도 다른 제품입니다.
 
-세척한 부품에 흰 얼룩이 남는 것도 현장에서 자주 확인하는 문제입니다. 스프레이 탈지에 쓰는 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)는 카탈로그에 흰 결정성의 얼룩과 표면 얼룩을 형성하지 않는 특성이 적혀 있으며, 사용 조건은 농도 3~5%, 40~60℃입니다.
+세척한 부품에 흰 얼룩이 남는 것도 현장에서 자주 확인하는 문제입니다. 스프레이 탈지에 쓰는 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)는 카탈로그에 흰 결정성의 얼룩과 표면 얼룩을 형성하지 않는 특성이 적혀 있으며, 사용 조건은 농도 3~5%, 40~60℃입니다.
 
 세제가 기름때를 떼어 내는 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서, 녹이 생기는 이유는 [녹은 왜 생길까요?](http://www.chemizone.co.kr/blog-why-rust-forms.html) 글에서 다룹니다. 제거하려는 스케일의 종류, 소재, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
@@ -98,10 +98,10 @@
 
 - [U.S. Department of Energy — Steam Tip Sheet #7, Clean Firetube Boiler Waterside Heat Transfer Surfaces](https://www.energy.gov/sites/prod/files/2014/05/f16/steam7_surfaces.pdf) (2012)
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-860·63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-860·63SB](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-860 · 용접 스케일·탈청](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-860)
+- [BIOCLE-860 · 용접 스케일·탈청](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-860)
 
-- [BIOCLE-63SB · 스프레이 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)
+- [BIOCLE-63SB · 스프레이 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)

@@ -89,7 +89,7 @@
 
 차가운 표면에 물이 맺히는 일은 에어컨 안에서도 일어납니다. 냉방 중인 에어컨의 열교환기는 얇은 알루미늄 판(핀)을 촘촘히 겹친 부품이고, 방 안 공기가 차가운 핀 사이를 지나면서 수증기가 물로 바뀝니다. 이 물이 방울로 맺히면 핀과 핀 사이를 막아 공기가 지나가기 어려워집니다. 그래서 핀 표면에 물이 잘 퍼지는 **친수 코팅**을 입혀, 물이 방울 대신 얇은 막으로 퍼져 아래로 흘러내리게 합니다. 안경에서는 앞이 보이게 하려고, 열교환기에서는 바람길을 막지 않으려고 같은 원리를 씁니다. 자세한 내용은 [에어컨 바람에 왜 물방울이 튈까요?](http://www.chemizone.co.kr/blog-aircon-water-spray.html) 글에서 다룹니다.
 
-케미존 카탈로그에는 이 용도의 열교환기 코팅제가 있습니다. [Biocoat-1300D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-1300d)는 에어컨 실내기의 마이크로채널 에바포레이터(MCE)에 고친수 기능을 주는 유무기 복합 하이브리드 1-Coat 코팅제로, 담가서 입히는 디핑 방식으로 미세한 핀과 채널 안쪽까지 얇은 막을 만듭니다. [Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5608g)는 에어컨 실외기 열교환기에 쓰는 수계 2-Coat 도료로, 부식을 막는 하도 위에 친수층인 상도를 올린 구성입니다. 카탈로그에는 내식성이 SST 2,000h+로 적혀 있습니다. 두 제품 모두 금속 열교환기에 공장에서 입히는 산업용 코팅제이며, 안경 렌즈에 쓰는 김서림 방지제가 아닙니다.
+케미존 카탈로그에는 이 용도의 열교환기 코팅제가 있습니다. [Biocoat-1300D](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-1300d)는 에어컨 실내기의 마이크로채널 에바포레이터(MCE)에 고친수 기능을 주는 유무기 복합 하이브리드 1-Coat 코팅제로, 담가서 입히는 디핑 방식으로 미세한 핀과 채널 안쪽까지 얇은 막을 만듭니다. [Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5608g)는 에어컨 실외기 열교환기에 쓰는 수계 2-Coat 도료로, 부식을 막는 하도 위에 친수층인 상도를 올린 구성입니다. 카탈로그에는 내식성이 SST 2,000h+로 적혀 있습니다. 두 제품 모두 금속 열교환기에 공장에서 입히는 산업용 코팅제이며, 안경 렌즈에 쓰는 김서림 방지제가 아닙니다.
 
 친수성을 접촉각으로 어떻게 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -105,10 +105,10 @@
 
 - [Wikipedia — Wetting](https://en.wikipedia.org/wiki/Wetting): 접촉각 90° 기준, 친수성과 소수성.
 
-- [케미존 BIOCOAT 카탈로그 — Biocoat-1300D·Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+- [케미존 BIOCOAT 카탈로그 — Biocoat-1300D·Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=coating)
 
 ### 관련 취급 품목
 
-- [Biocoat-1300D · MCE 전용 고친수 코팅제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-1300d)
+- [Biocoat-1300D · MCE 전용 고친수 코팅제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-1300d)
 
-- [Biocoat-5608G · 내식·친수 2-Coat 열교환기 도료](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5608g)
+- [Biocoat-5608G · 내식·친수 2-Coat 열교환기 도료](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5608g)

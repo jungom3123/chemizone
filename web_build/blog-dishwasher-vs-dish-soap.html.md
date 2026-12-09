@@ -91,7 +91,7 @@
 
 금속 부품 공장의 스프레이 세척기는 커다란 식기세척기와 닮았습니다. 데운 세척액을 노즐로 부품에 분사하고, 그 액을 모아 다시 돌려 씁니다. 여기서도 거품은 방해가 되므로, 스프레이 라인에는 거품이 적게 나는 알칼리 세척제를 씁니다.
 
-케미존 카탈로그의 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)는 철강용 알칼리 탈지제로, 가공 중에 쓰인 절삭유와 압연유를 제거하며 스프레이·침지·초음파 탈지 라인에 모두 쓸 수 있고 거품 발생이 적다고 안내되어 있습니다. 카탈로그의 사용 조건은 농도 3~5%, 50~65℃입니다. [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)는 스테인리스강(SUS)과 동 소재용 알칼리 탈지제로, 스프레이 방식 탈지 라인에 적합하고 거품 발생이 적으며 사용 조건은 농도 3~5%, 40~60℃입니다. 주철·동·합금동 부품을 수세 공정 없이 세척하는 라인에는 유기 알칼리 세척제 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)(농도 3~5%, 50~65℃)이 있습니다.
+케미존 카탈로그의 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)는 철강용 알칼리 탈지제로, 가공 중에 쓰인 절삭유와 압연유를 제거하며 스프레이·침지·초음파 탈지 라인에 모두 쓸 수 있고 거품 발생이 적다고 안내되어 있습니다. 카탈로그의 사용 조건은 농도 3~5%, 50~65℃입니다. [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)는 스테인리스강(SUS)과 동 소재용 알칼리 탈지제로, 스프레이 방식 탈지 라인에 적합하고 거품 발생이 적으며 사용 조건은 농도 3~5%, 40~60℃입니다. 주철·동·합금동 부품을 수세 공정 없이 세척하는 라인에는 유기 알칼리 세척제 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)(농도 3~5%, 50~65℃)이 있습니다.
 
 집에서 기계에 맞는 세제를 골라야 하듯, 현장에서도 세척 설비와 금속 종류에 맞는 세척제를 골라야 합니다. 고르는 기준은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 더 자세히 다룹니다. 소재, 오염 종류, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
@@ -107,12 +107,12 @@
 
 - [GE Appliances — Dishwasher - Correct Water Temperature](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18924)
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-44SB·63SB·341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-44SB·63SB·341](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-44SB · 철강용 저기포 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 저기포 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)
 
-- [BIOCLE-63SB · SUS·동 스프레이 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)
+- [BIOCLE-63SB · SUS·동 스프레이 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)
 
-- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)
+- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)

@@ -89,9 +89,9 @@
 
 ## 6. 케미존의 세정·공정 방청 제품과 연결하기
 
-케미존 카탈로그에서 공정 간 방청 용도로 확인할 수 있는 제품은 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)과 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)입니다. 두 제품은 **유성 방청유가 아니라 수용성 방청제**이며, 강·주철의 스프레이 방식 공정 방청용으로 안내되어 있습니다.
+케미존 카탈로그에서 공정 간 방청 용도로 확인할 수 있는 제품은 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)과 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)입니다. 두 제품은 **유성 방청유가 아니라 수용성 방청제**이며, 강·주철의 스프레이 방식 공정 방청용으로 안내되어 있습니다.
 
-카탈로그의 사용 조건은 BIOCLE-87NR이 농도 1~3%, 상온~60℃이고, BIOCLE-878NR은 농도 2~3%, 50~60℃입니다. 이 값은 제품 검토의 출발점으로 활용하며, 모든 소재와 보관 기간에 대한 성능 보증값은 아닙니다. 세정 단계에는 설비와 오염에 따라 스프레이용 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)이나 침지·초음파용 [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld) 등을 함께 검토할 수 있습니다.
+카탈로그의 사용 조건은 BIOCLE-87NR이 농도 1~3%, 상온~60℃이고, BIOCLE-878NR은 농도 2~3%, 50~60℃입니다. 이 값은 제품 검토의 출발점으로 활용하며, 모든 소재와 보관 기간에 대한 성능 보증값은 아닙니다. 세정 단계에는 설비와 오염에 따라 스프레이용 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)이나 침지·초음파용 [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld) 등을 함께 검토할 수 있습니다.
 
 필요한 보호 기간, 소재, 세정 방식, 포장 조건과 후속 도장·용접·조립 공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요. 얇은 잔류 피막이라도 후공정 적합성은 실제 조건에서 확인해야 합니다. 세정에서 방청, 보관까지 이어지는 조건을 함께 검토하면 녹 문제의 재발 원인을 줄이는 데 도움이 됩니다.
 
@@ -103,12 +103,12 @@
 
 - [ASTM — ASTM B117-26](https://store.astm.org/b0117-26.html): 염수분무 시험의 용도와 해석 한계
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR·341·42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR·341·42LD](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)
+- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)
 
-- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)
+- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)
 
-- [BIOCLE-341 · 스프레이 세정제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)
+- [BIOCLE-341 · 스프레이 세정제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)

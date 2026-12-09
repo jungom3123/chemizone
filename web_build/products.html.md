@@ -1,6 +1,6 @@
 # 케미존 제품 카탈로그
 
-> 8개 상위 제품군, 413개 공개 제품의 사양 자료. 표면처리제는 Biocle과 Biocoat로 구분합니다.
+> 8개 상위 제품군, 413개 공개 제품의 사양 자료.
 
 원문: [제품 소개](http://www.chemizone.co.kr/products.html)
 

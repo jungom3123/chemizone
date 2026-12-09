@@ -81,7 +81,7 @@
 
 사진: [Pexels](https://www.pexels.com/photo/14593018/)
 
-케미존 카탈로그의 [BIOCLE-20LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-20ld)는 초음파 세정기에 쓰는 알칼리성 탈지 세정제로, 카탈로그의 사용 조건은 농도 3~5%, 50~65℃이고 pH는 13.7±0.5입니다. [BIOCLE-842LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-842ld)는 침지와 초음파 방식에 쓰며 농도 3~5%, 50~80℃, pH 9.5±0.5로 안내되어 있고, 알루미늄 등 경금속 부품에도 쓸 수 있습니다.
+케미존 카탈로그의 [BIOCLE-20LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-20ld)는 초음파 세정기에 쓰는 알칼리성 탈지 세정제로, 카탈로그의 사용 조건은 농도 3~5%, 50~65℃이고 pH는 13.7±0.5입니다. [BIOCLE-842LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-842ld)는 침지와 초음파 방식에 쓰며 농도 3~5%, 50~80℃, pH 9.5±0.5로 안내되어 있고, 알루미늄 등 경금속 부품에도 쓸 수 있습니다.
 
 두 제품은 공장의 금속 부품 세척 공정에 쓰는 산업용 제품입니다. 안경이나 장신구처럼 집에서 쓰는 물건의 세척에는 맞지 않으며, 가정용 세척기에는 기기 제조사가 안내한 세척액을 써야 합니다.
 
@@ -97,10 +97,10 @@
 
 - [GIA 4Cs — Gems and Ultrasonic Cleaners](https://4cs.gia.edu/en-us/blog/gems-ultrasonic-cleaners/) (2015)
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-20LD·842LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-20LD·842LD](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-20LD · 초음파 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-20ld)
+- [BIOCLE-20LD · 초음파 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-20ld)
 
-- [BIOCLE-842LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-842ld)
+- [BIOCLE-842LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-842ld)

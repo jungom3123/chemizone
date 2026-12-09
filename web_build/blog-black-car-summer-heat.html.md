@@ -92,7 +92,7 @@ LBNL 연구진은 색만 다르고 거의 같은 혼다 시빅 세단 두 대를
 
 자동차 도료, 건축 외장재, 지붕재처럼 햇빛을 오래 받는 제품을 어두운 색으로 만들어야 할 때, 현장에서는 적외선을 반사하는 안료를 검토합니다. 색은 어둡게 유지하면서 햇빛으로 받는 열을 줄이려는 것입니다.
 
-케미존 무기안료 카탈로그에는 등급 이름에 IRR(적외선 반사) 표기가 붙은 검은색 안료가 있습니다. [Black 6301 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irr)은 Mn-Bi 조성, [Black 6302 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)은 Mn-Sr 조성, [Black 6303 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6303-irr)은 Mn-Y 조성입니다. 평균 입자 크기는 각각 1.4㎛, 1.1㎛, 0.5㎛로 등급마다 다릅니다.
+케미존 무기안료 카탈로그에는 등급 이름에 IRR(적외선 반사) 표기가 붙은 검은색 안료가 있습니다. [Black 6301 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irrcr-free)은 Mn-Bi 조성, [Black 6302 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)은 Mn-Sr 조성, [Black 6303 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6303-irr)은 Mn-Y 조성입니다. 평균 입자 크기는 각각 1.4㎛, 1.1㎛, 0.5㎛로 등급마다 다릅니다.
 
 카탈로그 사양표에는 조성, 밀도, 흡유량, 입자 크기가 적혀 있고 햇빛 반사율 값은 적혀 있지 않습니다. 반사율은 안료만으로 정해지지 않고 도료 배합과 도막 조건에 따라 달라지므로, 쓰려는 용도와 함께 문의해 확인하는 것이 좋습니다.
 
@@ -112,7 +112,7 @@ LBNL 연구진은 색만 다르고 거의 같은 혼다 시빅 세단 두 대를
 
 ### 관련 취급 품목
 
-- [Black 6301 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irr)
+- [Black 6301 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irrcr-free)
 
 - [Black 6302 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)
 

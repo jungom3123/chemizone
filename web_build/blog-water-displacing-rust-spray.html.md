@@ -77,7 +77,7 @@
 
 금속 부품 공장에서는 부품을 물로 씻는 공정이 많고, 씻은 부품은 젖은 채로 다음 공정을 기다립니다. 젖은 표면을 그대로 두지 않고 얇은 보호막으로 바꿔 놓아야 한다는 점은 집의 공구와 같습니다. 다만 방법은 하나가 아닙니다. 물을 밀어내는 용제형 방청제를 쓰기도 하고, 아예 물에 섞어 쓰는 수용성 방청제를 세척 직후에 뿌리기도 합니다.
 
-케미존 카탈로그의 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)과 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)은 뒤쪽 방식의 제품입니다. 물을 밀어내는 제품이 아니라 물에 섞어 스프레이로 쓰는 수용성 방청제이며, 강·주철 부품의 녹을 막습니다. 카탈로그는 두 제품이 건조한 뒤 거의 눈에 보이지 않는 얇은 피막을 남겨 대부분 그대로 기계가공·용접·조립 같은 후공정에 들어갈 수 있고, 탈지 세정 후의 공정 간 방청에 쓴다고 안내합니다. 사용 조건은 87NR이 농도 1~3%, 상온~60℃이고 878NR은 농도 2~3%, 50~60℃입니다.
+케미존 카탈로그의 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)과 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)은 뒤쪽 방식의 제품입니다. 물을 밀어내는 제품이 아니라 물에 섞어 스프레이로 쓰는 수용성 방청제이며, 강·주철 부품의 녹을 막습니다. 카탈로그는 두 제품이 건조한 뒤 거의 눈에 보이지 않는 얇은 피막을 남겨 대부분 그대로 기계가공·용접·조립 같은 후공정에 들어갈 수 있고, 탈지 세정 후의 공정 간 방청에 쓴다고 안내합니다. 사용 조건은 87NR이 농도 1~3%, 상온~60℃이고 878NR은 농도 2~3%, 50~60℃입니다.
 
 유성 방청유와 수용성 방청제를 고르는 기준, 결로와 포장까지 점검하는 방법은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서 더 자세히 다룹니다. 소재와 필요한 보호 기간, 후공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -93,10 +93,10 @@
 
 - [SBS Biz — 소비자원 “어린이용 버블 클렌저에 LPG 사용…폭발·화재 위험”](https://biz.sbs.co.kr/amp/article/20000204194) (2024)
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-87NR·878NR](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)
+- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)
 
-- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)
+- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)

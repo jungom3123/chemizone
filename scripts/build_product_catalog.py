@@ -93,7 +93,7 @@ def render(root, web):
                     searchText=' '.join([plain,*product.get('formerGrades',[])]).strip(), tags=product.get('tags',[]))
         index.append(item)
     output = '// Generated catalog index; detailed specifications load on demand.\n'
-    output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n'
+    output += 'globalThis.PRODUCT_CATEGORIES = '+json.dumps(TREE,ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCT_ALIASES = '+json.dumps(load_aliases(root/'content/catalog/product-aliases.json',{p['id'] for p in products}),ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCTS_DATA = '+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';\n\n'
     output += 'globalThis.PRODUCT_DETAILS_URL = '+json.dumps('js/products-details.json?v='+digest)+';\n'

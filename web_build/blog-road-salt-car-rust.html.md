@@ -96,7 +96,7 @@
 
 젖은 쇠가 금방 녹슨다는 문제는 공장에서도 똑같이 생깁니다. 금속 부품은 가공한 뒤 물로 된 세정액으로 기름과 이물질을 씻어 내는데, 씻은 직후의 깨끗한 쇠 표면은 다음 공정으로 넘어가기 전에 녹이 슬기 쉽습니다. 그래서 세척한 뒤 물에 타서 쓰는 **수용성 방청제**를 뿌려, 다음 공정까지 표면을 지켜 줍니다.
 
-케미존 카탈로그의 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다. [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)은 약알칼리성 수용성 방청제로, 농도 1~3%, 상온~60℃에서 스프레이로 사용하며 pH는 11~12입니다. 두 제품 모두 마른 뒤 매우 얇은 피막만 남아, 대부분의 경우 그대로 기계 가공, 용접, 조립 같은 다음 공정에 들어갈 수 있습니다.
+케미존 카탈로그의 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다. [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)은 약알칼리성 수용성 방청제로, 농도 1~3%, 상온~60℃에서 스프레이로 사용하며 pH는 11~12입니다. 두 제품 모두 마른 뒤 매우 얇은 피막만 남아, 대부분의 경우 그대로 기계 가공, 용접, 조립 같은 다음 공정에 들어갈 수 있습니다.
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 방청제이며, 자동차 바닥에 뿌리는 방청 제품이 아닙니다. 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 물기를 밀어내는 방청 스프레이의 원리는 [방청 스프레이는 어떻게 물기를 밀어낼까요?](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html) 글에서 더 자세히 다룹니다. 부품의 재질과 세척 공정, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -114,10 +114,10 @@
 
 - [AAA Newsroom — Road De-Icers Cause $3 Billion Annually in Vehicle Rust Damage](https://newsroom.aaa.com/2017/02/road-de-icers-cause-3-billion-annually-vehicle-rust-damage/) (2017): 녹 수리 비용, 피해 부품, 액체 제설제, 위험 신호, 예방 방법.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-878NR·87NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-878NR·87NR](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)
+- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)
 
-- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)
+- [BIOCLE-87NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)

@@ -81,7 +81,7 @@ LG전자의 시스템 에어컨 설치 설명서에는 해안 지역 설치 안�
 
 집에서 소금기를 씻어 내는 것과 같은 일을, 에어컨을 만드는 쪽에서는 금속 표면에서 먼저 해 둡니다. 열교환기의 알루미늄 핀에 **내식 코팅**을 입혀, 소금물이 금속에 직접 닿지 못하게 막는 방법입니다.
 
-케미존 카탈로그의 [Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5608g)는 에어컨 실외기 열교환기의 핀과 튜브에 쓰는 2-Coat 도료입니다. 아래층(하도)은 부식을 막는 내식층이고, 위층(상도)은 물이 잘 퍼지게 하는 친수층입니다. [Biocoat-3308D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-3308d)는 실외기용 마이크로채널 콘덴서(MCC)에 쓰는 유무기 하이브리드 1-Coat 코팅제로, 부품을 코팅액에 담갔다 꺼내는 디핑 방식으로 채널과 핀 안쪽까지 얇은 막을 입힙니다.
+케미존 카탈로그의 [Biocoat-5608G](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5608g)는 에어컨 실외기 열교환기의 핀과 튜브에 쓰는 2-Coat 도료입니다. 아래층(하도)은 부식을 막는 내식층이고, 위층(상도)은 물이 잘 퍼지게 하는 친수층입니다. [Biocoat-3308D](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-3308d)는 실외기용 마이크로채널 콘덴서(MCC)에 쓰는 유무기 하이브리드 1-Coat 코팅제로, 부품을 코팅액에 담갔다 꺼내는 디핑 방식으로 채널과 핀 안쪽까지 얇은 막을 입힙니다.
 
 카탈로그에는 Biocoat-5608G의 내식성이 'SST 2,000h+'로 적혀 있습니다. SST는 소금물 안개를 뿌리는 시험기 안에 시편을 넣어 두고 얼마나 버티는지 보는 염수분무 시험입니다. 이 숫자를 읽을 때 주의할 점이 있습니다. 염수분무 시험은 실험실에서 조건을 가혹하게 만든 가속 시험이어서, 시험 시간이 실제 사용 연수로 그대로 바뀌지 않습니다. 대표적인 시험 규격인 ASTM B117은 이 시험의 목적을 통제된 부식 환경에서 재료의 상대적인 내식성 정보를 얻는 것으로 정합니다. 염수분무 결과만으로 자연환경에서의 성능을 예측한 사례는 드뭅니다.[4](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html#source-4)  그래서 이 숫자는 같은 조건에서 시험한 코팅끼리 견줄 때 쓰는 값입니다.
 
@@ -97,10 +97,10 @@ LG전자의 시스템 에어컨 설치 설명서에는 해안 지역 설치 안�
 
 - [ASTM — ASTM B117-19 Standard Practice for Operating Salt Spray (Fog) Apparatus](https://store.astm.org/b0117-19.html)
 
-- [케미존 BIOCOAT 카탈로그 — Biocoat-5608G·3308D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+- [케미존 BIOCOAT 카탈로그 — Biocoat-5608G·3308D](http://www.chemizone.co.kr/products.html?category=coating)
 
 ### 관련 취급 품목
 
-- [Biocoat-5608G · 실외기 열교환기 내식·친수 코팅제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5608g)
+- [Biocoat-5608G · 실외기 열교환기 내식·친수 코팅제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5608g)
 
-- [Biocoat-3308D · MCC 전용 고내식 코팅제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-3308d)
+- [Biocoat-3308D · MCC 전용 고내식 코팅제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-3308d)

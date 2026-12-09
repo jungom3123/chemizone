@@ -80,7 +80,7 @@
 
 금속 부품을 깎을 때 쓰는 가공유는 프라이팬의 기름과 마찬가지로 물만으로는 떨어지지 않습니다. 공장에서는 계면활성제가 든 세척제를 정해진 농도로 풀고, 세척액을 데우고, 스프레이로 분사하거나 초음파를 걸어 네 가지 요소를 설비로 관리합니다. 수세미 대신 분사 압력과 초음파가 힘을 맡는 셈입니다.
 
-케미존 카탈로그의 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)은 스프레이 세정기에 쓰는 알칼리성 세척제로, 카탈로그의 사용 조건은 농도 3~5%, 50~65℃입니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)는 침지·초음파 방식에 쓰며 농도 1~5%, 상온~65℃로 안내되어 있습니다. 철강 부품의 절삭유·압연유 탈지에는 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)가 있습니다. 집에서 그릇 재질에 따라 세제와 수세미를 고르듯, 현장에서도 금속 종류에 따라 제품과 접촉 시간을 달리해야 합니다.
+케미존 카탈로그의 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)은 스프레이 세정기에 쓰는 알칼리성 세척제로, 카탈로그의 사용 조건은 농도 3~5%, 50~65℃입니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)는 침지·초음파 방식에 쓰며 농도 1~5%, 상온~65℃로 안내되어 있습니다. 철강 부품의 절삭유·압연유 탈지에는 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)가 있습니다. 집에서 그릇 재질에 따라 세제와 수세미를 고르듯, 현장에서도 금속 종류에 따라 제품과 접촉 시간을 달리해야 합니다.
 
 소재와 설비에 맞는 세척제를 고르는 기준, 건조 후 얼룩의 원인을 찾는 방법은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 더 자세히 다룹니다. 소재, 오염 종류, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
@@ -94,12 +94,12 @@
 
 - [Kärcher — The Sinner’s Circle explained](https://www.kaercher.com/int/home-garden/know-how/the-sinner-s-circle.html)
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-341·42LD·44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-341·42LD·44SB](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)
+- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)
 
-- [BIOCLE-42LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)
+- [BIOCLE-42LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)
 
-- [BIOCLE-44SB · 철강용 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)

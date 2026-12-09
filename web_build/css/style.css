@@ -149,6 +149,8 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .filter-label .filter-current-child {font-weight:600;color:var(--color-brand)}
 /* Second-level filters: a smaller title and rows one step below the categories. */
 .filter-group {margin-top:24px}
+.filter-list .filter-group {margin-top:0;padding-left:16px}
+.filter-list .filter-group-title {padding-top:12px}
 .filter-group-title {padding-inline:10px;font-size:14px;line-height:1.5;color:var(--color-text-main)}
 .filter-options {list-style:none}
 .filter-option {min-height:44px;padding-block:8px;font-size:15px}

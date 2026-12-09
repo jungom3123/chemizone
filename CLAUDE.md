@@ -56,7 +56,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 
 **빌드 진입점** `scripts/build_site.py`가 `build_blog.py`, `build_product_catalog.py`, `build_research.py`, `build_llm_resources.py`를 순서대로 호출한다. 개별 생성기 명령도 이 진입점으로 연결된다. `site_transaction.py`가 OS 프로세스 잠금, 임시 폴더 생성, 교체 기록(`production_artifacts/publication.json`), 교체 전 사본(`production_artifacts/builds/`), 중단 복구를 담당한다. CLI 빌드·ZIP 내보내기가 같은 잠금을 공유하며, 실패 시 이전 파일을 유지하고 다음 실행에서 미완료 교체를 먼저 복구한다. 미완료 기록이 있을 때 이 폴더나 사본을 먼저 삭제하지 않는다.
 
-**브라우저 JS**는 세 파일로 나뉜다. `catalog-search.js`는 순수 함수(정규화·매칭·정렬·페이지, Node 테스트 대상), `catalog.js`는 제품 화면·URL 상태(`q, category, color, series, process, tag, page, product`. 예전 `subcategory`는 열 때만 해석)·상세 모달·지연 로딩, `app.js`는 공통 내비게이션·모바일 메뉴·문의 양식·블로그 필터·목차. 여러 스크립트가 공유하는 함수·데이터는 `globalThis`에 명시적으로 공개한다(Oxlint가 `/* exported */` 주석을 지원하지 않음).
+**브라우저 JS**는 세 파일로 나뉜다. `catalog-search.js`는 순수 함수(정규화·매칭·정렬·페이지, Node 테스트 대상), `catalog.js`는 제품 화면·URL 상태(`q, category, color, series, process, tag, page, product`. 예전 `subcategory`는 열 때만 해석. 전체 제품 화면은 없다: 검색어·태그가 있으면 모든 분류에서 찾고, 없으면 분류 하나(기본 첫 분류 Biocle)를 보인다. 분류의 둘째 필터는 여러 값을 같은 키로 반복해 담는다)·상세 모달·지연 로딩, `app.js`는 공통 내비게이션·모바일 메뉴·문의 양식·블로그 필터·목차. 여러 스크립트가 공유하는 함수·데이터는 `globalThis`에 명시적으로 공개한다(Oxlint가 `/* exported */` 주석을 지원하지 않음).
 
 **배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Netlify는 main의 `web_build` 변경을 자동 배포하므로 main 푸시가 곧 운영 반영이다. 배포 커밋은 Notion 페이지에 기록한다.
 

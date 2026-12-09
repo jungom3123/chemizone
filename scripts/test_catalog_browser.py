@@ -15,8 +15,11 @@ PRODUCTS = json.loads((CATALOG/'products.json').read_text(encoding='utf-8'))
 ALIASES = json.loads((CATALOG/'product-aliases.json').read_text(encoding='utf-8'))
 BY_ID = {item['id']:item for item in PRODUCTS}
 TOTAL = len(PRODUCTS)
-LAST_PAGE = math.ceil(TOTAL/24)
-LAST_COUNT = TOTAL-24*(LAST_PAGE-1)
+# There is no all-products view: the page opens on the first category, and paging is checked in the largest one.
+FIRST = sum(1 for item in PRODUCTS if item['category']=='cleaner')
+PAGED = sum(1 for item in PRODUCTS if item['category']=='inorganic')
+LAST_PAGE = math.ceil(PAGED/24)
+LAST_COUNT = PAGED-24*(LAST_PAGE-1)
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *args): pass
 
@@ -28,7 +31,7 @@ def count_of(rule):
 
 def verify_table(page, origin):
     """Table columns, three-level filters, addresses, aliases, merged products and swatches."""
-    page.goto(origin+'/products.html')
+    page.goto(origin+'/products.html?category=inorganic')
     heads=[t.strip() for t in page.locator('.catalog-table thead th').all_inner_texts()]
     assert heads==['제품 코드(제품명)','주요 용도(Application)','CAS No.','화학식','포장 단위','색상 견본'],heads
     # Mixture categories drop CAS No. and formula; categories without swatches drop the swatch column.
@@ -54,7 +57,16 @@ def verify_table(page, origin):
     page.locator('[data-filter=color][data-value=red]').click()
     assert query(page)['color']==['red']
     expect(page.locator('.filter-group')).to_have_count(2)
+    # Wide screens nest each filter under the choice that opened it.
+    assert page.locator('#filter-inorganic').locator('xpath=..').locator('.filter-group[data-filter=color]').count()==1
+    assert page.locator('[data-filter=color][data-value=red]').locator('xpath=..').locator('.filter-group[data-filter=series]').count()==1
+    # The last filter takes several values like checkboxes; the first takes one like a radio.
+    page.locator('[data-filter=series][data-value=hybrid]').click()
     page.locator('[data-filter=series][data-value=iron-oxide]').click()
+    assert sorted(query(page)['series'])==['hybrid','iron-oxide']
+    both=count_of(lambda i:i['category']=='inorganic' and 'red' in i.get('color',[]) and {'hybrid','iron-oxide'}&set(i.get('series',[])))
+    expect(page.locator('#catalog-result-count')).to_contain_text(f'{both}개')
+    page.locator('[data-filter=series][data-value=hybrid]').click()
     assert query(page)['series']==['iron-oxide']
     expected=count_of(lambda i:i['category']=='inorganic' and 'red' in i.get('color',[]) and 'iron-oxide' in i.get('series',[]))
     assert expected>0
@@ -64,7 +76,7 @@ def verify_table(page, origin):
     for key,value in (('color','red'),('series','iron-oxide')):
         expect(page.locator(f'[data-filter={key}][data-value={value}]')).to_have_attribute('aria-pressed','true')
     page.go_back()
-    assert 'series' not in query(page)
+    assert sorted(query(page)['series'])==['hybrid','iron-oxide']
     for bad in ('?category=inorganic&color=nope&series=iron-oxide','?category=paper&color=red','?color=red'):
         page.goto(origin+'/products.html'+bad)
         expect(page.locator('#catalog-result-count')).to_contain_text('개')
@@ -76,8 +88,13 @@ def verify_table(page, origin):
     assert query(page)['category']==['coating'] and 'subcategory' not in query(page)
     expect(page.get_by_role('dialog')).to_be_visible()
     page.goto(origin+'/products.html?category=surface')
-    assert 'category' not in query(page)
-    expect(page.locator('.product-row')).to_have_count(24)
+    assert query(page)['category']==['cleaner']
+    expect(page.locator('.product-row')).to_have_count(FIRST)
+    # A search looks across every category and selects none.
+    page.goto(origin+'/products.html?category=inorganic&color=red&q=BIOCLE')
+    assert 'category' not in query(page) and 'color' not in query(page)
+    expect(page.locator('.filter-btn.active')).to_have_count(0)
+    expect(page.locator('.product-row')).to_have_count(FIRST)
     gone,kept=next(iter(ALIASES.items()))
     page.goto(origin+'/products.html?product='+quote(gone))
     assert query(page)['product']==[kept]
@@ -102,7 +119,7 @@ def verify_table(page, origin):
     assert page.locator(f'.product-row[data-id="{former[0]["id"]}"]').count()==1
     # Any cell opens the dialog.
     page.goto(origin+'/products.html')
-    page.locator('.product-row').first.locator('td').nth(1).click()
+    page.locator('.product-row').first.locator('td:visible').last.click()
     expect(page.get_by_role('dialog')).to_be_visible()
     page.keyboard.press('Escape')
 
@@ -113,7 +130,8 @@ def verify(browser, origin):
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.on('request',lambda r:requests.append(r.url))
     page.goto(origin+'/products.html')
-    expect(page.locator('.product-row')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(FIRST)
+    expect(page.locator('#filter-cleaner')).to_have_attribute('aria-pressed','true')
     assert not any('products-details.json' in u for u in requests)
     search=page.locator('#product-search')
     search.fill('BIOCLE341'); search.press('Enter')
@@ -179,12 +197,13 @@ def verify(browser, origin):
     expect(page.locator('.no-results')).to_be_visible()
     page.get_by_role('button',name='검색·필터 모두 초기화',exact=True).click()
     expect(search).to_have_value('')
-    expect(page.locator('.product-row')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(FIRST)
+    page.locator('#filter-inorganic').click()
     page.locator('#catalog-pagination').get_by_role('button',name='2 페이지',exact=True).click()
     assert 'page=2' in page.url
     second=page.locator('.product-detail-btn').first.inner_text()
     page.reload();expect(page.locator('.product-detail-btn').first).to_have_text(second)
-    page.goto(origin+'/products.html?page=9999')
+    page.goto(origin+'/products.html?category=inorganic&page=9999')
     expect(page.locator('.product-row')).to_have_count(LAST_COUNT)
     assert f'page={LAST_PAGE}' in page.url
     verify_table(page, origin)
@@ -192,7 +211,7 @@ def verify(browser, origin):
     expect(page.locator('.product-row')).to_have_count(1)
     page.goto(origin+'/products.html?product=missing')
     expect(page.locator('#catalog-notice')).to_contain_text('찾을 수 없습니다')
-    expect(page.locator('.product-row')).to_have_count(24)
+    expect(page.locator('.product-row')).to_have_count(FIRST)
     page.goto(origin+'/products.html')
     # Failed detail requests can be retried without losing the selected product.
     page.route('**/products-details.json*',lambda r:r.abort())

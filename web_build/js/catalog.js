@@ -41,28 +41,50 @@ globalThis.initProductCatalog = function initProductCatalog() {
     search.setAttribute('autocomplete', 'off');
 
     const filtersOf = (category) => catalogCategories.find((item) => item.id === category)?.filters || [];
+    const DEFAULT_CATEGORY = catalogCategories[0].id;
+    const valuesOf = (value) => [value || []].flat();
+    // The second of two filters is a checkbox list; every other level picks one value like a radio.
+    const isMulti = (category, field) => filtersOf(category)[1]?.field === field;
+    const narrow = matchMedia('(max-width: 850px)');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    // Filter groups already on screen; only newly opened ones animate (none on the first render).
+    let openGroups;
 
     function readState() {
         const params = new URLSearchParams(location.search);
-        const category = resolveCategory(params);
-        const product = params.get('product') || '';
+        const requested = params.get('product') || '';
+        const product = Object.hasOwn(PRODUCT_ALIASES, requested) ? PRODUCT_ALIASES[requested] : requested;
+        const q = params.get('q') || '';
+        const tag = params.get('tag') || '';
+        const searching = Boolean(q.trim() || tag);
+        // Search and tags look across every category; otherwise one category is always chosen.
+        let category = searching ? 'all' : resolveCategory(params);
+
+        if (category === 'all' && !searching) category = productMap.get(product)?.category || DEFAULT_CATEGORY;
 
         const next = {
-            q: params.get('q') || '',
+            q,
             category,
             color: '',
             series: '',
             process: '',
-            tag: params.get('tag') || '',
+            tag,
             page: /^\d+$/.test(params.get('page') || '') ? Number(params.get('page')) : 1,
-            product: Object.hasOwn(PRODUCT_ALIASES, product) ? PRODUCT_ALIASES[product] : product
+            product
         };
 
         // A filter value counts only when it is one of that filter's options; the second needs the first.
         for (const filter of filtersOf(category)) {
+            const valid = (value) => filter.options.some((option) => option.id === value);
+
+            if (isMulti(category, filter.field)) {
+                next[filter.field] = [...new Set(params.getAll(filter.field))].filter(valid);
+                break;
+            }
+
             const value = params.get(filter.field);
 
-            if (!filter.options.some((option) => option.id === value)) break;
+            if (!valid(value)) break;
             next[filter.field] = value;
         }
 
@@ -81,7 +103,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
         if (next.category !== 'all') url.searchParams.set('category', next.category);
 
         for (const filter of filtersOf(next.category)) {
-            if (next[filter.field]) url.searchParams.set(filter.field, next[filter.field]);
+            for (const value of valuesOf(next[filter.field])) url.searchParams.append(filter.field, value);
         }
 
         if (next.tag) url.searchParams.set('tag', next.tag);
@@ -232,6 +254,8 @@ globalThis.initProductCatalog = function initProductCatalog() {
             writeState(
                 {
                     ...state,
+                    q: '',
+                    tag: '',
                     category: button.dataset.category,
                     color: '',
                     series: '',
@@ -248,7 +272,16 @@ globalThis.initProductCatalog = function initProductCatalog() {
 
         if (!button) return;
         closeSuggestions();
-        const next = { ...state, [button.dataset.filter]: button.dataset.value, page: 1, product: '' };
+        const { filter: field, value } = button.dataset;
+        const current = valuesOf(state[field]);
+        const toggled = current.includes(value) ? current.filter((item) => item !== value) : [...current, value];
+
+        const next = {
+            ...state,
+            [field]: isMulti(state.category, field) && value ? toggled : value,
+            page: 1,
+            product: ''
+        };
 
         // Changing the first filter drops the second one.
         if (filtersOf(state.category)[0]?.field === button.dataset.filter) {
@@ -278,7 +311,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
         for (const [index, filter] of filtersOf(state.category).entries()) {
             if (index && !state[filtersOf(state.category)[0].field]) break;
             const counts = countBy(scope, filter.field);
-            const chosen = state[filter.field];
+            const chosen = valuesOf(state[filter.field]);
 
             const option = (value, label, number) =>
                 '<li><button type="button" class="filter-option" data-filter="' +
@@ -286,7 +319,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 '" data-value="' +
                 escapeHTML(value) +
                 '" aria-pressed="' +
-                String(value === chosen) +
+                String(value ? chosen.includes(value) : !chosen.length) +
                 '"><span class="filter-label">' +
                 escapeHTML(label) +
                 '</span>' +
@@ -296,6 +329,10 @@ globalThis.initProductCatalog = function initProductCatalog() {
             html +=
                 '<div class="filter-group" data-filter="' +
                 filter.field +
+                '" data-key="' +
+                escapeHTML(
+                    state.category + ':' + filter.field + ':' + (index ? state[filtersOf(state.category)[0].field] : '')
+                ) +
                 '"><h4 class="filter-group-title" id="filter-title-' +
                 filter.field +
                 '">' +
@@ -305,15 +342,18 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 '">' +
                 option('', '전체') +
                 filter.options
-                    .filter((item) => counts.get(item.id) || item.id === chosen)
+                    .filter((item) => counts.get(item.id) || chosen.includes(item.id))
                     .map((item) => option(item.id, item.label, counts.get(item.id) || 0))
                     .join('') +
                 '</ul></div>';
 
-            if (chosen) scope = scope.filter((product) => product[filter.field].includes(chosen));
+            if (chosen.length) {
+                scope = scope.filter((product) => chosen.some((value) => product[filter.field].includes(value)));
+            }
         }
 
         filterBox.innerHTML = html;
+        placeFilters();
 
         if (focused) {
             filterBox
@@ -321,6 +361,41 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 ?.focus();
         }
     }
+
+    // Wide screens nest each level under the choice that opened it, like an accordion; narrow screens stack rows.
+    function placeFilters() {
+        const groups = [...filterBox.children];
+        const anchor = !narrow.matches && filters.find((button) => button.dataset.category === state.category);
+
+        if (anchor) {
+            anchor.after(filterBox);
+            groups
+                .slice(1)
+                .forEach((group, index) => groups[index].querySelector('[aria-pressed="true"]').after(group));
+        } else filters[0].closest('.filter-list').after(filterBox);
+
+        for (const group of groups) {
+            if (!openGroups || openGroups.has(group.dataset.key) || reducedMotion.matches) continue;
+
+            const restore = () => group.style.removeProperty('overflow');
+            group.style.overflow = 'hidden';
+
+            const opening = group.animate(
+                [
+                    { height: '0px', opacity: 0 },
+                    { height: group.offsetHeight + 'px', opacity: 1 }
+                ],
+                { duration: 280, easing: 'cubic-bezier(0.2, 0, 0, 1)' }
+            );
+
+            opening.onfinish = restore;
+            opening.oncancel = restore;
+        }
+
+        openGroups = new Set(groups.map((group) => group.dataset.key));
+    }
+
+    narrow.addEventListener('change', () => state && renderFilters());
 
     // On narrow screens the categories scroll sideways; keep the selected one inside the row.
     function revealActiveFilter() {
@@ -338,7 +413,7 @@ globalThis.initProductCatalog = function initProductCatalog() {
         closeSuggestions();
         notice.textContent = '';
         writeState(
-            { q: '', category: 'all', color: '', series: '', process: '', tag: '', page: 1, product: '' },
+            { q: '', category: DEFAULT_CATEGORY, color: '', series: '', process: '', tag: '', page: 1, product: '' },
             'push'
         );
         search.focus();
@@ -619,23 +694,31 @@ globalThis.initProductCatalog = function initProductCatalog() {
             button.setAttribute('aria-pressed', String(button.dataset.tag === state.tag))
         );
 
-        const chosen = filtersOf(state.category)
-            .filter((filter) => state[filter.field])
-            .map((filter) => filter.options.find((option) => option.id === state[filter.field]).label);
+        const chosen = filtersOf(state.category).flatMap((filter) =>
+            valuesOf(state[filter.field]).map((value) => filter.options.find((option) => option.id === value).label)
+        );
 
         count.textContent = [
-            CATEGORY_NAMES[state.category] || '전체 제품',
+            CATEGORY_NAMES[state.category] || '모든 분류',
             ...(chosen.length ? [chosen.join(', ')] : []),
             filtered.length + '개' + (filtered.length ? ' · ' + paged.start + '–' + paged.end + ' 표시' : '')
         ].join(' · ');
         clearButton.hidden =
-            !state.q && state.category === 'all' && !state.tag && FILTER_KEYS.every((key) => !state[key]);
+            !state.q &&
+            state.category === DEFAULT_CATEGORY &&
+            !state.tag &&
+            FILTER_KEYS.every((key) => !valuesOf(state[key]).length);
         renderFilters();
+        // Columns follow the categories in the results, so a search across categories keeps what any row needs.
+        const shownCategories = [...new Set(filtered.map((product) => product.category))];
         tableWrap.firstElementChild.classList.toggle(
             'no-swatches',
-            state.category !== 'all' && !swatchCategories.has(state.category)
+            !shownCategories.some((category) => swatchCategories.has(category))
         );
-        tableWrap.firstElementChild.classList.toggle('no-chemistry', MIXTURE_CATEGORIES.has(state.category));
+        tableWrap.firstElementChild.classList.toggle(
+            'no-chemistry',
+            shownCategories.length > 0 && shownCategories.every((category) => MIXTURE_CATEGORIES.has(category))
+        );
         renderRows(paged.items);
         renderPagination(paged);
 

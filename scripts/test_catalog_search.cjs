@@ -99,6 +99,18 @@ assert.equal(
     )
 );
 
+// The last filter level may hold several values; a product matches when it has any of them.
+assert.equal(
+    search.filter(records, { category: 'inorganic', color: 'red', series: ['iron-oxide', 'hybrid'] }, categories)
+        .length,
+    countOf(
+        (p) =>
+            p.category === 'inorganic' &&
+            (p.color || []).includes('red') &&
+            ['iron-oxide', 'hybrid'].some((value) => (p.series || []).includes(value))
+    )
+);
+
 for (const process of ['spray', 'ultrasonic', 'immersion']) {
     assert.ok(
         search.filter(records, { category: 'cleaner', process }, categories).some((p) => p.id === 'biocle-44sb'),

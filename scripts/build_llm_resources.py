@@ -21,9 +21,8 @@ CATEGORIES = LABELS
 
 
 def filter_button(category, label, products, description=''):
-    selected = category == 'all'
-    return (f'<button type="button" class="filter-btn{" active" if selected else ""}" id="filter-{category}" '
-            f'data-category="{category}" aria-pressed="{str(selected).lower()}">'
+    return (f'<button type="button" class="filter-btn" id="filter-{category}" '
+            f'data-category="{category}" aria-pressed="false">'
             f'<span class="filter-label">{escape(label)}'
             + (f'<small>{escape(description)}</small>' if description else '')
             + '</span><span class="filter-count">'
@@ -34,7 +33,7 @@ def filter_button(category, label, products, description=''):
 def render_category_navigation(soup, products):
     navigation = soup.select_one('.filter-list')
     navigation.clear()
-    markup = '<li>' + filter_button('all', '전체 제품', products) + '</li>'
+    markup = ''
     for category in TREE:
         description = category['description'] if category.get('slug') else ''
         markup += '<li>' + filter_button(category['id'], category['label'], products, description) + '</li>'

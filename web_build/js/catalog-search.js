@@ -42,7 +42,12 @@
         return (
             inCategory(product, state.category, categories) &&
             (!state.tag || (product.tags || []).includes(state.tag)) &&
-            ['color', 'series', 'process'].every((key) => !state[key] || (product[key] || []).includes(state[key]))
+            // A filter holds one value or, for the last level, a list where any value matches.
+            ['color', 'series', 'process'].every((key) => {
+                const wanted = [state[key] || []].flat();
+
+                return !wanted.length || wanted.some((value) => (product[key] || []).includes(value));
+            })
         );
     }
 

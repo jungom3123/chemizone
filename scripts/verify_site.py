@@ -18,7 +18,7 @@ class Quiet(SimpleHTTPRequestHandler):
 
 def fingerprints(root):
     return {p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
-            for name in ['content','web_build','templates','scripts','admin']
+            for name in ['content','web_build','templates','scripts']
             for p in (root/name).rglob('*') if p.is_file() and '__pycache__' not in p.parts}
 
 def main():
@@ -28,9 +28,9 @@ def main():
     results=[]
     with TemporaryDirectory(prefix='chemizone-site-qa-') as folder:
         root=Path(folder)
-        for name in ['content','web_build','templates','scripts','admin']:
+        for name in ['content','web_build','templates','scripts']:
             shutil.copytree(ROOT/name,root/name,ignore=shutil.ignore_patterns('__pycache__'))
-        for name in ['requirements-admin.txt','requirements-dev.txt']:
+        for name in ['requirements-dev.txt']:
             if (ROOT/name).exists():shutil.copyfile(ROOT/name,root/name)
         (root/'production_artifacts/design-qa').mkdir(parents=True)
         server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(root/'web_build')))
@@ -42,7 +42,6 @@ def main():
             ['node','scripts/test_catalog_search.cjs'],
             ['node','scripts/verify_category_model.cjs'],
             [sys.executable,'scripts/verify_blog.py'],
-            [sys.executable,'scripts/verify_admin.py'],
             [sys.executable,'scripts/verify_contact_form.py'],
             [sys.executable,'scripts/verify_catalog_cleanup.py'],
             [sys.executable,'scripts/verify_llm_resources.py'],

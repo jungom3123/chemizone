@@ -77,6 +77,12 @@ def verify_table(page, origin):
         expect(page.locator(f'[data-filter={key}][data-value={value}]')).to_have_attribute('aria-pressed','true')
     page.go_back()
     assert sorted(query(page)['series'])==['hybrid','iron-oxide']
+    # Filters have no "전체" option; pressing the chosen value again clears it and closes the level below.
+    page.goto(origin+'/products.html?category=inorganic&color=red&series=iron-oxide')
+    expect(page.locator('.filter-option[data-value=""]')).to_have_count(0)
+    page.locator('[data-filter=color][data-value=red]').click()
+    assert not {'color','series'}&set(query(page))
+    expect(page.locator('.filter-group')).to_have_count(1)
     for bad in ('?category=inorganic&color=nope&series=iron-oxide','?category=paper&color=red','?color=red'):
         page.goto(origin+'/products.html'+bad)
         expect(page.locator('#catalog-result-count')).to_contain_text('개')

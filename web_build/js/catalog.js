@@ -274,11 +274,12 @@ globalThis.initProductCatalog = function initProductCatalog() {
         closeSuggestions();
         const { filter: field, value } = button.dataset;
         const current = valuesOf(state[field]);
+        // With no "전체" option, pressing a chosen value again clears it; the last level keeps a list.
         const toggled = current.includes(value) ? current.filter((item) => item !== value) : [...current, value];
 
         const next = {
             ...state,
-            [field]: isMulti(state.category, field) && value ? toggled : value,
+            [field]: isMulti(state.category, field) ? toggled : current.includes(value) ? '' : value,
             page: 1,
             product: ''
         };
@@ -319,12 +320,12 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 '" data-value="' +
                 escapeHTML(value) +
                 '" aria-pressed="' +
-                String(value ? chosen.includes(value) : !chosen.length) +
+                String(chosen.includes(value)) +
                 '"><span class="filter-label">' +
                 escapeHTML(label) +
-                '</span>' +
-                (number === undefined ? '' : '<span class="filter-count">' + number + '</span>') +
-                '</button></li>';
+                '</span><span class="filter-count">' +
+                number +
+                '</span></button></li>';
 
             html +=
                 '<div class="filter-group" data-filter="' +
@@ -340,7 +341,6 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 '</h4><ul class="filter-options" aria-labelledby="filter-title-' +
                 filter.field +
                 '">' +
-                option('', '전체') +
                 filter.options
                     .filter((item) => counts.get(item.id) || chosen.includes(item.id))
                     .map((item) => option(item.id, item.label, counts.get(item.id) || 0))

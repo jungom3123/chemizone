@@ -328,7 +328,9 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 '</span></button></li>';
 
             html +=
-                '<div class="filter-group" data-filter="' +
+                '<div class="filter-group' +
+                (isMulti(state.category, filter.field) ? ' is-multi' : '') +
+                '" data-filter="' +
                 filter.field +
                 '" data-key="' +
                 escapeHTML(

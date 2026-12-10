@@ -150,7 +150,24 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 /* Second-level filters: a smaller title and rows one step below the categories. */
 .filter-group {margin-top:24px}
 .filter-list .filter-group {margin-top:0;padding-left:16px}
-.filter-list .filter-group-title {padding-top:12px}
+/* Wide screens: categories form one bordered bundle; inner levels are indented with radio (one) or checkbox (several) marks. */
+@media (min-width:851px) {
+ .filter-list {border:1px solid var(--border-color);border-radius:var(--radius-action)}
+ .filter-list > li + li {border-top:1px solid var(--border-color)}
+ /* One brand line marks the chosen category and runs down through its open filters; inner choices use their own marks. */
+ .filter-list > li:has(> .filter-btn.active) {box-shadow:inset 3px 0 0 var(--color-brand)}
+ .filter-list .filter-btn {padding-inline:16px;border-bottom:0;border-left:0}
+ .filter-list > li > #catalog-filters:not(:empty) {padding:0 16px 12px}
+ .filter-list .filter-group-title {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .filter-list .filter-group .filter-group {padding-left:28px}
+ .filter-list .filter-option {gap:10px;min-height:40px;padding:8px 0;border:0;color:var(--color-text-muted)}
+ .filter-list .filter-option:hover {background:transparent;color:var(--color-text-main)}
+ .filter-list .filter-option[aria-pressed="true"] {color:var(--color-text-main);font-weight:700}
+ .filter-list .filter-option::before {content:'';box-sizing:border-box;flex:none;width:18px;height:18px;border:1.5px solid var(--color-text-secondary);border-radius:50%;background:var(--color-bg-base)}
+ .filter-list .filter-option[aria-pressed="true"]::before {border:5px solid var(--color-brand)}
+ .filter-list .is-multi > .filter-options > li > .filter-option::before {border-radius:var(--radius-action)}
+ .filter-list .is-multi > .filter-options > li > .filter-option[aria-pressed="true"]::before {border:0;background:var(--color-brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.6l4.5-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+}
 .filter-group-title {padding-inline:10px;font-size:14px;line-height:1.5;color:var(--color-text-main)}
 .filter-options {list-style:none}
 .filter-option {min-height:44px;padding-block:8px;font-size:15px}

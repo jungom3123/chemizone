@@ -66,6 +66,12 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
+2026년 12월 10일 세척 및 방청 가이드
+
+### [겨울에 자전거를 세워 두기 전, 체인은 어떻게 관리할까요?](http://www.chemizone.co.kr/blog-bicycle-chain-winter.html)
+
+겨울 동안 세워 둔 자전거 체인에 녹이 스는 이유와 보관 전에 닦고 말리고 기름 치는 순서, 봄에 점검하는 방법을 알아봅니다.
+
 2026년 12월 9일 세척 및 방청 가이드
 
 ### [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html)
@@ -77,12 +83,6 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 ### [스테인리스 싱크대에도 녹이 슬까요?](http://www.chemizone.co.kr/blog-stainless-sink-rust.html)
 
 스테인리스 싱크대에 갈색 녹 자국이 생기는 이유와 집에서 지우고 막는 방법을 알아봅니다.
-
-2026년 12월 9일 세척 및 방청 가이드
-
-### [알루미늄 냄비는 왜 식기세척기에 넣으면 까매질까요?](http://www.chemizone.co.kr/blog-aluminum-pot-dishwasher.html)
-
-알루미늄을 지키는 얇은 막과 알칼리성 세제의 관계, 변색된 냄비를 손질하는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

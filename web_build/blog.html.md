@@ -4,6 +4,12 @@
 
 ## 분류
 
+2026년 12월 10일 세척 및 방청 가이드
+
+## [겨울에 자전거를 세워 두기 전, 체인은 어떻게 관리할까요?](http://www.chemizone.co.kr/blog-bicycle-chain-winter.html)
+
+겨울 동안 세워 둔 자전거 체인에 녹이 스는 이유와 보관 전에 닦고 말리고 기름 치는 순서, 봄에 점검하는 방법을 알아봅니다.
+
 2026년 12월 9일 세척 및 방청 가이드
 
 ## [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html)

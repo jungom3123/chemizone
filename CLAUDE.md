@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 프로젝트 개요
 
-주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드한다. 콘텐츠는 `content/`의 JSON을 직접 고친다(로컬 관리자 화면은 2026-12-09에 없앴다). 프레임워크·번들러 없음. 공개 페이지 14개(고정 7 + 기술 글 7, 사이트맵 제외 404 별도), 제품 413개.
+주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드한다. 콘텐츠는 `content/`의 JSON을 직접 고친다(로컬 관리자 화면은 2026-12-09에 없앴다). 프레임워크·번들러 없음. 공개 페이지는 고정 8개(홈·회사 소개·비즈니스·제품·연구개발·기술 블로그·문의·개인정보 처리방침)와 기술 글(현재 49편), 404는 사이트맵에서 제외, 제품 413개.
 
 - 저장소: `github.com/jungom3123/chemizone`. 작업 이력은 Notion `바이브 코딩` DB의 "케미존 홈페이지" 페이지와 `CHANGELOG.md`에 기록한다.
 - 운영: Netlify `chemizone.netlify.app`. main에 푸시해 `web_build`가 바뀌면 자동 배포된다(따로 CLI 배포하지 않는다). Netlify 사용량이 소진되면 푸시해도 반영되지 않는다. 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
@@ -28,7 +28,7 @@ npm test              # node scripts/test_catalog_search.cjs && node scripts/ver
 npm run lint:fix && npm run format && npm run check   # 자동 수정 순서. 두 번 실행해 변경이 없어야 함
 
 python scripts/verify_site.py   # 임시 복사본 + 임의 포트 서버에서 11단계 전체 검증
-python scripts/verify_ui.py     # 15페이지(404 포함) × 1440/390/320px UI만 검사
+python scripts/verify_ui.py     # 모든 페이지(404 포함) × 1440/390/320px UI만 검사
 python scripts/test_build_site.py   # 빌드 실패/복구 회귀 14개 (unittest)
 python -m unittest scripts.test_build_site.BuildPublicationTests.test_repeat_build_is_byte_identical   # 단일 테스트
 
@@ -49,12 +49,13 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 | `content/blog/blog-*.json` (스키마 `post.schema.json`, 추가 필드 금지) | `web_build/blog-*.html`, `blog.html`, 홈 최신 글 3개 |
 | `content/catalog/products.json`, `categories.json`, `product-aliases.json`(합쳐서 없어진 제품 ID → 남은 ID) | `web_build/js/products_data.js`(검색 요약·필터 값·별칭, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 표 행 413개 |
 | `content/research/page.json` | `web_build/rnd.html` |
+| `content/business/page.json` (사업 분야별 `visible`로 공개·숨김, 표의 `hiddenColumns`로 열 숨김) | `web_build/business.html`, 홈 사업 카드·강점 줄 |
 | `templates/pages/*.html`, `templates/partials/{header,footer}.html`, `templates/blog-post.html` | 모든 공개 HTML |
 | `web_build/css/style.css`, `web_build/js/{app,catalog,catalog-search}.js` | 직접 편집하는 유일한 web_build 파일 (해시 버전은 빌드가 붙임) |
 
 모든 HTML, `*.html.md`, `catalog/*.md`, `llms.txt`, `sitemap.xml`, `robots.txt`는 생성 결과다.
 
-**빌드 진입점** `scripts/build_site.py`가 `build_blog.py`, `build_product_catalog.py`, `build_research.py`, `build_llm_resources.py`를 순서대로 호출한다. 개별 생성기 명령도 이 진입점으로 연결된다. `site_transaction.py`가 OS 프로세스 잠금, 임시 폴더 생성, 교체 기록(`production_artifacts/publication.json`), 교체 전 사본(`production_artifacts/builds/`), 중단 복구를 담당한다. CLI 빌드·ZIP 내보내기가 같은 잠금을 공유하며, 실패 시 이전 파일을 유지하고 다음 실행에서 미완료 교체를 먼저 복구한다. 미완료 기록이 있을 때 이 폴더나 사본을 먼저 삭제하지 않는다.
+**빌드 진입점** `scripts/build_site.py`가 `build_blog.py`, `build_product_catalog.py`, `build_research.py`, `build_business.py`, `build_llm_resources.py`를 순서대로 호출한다. 개별 생성기 명령도 이 진입점으로 연결된다. `site_transaction.py`가 OS 프로세스 잠금, 임시 폴더 생성, 교체 기록(`production_artifacts/publication.json`), 교체 전 사본(`production_artifacts/builds/`), 중단 복구를 담당한다. CLI 빌드·ZIP 내보내기가 같은 잠금을 공유하며, 실패 시 이전 파일을 유지하고 다음 실행에서 미완료 교체를 먼저 복구한다. 미완료 기록이 있을 때 이 폴더나 사본을 먼저 삭제하지 않는다.
 
 **브라우저 JS**는 세 파일로 나뉜다. `catalog-search.js`는 순수 함수(정규화·매칭·정렬·페이지, Node 테스트 대상), `catalog.js`는 제품 화면·URL 상태(`q, category, color, series, process, tag, page, product`. 예전 `subcategory`는 열 때만 해석. 전체 제품 화면은 없다: 검색어·태그가 있으면 모든 분류에서 찾고, 없으면 분류 하나(기본 첫 분류 Biocle)를 보인다. 분류의 둘째 필터는 여러 값을 같은 키로 반복해 담는다)·상세 모달·지연 로딩, `app.js`는 공통 내비게이션·모바일 메뉴·문의 양식·블로그 필터·목차. 여러 스크립트가 공유하는 함수·데이터는 `globalThis`에 명시적으로 공개한다(Oxlint가 `/* exported */` 주석을 지원하지 않음).
 

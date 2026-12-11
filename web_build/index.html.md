@@ -1,8 +1,58 @@
-# 공정에 맞는 화학 제품을 찾으세요
+# 기초 소재부터 고기능 케미컬까지, 현장 맞춤형 화학 솔루션
 
-원문: [공정에 맞는 화학 제품을 찾으세요](http://www.chemizone.co.kr/index.html)
+원문: [기초 소재부터 고기능 케미컬까지, 현장 맞춤형 화학 솔루션](http://www.chemizone.co.kr/index.html)
 
-![](http://www.chemizone.co.kr/assets/hero-molecules-1200.webp)
+용인 제조공장 · 기업부설 R&D 센터 · 글로벌 무역 네트워크를 바탕으로 공급합니다.
+
+![](http://www.chemizone.co.kr/assets/business/01-home-hero.png)
+
+Business Areas
+
+## 케미존의 사업 분야
+
+[비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
+
+- ![기능성 코팅을 입히는 알루미늄 열교환기 핀](http://www.chemizone.co.kr/assets/business/02-home-surface.png)
+
+표면처리 사업
+
+### [표면의 가치를  새롭게](http://www.chemizone.co.kr/business.html#surface)
+
+금속 세척·방청·화성피막부터 기능성 코팅까지
+
+자세히 보기
+
+- ![파랑, 흰색, 노랑 안료 분말](http://www.chemizone.co.kr/assets/business/03-home-pigment.png)
+
+안료 및 염료 사업
+
+### [소재에 컬러를  입히다](http://www.chemizone.co.kr/business.html#pigment)
+
+무기·유기 안료와 염료까지 컬러 솔루션
+
+자세히 보기
+
+- ![전극 코팅이 입혀진 동박과 알루미늄박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.png)
+
+2차전지 사업
+
+### [첨단 산업을  더 정밀하게](http://www.chemizone.co.kr/business.html#battery)
+
+바인더·전해액 첨가제 등 배터리 핵심 소재
+
+자세히 보기
+
+- **기업부설 R&D 센터**
+
+금속 표면처리 전 공정의 배합 설계와 맞춤 개발
+
+- **용인 제조공장**
+
+자체 제조시설에서 세척제·방청제·코팅제 생산
+
+- **글로벌 무역 네트워크**
+
+약 30년 안료 무역 노하우와 글로벌 소싱 네트워크
 
 ## 어떤 제품이 필요하세요?
 

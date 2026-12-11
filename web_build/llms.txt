@@ -10,6 +10,7 @@
 
 - [홈](http://www.chemizone.co.kr/index.html.md): 회사 개요와 주요 사업.
 - [회사 소개](http://www.chemizone.co.kr/about.html.md): 회사 소개, 본사와 공장·연구소 위치.
+- [비즈니스](http://www.chemizone.co.kr/business.html.md): 사업 분야별 소개, 사업 영역과 주요 제품군 라인업.
 - [고객 문의](http://www.chemizone.co.kr/contact.html.md): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.
 - [개인정보 처리방침](http://www.chemizone.co.kr/privacy.html.md): 문의 회신에 처리하는 개인정보와 문의처.
 

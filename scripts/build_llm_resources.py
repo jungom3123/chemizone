@@ -67,7 +67,7 @@ def render_home_categories(soup):
                           '제품 보기 <span class="icon icon-arrow" aria-hidden="true"></span></a></div></article>', 'html.parser'))
 def public_pages(web=None):
     WEB = web or globals()['WEB']
-    return ['index.html','about.html','products.html','rnd.html','blog.html',
+    return ['index.html','about.html','business.html','products.html','rnd.html','blog.html',
             *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html']
 
 
@@ -313,6 +313,7 @@ def render(root, web, origin, products):
         '## 회사 및 문의','',
         f'- [홈]({urljoin(origin,"index.html.md")}): 회사 개요와 주요 사업.',
         f'- [회사 소개]({urljoin(origin,"about.html.md")}): 회사 소개, 본사와 공장·연구소 위치.',
+        f'- [비즈니스]({urljoin(origin,"business.html.md")}): 사업 분야별 소개, 사업 영역과 주요 제품군 라인업.',
         f'- [고객 문의]({urljoin(origin,"contact.html.md")}): 제품 견적·샘플·기술 문의 및 개발 협력 연락처.',
         f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',

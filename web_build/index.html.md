@@ -52,23 +52,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
-2026년 12월 8일 세척 및 방청 가이드
+2026년 12월 11일 세척 및 방청 가이드
 
-### [주방 후드 기름때는 왜 잘 안 지워질까요?](http://www.chemizone.co.kr/blog-range-hood-grease.html)
+### [새 스테인리스 냄비, 왜 식용유로 먼저 닦으라고 할까요?](http://www.chemizone.co.kr/blog-stainless-pot-polishing-residue.html)
 
-후드의 기름때가 열과 공기를 만나 끈적한 막으로 굳는 원리와, 알칼리와 따뜻한 물이 도움이 되는 이유, 필터를 청소할 때 주의할 점을 알아봅니다.
+새 스테인리스 냄비에서 묻어나는 검은 가루의 정체와 식용유로 먼저 닦는 이유, 첫 세척 순서를 알아봅니다.
 
-2026년 12월 8일 세척 및 방청 가이드
+2026년 12월 11일 이차전지 가이드
 
-### [녹슨 철문, 바로 페인트를 칠해도 될까요?](http://www.chemizone.co.kr/blog-painting-over-rust.html)
+### [보조배터리는 왜 비행기 짐칸에 실으면 안 될까요?](http://www.chemizone.co.kr/blog-power-bank-airplane.html)
 
-녹 위에 바로 칠한 페인트가 금방 들뜨는 이유와, 녹슨 철문·난간을 칠하기 전에 거쳐야 할 순서를 알아봅니다.
+보조배터리를 짐칸에 싣지 못하는 이유와 Wh 계산법, 2026년에 바뀐 기내 반입 기준을 알아봅니다.
 
-2026년 12월 8일 이차전지 가이드
+2026년 12월 10일 세척 및 방청 가이드
 
-### [LFP 배터리와 삼원계 배터리는 무엇이 다를까요?](http://www.chemizone.co.kr/blog-lfp-vs-ncm-battery.html)
+### [겨울에 자전거를 세워 두기 전, 체인은 어떻게 관리할까요?](http://www.chemizone.co.kr/blog-bicycle-chain-winter.html)
 
-LFP와 삼원계(NCM) 배터리의 차이를 주행거리·가격·수명·충전 습관으로 비교하고 고르는 기준을 알아봅니다.
+겨울 동안 세워 둔 자전거 체인에 녹이 스는 이유와 보관 전에 닦고 말리고 기름 치는 순서, 봄에 점검하는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

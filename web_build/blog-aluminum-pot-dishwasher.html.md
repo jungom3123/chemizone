@@ -93,9 +93,9 @@
 
 금속 부품 공장에서도 같은 일이 벌어집니다. 가공을 마친 부품에는 기름이 묻어 있어 알칼리 탈지제로 씻어 내는데, 철강 부품에 쓰던 강한 알칼리 조건에 알루미늄 부품을 그대로 넣으면 식기세척기 속 냄비처럼 변색될 수 있습니다. 그래서 알루미늄 같은 비철금속에는 전용 탈지제를 따로 씁니다. 비철금속은 철이 아닌 금속을 통틀어 부르는 말입니다.
 
-케미존 카탈로그의 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d)는 알루미늄 등 비철금속 전용 알칼리 탈지제입니다. 스프레이 탈지 라인에 적합하고 거품이 적으며, 알루미늄 합금이나 비철금속에 변색이나 부식이 없어 이들 부품을 함께 처리해도 지장이 없다고 안내되어 있습니다. 물에 녹여 쓰는 분말 제품입니다.
+케미존 카탈로그의 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d)는 알루미늄 등 비철금속 전용 알칼리 탈지제입니다. 스프레이 탈지 라인에 적합하고 거품이 적으며, 알루미늄 합금이나 비철금속에 변색이나 부식이 없어 이들 부품을 함께 처리해도 지장이 없다고 안내되어 있습니다. 물에 녹여 쓰는 분말 제품입니다.
 
-세척 뒤 남는 얼룩이 문제라면 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)을 살펴볼 수 있습니다. 종래의 무기 알칼리 세척제와 달리 세척 후에 얼룩을 남기지 않는 유기 알칼리 세척제로, 카탈로그에는 주철·동·합금동 등의 금속에 쓰는 스프레이 세척용으로 안내되어 있고 사용 조건은 농도 3~5%, 50~65℃입니다.
+세척 뒤 남는 얼룩이 문제라면 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)을 살펴볼 수 있습니다. 종래의 무기 알칼리 세척제와 달리 세척 후에 얼룩을 남기지 않는 유기 알칼리 세척제로, 카탈로그에는 주철·동·합금동 등의 금속에 쓰는 스프레이 세척용으로 안내되어 있고 사용 조건은 농도 3~5%, 50~65℃입니다.
 
 집에서 냄비 소재에 맞춰 씻는 방법을 바꾸듯, 현장에서도 금속 종류에 맞는 세척제를 고릅니다. 세제가 때를 떼어 내는 기본 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서, 소재와 공정에 따라 고르는 기준은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 다룹니다. 소재, 오염 종류, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
@@ -111,10 +111,10 @@
 
 - [Bob Vila — How To: Clean Aluminum](https://www.bobvila.com/articles/how-to-clean-aluminum-pans/): 물 1쿼트당 식초·레몬즙·주석산 2큰술, 15분 끓이기, 긁히지 않는 수세미, 연마성 세정제 주의, 손 설거지.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-7D·341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-7D·341](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d)
+- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d)
 
-- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)
+- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)

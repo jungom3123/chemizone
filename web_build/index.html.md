@@ -4,7 +4,7 @@
 
 용인 제조공장 · 기업부설 R&D 센터 · 글로벌 무역 네트워크를 바탕으로 공급합니다.
 
-![](http://www.chemizone.co.kr/assets/business/01-home-hero.png)
+![](http://www.chemizone.co.kr/assets/business/01-home-hero.webp)
 
 Business Areas
 
@@ -12,7 +12,7 @@ Business Areas
 
 [비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
 
-- ![기능성 코팅을 입히는 알루미늄 열교환기 핀](http://www.chemizone.co.kr/assets/business/02-home-surface.png)
+- ![기능성 코팅을 입히는 알루미늄 열교환기 핀](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
 
 표면처리 사업
 
@@ -22,7 +22,7 @@ Business Areas
 
 자세히 보기
 
-- ![파랑, 흰색, 노랑 안료 분말](http://www.chemizone.co.kr/assets/business/03-home-pigment.png)
+- ![파랑, 흰색, 노랑 안료 분말](http://www.chemizone.co.kr/assets/business/03-home-pigment.webp)
 
 안료 및 염료 사업
 
@@ -32,7 +32,7 @@ Business Areas
 
 자세히 보기
 
-- ![전극 코팅이 입혀진 동박과 알루미늄박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.png)
+- ![전극 코팅이 입혀진 동박과 알루미늄박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.webp)
 
 2차전지 사업
 

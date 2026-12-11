@@ -19,7 +19,7 @@ Surface Treatment
 
 케미존은 기업부설 R&D 센터와 용인 자체 제조시설, 보유 특허 기술을 바탕으로 금속 표면처리 전 공정의 독자적인 배합 설계 및 생산 역량을 보유하고 있습니다. 세척·방청·화성피막 전처리부터 열교환기용 고내식·친수 기능성 코팅까지 폭넓은 기술 스펙트럼을 갖추었으며, 장기간 대형 제조 고객사와의 협업을 통해 검증된 품질 안정성과 현장 공정 대응력을 제공합니다.
 
-![알루미늄 부품 가공과 코팅된 열교환기](http://www.chemizone.co.kr/assets/business/05-surface-header.png)
+![알루미늄 부품 가공과 코팅된 열교환기](http://www.chemizone.co.kr/assets/business/05-surface-header.webp)
 
 ### 표면처리란?
 
@@ -37,19 +37,19 @@ Surface Treatment
 
 ### 사업 영역
 
-- ![](http://www.chemizone.co.kr/assets/business/08-surface-cutting-degreasing.png)
+- ![](http://www.chemizone.co.kr/assets/business/08-surface-cutting-degreasing.webp)
 
 #### 수용성 절삭유 및 탈지제
 
 가공 공정용 수용성 절삭유, 부품 및 설비용 탈지·세척제
 
-- ![](http://www.chemizone.co.kr/assets/business/09-surface-conversion-rustproof.png)
+- ![](http://www.chemizone.co.kr/assets/business/09-surface-conversion-rustproof.webp)
 
 #### 화성피막 및 방청제
 
 친환경 무크롬 전처리 화성피막제, 공정 간·수출용 방청 솔루션
 
-- ![](http://www.chemizone.co.kr/assets/business/10-surface-functional-coating.png)
+- ![](http://www.chemizone.co.kr/assets/business/10-surface-functional-coating.webp)
 
 #### 내식·친수 기능성 코팅제
 
@@ -75,11 +75,11 @@ Pigments & Dyes
 
 케미존은 약 30년간 축적한 안료 전문 무역 노하우와 글로벌 소싱 네트워크를 바탕으로 다양한 산업 분야에 안정적인 컬러 솔루션을 공급합니다. 무기안료, 유기안료, 염료 전반에 걸친 폭넓은 라인업과 품질 검증 체계를 갖추고 있으며, 국내 주요 컴파운딩 기업들과 오랜 기간 신뢰를 기반으로 공급 파트너십을 이어오고 있습니다.
 
-![울트라마린 블루, 이산화티타늄, 티탄 옐로 안료 분말](http://www.chemizone.co.kr/assets/business/06-pigment-header.png)
+![울트라마린 블루, 이산화티타늄, 티탄 옐로 안료 분말](http://www.chemizone.co.kr/assets/business/06-pigment-header.webp)
 
 ### 사업 영역
 
-- ![](http://www.chemizone.co.kr/assets/business/11-pigment-inorganic.png)
+- ![](http://www.chemizone.co.kr/assets/business/11-pigment-inorganic.webp)
 
 Inorganic Pigments
 
@@ -87,7 +87,7 @@ Inorganic Pigments
 
 내열성·내광성·내화학성과 은폐력이 뛰어나 고온 공정이나 장기 사용 환경에서도 안정적인 색상을 유지합니다.
 
-- ![](http://www.chemizone.co.kr/assets/business/12-pigment-organic.png)
+- ![](http://www.chemizone.co.kr/assets/business/12-pigment-organic.webp)
 
 Organic Pigments
 
@@ -95,7 +95,7 @@ Organic Pigments
 
 색조가 선명하고 착색력이 높아 도료·잉크·플라스틱 등 다양한 기재에서 다채로운 컬러와 분산 안정성을 구현합니다.
 
-- ![](http://www.chemizone.co.kr/assets/business/13-pigment-dyes.png)
+- ![](http://www.chemizone.co.kr/assets/business/13-pigment-dyes.webp)
 
 Dyes
 
@@ -125,23 +125,23 @@ Battery Materials
 
 케미존은 표면처리 분야에서 축적한 고분자·합성수지 직접 생산 기술을 응용해 양극재 및 음극재용 바인더 솔루션을 자체 개발·양산할 수 있는 제조 역량을 보유하고 있습니다. 아울러 국내외 전문 배터리 소재사와의 긴밀한 파트너십을 바탕으로 전극 접착력과 분산성을 높이는 바인더·슬러리 소재부터 계면 안정성을 강화하는 전해액 기능성 첨가제, 집전체 카본코팅 솔루션까지 폭넓은 라인업으로 국내외 배터리 밸류체인의 성능과 공정 안정성을 지원합니다.
 
-![전극 슬러리와 코팅된 동박·알루미늄박 시료](http://www.chemizone.co.kr/assets/business/07-battery-header.png)
+![전극 슬러리와 코팅된 동박·알루미늄박 시료](http://www.chemizone.co.kr/assets/business/07-battery-header.webp)
 
 ### 사업 영역
 
-- ![](http://www.chemizone.co.kr/assets/business/14-battery-binder-slurry.png)
+- ![](http://www.chemizone.co.kr/assets/business/14-battery-binder-slurry.webp)
 
 #### 전극 바인더 · 슬러리
 
 고밀도 전극 구현과 활물질·도전재 분산 안정성을 높여 배터리 수명과 출력 특성을 개선하는 고분자 바인더·슬러리 솔루션
 
-- ![](http://www.chemizone.co.kr/assets/business/15-battery-electrolyte-additive.png)
+- ![](http://www.chemizone.co.kr/assets/business/15-battery-electrolyte-additive.webp)
 
 #### 전해액 기능성 첨가제
 
 고온 수명, 저온 출력, 계면 피막(SEI/CEI: 전극 표면 보호막) 안정성을 강화해 셀 안전성과 사이클 특성을 높이는 고순도 기능성 첨가제
 
-- ![](http://www.chemizone.co.kr/assets/business/16-battery-carbon-coating.png)
+- ![](http://www.chemizone.co.kr/assets/business/16-battery-carbon-coating.webp)
 
 #### 집전체 카본코팅제
 

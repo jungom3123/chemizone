@@ -81,9 +81,9 @@
 
 ## 6. 케미존 제품으로 공정 조건 연결하기
 
-케미존은 세정 단계의 **BIOCLE**와 알루미늄 내식·친수 코팅 단계의 **BIOCOAT**를 공정 요구에 맞춰 검토할 수 있도록 제품 정보를 제공합니다. 철강용 탈지에는 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb), 알루미늄 등 비철금속의 스프레이 탈지에는 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d)가 카탈로그에 안내되어 있습니다.
+케미존은 세정 단계의 **BIOCLE**와 알루미늄 내식·친수 코팅 단계의 **BIOCOAT**를 공정 요구에 맞춰 검토할 수 있도록 제품 정보를 제공합니다. 철강용 탈지에는 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb), 알루미늄 등 비철금속의 스프레이 탈지에는 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d)가 카탈로그에 안내되어 있습니다.
 
-알루미늄 코팅에는 내식성 부여용 [BIOCOAT Primer-1080](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-1080)과 친수성 부여용 [BIOCOAT Top-3080](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-top-3080) 등을 살펴볼 수 있습니다. 공개 사양의 처리 방법은 Roll coat이며, 이 제품들을 모든 소재나 도포 방식에 공통으로 적용할 수 있다는 뜻은 아닙니다.
+알루미늄 코팅에는 내식성 부여용 [BIOCOAT Primer-1080](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-1080)과 친수성 부여용 [BIOCOAT Top-3080](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-top-3080) 등을 살펴볼 수 있습니다. 공개 사양의 처리 방법은 Roll coat이며, 이 제품들을 모든 소재나 도포 방식에 공통으로 적용할 수 있다는 뜻은 아닙니다.
 
 제품을 선택할 때는 소재·가공유·세정 설비·후속 도료와 목표 성능을 함께 알려 주세요. [케미존 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)를 통해 검토할 제품군을 좁히고, 실제 생산 조건의 시험편으로 세정 상태부터 완성 도막까지 확인하는 것이 안정적인 공정 설계의 출발점입니다.
 
@@ -93,12 +93,12 @@
 
 - [National Coil Coating Association — Coil Coating Process](https://www.coilcoating.org/process)
 
-- [케미존 표면처리제 카탈로그 — BIOCLE·BIOCOAT의 용도와 처리 방법](http://www.chemizone.co.kr/products.html?category=surface)
+- 케미존 표면처리제 카탈로그 — [BIOCLE](http://www.chemizone.co.kr/products.html?category=cleaner)·[BIOCOAT](http://www.chemizone.co.kr/products.html?category=coating)의 용도와 처리 방법
 
 ### 관련 취급 품목
 
-- [BIOCLE-44SB · 철강용 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)
 
-- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d)
+- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d)
 
-- [BIOCOAT Primer-1080 · 알루미늄 내식 코팅](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-1080)
+- [BIOCOAT Primer-1080 · 알루미늄 내식 코팅](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-1080)

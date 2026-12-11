@@ -1,6 +1,6 @@
 # 케미존 무기안료
 
-> 케미존 공개 제품 카탈로그의 무기안료 153개 품목.
+> 케미존 공개 제품 카탈로그의 무기안료 128개 품목.
 
 원문: [제품 카탈로그](http://www.chemizone.co.kr/products.html?category=inorganic)
 
@@ -30,7 +30,7 @@ India Ultramarine Pigment
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Ultramarine%20Blue)
 
-## Yellow 5000 (Cr Free)
+## Yellow 5000
 
 제품 ID: yellow-5000
 
@@ -49,50 +49,16 @@ inorganic 안료 등급: Ti-Ni-Sb
 | Bulking Value [ml/g] | 2.1 |
 | Oil Abs. [ml/100g] | 13.5 |
 | Ave. Particle Size [㎛] | 1.1 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000%20%28Cr%20Free%29)
-
-## Yellow 5000
-
-제품 ID: yellow-5000-2
-
-inorganic 안료 등급: Ti-Ni-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 8007-18-9 |
-| Composition | Ti-Ni-Sb |
-| CAS No. | 8007-18-9 |
-| Density [g/ml] | 4.3 |
-| Bulking Value [ml/g] | 2.1 |
-| Oil Abs. [ml/100g] | 13.5 |
-| Ave. Particle Size [㎛] | 1.1 |
 | Cd (ppm) | <5 |
 | Pb (ppm) | <100 |
 | Hg (ppm) | <1 |
 | Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
-
-## Yellow 5000
-
-제품 ID: yellow-5000-3
-
-inorganic 안료 등급: Ti-Ni-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Ti-Ni-Sb |
 | TSR measured range [400-2100 nm] | 68% |
 | TSR measured range [800-2100 nm] | 77% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205000)
 
-## Co Blue 1199 (Cr Free)
+## Co Blue 1199
 
 제품 ID: co-blue-1199
 
@@ -111,10 +77,16 @@ inorganic 안료 등급: Co-Zn-Si
 | Bulking Value [ml/g] | 2.9 |
 | Oil Abs. [ml/100g] | 16.2 |
 | Ave. Particle Size [㎛] | 1.4 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <20 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 32% |
+| TSR measured range [800-2100 nm] | 45% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201199%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201199)
 
-## Co Blue 1024 (Cr Free)
+## Co Blue 1024
 
 제품 ID: co-blue-1024
 
@@ -133,8 +105,14 @@ inorganic 안료 등급: Co-Al
 | Bulking Value [ml/g] | 4.3 |
 | Oil Abs. [ml/100g] | 42.0 |
 | Ave. Particle Size [㎛] | 0.9 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <20 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 35% |
+| TSR measured range [800-2100 nm] | 47% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201024%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201024)
 
 ## Co Blue 1024SA4 (Cr Free)
 
@@ -199,6 +177,8 @@ inorganic 안료 등급: Co-Al-Cr
 | Bulking Value [ml/g] | 3.5 |
 | Oil Abs. [ml/100g] | 30.0 |
 | Ave. Particle Size [㎛] | 0.8 |
+| TSR measured range [400-2100 nm] | 34% |
+| TSR measured range [800-2100 nm] | 47% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201201)
 
@@ -243,6 +223,8 @@ inorganic 안료 등급: Co-Cr-Zn-Al-Ti
 | Bulking Value [ml/g] | 2.4 |
 | Oil Abs. [ml/100g] | 18.6 |
 | Ave. Particle Size [㎛] | 1.6 |
+| TSR measured range [400-2100 nm] | 30% |
+| TSR measured range [800-2100 nm] | 45% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=CoBlueGreen%201250)
 
@@ -265,21 +247,23 @@ inorganic 안료 등급: Co-Cr-Zn-Ti
 | Bulking Value [ml/g] | 2.6 |
 | Oil Abs. [ml/100g] | 14.3 |
 | Ave. Particle Size [㎛] | 2.1 |
+| TSR measured range [400-2100 nm] | 32% |
+| TSR measured range [800-2100 nm] | 51% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202500)
 
-## Green 2024 (Cr Free)
+## Green 2024
 
 제품 ID: green-2024
 
-inorganic 안료 등급: Co-Al-Ni-Ti
+inorganic 안료 등급: Co-Zn-Ni-Ti
 
 ### 제품 정보 및 사양
 
 | 항목 | 내용 |
 | --- | --- |
 | CAS No. | 68186-85-6 |
-| Composition | Co-Al-Ni-Ti |
+| Composition | Co-Zn-Ni-Ti |
 | CAS No. | 68186-85-6* |
 | CIGN | Pigment Green 50 |
 | CI No | 77377 |
@@ -287,8 +271,14 @@ inorganic 안료 등급: Co-Al-Ni-Ti
 | Bulking Value [ml/g] | 2.7 |
 | Oil Abs. [ml/100g] | 18.0 |
 | Ave. Particle Size [㎛] | 1.4 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <50 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 22% |
+| TSR measured range [800-2100 nm] | 34% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024)
 
 ## Yellow 5150
 
@@ -331,10 +321,12 @@ inorganic 안료 등급: Ti-Cr-Sb
 | Bulking Value [ml/g] | 2.7 |
 | Oil Abs. [ml/100g] | 17.5 |
 | Ave. Particle Size [㎛] | 0.8 |
+| TSR measured range [400-2100 nm] | 61% |
+| TSR measured range [800-2100 nm] | 83% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205970)
 
-## Brown 4128 (Cr Free)
+## Brown 4128
 
 제품 ID: brown-4128
 
@@ -353,10 +345,16 @@ inorganic 안료 등급: Ti-Fe-Zn
 | Bulking Value [ml/g] | 2.2 |
 | Oil Abs. [ml/100g] | 13.4 |
 | Ave. Particle Size [㎛] | 0.6 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <20 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 50% |
+| TSR measured range [800-2100 nm] | 64% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204128%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204128)
 
-## Brown 4110 (Cr Free)
+## Brown 4110
 
 제품 ID: brown-4110
 
@@ -375,8 +373,12 @@ inorganic 안료 등급: Fe-Zn
 | Bulking Value [ml/g] | 2.5 |
 | Oil Abs. [ml/100g] | 22.0 |
 | Ave. Particle Size [㎛] | 0.5 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <20 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204110%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204110)
 
 ## Brown 4130
 
@@ -397,10 +399,12 @@ inorganic 안료 등급: Fe-Zn-Cr
 | Bulking Value [ml/g] | 1.9 |
 | Oil Abs. [ml/100g] | 17.0 |
 | Ave. Particle Size [㎛] | 0.5 |
+| TSR measured range [400-2100 nm] | 30% |
+| TSR measured range [800-2100 nm] | 50% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204130)
 
-## Brown 4123 (Cr Free)
+## Brown 4123
 
 제품 ID: brown-4123
 
@@ -419,8 +423,14 @@ inorganic 안료 등급: Fe-Zn
 | Bulking Value [ml/g] | 2.4 |
 | Oil Abs. [ml/100g] | 23.8 |
 | Ave. Particle Size [㎛] | 1.8 |
+| Cd (ppm) | <5 |
+| Pb (ppm) | <20 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 29% |
+| TSR measured range [800-2100 nm] | 47% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204123%20%28Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204123)
 
 ## Black 3702
 
@@ -529,10 +539,12 @@ inorganic 안료 등급: Fe-Cr
 | Bulking Value [ml/g] | 1.8 |
 | Oil Abs. [ml/100g] | 9.0 |
 | Ave. Particle Size [㎛] | 0.5 |
+| TSR measured range [400-2100 nm] | 22% |
+| TSR measured range [800-2100 nm] | 43% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206350)
 
-## Black 6301 (IRR/Cr Free)
+## Black 6301
 
 제품 ID: black-6301-irrcr-free
 
@@ -551,10 +563,16 @@ inorganic 안료 등급: Mn-Bi
 | Bulking Value [ml/g] | 1.0 |
 | Oil Abs. [ml/100g] | 7.0 |
 | Ave. Particle Size [㎛] | 1.4 |
+| Cd (ppm) | <1 |
+| Pb (ppm) | <50 |
+| Hg (ppm) | <1 |
+| Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 19% |
+| TSR measured range [800-2100 nm] | 38% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206301%20%28IRR/Cr%20Free%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206301)
 
-## Black 3300 (Cr Free)
+## Black 3300
 
 제품 ID: black-3300
 
@@ -573,152 +591,12 @@ inorganic 안료 등급: Cu-Fe-Mn
 | Bulking Value [ml/g] | 2.7 |
 | Oil Abs. [ml/100g] | 16.8 |
 | Ave. Particle Size [㎛] | 0.5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%203300%20%28Cr%20Free%29)
-
-## Co Blue 1199
-
-제품 ID: co-blue-1199-2
-
-inorganic 안료 등급: Co-Zn-Si
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68412-74-8 |
-| Composition | Co-Zn-Si |
-| CAS No. | 68412-74-8* |
-| Density [g/ml] | 4.0 |
-| Bulking Value [ml/g] | 2.9 |
-| Oil Abs. [ml/100g] | 16.2 |
-| Ave. Particle Size [㎛] | 1.4 |
 | Cd (ppm) | <5 |
-| Pb (ppm) | <20 |
+| Pb (ppm) | <100 |
 | Hg (ppm) | <1 |
 | Cr⁺⁶ (ppm) | <5 |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201199)
-
-## Co Blue 1024
-
-제품 ID: co-blue-1024-2
-
-inorganic 안료 등급: Co-Al
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 1345-16-0 |
-| Composition | Co-Al |
-| CAS No. | 1345-16-0 |
-| Density [g/ml] | 4.0 |
-| Bulking Value [ml/g] | 4.3 |
-| Oil Abs. [ml/100g] | 42.0 |
-| Ave. Particle Size [㎛] | 0.9 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <20 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201024)
-
-## Green 2024
-
-제품 ID: green-2024-2
-
-inorganic 안료 등급: Co-Zn-Ni-Ti
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68186-85-6 |
-| Composition | Co-Zn-Ni-Ti |
-| CAS No. | 68186-85-6* |
-| Density [g/ml] | 5.1 |
-| Bulking Value [ml/g] | 2.7 |
-| Oil Abs. [ml/100g] | 18.0 |
-| Ave. Particle Size [㎛] | 1.4 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <50 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024)
-
-## Brown 4128
-
-제품 ID: brown-4128-2
-
-inorganic 안료 등급: Ti-Fe-Zn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68187-51-9 |
-| Composition | Ti-Fe-Zn |
-| CAS No. | 68187-51-9* |
-| Density [g/ml] | 5.2 |
-| Bulking Value [ml/g] | 2.2 |
-| Oil Abs. [ml/100g] | 13.4 |
-| Ave. Particle Size [㎛] | 0.6 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <20 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204128)
-
-## Brown 4110
-
-제품 ID: brown-4110-2
-
-inorganic 안료 등급: Fe-Zn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68187-51-9 |
-| Composition | Fe-Zn |
-| CAS No. | 68187-51-9* |
-| Density [g/ml] | 5.2 |
-| Bulking Value [ml/g] | 2.5 |
-| Oil Abs. [ml/100g] | 22.0 |
-| Ave. Particle Size [㎛] | 0.5 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <20 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204110)
-
-## Brown 4123
-
-제품 ID: brown-4123-2
-
-inorganic 안료 등급: Fe-Zn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68187-51-9 |
-| Composition | Fe-Zn |
-| CAS No. | 68187-51-9* |
-| Density [g/ml] | 5.3 |
-| Bulking Value [ml/g] | 2.4 |
-| Oil Abs. [ml/100g] | 23.8 |
-| Ave. Particle Size [㎛] | 1.8 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <20 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204123)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%203300)
 
 ## Violet 7000
 
@@ -741,34 +619,12 @@ inorganic 안료 등급: P-Ba-Sr
 | Pb (ppm) | \- |
 | Hg (ppm) | \- |
 | Cr⁺⁶ (ppm) | \- (Under consideration) |
+| TSR measured range [400-2100 nm] | 43% |
+| TSR measured range [800-2100 nm] | 72% |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Violet%207000)
 
-## Black 6301 (IRR)
-
-제품 ID: black-6301-irr
-
-inorganic 안료 등급: Mn-Bi
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 12232-96-1 |
-| Composition | Mn-Bi |
-| CAS No. | 12232-96-1 |
-| Density [g/ml] | 7.0 |
-| Bulking Value [ml/g] | 1.0 |
-| Oil Abs. [ml/100g] | 7.0 |
-| Ave. Particle Size [㎛] | 1.4 |
-| Cd (ppm) | <1 |
-| Pb (ppm) | <50 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206301%20%28IRR%29)
-
-## Black 6302 (IRR)
+## Black 6302
 
 제품 ID: black-6302-irr
 
@@ -789,10 +645,12 @@ inorganic 안료 등급: Mn-Sr
 | Pb (ppm) | \- |
 | Hg (ppm) | \- |
 | Cr⁺⁶ (ppm) | \- (Under consideration) |
+| TSR measured range [400-2100 nm] | 32% |
+| TSR measured range [800-2100 nm] | 62% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206302%20%28IRR%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206302)
 
-## Black 6303 (IRR)
+## Black 6303
 
 제품 ID: black-6303-irr
 
@@ -813,8 +671,10 @@ inorganic 안료 등급: Mn-Y
 | Pb (ppm) | <20 |
 | Hg (ppm) | <1 |
 | Cr⁺⁶ (ppm) | <5 |
+| TSR measured range [400-2100 nm] | 22% |
+| TSR measured range [800-2100 nm] | 45% |
 
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206303%20%28IRR%29)
+[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206303)
 
 ## Black 3331
 
@@ -839,270 +699,6 @@ inorganic 안료 등급: Cu-Fe-Mn
 | Cr⁺⁶ (ppm) | \- (Under consideration) |
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%203331)
-
-## Black 3300
-
-제품 ID: black-3300-2
-
-inorganic 안료 등급: Cu-Fe-Mn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| CAS No. | 68186-94-7 |
-| Composition | Cu-Fe-Mn |
-| CAS No. | 68186-94-7* |
-| Density [g/ml] | 4.7 |
-| Bulking Value [ml/g] | 2.7 |
-| Oil Abs. [ml/100g] | 16.8 |
-| Ave. Particle Size [㎛] | 0.5 |
-| Cd (ppm) | <5 |
-| Pb (ppm) | <100 |
-| Hg (ppm) | <1 |
-| Cr⁺⁶ (ppm) | <5 |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%203300)
-
-## Black 6350
-
-제품 ID: black-6350-2
-
-inorganic 안료 등급: Fe-Cr
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Fe-Cr |
-| TSR measured range [400-2100 nm] | 22% |
-| TSR measured range [800-2100 nm] | 43% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206350)
-
-## Black 6301
-
-제품 ID: black-6301
-
-inorganic 안료 등급: Mn-Bi
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Mn-Bi |
-| TSR measured range [400-2100 nm] | 19% |
-| TSR measured range [800-2100 nm] | 38% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206301)
-
-## Black 6302
-
-제품 ID: black-6302
-
-inorganic 안료 등급: Mn-Sr
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Mn-Sr |
-| TSR measured range [400-2100 nm] | 32% |
-| TSR measured range [800-2100 nm] | 62% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206302)
-
-## Black 6303
-
-제품 ID: black-6303
-
-inorganic 안료 등급: Mn-Y
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Mn-Y |
-| TSR measured range [400-2100 nm] | 22% |
-| TSR measured range [800-2100 nm] | 45% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Black%206303)
-
-## Co Blue 1199
-
-제품 ID: co-blue-1199-3
-
-inorganic 안료 등급: Co-Zn-Si
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Zn-Si |
-| TSR measured range [400-2100 nm] | 32% |
-| TSR measured range [800-2100 nm] | 45% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201199)
-
-## Co Blue 1024
-
-제품 ID: co-blue-1024-3
-
-inorganic 안료 등급: Co-Al
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Al |
-| TSR measured range [400-2100 nm] | 35% |
-| TSR measured range [800-2100 nm] | 47% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201024)
-
-## Co Blue 1201
-
-제품 ID: co-blue-1201-2
-
-inorganic 안료 등급: Co-Al-Cr
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Al-Cr |
-| TSR measured range [400-2100 nm] | 34% |
-| TSR measured range [800-2100 nm] | 47% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Co%20Blue%201201)
-
-## CoBlueGreen 1250
-
-제품 ID: cobluegreen-1250-2
-
-inorganic 안료 등급: Co-Cr-Zn-Al-Ti
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Cr-Zn-Al-Ti |
-| TSR measured range [400-2100 nm] | 30% |
-| TSR measured range [800-2100 nm] | 45% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=CoBlueGreen%201250)
-
-## Green 2500
-
-제품 ID: green-2500-2
-
-inorganic 안료 등급: Co-Cr-Zn-Ti
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Cr-Zn-Ti |
-| TSR measured range [400-2100 nm] | 32% |
-| TSR measured range [800-2100 nm] | 51% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202500)
-
-## Green 2024
-
-제품 ID: green-2024-3
-
-inorganic 안료 등급: Co-Zn-Ni-Ti
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Co-Zn-Ni-Ti |
-| TSR measured range [400-2100 nm] | 22% |
-| TSR measured range [800-2100 nm] | 34% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Green%202024)
-
-## Yellow 5970
-
-제품 ID: yellow-5970-2
-
-inorganic 안료 등급: Ti-Cr-Sb
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Ti-Cr-Sb |
-| TSR measured range [400-2100 nm] | 61% |
-| TSR measured range [800-2100 nm] | 83% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Yellow%205970)
-
-## Brown 4128
-
-제품 ID: brown-4128-3
-
-inorganic 안료 등급: Ti-Fe-Zn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Ti-Fe-Zn |
-| TSR measured range [400-2100 nm] | 50% |
-| TSR measured range [800-2100 nm] | 64% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204128)
-
-## Brown 4130
-
-제품 ID: brown-4130-2
-
-inorganic 안료 등급: Fe-Zn-Cr
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Fe-Zn-Cr |
-| TSR measured range [400-2100 nm] | 30% |
-| TSR measured range [800-2100 nm] | 50% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204130)
-
-## Brown 4123
-
-제품 ID: brown-4123-3
-
-inorganic 안료 등급: Fe-Zn
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | Fe-Zn |
-| TSR measured range [400-2100 nm] | 29% |
-| TSR measured range [800-2100 nm] | 47% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Brown%204123)
-
-## Violet 7000
-
-제품 ID: violet-7000-2
-
-inorganic 안료 등급: P-Ba-Sr
-
-### 제품 정보 및 사양
-
-| 항목 | 내용 |
-| --- | --- |
-| Composition | P-Ba-Sr |
-| TSR measured range [400-2100 nm] | 43% |
-| TSR measured range [800-2100 nm] | 72% |
-
-[이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Violet%207000)
 
 ## BP-10
 

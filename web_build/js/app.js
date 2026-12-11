@@ -21,12 +21,12 @@ globalThis.matchesCategory = function matchesCategory(product, category) {
 
 globalThis.resolveCategory = function resolveCategory(params) {
     const requested = params.get('category');
-    const parent = catalogCategories.find((item) => item.id === requested);
 
-    if (parent?.children) {
-        const child = parent.children.find((item) => item.slug === params.get('subcategory'));
+    // Links shared before Biocle and Biocoat became top-level categories: category=surface&subcategory=<slug>.
+    if (requested === 'surface') {
+        const legacy = catalogCategories.find((item) => item.slug && item.slug === params.get('subcategory'));
 
-        return child?.id || parent.id;
+        return legacy ? legacy.id : 'all';
     }
 
     return Object.hasOwn(CATEGORY_NAMES, requested) ? requested : 'all';
@@ -261,6 +261,14 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
         `;
     }
 
+    const swatchItems = (Array.isArray(product.swatches) ? product.swatches : [])
+        .filter((swatch) => /^#[0-9A-F]{6}$/.test(swatch.hex))
+        .map(
+            (swatch) =>
+                `<li><span class="swatch" style="background-color:${swatch.hex}"></span>${escapeHTML(swatch.label)} ${swatch.hex}</li>`
+        )
+        .join('');
+
     // The name is often the first sentence of the description; show it only when it adds something.
     const descriptionText = productDescriptionText(product.description);
 
@@ -287,6 +295,15 @@ globalThis.renderProductModal = function renderProductModal(product, options = {
                 <table class="modal-table">
                     ${specRows}
                 </table>
+            </div>`
+                    : ''
+            }
+
+            ${
+                swatchItems
+                    ? `<div class="modal-section">
+                <h4 class="modal-section-title">색상 견본</h4>
+                <ul class="modal-swatches swatch-list">${swatchItems}</ul>
             </div>`
                     : ''
             }

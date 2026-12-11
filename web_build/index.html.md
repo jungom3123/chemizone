@@ -2,35 +2,21 @@
 
 원문: [공정에 맞는 화학 제품을 찾으세요](http://www.chemizone.co.kr/index.html)
 
-- [에어컨 열교환기 코팅](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
-
-- [금속 부품 세척·방청](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
-
-- [플라스틱·도료 착색(무기)](http://www.chemizone.co.kr/products.html?category=inorganic)
-
-- [플라스틱·잉크 착색(유기)](http://www.chemizone.co.kr/products.html?category=organic)
-
-- [용제·분산 염색](http://www.chemizone.co.kr/products.html?category=dye)
-
-- [제지·벽지 방염](http://www.chemizone.co.kr/products.html?category=paper)
-
-- [이차전지 소재](http://www.chemizone.co.kr/products.html?category=battery)
-
-![케미존 로고가 부착된 건물 외관](http://www.chemizone.co.kr/assets/chemizone-building-1200.webp)
+![](http://www.chemizone.co.kr/assets/hero-molecules-1200.webp)
 
 ## 어떤 제품이 필요하세요?
 
-### [에어컨 열교환기 코팅](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+### [에어컨 열교환기 코팅](http://www.chemizone.co.kr/products.html?category=coating)
 
 알루미늄 핀·MCC·MCE에 내식·친수·항균 기능을 주는 Biocoat 수계 도료
 
-[제품 보기](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+[제품 보기](http://www.chemizone.co.kr/products.html?category=coating)
 
-### [금속 부품 세척·방청](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+### [금속 부품 세척·방청](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 컴프레서 등 금속 부품의 스프레이·초음파 탈지와 공정 간 방청
 
-[제품 보기](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+[제품 보기](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### [플라스틱·도료 착색(무기)](http://www.chemizone.co.kr/products.html?category=inorganic)
 

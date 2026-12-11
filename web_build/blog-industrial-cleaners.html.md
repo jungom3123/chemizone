@@ -89,9 +89,9 @@
 
 ## 7. 케미존 BIOCLE 제품과 공정 조건 연결하기
 
-케미존 카탈로그의 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)은 스프레이 세정용 유기알칼리 세척제로, 주철·동·합금동 등의 세정과 수세공정이 없는 라인에 적합한 제품으로 안내됩니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)는 침지·초음파 세정용이며 그리스·왁스 등 오염 제거를 검토할 때 살펴볼 수 있습니다. 특히 42LD는 비철금속에 오래 접촉하면 변색될 수 있다는 카탈로그의 주의사항을 함께 확인해야 합니다.
+케미존 카탈로그의 [BIOCLE-341](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)은 스프레이 세정용 유기알칼리 세척제로, 주철·동·합금동 등의 세정과 수세공정이 없는 라인에 적합한 제품으로 안내됩니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)는 침지·초음파 세정용이며 그리스·왁스 등 오염 제거를 검토할 때 살펴볼 수 있습니다. 특히 42LD는 비철금속에 오래 접촉하면 변색될 수 있다는 카탈로그의 주의사항을 함께 확인해야 합니다.
 
-소재별 스프레이 세정을 검토한다면 알루미늄 등 비철금속용 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d), SUS·동 소재용 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)가 있습니다. 세정 후 공정 간 방청이 필요할 때는 세척제와 별도로 수용성 방청제 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-87nr)의 적용을 검토할 수 있습니다.
+소재별 스프레이 세정을 검토한다면 알루미늄 등 비철금속용 [BIOCLE-7D](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d), SUS·동 소재용 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)가 있습니다. 세정 후 공정 간 방청이 필요할 때는 세척제와 별도로 수용성 방청제 [BIOCLE-87NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-87nr)의 적용을 검토할 수 있습니다.
 
 소재와 합금, 오염 종류, 사용 설비, 수세 유무와 후공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요. 실제 처리 조건에서 세정성과 소재 영향을 함께 비교하면 제품명이나 한 가지 물성만으로 선택할 때 놓치기 쉬운 공정 조건을 확인할 수 있습니다.
 
@@ -103,12 +103,12 @@
 
 - [Alconox TechNotes — Recommended Liquinox cleaning temperature](https://technotes.alconox.com/uncategorized/recommended-liquinox-cleaning-temperature/).
 
-- [케미존 BIOCLE 제품 카탈로그 — 용도·처리 방법·소재별 주의사항](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 제품 카탈로그 — 용도·처리 방법·소재별 주의사항](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-341)
+- [BIOCLE-341 · 스프레이 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-341)
 
-- [BIOCLE-42LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)
+- [BIOCLE-42LD · 침지·초음파 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)
 
-- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-7d)
+- [BIOCLE-7D · 알루미늄용 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-7d)

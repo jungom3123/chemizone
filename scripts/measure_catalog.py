@@ -28,7 +28,7 @@ def measure(browser,folder):
         page.on('response',lambda r:responses.append(r))
         page.goto(origin+'/products.html',wait_until='networkidle')
         initial=[{'path':r.url.removeprefix(origin),'bytes':len(r.body())} for r in responses if r.ok and r.url.startswith(origin)]
-        cards=page.locator('.product-card').count()
+        cards=page.locator('.product-row').count()
         values=page.evaluate("""() => {
             const input=document.querySelector('#product-search');
             const queries=['BIOCLE','BIOCLE - 341','Yellow','','Blue','','BIOCLE',''];

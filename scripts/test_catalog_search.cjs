@@ -46,9 +46,9 @@ assert.equal(search.filter(records, { q: 'BIOCLE341', category: 'all', tag: 'mis
 
 assert.equal(search.page(records, 1).items.length, 24);
 
-assert.equal(search.page(records, 9999).number, 19);
+assert.equal(search.page(records, 9999).number, Math.ceil(records.length / 24));
 
-assert.equal(search.page(records, 9999).items.length, 6);
+assert.equal(search.page(records, 9999).items.length, records.length - 24 * (Math.ceil(records.length / 24) - 1));
 
 assert.equal(search.page([], 2).number, 1);
 
@@ -84,4 +84,49 @@ assert.deepEqual(
 
 assert.equal(search.filter(ranked, { q: 'ABC', category: 'dye', tag: 'sample' }, categories).length, 3);
 
-console.log('PASS: spelling variants, NFKC, CAS, ranking, filters, duplicate identities, 24-item page boundaries');
+// Product-field filters (color, series, process) are counted straight from the source records.
+const countOf = (rule) => products.filter(rule).length;
+
+assert.equal(
+    search.filter(records, { category: 'coating', process: '2coat-rtr' }, categories).length,
+    countOf((p) => p.category === 'coating' && (p.process || []).includes('2coat-rtr'))
+);
+
+assert.equal(
+    search.filter(records, { category: 'inorganic', color: 'red', series: 'iron-oxide' }, categories).length,
+    countOf(
+        (p) => p.category === 'inorganic' && (p.color || []).includes('red') && (p.series || []).includes('iron-oxide')
+    )
+);
+
+// The last filter level may hold several values; a product matches when it has any of them.
+assert.equal(
+    search.filter(records, { category: 'inorganic', color: 'red', series: ['iron-oxide', 'hybrid'] }, categories)
+        .length,
+    countOf(
+        (p) =>
+            p.category === 'inorganic' &&
+            (p.color || []).includes('red') &&
+            ['iron-oxide', 'hybrid'].some((value) => (p.series || []).includes(value))
+    )
+);
+
+for (const process of ['spray', 'ultrasonic', 'immersion']) {
+    assert.ok(
+        search.filter(records, { category: 'cleaner', process }, categories).some((p) => p.id === 'biocle-44sb'),
+        process
+    );
+}
+
+assert.equal(
+    search.filter(records, { category: 'inorganic' }, categories).length,
+    search.filter(records, { category: 'inorganic', color: '', series: '', process: '' }, categories).length
+);
+
+const reds = search.suggest(records, { q: 'a', category: 'inorganic', color: 'red' }, categories);
+
+assert.ok(reds.length > 0 && reds.every((p) => p.color.includes('red')));
+
+console.log(
+    'PASS: spelling variants, NFKC, CAS, ranking, filters, filter fields, duplicate identities, 24-item page boundaries'
+);

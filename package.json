@@ -8,9 +8,9 @@
   "scripts": {
     "lint": "oxlint --deny-warnings .",
     "lint:fix": "npm run lint -- --fix",
-    "format": "prettier --write admin/*.js web_build/js/app.js web_build/js/catalog.js web_build/js/catalog-search.js scripts/*.cjs",
-    "format:check": "prettier --check admin/*.js web_build/js/app.js web_build/js/catalog.js web_build/js/catalog-search.js scripts/*.cjs",
-    "check:syntax": "node --check admin/admin.js && node --check web_build/js/app.js && node --check web_build/js/catalog.js && node --check web_build/js/catalog-search.js && node --check scripts/test_catalog_search.cjs && node --check scripts/verify_category_model.cjs",
+    "format": "prettier --write web_build/js/app.js web_build/js/catalog.js web_build/js/catalog-search.js scripts/*.cjs",
+    "format:check": "prettier --check web_build/js/app.js web_build/js/catalog.js web_build/js/catalog-search.js scripts/*.cjs",
+    "check:syntax": "node --check web_build/js/app.js && node --check web_build/js/catalog.js && node --check web_build/js/catalog-search.js && node --check scripts/test_catalog_search.cjs && node --check scripts/verify_category_model.cjs",
     "check": "npm run lint && npm run format:check && npm run check:syntax",
     "test": "node scripts/test_catalog_search.cjs && node scripts/verify_category_model.cjs",
     "verify": "npm run check && npm test && python scripts/verify_site.py"

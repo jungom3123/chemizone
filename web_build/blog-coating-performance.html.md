@@ -90,7 +90,7 @@
 
 ## 마무리: 케미존 BIOCOAT를 검토할 때의 출발점
 
-케미존 카탈로그에서 [BIOCOAT Primer-1080](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-1080)과 [Primer-3733](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-3733)은 알루미늄용 내식성 부여약제로, [BIOCOAT Top-3080](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-top-3080)과 [Top-3708](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-top-3708)은 친수성 부여제로 소개됩니다. 네 제품의 공개 처리방법은 **Roll coat**입니다.
+케미존 카탈로그에서 [BIOCOAT Primer-1080](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-1080)과 [Primer-3733](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-3733)은 알루미늄용 내식성 부여약제로, [BIOCOAT Top-3080](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-top-3080)과 [Top-3708](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-top-3708)은 친수성 부여제로 소개됩니다. 네 제품의 공개 처리방법은 **Roll coat**입니다.
 
 알루미늄 소재의 내식성과 친수성을 검토한다면 이 용도 구분을 제품 상담의 출발점으로 삼을 수 있습니다. 항균성, 냄새 저감이나 열교환효율 개선은 별도의 평가가 필요한 요구 항목이며, 공개 카탈로그만으로 해당 성능을 보장하지 않습니다. 소재, 현재 공정, 도포·건조 설비와 필요한 시험 기준을 정리해 [케미존 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)로 전달하면 적용 가능성과 검증 조건을 구체적으로 논의할 수 있습니다.
 
@@ -106,14 +106,14 @@
 
 - [Konica Minolta — 색 측정 시료와 조건의 영향](https://www.konicaminolta.com/instruments/knowledge/color/part3/04.html)
 
-- [케미존 BIOCOAT 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+- [케미존 BIOCOAT 제품 카탈로그](http://www.chemizone.co.kr/products.html?category=coating)
 
 ### 관련 취급 품목
 
-- [BIOCOAT Primer-1080 | 알루미늄 내식성](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-1080)
+- [BIOCOAT Primer-1080 | 알루미늄 내식성](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-1080)
 
-- [BIOCOAT Primer-3733 | 알루미늄 내식성](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-primer-3733)
+- [BIOCOAT Primer-3733 | 알루미늄 내식성](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-primer-3733)
 
-- [BIOCOAT Top-3080 | 친수성 부여제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-top-3080)
+- [BIOCOAT Top-3080 | 친수성 부여제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-top-3080)
 
-- [BIOCOAT Top-3708 | 친수성 부여제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-top-3708)
+- [BIOCOAT Top-3708 | 친수성 부여제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-top-3708)

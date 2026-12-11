@@ -95,11 +95,11 @@
 
 녹을 벗기고, 기름을 닦고, 말린 뒤 칠하는 순서는 공장에서도 같습니다. 금속 부품을 도장하기 전에는 녹과 스케일(용접이나 열로 생긴 단단한 산화 껍질)을 벗기고(탈청), 가공할 때 묻은 기름을 빼고(탈지), 다음 공정까지 기다리는 동안 다시 녹슬지 않게 보호합니다(방청). 집에서는 쇠솔과 세제 푼 물로 하는 일을, 공장에서는 약품을 채운 세정 설비로 수많은 부품에 똑같이 되풀이합니다.
 
-케미존 카탈로그의 [BIOCLE-860](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-860)은 침적(담금) 방식 세정기에 쓰는 강알칼리성 탈청 스케일 제거제입니다. 용접 등으로 탄화된 스케일을 제거하고 그리스·왁스 같은 오염물도 함께 탈지합니다. 농도 15~20%, 온도 50~60℃에서 사용하며 pH는 12.8±0.5입니다. 매우 강한 알칼리성이므로 취급에 주의해야 하고, 산과 섞이면 안 됩니다.
+케미존 카탈로그의 [BIOCLE-860](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-860)은 침적(담금) 방식 세정기에 쓰는 강알칼리성 탈청 스케일 제거제입니다. 용접 등으로 탄화된 스케일을 제거하고 그리스·왁스 같은 오염물도 함께 탈지합니다. 농도 15~20%, 온도 50~60℃에서 사용하며 pH는 12.8±0.5입니다. 매우 강한 알칼리성이므로 취급에 주의해야 하고, 산과 섞이면 안 됩니다.
 
-[BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)는 철강용 알칼리 탈지제로, 소재를 가공할 때 쓴 절삭유와 압연유를 씻어 냅니다. 스프레이, 침지, 초음파 탈지 라인에 모두 쓸 수 있고 거품이 적게 납니다. 농도 3~5%, 온도 50~65℃에서 사용하며 pH는 12±0.5입니다.
+[BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)는 철강용 알칼리 탈지제로, 소재를 가공할 때 쓴 절삭유와 압연유를 씻어 냅니다. 스프레이, 침지, 초음파 탈지 라인에 모두 쓸 수 있고 거품이 적게 납니다. 농도 3~5%, 온도 50~65℃에서 사용하며 pH는 12±0.5입니다.
 
-탈지를 마친 맨 쇠는 집에서 사포질한 철문처럼 금방 다시 녹슬 수 있습니다. [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다.
+탈지를 마친 맨 쇠는 집에서 사포질한 철문처럼 금방 다시 녹슬 수 있습니다. [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다.
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 철문이나 난간에 쓰는 녹 제거제가 아닙니다. 도장 전 표면처리 공정 전체는 [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html) 글에서, 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 새 금속 제품에 기름을 발라 보내는 이유는 [새 공구와 무쇠 팬에는 왜 기름이 발라져 있을까요?](http://www.chemizone.co.kr/blog-new-tools-oil-coating.html) 글에서 더 자세히 다룹니다. 부품의 재질, 녹과 오염의 상태, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -119,12 +119,12 @@
 
 - [US EPA — Lead-Safe Renovations for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers): 1978년 이전 주택의 납 성분 페인트, 긁고 갈 때 생기는 납 먼지, 물 뿌리기·보호 장비·작업 중 음식 금지·씻기.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-860·44SB·878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-860·44SB·878NR](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-860 · 탈청 스케일 제거제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-860)
+- [BIOCLE-860 · 탈청 스케일 제거제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-860)
 
-- [BIOCLE-44SB · 철강용 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)
 
-- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)
+- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)

@@ -84,7 +84,7 @@ def main():
                 if not args.baseline and width < 850:
                     page.goto(origin + '/index.html')
                     page.get_by_role('button', name='메뉴 열기').click()
-                    expect(page.get_by_role('link', name='제품 찾기', exact=True).first).to_be_visible()
+                    expect(page.get_by_role('link', name='제품', exact=True).first).to_be_visible()
                     page.get_by_role('button', name='메뉴 닫기').press('Escape')
                     expect(page.get_by_role('button', name='메뉴 열기')).to_be_focused()
             if not args.baseline:

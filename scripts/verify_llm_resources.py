@@ -10,7 +10,9 @@ import json,re,hashlib,subprocess,sys,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[1]; web=root/'web_build'
 pages=[p for p in web.glob('*.html') if p.name!='404.html']
 page_count=len(pages)
-product_count=len(json.loads((root/'content/catalog/products.json').read_text(encoding='utf-8')))
+all_products=json.loads((root/'content/catalog/products.json').read_text(encoding='utf-8'))
+product_count=len(all_products)
+coating_count=sum(p['category']=='coating' for p in all_products)
 markdown_count=len(list(web.glob('*.html.md')))+len(list(web.glob('catalog/*.md')))
 first_url=urlsplit(ET.parse(web/'sitemap.xml').find('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text)
 origin=first_url.scheme+'://'+first_url.netloc
@@ -60,17 +62,17 @@ with sync_playwright() as p:
  context=browser.new_context(java_script_enabled=False)
  page=context.new_page()
  page.goto(BASE+'/products.html',wait_until='networkidle')
- expect(page.locator('.product-card')).to_have_count(product_count)
+ expect(page.locator('.product-row')).to_have_count(product_count)
  expect(page.locator('#catalog-noscript')).to_be_visible()
- assert page.locator('.product-card a').first.get_attribute('href').startswith('contact.html?product=')
+ assert page.locator('.product-row a').first.get_attribute('href').startswith('contact.html?product=')
  context.close()
  page=browser.new_page(viewport={'width':390,'height':844})
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(BASE+'/products.html?category=coating',wait_until='networkidle')
- expect(page.locator('.product-card')).to_have_count(12)
+ expect(page.locator('.product-row')).to_have_count(coating_count)
  page.locator('#product-search').fill('Top-3080')
- expect(page.locator('.product-card')).to_have_count(1)
+ expect(page.locator('.product-row')).to_have_count(1)
  page.locator('.product-detail-btn').click()
  expect(page.get_by_role('dialog')).to_be_visible()
  expect(page.get_by_role('dialog')).to_contain_text('제조 후 3개월')

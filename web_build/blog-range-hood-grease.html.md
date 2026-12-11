@@ -76,7 +76,7 @@
 
 사진: [Pexels](https://www.pexels.com/photo/person-spraying-all-purpose-cleaner-to-a-cloth-9462314/)
 
-케미존 카탈로그의 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)는 철강용 알칼리 탈지제로, 가공 중에 쓰인 절삭유와 압연유를 제거하는 데 씁니다. 카탈로그의 사용 조건은 pH 12±0.5, 농도 3~5%, 50~65℃입니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)는 유화·분산 작용이 강한 세척제로, 고착된 오염이나 가벼운 그리스·왁스 성분도 데워서 쓰면 제거할 수 있다고 안내되어 있으며 사용 조건은 pH 12±0.5, 농도 1~5%, 상온~65℃입니다. 이 제품의 카탈로그에도 알루미늄·구리·아연 같은 비철금속은 오래 닿으면 변색될 수 있으니 세정 시간에 유의하라는 안내가 있습니다. 알루미늄 필터를 조심해야 하는 것과 같은 이유입니다.
+케미존 카탈로그의 [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)는 철강용 알칼리 탈지제로, 가공 중에 쓰인 절삭유와 압연유를 제거하는 데 씁니다. 카탈로그의 사용 조건은 pH 12±0.5, 농도 3~5%, 50~65℃입니다. [BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)는 유화·분산 작용이 강한 세척제로, 고착된 오염이나 가벼운 그리스·왁스 성분도 데워서 쓰면 제거할 수 있다고 안내되어 있으며 사용 조건은 pH 12±0.5, 농도 1~5%, 상온~65℃입니다. 이 제품의 카탈로그에도 알루미늄·구리·아연 같은 비철금속은 오래 닿으면 변색될 수 있으니 세정 시간에 유의하라는 안내가 있습니다. 알루미늄 필터를 조심해야 하는 것과 같은 이유입니다.
 
 이 제품들은 금속 가공 공정용이며 가정용 후드 세제가 아닙니다. 소재와 설비에 맞는 세척제를 고르는 기준은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 더 자세히 다룹니다. 소재, 오염 종류, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
@@ -104,10 +104,10 @@
 
 - [CDC — Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) (2024): 락스를 다른 세제와 섞지 않기, 환기, 보호 장비 확인.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-44SB·42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-44SB·42LD](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-44SB · 철강용 알칼리 탈지](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 알칼리 탈지](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)
 
-- [BIOCLE-42LD · 유화·분산 세척](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)
+- [BIOCLE-42LD · 유화·분산 세척](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)

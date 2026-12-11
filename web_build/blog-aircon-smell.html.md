@@ -77,7 +77,7 @@
 
 사용자가 물기를 말리는 것과 같은 일을, 에어컨을 만드는 쪽에서는 열교환기 표면에서 먼저 해 둡니다. 알루미늄 핀에 물이 잘 퍼지는 **친수 코팅**을 입히면 물이 방울로 매달리지 않고 얇게 퍼져 흘러내립니다. 핀 사이에 고여 있는 물이 줄면 마르는 데 걸리는 시간도 줄어듭니다. 여기에 세균이 늘어나는 것을 억제하는 항균 기능이나, 냄새 물질을 붙잡는 탈취 기능을 더한 도료도 있습니다.
 
-케미존 카탈로그의 [Biocoat-6000 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6000)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그에는 항균 99.9%와 열교환기 표면의 냄새 유발 물질을 흡착·분해하는 탈취 기능이 안내되어 있습니다. 에어컨 실내기와 실외기 열교환기에 모두 적용할 수 있습니다. [Biocoat-1300D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-1300d)는 실내기 마이크로채널 에바포레이터(MCE)에 쓰는 고친수 1-Coat 코팅제입니다. 디핑 방식으로 미세한 핀과 채널 안쪽까지 얇은 막을 입히며, 카탈로그는 응축수를 빠르게 배출해 냄새 발생을 막는 것을 특성으로 안내합니다.
+케미존 카탈로그의 [Biocoat-6000 Series](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-6000)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그에는 항균 99.9%와 열교환기 표면의 냄새 유발 물질을 흡착·분해하는 탈취 기능이 안내되어 있습니다. 에어컨 실내기와 실외기 열교환기에 모두 적용할 수 있습니다. [Biocoat-1300D](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-1300d)는 실내기 마이크로채널 에바포레이터(MCE)에 쓰는 고친수 1-Coat 코팅제입니다. 디핑 방식으로 미세한 핀과 채널 안쪽까지 얇은 막을 입히며, 카탈로그는 응축수를 빠르게 배출해 냄새 발생을 막는 것을 특성으로 안내합니다.
 
 코팅이 있다고 관리가 필요 없어지는 것은 아닙니다. 먼지가 쌓이면 어떤 표면에서도 냄새가 날 수 있으므로, 송풍 건조와 필터 청소는 그대로 필요합니다. 또 항균 시험 결과와 탈취 성능은 서로 다른 항목입니다. 친수성·항균성·냄새를 각각 어떤 조건에서 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 열교환기 종류와 디핑·스프레이 같은 도포 방법은 [MCC·MCE와 코팅 방법 선택](http://www.chemizone.co.kr/blog-coating-methods.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -95,10 +95,10 @@
 
 - [삼성전자서비스 — 홈멀티 에어컨을 켜면 악취가 나요](https://www.samsungsvc.co.kr/solution/37531)
 
-- [케미존 BIOCOAT 카탈로그 — Biocoat-6000 Series·1300D](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+- [케미존 BIOCOAT 카탈로그 — Biocoat-6000 Series·1300D](http://www.chemizone.co.kr/products.html?category=coating)
 
 ### 관련 취급 품목
 
-- [Biocoat-6000 Series · 항균·탈취 열교환기 도료](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6000)
+- [Biocoat-6000 Series · 항균·탈취 열교환기 도료](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-6000)
 
-- [Biocoat-1300D · MCE 전용 고친수 코팅제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-1300d)
+- [Biocoat-1300D · MCE 전용 고친수 코팅제](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-1300d)

@@ -1,8 +1,8 @@
-# 케미존 표면처리제 / Biocle
+# 케미존 Biocle
 
-> 케미존 공개 제품 카탈로그의 표면처리제 / Biocle 18개 품목.
+> 케미존 공개 제품 카탈로그의 Biocle 18개 품목.
 
-원문: [제품 카탈로그](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+원문: [제품 카탈로그](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 아래 정보는 웹사이트에 게시된 제품 데이터입니다. 가격·재고·납기 및 최신 기술자료는 케미존에 문의해 주세요.
 

@@ -1,37 +1,244 @@
 [
   {
-    "id": "surface",
-    "label": "표면처리제",
-    "description": "세척·방청·열교환기 코팅",
-    "children": [
+    "id": "cleaner",
+    "slug": "biocle",
+    "label": "Biocle",
+    "description": "산업용 세척제 / 방청제",
+    "filters": [
       {
-        "id": "cleaner",
-        "slug": "biocle",
-        "label": "Biocle",
-        "description": "산업용 세척제 / 방청제"
-      },
+        "field": "process",
+        "label": "세정 방식",
+        "options": [
+          {
+            "id": "spray",
+            "label": "스프레이"
+          },
+          {
+            "id": "ultrasonic",
+            "label": "초음파"
+          },
+          {
+            "id": "immersion",
+            "label": "침지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coating",
+    "slug": "biocoat",
+    "label": "Biocoat",
+    "description": "열교환기 내식·친수·항균 도료",
+    "filters": [
       {
-        "id": "coating",
-        "slug": "biocoat",
-        "label": "Biocoat",
-        "description": "열교환기 내식·친수·항균 도료"
+        "field": "process",
+        "label": "공정",
+        "options": [
+          {
+            "id": "1coat-rtr",
+            "label": "1-Coat RTR"
+          },
+          {
+            "id": "2coat-rtr",
+            "label": "2-Coat RTR"
+          },
+          {
+            "id": "1coat-dipping",
+            "label": "1-Coat Dipping"
+          }
+        ]
       }
     ]
   },
   {
     "id": "inorganic",
     "label": "무기안료",
-    "description": "울트라마린·티탄 옐로·산화철·복합 무기안료"
+    "description": "울트라마린·티탄 옐로·산화철·복합 무기안료",
+    "filters": [
+      {
+        "field": "color",
+        "label": "색상",
+        "options": [
+          {
+            "id": "yellow",
+            "label": "노랑"
+          },
+          {
+            "id": "orange",
+            "label": "주황"
+          },
+          {
+            "id": "red",
+            "label": "빨강"
+          },
+          {
+            "id": "violet",
+            "label": "보라"
+          },
+          {
+            "id": "blue",
+            "label": "파랑"
+          },
+          {
+            "id": "green",
+            "label": "초록"
+          },
+          {
+            "id": "brown",
+            "label": "갈색"
+          },
+          {
+            "id": "black",
+            "label": "검정"
+          }
+        ]
+      },
+      {
+        "field": "series",
+        "label": "계열",
+        "options": [
+          {
+            "id": "complex-oxide",
+            "label": "복합 산화물"
+          },
+          {
+            "id": "iron-oxide",
+            "label": "산화철"
+          },
+          {
+            "id": "ultramarine",
+            "label": "울트라마린"
+          },
+          {
+            "id": "hybrid",
+            "label": "하이브리드"
+          },
+          {
+            "id": "chrome-oxide",
+            "label": "산화크롬"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "organic",
     "label": "유기안료",
-    "description": "플라스틱·도료·잉크용 안료"
+    "description": "플라스틱·도료·잉크용 안료",
+    "filters": [
+      {
+        "field": "color",
+        "label": "색상",
+        "options": [
+          {
+            "id": "yellow",
+            "label": "노랑"
+          },
+          {
+            "id": "orange",
+            "label": "주황"
+          },
+          {
+            "id": "red",
+            "label": "빨강"
+          },
+          {
+            "id": "violet",
+            "label": "보라"
+          },
+          {
+            "id": "blue",
+            "label": "파랑"
+          },
+          {
+            "id": "green",
+            "label": "초록"
+          }
+        ]
+      },
+      {
+        "field": "series",
+        "label": "산지",
+        "options": [
+          {
+            "id": "china",
+            "label": "중국산"
+          },
+          {
+            "id": "india",
+            "label": "인도산"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "dye",
     "label": "염료",
-    "description": "용제·분산 염료"
+    "description": "용제·분산 염료",
+    "filters": [
+      {
+        "field": "color",
+        "label": "색상",
+        "options": [
+          {
+            "id": "yellow",
+            "label": "노랑"
+          },
+          {
+            "id": "orange",
+            "label": "주황"
+          },
+          {
+            "id": "red",
+            "label": "빨강"
+          },
+          {
+            "id": "violet",
+            "label": "보라"
+          },
+          {
+            "id": "blue",
+            "label": "파랑"
+          },
+          {
+            "id": "green",
+            "label": "초록"
+          },
+          {
+            "id": "brown",
+            "label": "갈색"
+          },
+          {
+            "id": "black",
+            "label": "검정"
+          }
+        ]
+      },
+      {
+        "field": "series",
+        "label": "종류",
+        "options": [
+          {
+            "id": "solvent",
+            "label": "용제 염료"
+          },
+          {
+            "id": "disperse",
+            "label": "분산 염료"
+          },
+          {
+            "id": "vat",
+            "label": "배트 염료"
+          },
+          {
+            "id": "pigment",
+            "label": "아조·다환 안료"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "paper",
@@ -46,6 +253,26 @@
   {
     "id": "flame",
     "label": "난연제 / 방염제",
-    "description": "수지 난연·수용성 방염"
+    "description": "수지 난연·수용성 방염",
+    "filters": [
+      {
+        "field": "series",
+        "label": "계열",
+        "options": [
+          {
+            "id": "brominated",
+            "label": "브롬계"
+          },
+          {
+            "id": "non-brominated",
+            "label": "비브롬계"
+          },
+          {
+            "id": "inorganic",
+            "label": "무기계"
+          }
+        ]
+      }
+    ]
   }
 ]

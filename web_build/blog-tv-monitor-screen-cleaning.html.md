@@ -88,7 +88,7 @@ TV 화면에 아이 손자국이 찍혀 있습니다. 눈에 띄는 대로 유�
 
 화면 유리는 만들어지는 과정에서도 세정을 거칩니다. LCD를 만들 때는 유리 사이에 액정을 넣는데, 이때 유리 표면에 액정과 불순물이 묻습니다. 공장에서는 이것을 전용 세정제로 씻어 냅니다.
 
-케미존 카탈로그의 [BIOCLE-G200](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-g200)은 LCD 생산 공정에서 액정을 넣은 뒤 액정유리 표면에 묻은 액정과 유·무기 불순물을 없애는 초음파용 세정제입니다. [BIOCLE-LC350S](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-lc350s)는 같은 용도의 스프레이용 세정제입니다. 두 제품 모두 저기포성 계면활성제와 글리콜에테르가 주성분이고, 카탈로그에는 염소·황산 이온과 알칼리 금속 이온(K, Na) 함량이 낮아 액정유리를 부식시키지 않는다고 적혀 있습니다. 초음파로 때를 떼어 내는 원리는 [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html) 글에서 다룹니다.
+케미존 카탈로그의 [BIOCLE-G200](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-g200)은 LCD 생산 공정에서 액정을 넣은 뒤 액정유리 표면에 묻은 액정과 유·무기 불순물을 없애는 초음파용 세정제입니다. [BIOCLE-LC350S](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-lc350s)는 같은 용도의 스프레이용 세정제입니다. 두 제품 모두 저기포성 계면활성제와 글리콜에테르가 주성분이고, 카탈로그에는 염소·황산 이온과 알칼리 금속 이온(K, Na) 함량이 낮아 액정유리를 부식시키지 않는다고 적혀 있습니다. 초음파로 때를 떼어 내는 원리는 [초음파 세척기는 어떻게 안경을 닦을까요?](http://www.chemizone.co.kr/blog-ultrasonic-cleaner.html) 글에서 다룹니다.
 
 두 제품은 LCD 공장의 세정 공정에 쓰는 산업용 제품입니다. 완성된 TV·모니터·노트북 화면을 닦는 가정용 세정제가 아니며, 집에서는 4번의 순서와 제품 설명서를 따라야 합니다. 세정할 대상, 오염 종류, 세정 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 공정에 맞는 제품을 함께 검토합니다.
 
@@ -104,10 +104,10 @@ TV 화면에 아이 손자국이 찍혀 있습니다. 눈에 띄는 대로 유�
 
 - [Apple Support — How to clean your Apple products](https://support.apple.com/en-us/103258): 맥북 화면의 70% 이소프로필 알코올 허용, 디스플레이에 쓰지 않는 세정제 목록.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-G200·LC350S](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-G200·LC350S](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-G200 · 초음파용 액정 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-g200)
+- [BIOCLE-G200 · 초음파용 액정 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-g200)
 
-- [BIOCLE-LC350S · 스프레이용 액정 세정](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-lc350s)
+- [BIOCLE-LC350S · 스프레이용 액정 세정](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-lc350s)

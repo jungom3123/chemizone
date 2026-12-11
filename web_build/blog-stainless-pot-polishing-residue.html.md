@@ -81,9 +81,9 @@
 
 공장에서 금속 부품을 깎고 다듬으면 표면에 가공유와 연마 잔여물이 남습니다. 이것을 씻어 내지 않으면 다음 공정인 도장이나 도금, 조립에 문제가 생기므로, 부품을 넘기기 전에 기름을 빼는 탈지 공정을 거칩니다. 집에서는 식용유로 풀고 세제로 씻지만, 공장에서는 기름을 물에 섞이게 하는 알칼리 탈지제를 세정 설비에 넣어 한꺼번에 씻어 냅니다.
 
-케미존 카탈로그의 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)는 각종 SUS(스테인리스강)와 동 소재에 쓰는 알칼리 탈지제입니다. 스프레이 방식 탈지 라인에 맞춘 제품으로 거품이 적게 나며, 기계 가공 뒤에 남은 금속 가공유, 열처리유, 소성가공유를 씻어 냅니다. 농도 3~5%, 온도 40~60℃에서 사용하고 1% 수용액의 pH는 12±0.5입니다.
+케미존 카탈로그의 [BIOCLE-63SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)는 각종 SUS(스테인리스강)와 동 소재에 쓰는 알칼리 탈지제입니다. 스프레이 방식 탈지 라인에 맞춘 제품으로 거품이 적게 나며, 기계 가공 뒤에 남은 금속 가공유, 열처리유, 소성가공유를 씻어 냅니다. 농도 3~5%, 온도 40~60℃에서 사용하고 1% 수용액의 pH는 12±0.5입니다.
 
-[BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)는 계면활성제와 부식 방지제, 유화·분산제를 넣은 세척제입니다. 기름을 잘게 쪼개 물속에 흩어 놓는 유화·분산 성능이 좋아 금속 가공 유분과 수용성 가공유를 제거하고, 데워서 쓰면 굳은 오염이나 가벼운 그리스·왁스 성분도 제거할 수 있습니다. 초음파나 침적(담금) 방식으로 농도 1~5%, 상온~65℃에서 사용하며 pH는 12±0.5입니다. 알루미늄, 구리, 아연 같은 비철 금속은 오래 닿으면 변색될 수 있어 세정 시간에 유의해야 합니다.
+[BIOCLE-42LD](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)는 계면활성제와 부식 방지제, 유화·분산제를 넣은 세척제입니다. 기름을 잘게 쪼개 물속에 흩어 놓는 유화·분산 성능이 좋아 금속 가공 유분과 수용성 가공유를 제거하고, 데워서 쓰면 굳은 오염이나 가벼운 그리스·왁스 성분도 제거할 수 있습니다. 초음파나 침적(담금) 방식으로 농도 1~5%, 상온~65℃에서 사용하며 pH는 12±0.5입니다. 알루미늄, 구리, 아연 같은 비철 금속은 오래 닿으면 변색될 수 있어 세정 시간에 유의해야 합니다.
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 냄비나 텀블러에 쓰는 세정제가 아닙니다. 부품 세척제를 고르는 기준은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 더 자세히 다룹니다. 부품의 재질, 오염의 종류, 세정 설비 방식을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -95,10 +95,10 @@
 
 - [Wikipedia — Polishing (metalworking)](https://en.wikipedia.org/wiki/Polishing_(metalworking)): 스테인리스용 녹색 연마제의 가루가 녹색 산화크롬인 것.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-63SB·42LD](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-63SB·42LD](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-63SB · SUS·동 소재 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-63sb)
+- [BIOCLE-63SB · SUS·동 소재 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-63sb)
 
-- [BIOCLE-42LD · 유화·분산 세척제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-42ld)
+- [BIOCLE-42LD · 유화·분산 세척제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-42ld)

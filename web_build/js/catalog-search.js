@@ -40,7 +40,14 @@
 
     function eligible(product, state, categories) {
         return (
-            inCategory(product, state.category, categories) && (!state.tag || (product.tags || []).includes(state.tag))
+            inCategory(product, state.category, categories) &&
+            (!state.tag || (product.tags || []).includes(state.tag)) &&
+            // A filter holds one value or, for the last level, a list where any value matches.
+            ['color', 'series', 'process'].every((key) => {
+                const wanted = [state[key] || []].flat();
+
+                return !wanted.length || wanted.some((value) => (product[key] || []).includes(value));
+            })
         );
     }
 

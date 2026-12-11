@@ -89,7 +89,7 @@
 
 이 글의 핵심은 눈에 보이는 색과 적외선에서 일어나는 일이 서로 다르다는 점입니다. 눈에는 똑같이 검게 보여도, 적외선을 삼키는 검정이 있고 그렇지 않은 검정이 있습니다.
 
-케미존 무기안료 카탈로그에는 등급 이름에 IRR(적외선 반사) 표기가 붙은 검정 안료가 있습니다. [Black 6301 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irr)은 Mn-Bi 조성으로 밀도 7.0g/ml, 평균 입자 크기 1.4㎛이고, [Black 6302 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)은 Mn-Sr 조성으로 밀도 4.8g/ml, 평균 입자 크기 1.1㎛입니다.
+케미존 무기안료 카탈로그에는 등급 이름에 IRR(적외선 반사) 표기가 붙은 검정 안료가 있습니다. [Black 6301 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irrcr-free)은 Mn-Bi 조성으로 밀도 7.0g/ml, 평균 입자 크기 1.4㎛이고, [Black 6302 (IRR)](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)은 Mn-Sr 조성으로 밀도 4.8g/ml, 평균 입자 크기 1.1㎛입니다.
 
 카탈로그 사양표에는 조성, 밀도, 흡유량, 입자 크기가 적혀 있고, 재활용 선별기에서의 감지 여부나 적외선 반사율 값은 적혀 있지 않습니다. 선별 결과는 안료만으로 정해지지 않고 플라스틱 종류, 배합량, 선별 장비에 따라 달라지므로, 이 용도로 검토한다면 조건을 알려 주시고 확인하는 것이 좋습니다.
 
@@ -111,6 +111,6 @@
 
 ### 관련 취급 품목
 
-- [Black 6301 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irr)
+- [Black 6301 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6301-irrcr-free)
 
 - [Black 6302 (IRR) | 무기 안료](http://www.chemizone.co.kr/products.html?category=inorganic&product=black-6302-irr)

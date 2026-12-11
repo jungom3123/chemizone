@@ -79,7 +79,7 @@
 
 에어컨을 만드는 쪽에서는 물이 맺히는 모양을 핀 표면에서 먼저 바꿔 둡니다. 알루미늄 핀에 물이 잘 퍼지는 **친수 코팅**을 입히면 응축수가 방울로 매달리지 않고 얇은 막으로 퍼져 아래로 흘러내립니다. 핀 사이를 막는 물다리가 줄고, 바람에 떨어져 나갈 큰 물방울도 줄어듭니다.
 
-케미존 카탈로그의 [Biocoat-6100 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6100)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그는 친수 도막의 표면장력을 제어해 응축수가 바람에 흩날리거나 튀는 현상(Water Carrying)을 줄이는 것을 특성으로 안내합니다. 먼지와 유분이 표면에 달라붙는 것을 막는 내오염 성능도 함께 안내되어 있습니다. 앞에서 본 것처럼 핀 표면의 청결도도 물이 날리는 조건 가운데 하나입니다.[1](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-1)  카탈로그에는 항균 99.9%도 표기되어 있는데, 이는 카탈로그 표기 값이며 물 튐과는 별개의 항목입니다. [Biocoat-5800 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5800)는 친수성이 오래 유지되도록 한 2-Coat 도료로, 에어컨 실외기와 실내기 열교환기에 함께 쓸 수 있습니다.
+케미존 카탈로그의 [Biocoat-6100 Series](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-6100)는 내식 하도 위에 친수 상도를 올린 2-Coat 도료로, 카탈로그는 친수 도막의 표면장력을 제어해 응축수가 바람에 흩날리거나 튀는 현상(Water Carrying)을 줄이는 것을 특성으로 안내합니다. 먼지와 유분이 표면에 달라붙는 것을 막는 내오염 성능도 함께 안내되어 있습니다. 앞에서 본 것처럼 핀 표면의 청결도도 물이 날리는 조건 가운데 하나입니다.[1](http://www.chemizone.co.kr/blog-aircon-water-spray.html#source-1)  카탈로그에는 항균 99.9%도 표기되어 있는데, 이는 카탈로그 표기 값이며 물 튐과는 별개의 항목입니다. [Biocoat-5800 Series](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5800)는 친수성이 오래 유지되도록 한 2-Coat 도료로, 에어컨 실외기와 실내기 열교환기에 함께 쓸 수 있습니다.
 
 코팅이 있다고 관리가 필요 없어지는 것은 아닙니다. 필터가 막히거나 배수가 되지 않으면 어떤 표면에서도 물이 튈 수 있습니다. 친수성을 접촉각으로 어떻게 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 열교환기 핀이 부식되는 환경과 내식 코팅은 [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -97,10 +97,10 @@
 
 - [Samsung UAE Support — What to do if water drips from my air conditioner?](https://www.samsung.com/ae/support/home-appliances/what-to-do-when-water-drops-fall-from-my-air-conditioner/)
 
-- [케미존 BIOCOAT 카탈로그 — Biocoat-6100 Series·5800 Series](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat)
+- [케미존 BIOCOAT 카탈로그 — Biocoat-6100 Series·5800 Series](http://www.chemizone.co.kr/products.html?category=coating)
 
 ### 관련 취급 품목
 
-- [Biocoat-6100 Series · 물튀김 방지·내오염 열교환기 도료](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-6100)
+- [Biocoat-6100 Series · 물튀김 방지·내오염 열교환기 도료](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-6100)
 
-- [Biocoat-5800 Series · 장기 친수성 실외·실내 겸용 도료](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocoat&product=biocoat-5800)
+- [Biocoat-5800 Series · 장기 친수성 실외·실내 겸용 도료](http://www.chemizone.co.kr/products.html?category=coating&product=biocoat-5800)

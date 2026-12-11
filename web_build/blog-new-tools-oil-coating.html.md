@@ -95,9 +95,9 @@
 
 새 물건에 기름을 발라 보내고 받은 사람이 닦아 쓰는 일은, 공장 안에서는 공정과 공정 사이에 되풀이됩니다. 금속 부품은 깎고 눌러 가공한 뒤 다음 공정이나 출하를 기다리는 동안에도 녹슬 수 있습니다. 그래서 가공과 세척을 마친 부품에는 물에 타서 쓰는 **수용성 방청제**를 뿌려 잠시 보호합니다.
 
-케미존 카탈로그의 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다. 방청유와 달리 마른 뒤 매우 얇은 피막만 남아, 대부분의 경우 그대로 기계 가공, 용접, 조립 같은 다음 공정에 들어갈 수 있습니다.
+케미존 카탈로그의 [BIOCLE-878NR](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)은 강과 주철의 녹을 막는 알칼리성 수용성 방청제로, 탈지 세정 후의 공정 간 방청과 조립·도장 전 공정의 방청에 씁니다. 농도 2~3%, 온도 50~60℃에서 스프레이로 사용하고, 1% 수용액의 pH는 11~12입니다. 방청유와 달리 마른 뒤 매우 얇은 피막만 남아, 대부분의 경우 그대로 기계 가공, 용접, 조립 같은 다음 공정에 들어갈 수 있습니다.
 
-반대로 페인트를 칠하거나 도금을 하기 전에는 표면의 기름을 벗겨 내야 합니다. 새 팬의 보호 코팅을 씻어 내고 시즈닝하는 것과 같은 순서입니다. [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)는 철강용 알칼리 탈지제로, 소재를 가공할 때 쓴 절삭유와 압연유를 씻어 냅니다. 스프레이, 침지, 초음파 탈지 라인에 모두 쓸 수 있고 거품이 적게 납니다. 농도 3~5%, 온도 50~65℃에서 사용하며 pH는 12±0.5입니다.
+반대로 페인트를 칠하거나 도금을 하기 전에는 표면의 기름을 벗겨 내야 합니다. 새 팬의 보호 코팅을 씻어 내고 시즈닝하는 것과 같은 순서입니다. [BIOCLE-44SB](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)는 철강용 알칼리 탈지제로, 소재를 가공할 때 쓴 절삭유와 압연유를 씻어 냅니다. 스프레이, 침지, 초음파 탈지 라인에 모두 쓸 수 있고 거품이 적게 납니다. 농도 3~5%, 온도 50~65℃에서 사용하며 pH는 12±0.5입니다.
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 공구나 조리 도구에 쓰는 제품이 아닙니다. 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 세정제가 기름때를 떼어 내는 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서 더 자세히 다룹니다. 부품의 재질, 묻어 있는 기름의 종류, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
@@ -121,10 +121,10 @@
 
 - [de Buyer — Carbon Steel Seasoning Instructions](https://debuyer-usa.com/pages/carbon-steel-seasoning-instruction): 밀랍 코팅을 뜨거운 물로 씻기, 가스레인지 시즈닝 순서, 오븐 시즈닝이 가능한 제품.
 
-- [케미존 BIOCLE 카탈로그 — BIOCLE-878NR·44SB](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle)
+- [케미존 BIOCLE 카탈로그 — BIOCLE-878NR·44SB](http://www.chemizone.co.kr/products.html?category=cleaner)
 
 ### 관련 취급 품목
 
-- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-878nr)
+- [BIOCLE-878NR · 수용성 공정 방청제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-878nr)
 
-- [BIOCLE-44SB · 철강용 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=surface&subcategory=biocle&product=biocle-44sb)
+- [BIOCLE-44SB · 철강용 알칼리 탈지제](http://www.chemizone.co.kr/products.html?category=cleaner&product=biocle-44sb)

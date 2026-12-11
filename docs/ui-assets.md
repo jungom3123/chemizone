@@ -61,6 +61,8 @@
 | `blog-aircon-water-spray-2.webp` | https://www.pexels.com/photo/6316065/ |
 | `blog-battery-cold-weather-1.webp` | https://www.pexels.com/photo/a-person-holding-a-mobile-phone-while-taking-picture-13092014/ |
 | `blog-battery-cold-weather-2.webp` | https://www.pexels.com/photo/close-up-of-a-the-process-of-charging-an-electric-car-10800215/ |
+| `blog-bicycle-chain-winter-1.webp` | https://www.pexels.com/photo/36225700/ |
+| `blog-bicycle-chain-winter-2.webp` | https://www.pexels.com/photo/15312644/ |
 | `blog-black-car-summer-heat-1.webp` | https://www.pexels.com/photo/modern-black-car-in-forest-10982211/ |
 | `blog-black-car-summer-heat-2.webp` | https://www.pexels.com/photo/person-in-a-vehicle-with-legs-stretched-on-the-dashboard-2847037/ |
 | `blog-black-plastic-recycling-1.webp` | https://www.pexels.com/photo/36751334/ |
@@ -145,3 +147,7 @@
 | `blog-why-colors-fade-2.webp` | https://www.pexels.com/photo/towels-hanging-on-a-clothesline-10156021/ |
 | `blog-why-rust-forms-1.webp` | https://www.pexels.com/photo/brown-chains-114108/ |
 | `blog-why-rust-forms-2.webp` | https://www.pexels.com/photo/decaying-boat-moored-in-harbor-15766626/ |
+| `blog-stainless-pot-polishing-residue-1.webp` | https://www.pexels.com/photo/man-polishing-at-grinder-9322929/ |
+| `blog-stainless-pot-polishing-residue-2.webp` | https://www.pexels.com/photo/stainless-steel-pot-on-brown-wooden-board-8271803/ |
+| `blog-power-bank-airplane-1.webp` | https://www.pexels.com/photo/airport-luggage-carts-loaded-with-colorful-bags-31234522/ |
+| `blog-power-bank-airplane-2.webp` | https://www.pexels.com/photo/white-power-bank-and-blue-coated-wires-4072683/ |

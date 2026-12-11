@@ -12,7 +12,7 @@ Business Areas
 
 [비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
 
-- ![기능성 코팅을 입히는 알루미늄 열교환기 핀](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
+- ![기능성 코팅을 입힌 알루미늄 열교환기](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
 
 표면처리 사업
 
@@ -32,7 +32,7 @@ Business Areas
 
 자세히 보기
 
-- ![전극 코팅이 입혀진 동박과 알루미늄박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.webp)
+- ![전극 코팅이 입혀진 동박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.webp)
 
 2차전지 사업
 

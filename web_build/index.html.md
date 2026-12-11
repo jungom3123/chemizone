@@ -66,23 +66,23 @@ VC·FEC·LiFSI 등 전해액 첨가제 공식 대리점 공급, 양극 바인더
 
 [전체 글 보기](http://www.chemizone.co.kr/blog.html)
 
+2026년 12월 11일 세척 및 방청 가이드
+
+### [새 스테인리스 냄비, 왜 식용유로 먼저 닦으라고 할까요?](http://www.chemizone.co.kr/blog-stainless-pot-polishing-residue.html)
+
+새 스테인리스 냄비에서 묻어나는 검은 가루의 정체와 식용유로 먼저 닦는 이유, 첫 세척 순서를 알아봅니다.
+
+2026년 12월 11일 이차전지 가이드
+
+### [보조배터리는 왜 비행기 짐칸에 실으면 안 될까요?](http://www.chemizone.co.kr/blog-power-bank-airplane.html)
+
+보조배터리를 짐칸에 싣지 못하는 이유와 Wh 계산법, 2026년에 바뀐 기내 반입 기준을 알아봅니다.
+
 2026년 12월 10일 세척 및 방청 가이드
 
 ### [겨울에 자전거를 세워 두기 전, 체인은 어떻게 관리할까요?](http://www.chemizone.co.kr/blog-bicycle-chain-winter.html)
 
 겨울 동안 세워 둔 자전거 체인에 녹이 스는 이유와 보관 전에 닦고 말리고 기름 치는 순서, 봄에 점검하는 방법을 알아봅니다.
-
-2026년 12월 9일 세척 및 방청 가이드
-
-### [TV·모니터 화면은 무엇으로 닦아야 할까요?](http://www.chemizone.co.kr/blog-tv-monitor-screen-cleaning.html)
-
-알코올·유리 세정제·물티슈가 화면 코팅을 상하게 하는 이유와, 마른 극세사 천과 물로 화면을 닦는 순서를 알아봅니다.
-
-2026년 12월 9일 세척 및 방청 가이드
-
-### [스테인리스 싱크대에도 녹이 슬까요?](http://www.chemizone.co.kr/blog-stainless-sink-rust.html)
-
-스테인리스 싱크대에 갈색 녹 자국이 생기는 이유와 집에서 지우고 막는 방법을 알아봅니다.
 
 ## 제품 선택이 어려우신가요?
 

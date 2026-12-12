@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 주식회사 케미존(Chemizone) 기업 홈페이지. 정적 HTML 사이트를 Python 생성기로 빌드한다. 콘텐츠는 `content/`의 JSON을 직접 고친다(로컬 관리자 화면은 2026-12-09에 없앴다). 프레임워크·번들러 없음. 공개 페이지는 고정 8개(홈·회사 소개·비즈니스·제품·연구개발·기술 블로그·문의·개인정보 처리방침)와 기술 글(현재 49편), 404는 사이트맵에서 제외, 제품 413개.
 
 - 저장소: `github.com/jungom3123/chemizone`. 작업 이력은 Notion `바이브 코딩` DB의 "케미존 홈페이지" 페이지와 `CHANGELOG.md`에 기록한다.
-- 운영: Netlify `chemizone.netlify.app`. main에 푸시해 `web_build`가 바뀌면 자동 배포된다(따로 CLI 배포하지 않는다). Netlify 사용량이 소진되면 푸시해도 반영되지 않는다. 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
+- 운영: Cloudflare Pages `chemizone.pages.dev`(2026-12-12 Netlify에서 옮김, `chemizone.netlify.app`은 404). main에 푸시하면 자동 배포된다(따로 CLI 배포하지 않는다). 배포마다 `<해시>.chemizone.pages.dev` 주소도 생긴다. Pages는 `/about.html`을 `/about`으로 308 리다이렉트한다. 정식 도메인·문의 접수 방식은 미확정이며 canonical은 아직 `http://www.chemizone.co.kr`를 가리킨다. DNS·canonical을 임의로 바꾸지 않는다.
 - 이 PC의 `.git`은 다른 계정(CodexSandboxOffline) 소유라 전역 git 설정에 `safe.directory`로 등록해 두었다. `dubious ownership` 오류가 다시 나면 `git config --global --add safe.directory "C:/Users/Administrator/Desktop/c/케미존 홈페이지"`를 실행한다.
 
 ## 자주 쓰는 명령
@@ -33,7 +33,7 @@ python scripts/test_build_site.py   # 빌드 실패/복구 회귀 14개 (unittes
 python -m unittest scripts.test_build_site.BuildPublicationTests.test_repeat_build_is_byte_identical   # 단일 테스트
 
 python -m http.server 8000 --bind 127.0.0.1 --directory web_build   # 정적 미리보기. 파일로 직접 열지 말 것(상세 JSON 로딩)
-python scripts/check_deployed_site.py https://chemizone.netlify.app --canonical-origin http://www.chemizone.co.kr   # 배포 후 공개 주소 점검(읽기 전용)
+python scripts/check_deployed_site.py https://chemizone.pages.dev --canonical-origin http://www.chemizone.co.kr   # 배포 후 공개 주소 점검(읽기 전용). 아직 308을 따라가지 않아 .html 페이지 검사가 FAIL로 나온다
 export-site.cmd            # 카페24 업로드용 ZIP (python scripts/package_cafe24.py)
 python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) http://127.0.0.1:8770/redesign-lab/ , 썸네일은 python redesign-lab/capture.py
 ```
@@ -59,7 +59,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 
 **브라우저 JS**는 세 파일로 나뉜다. `catalog-search.js`는 순수 함수(정규화·매칭·정렬·페이지, Node 테스트 대상), `catalog.js`는 제품 화면·URL 상태(`q, category, color, series, process, tag, page, product`. 예전 `subcategory`는 열 때만 해석. 전체 제품 화면은 없다: 검색어·태그가 있으면 모든 분류에서 찾고, 없으면 분류 하나(기본 첫 분류 Biocle)를 보인다. 분류의 둘째 필터는 여러 값을 같은 키로 반복해 담는다)·상세 모달·지연 로딩, `app.js`는 공통 내비게이션·모바일 메뉴·문의 양식·블로그 필터·목차. 여러 스크립트가 공유하는 함수·데이터는 `globalThis`에 명시적으로 공개한다(Oxlint가 `/* exported */` 주석을 지원하지 않음).
 
-**배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Netlify는 main의 `web_build` 변경을 자동 배포하므로 main 푸시가 곧 운영 반영이다. 배포 커밋은 Notion 페이지에 기록한다.
+**배포** `package_cafe24.py`가 `web_build`를 검증 후 ZIP과 manifest로 묶는다. 운영 업로드·원격 파일 삭제는 자동화되어 있지 않다. Cloudflare Pages가 main을 자동 배포하므로 main 푸시가 곧 운영 반영이다. 배포 커밋은 Notion 페이지에 기록한다.
 
 `production_artifacts/`는 git 제외이며 검증 로그·백업·ZIP·감사 자료가 모인다. `.netlify/`, `research-2026-09-07/`(사업 조사 메모), 루트 `debug.log`는 빌드와 무관한 로컬 전용 파일로 git에서 제외한다.
 

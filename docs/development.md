@@ -42,8 +42,9 @@ ZIP에는 지연 로딩용 공개 JSON을 포함합니다. 업로드 시 HTML·J
 배포를 마친 뒤 공개 주소에서 읽기 전용으로 점검합니다. 실패 항목이 있으면 종료 코드 1입니다.
 
 ```powershell
-# 검토용 Netlify: 검색용 주소는 아직 빌드 기본값(www.chemizone.co.kr)을 가리킴
-python scripts/check_deployed_site.py https://chemizone.netlify.app --canonical-origin http://www.chemizone.co.kr
+# 운영 Cloudflare Pages(2026-12-12 Netlify에서 옮김): 검색용 주소는 아직 빌드 기본값(www.chemizone.co.kr)을 가리킴
+# Pages가 .html 주소를 확장자 없는 주소로 308 리다이렉트하는데 점검 스크립트가 이를 따라가지 않아 페이지 검사가 FAIL로 나옴
+python scripts/check_deployed_site.py https://chemizone.pages.dev --canonical-origin http://www.chemizone.co.kr
 # 정식 도메인 연결 후: 사이트맵·canonical이 공개 주소와 같아야 함
 python scripts/check_deployed_site.py https://승인된주소
 ```

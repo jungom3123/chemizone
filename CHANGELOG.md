@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-12 (문서: 제미나이 이미지 경험, 배포 위치)
+
+- 제미나이로 이미지를 만든 경험(스타일 `@tabletop`·`@arttoy` 선택 이유, 짧은 프롬프트 수준, 비율·마크 후처리, 검수)을 `docs/gemini-image-guide.md`에 남겼습니다.
+- 운영 배포 위치가 Netlify에서 Cloudflare Pages(`chemizone.pages.dev`)로 바뀐 것을 CLAUDE.md와 개발 문서에 반영했습니다.
+
 ## 2026-12-12 (비즈니스 탭 스크립트 린트 수정)
 
 - 비즈니스 탭 전환 코드가 Oxlint 규칙(map·filter 연속, 빈 줄)에 걸려 `npm run verify`가 실패하던 것을 동작은 그대로 두고 고쳤습니다.

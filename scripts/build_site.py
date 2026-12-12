@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 from site_transaction import project_lock, recover_publication, publish
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index', 'about', 'products', 'rnd', 'blog', 'contact', 'privacy', '404']
+PAGES = ['index', 'about', 'business', 'products', 'rnd', 'blog', 'contact', 'privacy', '404']
 FONT = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css'
 
 def render_shell(root, web):
@@ -104,6 +104,7 @@ def stage_site(root, site_url=None):
     import build_blog as blog
     import build_product_catalog as catalog
     import build_research as research
+    import build_business as business
     import build_llm_resources as llm
     root = Path(root).resolve()
     previous = root/'web_build'
@@ -114,6 +115,7 @@ def stage_site(root, site_url=None):
     # Reject every source error before even creating a staging output.
     products = catalog.load_products(root/'content/catalog/products.json')
     research.load(root/'content/research/page.json')
+    business.load(root/'content/business/page.json')
     for source in (root/'content/blog').glob('blog-*.json'):
         post = blog.validate_post(json.loads(source.read_text(encoding='utf-8')))
         if source.stem != post['slug']: raise ValueError('Blog filename and slug differ')
@@ -126,6 +128,7 @@ def stage_site(root, site_url=None):
             shutil.copyfile(root/'templates/pages'/(name+'.html'), web/(name+'.html'))
         blog.render(root, web, origin)
         research.render(root, web)
+        business.render(root, web)
         products = catalog.render(root, web)
         render_shell(root, web)
         llm.render(root, web, origin, products)

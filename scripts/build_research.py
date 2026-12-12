@@ -36,7 +36,7 @@ def validate(data):
         raise ValueError('개발 부문은 최대 12개까지 등록할 수 있습니다.')
     result['projects'] = []
     ids = {'main-content', 'projects-heading', 'rnd-contact-heading',
-           'nav-menu-list', 'menu-toggle-btn', 'nav-logo-link', 'nav-home', 'nav-about',
+           'nav-menu-list', 'menu-toggle-btn', 'nav-logo-link', 'nav-home', 'nav-about', 'nav-business',
            'nav-products', 'nav-rnd', 'nav-blog', 'nav-contact'}
     for item in projects:
         if not isinstance(item, dict):

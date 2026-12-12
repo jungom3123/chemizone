@@ -76,7 +76,7 @@ def main():
                             notice = page.locator('.contact-form-card > .form-note')
                             expect(notice).to_contain_text('자동 전송되지 않습니다')
                             assert notice.bounding_box()['y'] < page.locator('#inquiry-type').bounding_box()['y']
-                    if width == 1440 or file.stem in ['index', 'products', 'contact', 'rnd', 'blog', 'blog-coating-methods']:
+                    if width == 1440 or file.stem in ['index', 'business', 'products', 'contact', 'rnd', 'blog', 'blog-coating-methods']:
                         page.screenshot(path=str(output / f'{file.stem}-{width}.png'), full_page=True)
                     text = page.locator('main').inner_text()
                     results.append({'page': file.name, 'width': width, 'overflow': overflow,

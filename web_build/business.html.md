@@ -2,11 +2,6 @@
 
 원문: [비즈니스](http://www.chemizone.co.kr/business.html)
 
-Business Areas
-
-
-기초 소재부터 고기능 케미컬까지, 현장에 맞는 화학 솔루션을 공급합니다.
-
 - [표면처리](http://www.chemizone.co.kr/business.html#surface)
 
 - [안료 및 염료](http://www.chemizone.co.kr/business.html#pigment)

@@ -45,7 +45,7 @@ def validate(data):
     known = {item['id'] for item in TREE} | {child['id'] for item in TREE for child in item.get('children', [])}
     result = {'id': 'business', 'title': checked_text(data, 'title', 40),
               'description': checked_text(data, 'description', 300),
-              'intro': checked_text(data, 'intro', 300), 'divisions': [], 'strengths': []}
+              'divisions': [], 'strengths': []}
     ids = set(RESERVED)
     for item in checked_list(data, 'divisions', 8):
         if not isinstance(item, dict) or not isinstance(item.get('visible'), bool):
@@ -177,7 +177,6 @@ def render(root, web):
     soup.title.string = data['title'] + ' - 주식회사 케미존 (Chemizone)'
     soup.select_one('meta[name="description"]')['content'] = data['description']
     soup.h1.string = data['title']
-    soup.select_one('.about-hero p').string = data['intro']
     tabs = soup.select_one('.business-tabs')
     tabs.clear()
     tabs.append(BeautifulSoup(''.join(f'<li><a class="business-tab" id="{d["id"]}-tab" href="#{d["id"]}">{escape(d["tab"])}</a></li>'

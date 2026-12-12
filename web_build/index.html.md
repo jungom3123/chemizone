@@ -6,9 +6,7 @@
 
 ![](http://www.chemizone.co.kr/assets/business/01-home-hero.webp)
 
-Business Areas
-
-## 케미존의 사업 분야
+## 사업 분야
 
 [비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
 

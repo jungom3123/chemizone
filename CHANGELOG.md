@@ -5,6 +5,11 @@
 - 비즈니스 페이지 상단에서 영문 라벨(Business Areas)과 소개 문장을 지워 다른 탭처럼 제목만 남겼습니다. 상단 높이가 모든 탭에서 같아졌습니다(1440px 117px, 390px 97px). 소개 문장 필드 `intro`는 `content/business/page.json`과 생성기에서 뺐습니다.
 - 홈 사업 분야 섹션의 영문 라벨을 지우고 제목을 "케미존의 사업 분야"에서 "사업 분야"로 줄였습니다.
 
+## 2026-12-12 (문서: 제미나이 이미지 경험, 배포 위치)
+
+- 제미나이로 이미지를 만든 경험(스타일 `@tabletop`·`@arttoy` 선택 이유, 짧은 프롬프트 수준, 비율·마크 후처리, 검수)을 `docs/gemini-image-guide.md`에 남겼습니다.
+- 운영 배포 위치가 Netlify에서 Cloudflare Pages(`chemizone.pages.dev`)로 바뀐 것을 CLAUDE.md와 개발 문서에 반영했습니다.
+
 ## 2026-12-12 (비즈니스 탭 스크립트 린트 수정)
 
 - 비즈니스 탭 전환 코드가 Oxlint 규칙(map·filter 연속, 빈 줄)에 걸려 `npm run verify`가 실패하던 것을 동작은 그대로 두고 고쳤습니다.

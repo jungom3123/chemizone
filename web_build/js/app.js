@@ -186,34 +186,45 @@ function initArticleToc() {
 // Business page: one division panel at a time, chosen by the address hash.
 function initBusinessTabs() {
     const tabs = [...document.querySelectorAll('.business-tab')];
-    const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1))).filter(Boolean);
+    const panels = tabs.flatMap((tab) => document.getElementById(tab.hash.slice(1)) ?? []);
 
     if (tabs.length < 2 || panels.length !== tabs.length) return;
     document.querySelector('.business-panels').classList.add('business-tabs-ready');
 
     const show = (id, focus) => {
-        const index = Math.max(0, panels.findIndex((panel) => panel.id === id));
+        const index = Math.max(
+            0,
+            panels.findIndex((panel) => panel.id === id)
+        );
 
-        panels.forEach((panel, i) => { panel.hidden = i !== index; });
+        panels.forEach((panel, i) => {
+            panel.hidden = i !== index;
+        });
         tabs.forEach((tab, i) => {
             if (i === index) tab.setAttribute('aria-current', 'true');
             else tab.removeAttribute('aria-current');
         });
+
         if (focus) {
             const nav = document.querySelector('.business-tabs-nav');
+
             if (nav.getBoundingClientRect().top < 0 || nav.getBoundingClientRect().top > 120) {
                 nav.scrollIntoView({ block: 'start' });
             }
         }
     };
 
-    tabs.forEach((tab) => tab.addEventListener('click', (event) => {
-        event.preventDefault();
-        history.replaceState(null, '', tab.hash);
-        show(tab.hash.slice(1), true);
-    }));
+    tabs.forEach((tab) =>
+        tab.addEventListener('click', (event) => {
+            event.preventDefault();
+            history.replaceState(null, '', tab.hash);
+            show(tab.hash.slice(1), true);
+        })
+    );
+
     addEventListener('hashchange', () => show(decodeURIComponent(location.hash.slice(1)), true));
     show(decodeURIComponent(location.hash.slice(1)), false);
+
     // The hash also scrolls to the panel; start at the top of the page instead.
     if (location.hash) requestAnimationFrame(() => scrollTo(0, 0));
 }

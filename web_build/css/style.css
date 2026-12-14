@@ -59,9 +59,26 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .hero {position:relative;overflow:hidden;padding-block:48px;background:var(--color-bg-base)}
 .hero-layout {display:flex;align-items:center;min-height:420px}
 .hero-content {position:relative;z-index:1;width:100%;max-width:600px}
-.hero-title {font-size:clamp(36px,4vw,52px);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
-.hero-visual {position:absolute;inset:0;margin:0}
-.hero-visual img {display:block;width:100%;height:100%;object-fit:cover;object-position:right center;border-radius:0}
+.hero-title {font-size:var(--size-hero);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
+/* pan-y keeps vertical page scrolling with the browser and hands sideways swipes to app.js. */
+.hero-slides {position:absolute;inset:0;overflow:hidden;touch-action:pan-y}
+.hero-slide {position:absolute;inset:0}
+.hero-slide img {display:block;width:100%;height:100%;object-fit:cover;object-position:right center}
+/* Without scripts only the first photo shows. app.js adds .hero-slides-ready and moves the photos by data-state. */
+.hero-slide + .hero-slide {display:none}
+.hero-slides-ready .hero-slide {display:block;transform:translateX(100%)}
+.hero-slides-ready .hero-slide[data-state="before"] {transform:translateX(-100%)}
+.hero-slides-ready .hero-slide[data-state="current"] {transform:none;transition:transform var(--motion-slide) var(--ease-out)}
+.hero-slides-ready .hero-slide[data-state="leaving"] {transform:translateX(-100%);transition:transform var(--motion-slide) var(--ease-out)}
+.hero-slides-ready .hero-slide[data-state="returning"] {transition:transform var(--motion-slide) var(--ease-out)}
+/* Dots and the pause button share one row along the bottom of the photo; only the button takes touches. */
+.hero-slides-controls {position:absolute;inset:auto 12px 12px;z-index:2;display:flex;align-items:center;justify-content:flex-end;gap:12px;pointer-events:none}
+.hero-slides-controls[hidden],.hero-slides-toggle[hidden] {display:none}
+.hero-slides-dots {display:flex;gap:var(--space-dot-gap)}
+/* The white ring keeps a dot visible on any photo. */
+.hero-slides-dot {width:var(--size-dot);height:var(--size-dot);border-radius:calc(var(--size-dot) / 2);background:var(--color-text-secondary);box-shadow:0 0 0 2px var(--color-bg-base);transition:width var(--motion-slide) var(--ease-out),background-color var(--motion-slide) var(--ease-out)}
+.hero-slides-dot.is-current {width:var(--size-dot-active);background:var(--color-brand)}
+.hero-slides .hero-slides-toggle {pointer-events:auto;background:var(--color-bg-base);border-color:var(--color-text-main);color:var(--color-text-main)}
 .hero-visual figcaption,.post-content figcaption {font-size:12px;line-height:1.6;color:var(--color-text-muted);margin-top:10px}
 .hero-visual figcaption a,.post-content a {text-decoration:underline;text-underline-offset:3px}
 .hero-materials {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;margin-top:36px}
@@ -412,7 +429,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .nav-menu.is-open {display:flex;flex-direction:column;align-items:stretch}
  .nav-item a {height:52px;padding-inline:12px}
  .nav-item.active a::after {left:12px;right:auto;width:28px}
- .hero-title {font-size:44px}
  .hero-materials {margin-top:28px;grid-template-columns:repeat(3,minmax(0,1fr))}
  .contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
  .catalog-sidebar {position:static}
@@ -437,7 +453,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .container {padding-inline:24px}
  .filter-list,.filter-options {margin-inline:-24px;padding-inline:24px;scroll-padding-inline:24px}
  .logo-img {width:140px}
- .hero-title {font-size:clamp(28px,7.8vw,38px);margin-bottom:20px}
+ .hero-title {margin-bottom:20px}
  .hero-materials {grid-template-columns:1fr 1fr;gap:10px}
  .hero-materials a {font-size:14px;padding:12px;min-height:60px}
  .about-hero .section-subtitle {font-size:13px;margin-bottom:8px}
@@ -572,9 +588,8 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(max-width:850px) {
  .hero {padding-block:32px}
  .hero-layout {flex-direction:column;align-items:stretch;min-height:0}
- /* Without the white fade the molecules would sit under the title, so the image moves below it. */
- .hero-visual {position:relative;inset:auto}
- .hero-visual img {aspect-ratio:3/2;height:auto}
+ /* Narrow screens have no white shade, so the photos move below the headline. */
+ .hero-slides {position:relative;inset:auto;aspect-ratio:3/2}
  .contact-grid {grid-template-columns:1fr;gap:40px}
  .contact-info-wrap {display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
  .category-body {grid-template-columns:1fr 1fr auto;gap:16px}
@@ -635,7 +650,15 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .mobile-cta .btn {width:100%}
 }
 /* Home: business banner and three business cards. */
-.home-hero .hero-layout {min-height:460px}
+@media(min-width:851px) {
+ .home-hero .hero-layout {min-height:460px}
+ /* Wide screens: dots in the bottom centre of the photo, pause button in the bottom right corner. */
+ .hero-slides-controls {inset:auto var(--space-content-start) var(--space-content-start);display:grid;grid-template-columns:1fr auto 1fr}
+ .hero-slides-dots {grid-column:2}
+ .hero-slides-toggle {grid-column:3;justify-self:end}
+ /* White shade behind the headline: solid up to 200px before the headline's right edge, clear 300px past it. */
+ .hero-content::before {content:'';position:absolute;z-index:-1;inset-block:-100vh;left:-100vw;right:-50%;background:linear-gradient(to left,transparent,var(--color-bg-base) 500px);pointer-events:none}
+}
 .home-hero .hero-title {max-width:600px}
 .home-business {border-top:1px solid var(--border-color)}
 .home-business-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none}

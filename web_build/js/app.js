@@ -37,6 +37,7 @@ globalThis.resolveCategory = function resolveCategory(params) {
 // --- Initialization & Document Ready ---
 document.addEventListener('DOMContentLoaded', () => {
     initMobileNav();
+    initHeroSlides();
     initBusinessTabs();
 
     if (typeof initProductCatalog !== 'undefined') initProductCatalog();
@@ -94,6 +95,83 @@ function initFootnotes() {
         note.parentElement.addEventListener('mouseenter', place);
         note.parentElement.addEventListener('focusin', place);
     }
+}
+
+// Home: three photos take turns behind the headline. A sideways swipe changes the photo; the button pauses (WCAG 2.2.2).
+function initHeroSlides() {
+    const root = document.querySelector('.hero-slides');
+
+    if (!root) return;
+    const slides = [...root.querySelectorAll('.hero-slide')];
+    const dots = [...root.querySelectorAll('.hero-slides-dot')];
+    const toggle = root.querySelector('.hero-slides-toggle');
+    const time = (token) => parseFloat(getComputedStyle(root).getPropertyValue(token));
+    let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let timer = 0;
+    let swipeFrom = null;
+
+    // Forward: the new photo enters from the right. Back: it is first parked on the left, then enters from there.
+    const go = (index, back) => {
+        const current = Number(root.dataset.slide);
+
+        if (index === current) return;
+
+        if (back) {
+            slides[index].dataset.state = 'before';
+            slides[index].getBoundingClientRect();
+        }
+
+        slides.forEach((slide, i) => {
+            if (i === index) slide.dataset.state = 'current';
+            else if (i === current) slide.dataset.state = back ? 'returning' : 'leaving';
+            else delete slide.dataset.state;
+        });
+        dots.forEach((dot, i) => dot.classList.toggle('is-current', i === index));
+        root.dataset.slide = String(index);
+    };
+
+    const wait = (delay) => {
+        clearTimeout(timer);
+        timer = playing ? setTimeout(advance, delay) : 0;
+    };
+
+    function advance() {
+        const next = (Number(root.dataset.slide) + 1) % slides.length;
+
+        if (slides[next].querySelector('img').complete) go(next, false);
+        wait(time('--motion-slide') + time('--motion-hold'));
+    }
+
+    for (const slide of slides) slide.querySelector('img').loading = 'eager';
+    slides[0].dataset.state = 'current';
+    root.classList.add('hero-slides-ready');
+    root.querySelector('.hero-slides-controls').hidden = false;
+
+    root.addEventListener('pointerdown', (event) => {
+        swipeFrom = event.pointerType === 'mouse' ? null : event.clientX;
+    });
+    root.addEventListener('pointercancel', () => {
+        swipeFrom = null;
+    });
+    root.addEventListener('pointerup', (event) => {
+        const moved = swipeFrom === null ? 0 : event.clientX - swipeFrom;
+        swipeFrom = null;
+
+        // shortcut: 44px is the site's touch-size figure reused as the swipe threshold; make it a token if it needs tuning.
+        if (Math.abs(moved) < 44) return;
+        const step = moved < 0 ? 1 : slides.length - 1;
+        go((Number(root.dataset.slide) + step) % slides.length, moved > 0);
+        wait(time('--motion-slide') + time('--motion-hold'));
+    });
+
+    if (!playing) return;
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+        playing = !playing;
+        toggle.textContent = playing ? '사진 멈춤' : '사진 재생';
+        wait(time('--motion-hold'));
+    });
+    wait(time('--motion-hold'));
 }
 
 // Section titles and list rows rise into place once as they enter the viewport.

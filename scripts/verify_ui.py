@@ -6,7 +6,8 @@ from threading import Thread
 import argparse
 import base64
 import json
-from playwright.sync_api import sync_playwright, expect
+import re
+from playwright.sync_api import Error as PlaywrightError, TimeoutError as PlaywrightTimeout, sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -351,6 +352,57 @@ def check_business_intro(page, origin):
         print(f'  business intro {width}px lowest contrast per division: {values}')
 
 
+def launch_with_page_transitions(playwright):
+    """Playwright's bundled Chromium 149 never reveals the new page of a cross-document view transition, so use an installed browser."""
+    for channel in ['msedge', 'chrome']:
+        try:
+            return playwright.chromium.launch(channel=channel)
+        except PlaywrightError:
+            continue
+    raise AssertionError('Menu underline check needs Microsoft Edge or Google Chrome installed')
+
+
+def check_header_slide(playwright, origin):
+    """Menu underline: named for view transitions, slides between pages, off for reduced motion."""
+    css = (ROOT / 'web_build/css/style.css').read_text(encoding='utf-8')
+    assert css.count('@view-transition') == 1, 'style.css must hold @view-transition exactly once'
+    assert re.search(r'@media\s*\(prefers-reduced-motion:\s*no-preference\)\s*\{\s*@view-transition', css), \
+        '@view-transition must sit inside the no-preference media rule'
+    assert css.count('view-transition-name:nav-indicator') == 1, 'nav-indicator must be named exactly once'
+    browser = launch_with_page_transitions(playwright)
+    page = browser.new_page(viewport={'width': 1440, 'height': 960})
+    page.route('https://**', lambda route: route.abort())
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    # Runs in every new document: note which view-transition parts animate when the page is revealed.
+    page.add_init_script("""addEventListener('pagereveal', (event) => {
+        if (!event.viewTransition) return;
+        event.viewTransition.ready.then(() => {
+            window.__transitionParts = document.getAnimations().map((animation) =>
+                [animation.effect.pseudoElement, animation.effect.getTiming().duration]);
+        });
+    });""")
+    page.goto(origin + '/index.html')
+    page.locator('#nav-products').click()
+    try:
+        page.wait_for_function('window.__transitionParts', timeout=5000)
+    except PlaywrightTimeout:
+        raise AssertionError('menu underline transition did not start') from None
+    parts = page.evaluate('window.__transitionParts')
+    group = [part for part in parts if part[0] == '::view-transition-group(nav-indicator)']
+    assert group and group[0][1] == 250, f'nav-indicator group animation {parts}'
+    assert not any(part[0] == '::view-transition-group(root)' for part in parts), f'page body is transitioning: {parts}'
+    assert page.locator('.nav-item a[aria-current=page]').inner_text().strip() == '제품'
+    assert not errors, errors
+    page.emulate_media(reduced_motion='reduce')
+    page.goto(origin + '/index.html')
+    page.locator('#nav-about').click()
+    page.wait_for_url('**/about.html')
+    page.wait_for_timeout(500)
+    assert page.evaluate('window.__transitionParts') is None, 'reduced motion must not start a transition'
+    browser.close()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', action='store_true')
@@ -389,6 +441,11 @@ def main():
                     assert not overflow, f'{file.name} overflows at {width}px'
                     primary = page.locator('main .btn-primary:visible').count()
                     if not args.baseline:
+                        if width == 1440:
+                            named = page.evaluate("""() => [...document.querySelectorAll('.header *')]
+                                .flatMap((e) => [null, '::before', '::after'].map((pseudo) => getComputedStyle(e, pseudo).viewTransitionName))
+                                .filter((name) => name === 'nav-indicator').length""")
+                            assert named == (1 if in_menu else 0), f'{file.name}: {named} menu indicators'
                         assert primary <= 1, f'{file.name}: competing primary actions'
                         for link in page.locator('.post-toc a').all():
                             expect(page.locator(link.get_attribute('href'))).to_have_count(1)
@@ -458,6 +515,7 @@ def main():
                 check_home_hero(browser, page, origin)
                 check_business_tabs(page, origin)
                 check_business_intro(page, origin)
+                check_header_slide(playwright, origin)
             browser.close()
         assert not errors, errors
         (output / 'results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

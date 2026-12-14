@@ -51,9 +51,15 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .nav-menu {display:flex;align-items:center;list-style:none}
 .nav-item a {display:flex;align-items:center;height:62px;padding-inline:20px;font-size:14px;font-weight:600;line-height:21px;letter-spacing:-.01em;position:relative;white-space:nowrap}
 .nav-item a:hover {background:var(--color-bg-surface)}
-.nav-item.active a::after {content:'';position:absolute;bottom:5px;left:20px;right:20px;height:3px;background:var(--color-brand)}
+.nav-item.active a::after {content:'';position:absolute;bottom:5px;left:20px;right:20px;height:3px;background:var(--color-brand);view-transition-name:nav-indicator}
 .nav-toggle {display:none;width:44px;height:44px;border:0;background:transparent}
 .nav-toggle span {display:block;width:22px;height:2px;margin:5px auto;background:var(--color-primary)}
+/* Moving between pages slides the menu underline to its new place; the page itself swaps at once. */
+@media(prefers-reduced-motion:no-preference) {
+ @view-transition {navigation:auto}
+}
+html {view-transition-name:none}
+::view-transition-group(nav-indicator) {animation-duration:var(--motion-base);animation-timing-function:var(--ease-out)}
 /* Large Korean statement and material index define the home page. */
 /* The molecule image fills the hero behind the title; its light left side keeps the title readable. */
 .hero {position:relative;overflow:hidden;padding-block:48px;background:var(--color-bg-base)}

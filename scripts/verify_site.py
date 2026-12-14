@@ -49,6 +49,13 @@ def main():
             [sys.executable,'scripts/verify_ui.py'],
             [sys.executable,'scripts/package_cafe24.py'],
         ]
+        # Step names on the command line run only those checks (build_site always runs first) when memory is short.
+        only=set(sys.argv[1:])
+        unknown=only-{Path(c[-1]).stem for c in commands}
+        if unknown:
+            server.shutdown();server.server_close();worker.join()
+            raise SystemExit('unknown check: '+', '.join(sorted(unknown)))
+        if only:commands=[c for c in commands if Path(c[-1]).stem in only|{'build_site'}]
         try:
             for command in commands:
                 name=Path(command[-1]).stem
@@ -64,6 +71,6 @@ def main():
             server.shutdown();server.server_close();worker.join()
             assert fingerprints(ROOT)==before,'Verification modified original project files'
             (output/'summary.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('PASS: all checks; original sources and public output unchanged',flush=True)
+    print('PASS: '+('selected checks ('+', '.join(r['check'] for r in results)+')' if len(sys.argv)>1 else 'all checks')+'; original sources and public output unchanged',flush=True)
 
 if __name__=='__main__':main()

@@ -32,7 +32,7 @@ for path in [web/'llms.txt',*web.glob('*.html.md'),*web.glob('catalog/*.md')]:
  assert text.startswith('# ')
  assert '127.0.0.1' not in text and 'localhost' not in text
  assert not re.search(r'<(?:script|style|form)\b',text)
- for raw in re.findall(r'\]\(([^\s]+)\)',text):
+ for raw in re.findall(r'\]\(([^\s)]+)\)',text):
   url=urlsplit(raw)
   if url.netloc==first_url.netloc:
    assert url.scheme==first_url.scheme, 'Mixed production protocols'

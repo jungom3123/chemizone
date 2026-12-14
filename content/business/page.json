@@ -495,6 +495,88 @@
           "category": "flame"
         }
       ]
+    },
+    {
+      "id": "monomer",
+      "visible": false,
+      "tab": "기능성 모노머",
+      "title": "UV·EB 경화용 기능성 모노머",
+      "englishTitle": "Functional Monomers",
+      "intro": "케미존 원료사업부는 UV·EB 경화형 잉크, 코팅, 접착제의 원료로 쓰이는 아크릴레이트·메타크릴레이트 기능성 모노머를 공급합니다. 단관능부터 6관능까지 관능기 수와 점도, 유리전이온도(Tg)에 따라 공정에 맞는 품목을 고를 수 있습니다.",
+      "image": {
+        "src": "assets/business/18-chemicals-header.webp",
+        "alt": "기능성 모노머 원료"
+      },
+      "home": {
+        "eyebrow": "기능성 모노머",
+        "headline": "빛으로 굳는\n소재의 원료",
+        "description": "UV·EB 경화형 잉크·코팅·접착제용 모노머",
+        "image": {
+          "src": "assets/business/18-chemicals-header.webp",
+          "alt": ""
+        }
+      },
+      "areas": [
+        {
+          "title": "단관능 모노머",
+          "description": "점도를 낮추는 반응성 희석제로 쓰이며, 기재 밀착성과 유연성을 조절합니다.",
+          "image": {
+            "src": "assets/business/18-chemicals-header.webp",
+            "alt": ""
+          }
+        },
+        {
+          "title": "2관능 모노머",
+          "description": "경화 속도와 도막 경도의 균형을 맞추는 범용 모노머입니다.",
+          "image": {
+            "src": "assets/business/18-chemicals-header.webp",
+            "alt": ""
+          }
+        },
+        {
+          "title": "3관능·다관능 모노머",
+          "description": "가교 밀도를 높여 경도와 내화학성, 내마모성을 강화합니다.",
+          "image": {
+            "src": "assets/business/18-chemicals-header.webp",
+            "alt": ""
+          }
+        }
+      ],
+      "lineup": {
+        "title": "기능성 모노머 주요 품목",
+        "columns": [
+          "구분",
+          "대표 품목"
+        ],
+        "rows": [
+          [
+            "단관능 아크릴레이트",
+            "CTFA, TMCHA, OPPEA, TBCHA, BZA, PHEA, THFA, NP4EOA, NP8EOA, EOEOEA, SA"
+          ],
+          [
+            "단관능 메타크릴레이트",
+            "BZMA, SMA"
+          ],
+          [
+            "2관능 아크릴레이트",
+            "HDDA, NPG2PODA, TPGDA, DPGDA, BPA2EODA, BPA4EODA, BPA10EODA, BPA20EODA, TCDDA, PEG200DA, PEG400DA, PEG600DA"
+          ],
+          [
+            "2관능 메타크릴레이트",
+            "HDDMA, BDDMA, EGDMA, DEGDMA, TEGDMA, BPA2EODMA, BPA4EODMA, BPA10EODMA, PEG200DMA, PEG400DMA, PEG600DMA"
+          ],
+          [
+            "3관능",
+            "TMPTA, TMP3EOTA, TMP6EOTA, TMP9EOTA, TMP15EOTA, GPTA, PETA, TMP3POTA, TMPTMA"
+          ],
+          [
+            "다관능",
+            "DTMPTTA (4관능), DPHA (6관능)"
+          ]
+        ],
+        "hiddenColumns": []
+      },
+      "products": []
     }
   ],
   "strengths": [

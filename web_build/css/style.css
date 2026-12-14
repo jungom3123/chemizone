@@ -690,11 +690,15 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .business-panel + .business-panel {margin-top:72px;padding-top:72px;border-top:1px solid var(--border-color)}
 .business-tabs-ready .business-panel + .business-panel {margin-top:0;padding-top:0;border-top:0}
 .business-panel[hidden] {display:none}
-.business-panel-head {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+/* Division introduction: centred text over the division photo, blurred and veiled in white. */
+.business-panel-head {position:relative;display:grid;justify-items:center;padding:var(--space-section) var(--space-content-start);overflow:hidden;text-align:center;background:var(--color-bg-surface)}
+.business-panel-copy {position:relative;z-index:1;max-width:780px}
 .business-panel-copy h2 {margin-bottom:16px}
-.business-panel-copy p {line-height:1.8}
-.business-panel-visual {margin:0;aspect-ratio:16 / 10;overflow:hidden;border-radius:var(--radius-action);background:var(--color-bg-surface)}
-.business-panel-visual img {display:block;width:100%;height:100%;object-fit:cover}
+.business-panel-copy p {font-size:var(--size-lead);line-height:1.8;color:var(--color-text-main)}
+.business-panel-visual {position:absolute;inset:0;margin:0}
+/* The photo overshoots the band by twice the blur so its soft edge is clipped away. */
+.business-panel-visual img {position:absolute;top:calc(var(--blur-photo) * -2);left:calc(var(--blur-photo) * -2);width:calc(100% + var(--blur-photo) * 4);height:calc(100% + var(--blur-photo) * 4);max-width:none;object-fit:cover;filter:blur(var(--blur-photo))}
+.business-panel-visual::after {content:'';position:absolute;inset:0;background:var(--color-veil)}
 .business-block {margin-top:56px}
 .business-block > h3 {margin-bottom:20px}
 .business-explainer {padding:32px;background:var(--color-bg-surface);border-radius:var(--radius-action)}
@@ -721,7 +725,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .business-table td {color:var(--color-text-muted)}
 .business-product-links {display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;list-style:none}
 @media(max-width:1100px) {
- .business-panel-head {gap:32px}
  .home-business-body h3 {font-size:22px}
 }
 @media(max-width:850px) {
@@ -731,8 +734,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .business-tabs-nav {position:relative;top:auto}
  .business-tabs {grid-template-columns:repeat(3,minmax(0,1fr))}
  .business-tab {border-bottom-width:1px}
- .business-panel-head {grid-template-columns:1fr}
- .business-panel-visual {order:-1}
  .process-steps {grid-template-columns:repeat(2,minmax(0,1fr))}
  .process-steps li + li::before {display:none}
  .business-area {flex-direction:row}

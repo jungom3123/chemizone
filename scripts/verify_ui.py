@@ -317,6 +317,40 @@ def check_business_tabs(page, origin):
         assert position == ('sticky' if width == 1440 else 'relative'), f'{where}: tab bar is {position}'
 
 
+def check_business_intro(page, origin):
+    """Division introductions: text centred over the blurred, veiled photo band, readable and inside the page."""
+    lows = {}
+    for width in [1440, 390, 320]:
+        page.set_viewport_size({'width': width, 'height': 960})
+        page.goto(origin + '/business.html')
+        tabs = page.locator('a.business-tab')
+        assert tabs.count() == 6, f'{width}px business intro: {tabs.count()} tabs'
+        lead = f"{token(page, '--size-lead'):g}px"
+        for index in range(6):
+            tabs.nth(index).click()
+            panel = page.locator('.business-panel:visible')
+            where = f"{width}px business intro {panel.get_attribute('id')}"
+            band, copy, visual = (panel.locator(f'.business-panel-{part}') for part in ['head', 'copy', 'visual'])
+            band_box, copy_box, visual_box = band.bounding_box(), copy.bounding_box(), visual.bounding_box()
+            assert abs(copy_box['x'] + copy_box['width'] / 2 - band_box['x'] - band_box['width'] / 2) <= 1, f'{where}: text off centre'
+            assert panel.locator('.business-panel-copy p').evaluate('e => getComputedStyle(e).textAlign') == 'center', f'{where}: text not centred'
+            assert all(abs(visual_box[key] - band_box[key]) <= 1 for key in ['x', 'y', 'width', 'height']), f'{where}: photo does not cover the band'
+            assert 'blur(' in visual.locator('img').evaluate('e => getComputedStyle(e).filter'), f'{where}: photo is not blurred'
+            size = panel.locator('.business-panel-copy p').evaluate('e => getComputedStyle(e).fontSize')
+            assert size == lead, f'{where}: intro text {size} differs from --size-lead {lead}'
+            if width != 320:
+                page.wait_for_function(
+                    "e => { const i = e.querySelector('img'); return i.complete && i.naturalWidth > 0; }",
+                    arg=visual.element_handle())
+                parts = [panel.locator(f'.business-panel-copy {tag}') for tag in ['span.section-subtitle', 'h2', 'p']]
+                low = lowest_contrast(page, copy, parts)
+                lows.setdefault(width, []).append(round(low, 2))
+                assert low >= 4.5, f'{where}: lowest contrast {low:.2f}'
+            assert not page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'), f'{where}: page overflows'
+    for width, values in lows.items():
+        print(f'  business intro {width}px lowest contrast per division: {values}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', action='store_true')
@@ -423,6 +457,7 @@ def main():
             if not args.baseline:
                 check_home_hero(browser, page, origin)
                 check_business_tabs(page, origin)
+                check_business_intro(page, origin)
             browser.close()
         assert not errors, errors
         (output / 'results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

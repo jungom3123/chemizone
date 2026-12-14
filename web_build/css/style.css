@@ -125,6 +125,24 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .map-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .map-grid .contact-info-card {padding:0;display:flex;flex-direction:column}
 .map-grid .contact-details {flex:1}
+.business-table.about-table {min-width:0}
+.about-table th[scope="row"] {width:88px;white-space:nowrap;color:var(--color-brand)}
+.site-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;border-top:2px solid var(--color-text-main)}
+.site-grid li {padding:24px 24px 24px 0;border-bottom:1px solid var(--border-color)}
+.site-grid li + li {padding-left:24px;border-left:1px solid var(--border-color)}
+.site-grid h3 {margin-bottom:6px;font-size:20px}
+.customer-grid {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));list-style:none;border-top:1px solid var(--border-color);border-left:1px solid var(--border-color)}
+.customer-grid li {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px 12px;border-right:1px solid var(--border-color);border-bottom:1px solid var(--border-color);text-align:center}
+.customer-grid img {display:block;width:auto;max-width:100%;height:40px;object-fit:contain}
+.customer-grid span {font-size:13px;line-height:1.4;color:var(--color-text-muted);word-break:keep-all}
+@media (max-width:850px) {
+ .site-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .site-grid li,.site-grid li + li {padding:20px 16px 20px 0;border-left:0}
+ .customer-grid {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:560px) {
+ .customer-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 .contact-map-wrapper {height:280px;margin-top:24px;background:var(--border-color)}
 .contact-map-wrapper iframe {width:100%;height:100%;border:0}
 .map-links {display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-top:12px}

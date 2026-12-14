@@ -45,6 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initReveal();
     initAddressCopy();
     initArticleToc();
+    initAboutToc();
     initFootnotes();
 });
 
@@ -158,7 +159,18 @@ function initArticleToc() {
 
     wide.addEventListener('change', place);
     place();
+    markReadingSection(toc);
+}
 
+// About page: the left contents list marks the section being read.
+function initAboutToc() {
+    const toc = document.querySelector('.about-toc');
+
+    if (toc) markReadingSection(toc);
+}
+
+// Marks the contents links whose headings were passed last while scrolling.
+function markReadingSection(toc) {
     const sections = [...toc.querySelectorAll('a')].map((link) => ({
         link,
         heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
@@ -168,11 +180,12 @@ function initArticleToc() {
 
     const mark = () => {
         frame = 0;
-        const passed = sections.filter((section) => section.heading.getBoundingClientRect().top < 140);
-        const current = passed[passed.length - 1];
+        const tops = sections.map((section) => section.heading.getBoundingClientRect().top);
+        // Headings placed side by side share a top, so all of them are marked together.
+        const reading = Math.max(...tops.filter((top) => top < 140));
 
-        for (const section of sections) {
-            if (section === current) section.link.setAttribute('aria-current', 'location');
+        for (const [index, section] of sections.entries()) {
+            if (tops[index] === reading) section.link.setAttribute('aria-current', 'location');
             else section.link.removeAttribute('aria-current');
         }
     };

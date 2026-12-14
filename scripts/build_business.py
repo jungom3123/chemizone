@@ -45,7 +45,7 @@ def validate(data):
     known = {item['id'] for item in TREE} | {child['id'] for item in TREE for child in item.get('children', [])}
     result = {'id': 'business', 'title': checked_text(data, 'title', 40),
               'description': checked_text(data, 'description', 300),
-              'divisions': [], 'strengths': []}
+              'divisions': []}
     ids = set(RESERVED)
     for item in checked_list(data, 'divisions', 8):
         if not isinstance(item, dict) or not isinstance(item.get('visible'), bool):
@@ -101,10 +101,6 @@ def validate(data):
         result['divisions'].append(division)
     if not any(d['visible'] for d in result['divisions']):
         raise ValueError('공개할 사업 분야가 한 개 이상 필요합니다.')
-    for item in checked_list(data, 'strengths', 4):
-        if not isinstance(item, dict):
-            raise ValueError('강점 항목의 형식을 확인해 주세요.')
-        result['strengths'].append({'title': checked_text(item, 'title', 30), 'description': checked_text(item, 'description', 120)})
     return result
 
 
@@ -191,10 +187,6 @@ def render(root, web):
     grid = soup.select_one('.home-business-grid')
     grid.clear()
     grid.append(BeautifulSoup(''.join(home_card(d) for d in shown), 'html.parser'))
-    strip = soup.select_one('.home-strengths-list')
-    strip.clear()
-    strip.append(BeautifulSoup(''.join(f'<li><strong class="home-strength-title">{escape(s["title"])}</strong><p>{escape(s["description"])}</p></li>'
-                                       for s in data['strengths']), 'html.parser'))
     path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
     return data
 

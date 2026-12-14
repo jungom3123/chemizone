@@ -631,10 +631,9 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  body:not(.page-contact) .mobile-cta {display:block;position:fixed;inset:auto 0 0;z-index:90;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--color-bg-base);border-top:1px solid var(--border-color)}
  .mobile-cta .btn {width:100%}
 }
-/* Home: business banner, three business cards and the strengths strip. */
+/* Home: business banner and three business cards. */
 .home-hero .hero-layout {min-height:460px}
 .home-hero .hero-title {max-width:600px}
-.hero-lead {margin-top:20px;max-width:520px;font-size:17px;line-height:1.6;color:var(--color-text-main)}
 .home-business {border-top:1px solid var(--border-color)}
 .home-business-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none}
 .home-business-card {position:relative;display:flex;flex-direction:column;border:1px solid var(--border-color);border-radius:var(--radius-action);overflow:hidden;background:var(--color-bg-base);transition:border-color var(--motion-fast) var(--ease-out)}
@@ -652,12 +651,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .home-business-line {display:block}
 .home-business-more {display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:15px;font-weight:600}
 .home-business-card:hover .home-business-more {color:var(--color-brand)}
-.home-strengths {border-top:1px solid var(--border-color);background:var(--color-bg-surface)}
-.home-strengths-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none}
-.home-strengths-list li {padding:32px 24px;border-left:1px solid var(--border-color)}
-.home-strengths-list li:first-child {border-left:0;padding-left:0}
-.home-strength-title {display:block;margin-bottom:8px;font-size:18px;line-height:1.4}
-.home-strengths-list p {font-size:15px}
 /* Business page: tabs over one panel per division; without scripts every panel is shown. */
 .business-section {padding-top:0}
 .business-tabs-nav {position:sticky;top:81px;z-index:5;margin-bottom:40px;background:var(--color-bg-base);border-bottom:1px solid var(--border-color)}
@@ -708,9 +701,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .home-business-grid,.business-area-grid {grid-template-columns:1fr}
  .home-business-card {flex-direction:row}
  .home-business-card figure {flex:0 0 38%;aspect-ratio:auto;min-height:200px}
- .home-strengths-list {grid-template-columns:1fr}
- .home-strengths-list li {padding:20px 0;border-left:0;border-top:1px solid var(--border-color)}
- .home-strengths-list li:first-child {border-top:0}
  .business-tabs-nav {top:73px;margin-inline:-32px;padding-inline:32px}
  .business-panel-head {grid-template-columns:1fr}
  .business-panel-visual {order:-1}
@@ -720,7 +710,6 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .business-area figure {flex:0 0 36%;aspect-ratio:auto}
 }
 @media(max-width:560px) {
- .hero-lead {font-size:15px}
  .home-business-card,.business-area {flex-direction:column}
  .home-business-card figure {flex:none;aspect-ratio:16 / 10;min-height:0}
  .business-area figure {flex:none;aspect-ratio:4 / 3}

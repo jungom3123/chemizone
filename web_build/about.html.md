@@ -97,7 +97,7 @@
 
 - ![](http://www.chemizone.co.kr/assets/customers/hdc-hyundai-ep.png)HDC현대EP
 
-- (주)대우컴프레셔
+- ![](http://www.chemizone.co.kr/assets/customers/daewoo-compressor.png)(주)대우컴프레셔
 
 - ![](http://www.chemizone.co.kr/assets/customers/dy.svg)DY주식회사
 

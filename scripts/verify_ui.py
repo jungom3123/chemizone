@@ -266,6 +266,27 @@ def resolved_colour(page, name):
         " const c = getComputedStyle(e).color; e.remove(); return c; }", name)
 
 
+INDICATOR = '.business-tabs-indicator'
+SAME_BOX = """([indicator, selector, n]) => {
+    const a = document.querySelector(indicator).getBoundingClientRect();
+    const b = document.querySelectorAll(selector)[n].getBoundingClientRect();
+    return ['left', 'top', 'right', 'bottom'].every((key) => Math.abs(a[key] - b[key]) <= 1);
+}"""
+BAR_ON_LINKS = """(toc) => {
+    const bar = document.querySelector(toc + ' .toc-indicator').getBoundingClientRect();
+    const links = [...document.querySelectorAll(toc + ' a[aria-current]')].map((link) => link.getBoundingClientRect());
+    return links.length > 0 && Math.abs(bar.top - links[0].top) <= 1 && Math.abs(bar.bottom - links.at(-1).bottom) <= 1;
+}"""
+
+
+def settled(page, expression, arg, message):
+    """Wait up to 2s for a slide to end; fail with the message otherwise."""
+    try:
+        page.wait_for_function(expression, arg=arg, timeout=2000)
+    except PlaywrightTimeout:
+        raise AssertionError(message) from None
+
+
 def check_business_tabs(page, origin):
     """Business tabs: six equal boxed tabs fill each row, the selected one is white, wide screens stick the bar."""
     rows_expected = {1440: 6, 768: 3, 390: 2, 320: 2}
@@ -300,9 +321,14 @@ def check_business_tabs(page, origin):
         assert all(b['height'] >= height - 0.5 for b in boxes), f'{where}: tabs lower than --size-tab-height'
         selected = tabs.locator('xpath=self::*[@aria-current]')
         assert selected.count() == 1, f'{where}: {selected.count()} selected tabs'
-        style = selected.evaluate("e => { const s = getComputedStyle(e); return [s.fontWeight, s.backgroundColor, s.borderBottomWidth]; }")
-        assert int(style[0]) >= 700 and style[1] == resolved_colour(page, '--color-bg-base'), f'{where}: selected tab {style}'
-        assert width != 1440 or style[2] == '0px', f'{where}: selected tab must be open at the bottom'
+        style = selected.evaluate("e => { const s = getComputedStyle(e); return [s.fontWeight, s.backgroundColor]; }")
+        assert int(style[0]) >= 700 and style[1] == 'rgba(0, 0, 0, 0)', f'{where}: selected tab {style}'
+        assert page.locator('.business-tabs-indicator').count() == 1, f'{where}: needs one selection indicator'
+        box = page.locator('.business-tabs-indicator').evaluate(
+            "e => { const s = getComputedStyle(e); return [s.backgroundColor, s.borderBottomWidth]; }")
+        assert box[0] == resolved_colour(page, '--color-bg-base'), f'{where}: indicator {box}'
+        assert width != 1440 or box[1] == '0px', f'{where}: indicator must be open at the bottom'
+        assert page.evaluate(SAME_BOX, [INDICATOR, 'a.business-tab', 0]), f'{where}: indicator is not on the selected tab'
         plain = page.evaluate(
             "[...document.querySelectorAll('a.business-tab:not([aria-current])')].map(e => [getComputedStyle(e).fontWeight,"
             " getComputedStyle(e.parentElement).backgroundColor])")
@@ -329,6 +355,7 @@ def check_business_intro(page, origin):
         lead = f"{token(page, '--size-lead'):g}px"
         for index in range(6):
             tabs.nth(index).click()
+            page.wait_for_function("() => !document.querySelector('.business-panel[data-enter]')", timeout=2000)
             panel = page.locator('.business-panel:visible')
             where = f"{width}px business intro {panel.get_attribute('id')}"
             band, copy, visual = (panel.locator(f'.business-panel-{part}') for part in ['head', 'copy', 'visual'])
@@ -401,6 +428,69 @@ def check_header_slide(playwright, origin):
     page.wait_for_timeout(500)
     assert page.evaluate('window.__transitionParts') is None, 'reduced motion must not start a transition'
     browser.close()
+
+
+def check_selection_slide(page, origin):
+    """Tab box and contents bar slide to the selected item; panels enter from the side; reduced motion is instant."""
+    page.set_viewport_size({'width': 1440, 'height': 960})
+    page.goto(origin + '/business.html')
+    assert page.locator('.business-panel[data-enter]').count() == 0, 'panel entering on first load'
+    assert page.evaluate(SAME_BOX, [INDICATOR, 'a.business-tab', 0]), 'indicator is not on the first tab on load'
+
+    def press(index):
+        return page.evaluate("""(n) => {
+            const panel = document.querySelectorAll('.business-panel')[n];
+            document.querySelectorAll('a.business-tab')[n].click();
+            return [panel.dataset.enter,
+                getComputedStyle(panel.querySelector('.business-block:has(.business-table-wrap)')).transform,
+                getComputedStyle(panel.querySelector('.business-panel-head')).animationName];
+        }""", index)
+
+    assert press(3) == ['next', 'none', 'business-enter-next'], 'moving to a later tab'
+    settled(page, "() => !document.querySelector('.business-panel[data-enter]')", None, 'data-enter stays after the slide')
+    settled(page, SAME_BOX, [INDICATOR, 'a.business-tab', 3], 'indicator did not reach the fourth tab')
+    assert press(0)[0] == 'prev', 'moving to an earlier tab'
+    settled(page, "() => !document.querySelector('.business-panel[data-enter]')", None, 'data-enter stays after the slide back')
+    page.evaluate("[1, 2, 4].forEach((n) => document.querySelectorAll('a.business-tab')[n].click())")
+    assert page.locator('a.business-tab[aria-current]').count() == 1
+    assert page.locator('a.business-tab').nth(4).get_attribute('aria-current')
+    assert page.locator('.business-panel[hidden][data-enter]').count() == 0, 'hidden panel keeps data-enter'
+    settled(page, "() => !document.querySelector('.business-panel[data-enter]')", None, 'data-enter stays after rapid clicks')
+    settled(page, SAME_BOX, [INDICATOR, 'a.business-tab', 4], 'indicator did not reach the fifth tab')
+
+    page.set_viewport_size({'width': 390, 'height': 960})
+    page.goto(origin + '/business.html')
+    page.locator('a.business-tab').nth(3).click()
+    settled(page, SAME_BOX, [INDICATOR, 'a.business-tab', 3], 'indicator is off the fourth tab at 390px')
+
+    page.set_viewport_size({'width': 1440, 'height': 960})
+    page.emulate_media(reduced_motion='reduce')
+    page.goto(origin + '/business.html')
+    still = page.evaluate("""async () => {
+        document.querySelectorAll('a.business-tab')[3].click();
+        await new Promise(requestAnimationFrame);
+        const a = document.querySelector('.business-tabs-indicator').getBoundingClientRect();
+        const b = document.querySelectorAll('a.business-tab')[3].getBoundingClientRect();
+        return [Math.abs(a.left - b.left) <= 1 && Math.abs(a.top - b.top) <= 1,
+            document.querySelectorAll('.business-panel')[3].dataset.enter];
+    }""")
+    assert still == [True, None], f'reduced motion must be instant: {still}'
+    page.emulate_media(reduced_motion='no-preference')
+
+    page.goto(origin + '/about.html')
+    assert page.locator('.about-toc .toc-indicator').count() == 1, 'about contents needs one bar'
+    page.evaluate("document.getElementById('certs').scrollIntoView()")
+    settled(page, "() => document.querySelectorAll('.about-toc a[aria-current]').length >= 2 && (" + BAR_ON_LINKS + ")('.about-toc')",
+            None, 'about contents bar does not cover the marked links')
+
+    page.goto(origin + '/blog-coating-methods.html')
+    assert page.locator('.post-toc .toc-indicator').count() == 1, 'post contents needs one bar'
+    page.locator('.post-toc a').nth(1).click()
+    settled(page, "() => (" + BAR_ON_LINKS + ")('.post-toc')", None, 'post contents bar does not cover the marked link')
+
+    page.set_viewport_size({'width': 390, 'height': 960})
+    page.goto(origin + '/blog-coating-methods.html')
+    expect(page.locator('.post-toc .toc-indicator')).to_be_hidden()
 
 
 def main():
@@ -515,6 +605,7 @@ def main():
                 check_home_hero(browser, page, origin)
                 check_business_tabs(page, origin)
                 check_business_intro(page, origin)
+                check_selection_slide(page, origin)
                 check_header_slide(playwright, origin)
             browser.close()
         assert not errors, errors

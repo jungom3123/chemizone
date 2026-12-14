@@ -139,6 +139,8 @@ html {view-transition-name:none}
 }
 .about-layout {display:grid;gap:56px}
 .about-toc {display:none}
+/* Contents lists: one red bar marks the section being read and slides to the next; app.js places it. */
+.toc-indicator {display:none;position:absolute;top:0;left:0;width:2px;background:var(--color-brand);pointer-events:none;transition:transform var(--motion-base) var(--ease-out),height var(--motion-base) var(--ease-out)}
 .about-body > section + section {margin-top:var(--space-section);padding-top:var(--space-section);border-top:1px solid var(--border-color)}
 .about-body h2 {margin-bottom:28px}
 .about-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:start}
@@ -188,7 +190,8 @@ html {view-transition-name:none}
  .about-toc ol {list-style:none;border-left:2px solid var(--border-color)}
  .about-toc a {display:block;margin-left:-2px;padding:8px 0 8px 14px;border-left:2px solid transparent;font-size:14px;line-height:1.5}
  .about-toc a:hover {color:var(--color-brand)}
- .about-toc a[aria-current] {border-left-color:var(--color-brand);color:var(--color-brand);font-weight:700}
+ .about-toc a[aria-current] {color:var(--color-brand);font-weight:700}
+ .about-toc .toc-indicator:not([hidden]) {display:block}
 }
 .contact-map-wrapper {height:280px;margin-top:24px;background:var(--border-color)}
 .contact-map-wrapper iframe {width:100%;height:100%;border:0}
@@ -565,12 +568,13 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(min-width:851px) {
  .blog-layout {grid-template-columns:minmax(0,1fr) 280px}
  .blog-layout > aside {position:sticky;top:104px;max-height:calc(100vh - 120px);overflow-y:auto}
- .blog-layout > aside .post-toc {margin:0 0 8px;padding:16px 0 24px;border-top:2px solid var(--color-primary);border-bottom:0}
+ .blog-layout > aside .post-toc {position:relative;margin:0 0 8px;padding:16px 0 24px;border-top:2px solid var(--color-primary);border-bottom:0}
  .blog-layout > aside .post-toc h2 {font-size:15px}
  .blog-layout > aside .post-toc ol {list-style:none;padding:0;border-left:2px solid var(--border-color)}
  .blog-layout > aside .post-toc a {display:block;margin-left:-2px;padding:8px 0 8px 12px;border-left:2px solid transparent;font-size:14px;line-height:1.5;text-decoration:none}
  .blog-layout > aside .post-toc a:hover {color:var(--color-brand)}
- .blog-layout > aside .post-toc a[aria-current] {border-left-color:var(--color-brand);color:var(--color-brand);font-weight:700}
+ .blog-layout > aside .post-toc a[aria-current] {color:var(--color-brand);font-weight:700}
+ .blog-layout > aside .post-toc .toc-indicator:not([hidden]) {display:block}
 }
 .post-content h2 {scroll-margin-top:100px}
 .post-header .content-tags {margin-top:16px}
@@ -689,13 +693,21 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 /* Boxed tabs after the KRDS tab guide: equal columns fill the row, grey boxes with 1px white gaps, the selected tab is white and open at the bottom. */
 .business-tabs {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;list-style:none}
 .business-tabs > li {display:flex;background:var(--border-color)}
-.business-tab {flex:1;display:flex;align-items:center;justify-content:center;min-height:var(--size-tab-height);padding-inline:8px;border:1px solid transparent;border-bottom-width:0;font-size:var(--size-tab);font-weight:400;line-height:1.3;text-align:center;word-break:keep-all;color:var(--color-text-muted)}
+.business-tab {flex:1;display:flex;align-items:center;justify-content:center;min-height:var(--size-tab-height);position:relative;z-index:1;padding-inline:8px;border:1px solid transparent;border-bottom-width:0;font-size:var(--size-tab);font-weight:400;line-height:1.3;text-align:center;word-break:keep-all;color:var(--color-text-muted)}
 .business-tab:hover {color:var(--color-text-main);text-decoration:none}
 .business-tab[aria-current] {background:var(--color-bg-base);border-color:var(--border-color);color:var(--color-text-main);font-weight:700}
+/* With scripts the selected tab's white box is one element that slides between tabs; app.js places it. */
+.business-tabs-indicator {position:absolute;top:0;left:0;background:var(--color-bg-base);border:1px solid var(--border-color);border-bottom-width:0;pointer-events:none;transition:transform var(--motion-base) var(--ease-out),width var(--motion-base) var(--ease-out),height var(--motion-base) var(--ease-out)}
+.business-tabs-nav:has(.business-tabs-indicator) .business-tab[aria-current] {background:transparent;border-color:transparent}
 .business-panel {scroll-margin-top:160px}
 .business-panel + .business-panel {margin-top:72px;padding-top:72px;border-top:1px solid var(--border-color)}
 .business-tabs-ready .business-panel + .business-panel {margin-top:0;padding-top:0;border-top:0}
 .business-panel[hidden] {display:none}
+/* A newly chosen panel comes in 12px from the side the visitor moved towards; the line-up table stays still. */
+@keyframes business-enter-next {from {opacity:0;transform:translateX(12px)}}
+@keyframes business-enter-prev {from {opacity:0;transform:translateX(-12px)}}
+.business-panel[data-enter="next"] > :not(:has(.business-table-wrap)) {animation:business-enter-next var(--motion-enter) var(--ease-out)}
+.business-panel[data-enter="prev"] > :not(:has(.business-table-wrap)) {animation:business-enter-prev var(--motion-enter) var(--ease-out)}
 /* Division introduction: centred text over the division photo, blurred and veiled in white. */
 .business-panel-head {position:relative;display:grid;justify-items:center;padding:var(--space-section) var(--space-content-start);overflow:hidden;text-align:center;background:var(--color-bg-surface)}
 .business-panel-copy {position:relative;z-index:1;max-width:780px}
@@ -740,6 +752,7 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .business-tabs-nav {position:relative;top:auto}
  .business-tabs {grid-template-columns:repeat(3,minmax(0,1fr))}
  .business-tab {border-bottom-width:1px}
+ .business-tabs-indicator {border-bottom-width:1px}
  .process-steps {grid-template-columns:repeat(2,minmax(0,1fr))}
  .process-steps li + li::before {display:none}
  .business-area {flex-direction:row}

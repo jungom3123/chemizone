@@ -111,8 +111,6 @@
 
 - ![](http://www.chemizone.co.kr/assets/customers/minmetals.jpg)중국오광그룹(中国五矿)
 
-- (주)대하
-
 - ![](http://www.chemizone.co.kr/assets/customers/hec.png)둥양광(东阳光科)
 
 - ![](http://www.chemizone.co.kr/assets/customers/buhmwoo.png)범우화학공업(주)

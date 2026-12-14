@@ -258,6 +258,65 @@ def check_home_hero(browser, page, origin):
         context.close()
 
 
+def resolved_colour(page, name):
+    """Computed rgb() of a colour token."""
+    return page.evaluate(
+        "n => { const e = document.createElement('i'); e.style.color = `var(${n})`; document.body.append(e);"
+        " const c = getComputedStyle(e).color; e.remove(); return c; }", name)
+
+
+def check_business_tabs(page, origin):
+    """Business tabs: six equal boxed tabs fill each row, the selected one is white, wide screens stick the bar."""
+    rows_expected = {1440: 6, 768: 3, 390: 2, 320: 2}
+    for width, per_row in rows_expected.items():
+        where = f'{width}px business tabs'
+        page.set_viewport_size({'width': width, 'height': 960})
+        page.goto(origin + '/business.html')
+        tabs = page.locator('a.business-tab')
+        count = tabs.count()
+        assert count == page.locator('.business-panel').count() == 6, f'{where}: {count} tabs for the panels'
+        boxes = [tabs.nth(i).bounding_box() for i in range(count)]
+        assert all(abs(b['width'] - boxes[0]['width']) <= 1 and abs(b['height'] - boxes[0]['height']) <= 1
+                   for b in boxes), f'{where}: tab sizes differ'
+        rows = {}
+        for b in boxes:
+            rows.setdefault(round(b['y']), []).append(b)
+        assert all(len(row) == per_row for row in rows.values()), f'{where}: expected {per_row} tabs per row'
+        strip = box_of(page, 'ul.business-tabs')
+        for row in rows.values():
+            row.sort(key=lambda b: b['x'])
+            assert abs(row[0]['x'] - strip['x']) <= 1, f'{where}: row starts off the edge'
+            assert abs(row[-1]['x'] + row[-1]['width'] - strip['x'] - strip['width']) <= 1, f'{where}: row ends off the edge'
+            gaps = [b['x'] - a['x'] - a['width'] for a, b in zip(row, row[1:])]
+            assert all(gap <= 1.5 for gap in gaps), f'{where}: gap between tabs over 1px'
+        scrolls = page.evaluate(
+            "[...document.querySelectorAll('ul.business-tabs, a.business-tab')].every(e => e.scrollWidth <= e.clientWidth)")
+        assert scrolls, f'{where}: tabs scroll or clip'
+        size = page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--size-tab').trim()")
+        height = token(page, '--size-tab-height')
+        sizes = page.evaluate("[...document.querySelectorAll('a.business-tab')].map(e => getComputedStyle(e).fontSize)")
+        assert set(sizes) == {size}, f'{where}: tab font size {sizes} differs from --size-tab {size}'
+        assert all(b['height'] >= height - 0.5 for b in boxes), f'{where}: tabs lower than --size-tab-height'
+        selected = tabs.locator('xpath=self::*[@aria-current]')
+        assert selected.count() == 1, f'{where}: {selected.count()} selected tabs'
+        style = selected.evaluate("e => { const s = getComputedStyle(e); return [s.fontWeight, s.backgroundColor, s.borderBottomWidth]; }")
+        assert int(style[0]) >= 700 and style[1] == resolved_colour(page, '--color-bg-base'), f'{where}: selected tab {style}'
+        assert width != 1440 or style[2] == '0px', f'{where}: selected tab must be open at the bottom'
+        plain = page.evaluate(
+            "[...document.querySelectorAll('a.business-tab:not([aria-current])')].map(e => [getComputedStyle(e).fontWeight,"
+            " getComputedStyle(e.parentElement).backgroundColor])")
+        grey = resolved_colour(page, '--border-color')
+        assert all(w == '400' and bg == grey for w, bg in plain), f'{where}: other tabs {plain}'
+        tabs.nth(2).click()
+        assert page.locator('a.business-tab[aria-current]').count() == 1, f'{where}: several selected tabs'
+        assert tabs.nth(2).get_attribute('aria-current'), f'{where}: third tab not selected'
+        panels = page.locator('.business-panel:visible')
+        assert panels.count() == 1, f'{where}: {panels.count()} panels visible'
+        assert panels.first.get_attribute('id') == tabs.nth(2).get_attribute('href')[1:], f'{where}: wrong panel'
+        position = page.evaluate("getComputedStyle(document.querySelector('.business-tabs-nav')).position")
+        assert position == ('sticky' if width == 1440 else 'relative'), f'{where}: tab bar is {position}'
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', action='store_true')
@@ -363,6 +422,7 @@ def main():
                 assert 72 <= y < 350, 'Sticky header obscures article heading'
             if not args.baseline:
                 check_home_hero(browser, page, origin)
+                check_business_tabs(page, origin)
             browser.close()
         assert not errors, errors
         (output / 'results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

@@ -151,3 +151,5 @@
 | `blog-stainless-pot-polishing-residue-2.webp` | https://www.pexels.com/photo/stainless-steel-pot-on-brown-wooden-board-8271803/ |
 | `blog-power-bank-airplane-1.webp` | https://www.pexels.com/photo/airport-luggage-carts-loaded-with-colorful-bags-31234522/ |
 | `blog-power-bank-airplane-2.webp` | https://www.pexels.com/photo/white-power-bank-and-blue-coated-wires-4072683/ |
+| `blog-sandwich-panel-fire-1.webp` | https://www.pexels.com/photo/10501161/ |
+| `blog-sandwich-panel-fire-2.webp` | https://www.pexels.com/photo/28553445/ |

@@ -61,7 +61,11 @@ def validate(data):
         home = item.get('home')
         if not isinstance(home, dict):
             raise ValueError(f'{key}: 홈 카드 내용을 확인해 주세요.')
-        division['home'] = {'eyebrow': checked_text(home, 'eyebrow', 40), 'headline': checked_text(home, 'headline', 40),
+        # home.visible: false keeps a division off the home cards while its business tab stays shown.
+        if not isinstance(home.get('visible', True), bool):
+            raise ValueError(f'{key}: 홈 카드 공개 여부를 확인해 주세요.')
+        division['home'] = {'visible': home.get('visible', True),
+                            'eyebrow': checked_text(home, 'eyebrow', 40), 'headline': checked_text(home, 'headline', 40),
                             'description': checked_text(home, 'description', 80), 'image': checked_image(home)}
         explainer = item.get('explainer')
         if explainer is not None:
@@ -186,7 +190,7 @@ def render(root, web):
     soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
     grid = soup.select_one('.home-business-grid')
     grid.clear()
-    grid.append(BeautifulSoup(''.join(home_card(d) for d in shown), 'html.parser'))
+    grid.append(BeautifulSoup(''.join(home_card(d) for d in shown if d['home']['visible']), 'html.parser'))
     path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
     return data
 

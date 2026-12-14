@@ -49,7 +49,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 | `content/blog/blog-*.json` (스키마 `post.schema.json`, 추가 필드 금지) | `web_build/blog-*.html`, `blog.html`, 홈 최신 글 3개 |
 | `content/catalog/products.json`, `categories.json`, `product-aliases.json`(합쳐서 없어진 제품 ID → 남은 ID) | `web_build/js/products_data.js`(검색 요약·필터 값·별칭, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 표 행 413개 |
 | `content/research/page.json` | `web_build/rnd.html` |
-| `content/business/page.json` (사업 분야별 `visible`로 공개·숨김, 표의 `hiddenColumns`로 열 숨김) | `web_build/business.html`, 홈 사업 카드 |
+| `content/business/page.json` (사업 분야별 `visible`로 공개·숨김, `home.visible: false`면 홈 카드에서만 뺌, 표의 `hiddenColumns`로 열 숨김) | `web_build/business.html`, 홈 사업 카드 |
 | `templates/pages/*.html`, `templates/partials/{header,footer}.html`, `templates/blog-post.html` | 모든 공개 HTML |
 | `web_build/css/style.css`, `web_build/js/{app,catalog,catalog-search}.js` | 직접 편집하는 유일한 web_build 파일 (해시 버전은 빌드가 붙임) |
 

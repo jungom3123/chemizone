@@ -8,6 +8,12 @@
 
 - [2차전지](http://www.chemizone.co.kr/business.html#battery)
 
+- [전자소재](http://www.chemizone.co.kr/business.html#electronics)
+
+- [기타화학소재](http://www.chemizone.co.kr/business.html#chemicals)
+
+- [기능성 모노머](http://www.chemizone.co.kr/business.html#monomer)
+
 Surface Treatment
 
 ## 표면처리 사업
@@ -152,6 +158,127 @@ Battery Materials
 | 집전체 코팅 | 카본코팅 집전체 솔루션 | 계면 접촉 저항 저감, 활물질 박리 방지 및 전지 내부 발열·부식 억제 |
 
 - [2차전지 소재 제품 보기](http://www.chemizone.co.kr/products.html?category=battery)
+
+Electronic Materials
+
+## 전자소재 사업
+
+케미존은 자체 배합·제조 기술로 개발한 LCD·반도체·FPCB용 초정밀 세정제, 박리제, 현상액 라인업과 글로벌 네트워크를 통해 엄선한 고순도 전자급 용제·핵심 원료를 함께 공급합니다. 저기포·저부식·친환경 수계 세정 솔루션부터 고순도 공정 원료까지 폭넓은 포트폴리오로 디스플레이, 반도체, 정밀 전자부품 제조 현장의 수율 향상과 작업 환경 개선을 지원합니다.
+
+![전자소재 공정 약품](http://www.chemizone.co.kr/assets/business/17-electronics-header.webp)
+
+### 사업 영역
+
+- ![](http://www.chemizone.co.kr/assets/business/17-electronics-header.webp)
+
+#### 초정밀 세정제
+
+친환경 계면활성제 기반의 수용성·저기포·비부식 설계로 Glass 기판, LCD, Cell의 미세 오일과 불순물을 얼룩 없이 제거하는 초정밀 세정 솔루션
+
+- ![](http://www.chemizone.co.kr/assets/business/17-electronics-header.webp)
+
+#### 박리제 · 현상액 · 안정제
+
+물 희석형 유기계 PR 박리제와 FPCB용 박리·현상·안정제로 Al·Cu 기재 손상을 방지하고 우수한 해상도와 폐수 처리 용이성을 구현하는 공정 약품
+
+- ![](http://www.chemizone.co.kr/assets/business/17-electronics-header.webp)
+
+#### 고순도 전자급 용제 · 핵심 원료
+
+엄격한 순도·불순물 관리를 거친 고순도 극성 용제 및 아민 원료(DMSO, THF, HEP, EL, MEG)로 박리·세정·EBR(웨이퍼 가장자리 감광액 제거) 및 정밀 배합 공정을 지원
+
+### 전자소재 주요 제품군 라인업
+
+| 구분 | 품목 / 제품명 | 주요 적용 분야 · 공정 |
+| --- | --- | --- |
+| 고순도 용제 | DMSO (Dimethyl Sulfoxide) | 반도체·디스플레이 PR 박리액, 정밀 세정 |
+| 고순도 용제 | THF (Tetrahydrofuran) | 전자소재 합성, 정밀 세정, 수지 용해 |
+| 기능성 원료 | HEP (Hydroxyethylpiperazine) | PR 박리액(Stripper) 핵심 첨가 원료 |
+| 고순도 용제 | EL (Ethyl Lactate) | 반도체 EBR, 현상·린스, 정밀 세정 |
+| 고순도 용제 | MEG (Ethylene Glycol Monoethyl Ether) | 전자재료 배합 용제, 세정, 코팅 |
+| 초정밀 세정제 | Biocle-LCG / LC / G 시리즈 | Glass 기판, 초정밀 LCD, Cell 세정 |
+| PR 박리제 | Biocle-LCG45 / LCG49 | 포토레지스트(PR) 유기계 박리 공정 |
+| FPCB 약품 | Biocle-409S / 120E / 105D | FPCB 박리, 안정, 현상 공정 |
+
+Specialty Chemicals
+
+## 기타화학소재 사업
+
+케미존은 자체 합성·배합 역량과 글로벌 소싱 네트워크를 결합해 산업 현장의 다양한 특수 요구에 대응하는 화학소재를 공급합니다. 합성수지·계면활성제·방염제·수처리 및 산업용 케미컬 등 폭넓은 품목을 바탕으로 고객 공정에 적합한 원료와 솔루션을 유연하고 안정적으로 제공합니다.
+
+![산업용 화학소재](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+### 사업 영역
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 제지 · 수처리 약품
+
+지력증강제와 고분자 응집제 등 제지 공정 효율과 폐수·공정수 수질 관리를 지원하는 기능성 수용성 폴리머 솔루션
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 방염제
+
+무기염계·수용성 수지계 등 적용 기재에 맞춘 방염·난연 솔루션으로 섬유, 목재 및 건축·산업 자재의 화재 안전성을 강화
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 순환 · 글로벌 소싱 소재
+
+재생 플라스틱(PP·PS 등)과 글로벌 네트워크 기반의 산업용 원료를 물성 검증 후 안정적으로 공급하는 순환·소싱 소재 라인업
+
+### 기타화학소재 주요 제품군 라인업
+
+| 구분 | 품목 / 계열 | 주요 적용 분야 |
+| --- | --- | --- |
+| 제지 · 수처리 약품 | 지력증강제 (PAM 계열 등) | 제지 초지·지력 향상 공정 |
+| 제지 · 수처리 약품 | 수처리제 (고분자 응집제 등) | 제지·산업 폐수 및 공정수 처리 |
+| 방염제 | 방염제 (구아니딘 설파메이트 · 수지계 등) | 섬유, 합판·목재, 건축·산업 자재 |
+| 순환 · 소싱 소재 | 재생 플라스틱 (재생 PP · PS 등) 및 소싱 원료 | 사출·컴파운딩, 국내외 제조 공급망 |
+
+- [제지약품 제품 보기](http://www.chemizone.co.kr/products.html?category=paper)
+
+- [난연제·방염제 제품 보기](http://www.chemizone.co.kr/products.html?category=flame)
+
+Functional Monomers
+
+## UV·EB 경화용 기능성 모노머
+
+케미존 원료사업부는 UV·EB 경화형 잉크, 코팅, 접착제의 원료로 쓰이는 아크릴레이트·메타크릴레이트 기능성 모노머를 공급합니다. 단관능부터 6관능까지 관능기 수와 점도, 유리전이온도(Tg)에 따라 공정에 맞는 품목을 고를 수 있습니다.
+
+![기능성 모노머 원료](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+### 사업 영역
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 단관능 모노머
+
+점도를 낮추는 반응성 희석제로 쓰이며, 기재 밀착성과 유연성을 조절합니다.
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 2관능 모노머
+
+경화 속도와 도막 경도의 균형을 맞추는 범용 모노머입니다.
+
+- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
+
+#### 3관능·다관능 모노머
+
+가교 밀도를 높여 경도와 내화학성, 내마모성을 강화합니다.
+
+### 기능성 모노머 주요 품목
+
+| 구분 | 대표 품목 |
+| --- | --- |
+| 단관능 아크릴레이트 | CTFA, TMCHA, OPPEA, TBCHA, BZA, PHEA, THFA, NP4EOA, NP8EOA, EOEOEA, SA |
+| 단관능 메타크릴레이트 | BZMA, SMA |
+| 2관능 아크릴레이트 | HDDA, NPG2PODA, TPGDA, DPGDA, BPA2EODA, BPA4EODA, BPA10EODA, BPA20EODA, TCDDA, PEG200DA, PEG400DA, PEG600DA |
+| 2관능 메타크릴레이트 | HDDMA, BDDMA, EGDMA, DEGDMA, TEGDMA, BPA2EODMA, BPA4EODMA, BPA10EODMA, PEG200DMA, PEG400DMA, PEG600DMA |
+| 3관능 | TMPTA, TMP3EOTA, TMP6EOTA, TMP9EOTA, TMP15EOTA, GPTA, PETA, TMP3POTA, TMPTMA |
+| 다관능 | DTMPTTA (4관능), DPHA (6관능) |
 
 ## 공정에 맞는 제품을 함께 찾습니다.
 

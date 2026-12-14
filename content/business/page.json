@@ -311,7 +311,7 @@
     },
     {
       "id": "electronics",
-      "visible": false,
+      "visible": true,
       "tab": "전자소재",
       "title": "전자소재 사업",
       "englishTitle": "Electronic Materials",
@@ -321,6 +321,7 @@
         "alt": "전자소재 공정 약품"
       },
       "home": {
+        "visible": false,
         "eyebrow": "전자소재 사업",
         "headline": "정밀 공정을\n더 깨끗하게",
         "description": "디스플레이·반도체용 세정제와 고순도 원료",
@@ -410,7 +411,7 @@
     },
     {
       "id": "chemicals",
-      "visible": false,
+      "visible": true,
       "tab": "기타화학소재",
       "title": "기타화학소재 사업",
       "englishTitle": "Specialty Chemicals",
@@ -420,6 +421,7 @@
         "alt": "산업용 화학소재"
       },
       "home": {
+        "visible": false,
         "eyebrow": "기타화학소재 사업",
         "headline": "현장의 특수 요구에\n맞추다",
         "description": "제지·수처리 약품, 방염제, 순환 소재",
@@ -498,7 +500,7 @@
     },
     {
       "id": "monomer",
-      "visible": false,
+      "visible": true,
       "tab": "기능성 모노머",
       "title": "UV·EB 경화용 기능성 모노머",
       "englishTitle": "Functional Monomers",
@@ -508,6 +510,7 @@
         "alt": "기능성 모노머 원료"
       },
       "home": {
+        "visible": false,
         "eyebrow": "기능성 모노머",
         "headline": "빛으로 굳는\n소재의 원료",
         "description": "UV·EB 경화형 잉크·코팅·접착제용 모노머",

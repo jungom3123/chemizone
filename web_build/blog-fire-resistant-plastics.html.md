@@ -86,7 +86,7 @@
 
 APP와 MCA가 각각 어떻게 작용하는지, 수지와 시험편 두께에 따라 무엇을 확인해야 하는지는 [APP·MCA 난연제 선택 기준](http://www.chemizone.co.kr/blog-flame-retardants.html) 글에서 더 자세히 다룹니다. 수지 종류와 가공 온도, 목표 시험을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Flame retardant](https://en.wikipedia.org/wiki/Flame_retardant) (Mechanisms of function)
 

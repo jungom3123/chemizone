@@ -291,7 +291,8 @@ def verify(browser, origin):
     plain=context.new_page()
     plain.goto(origin+'/products.html')
     expect(plain.locator('.product-row')).to_have_count(TOTAL)
-    assert plain.locator('.product-row a').first.get_attribute('href').startswith('contact.html?product=')
+    # Without JavaScript a product name opens that product's own page.
+    assert plain.locator('.product-row a').first.get_attribute('href').startswith('product-')
     context.close()
     page.close()
     print('PASS: autocomplete, spelling, pagination, share/history, lazy details/retry, table, three-level filters, aliases, swatches, 1440/390/320px, no-JS catalog')

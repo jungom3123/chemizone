@@ -99,7 +99,7 @@
 
 색을 섞어 새 색을 만드는 원리는 [프린터는 네 가지 잉크로 어떻게 수많은 색을 낼까요?](http://www.chemizone.co.kr/blog-printer-four-colors.html) 글에서, 시간이 지나 색이 바래는 원리는 [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html) 글에서 다룹니다. 색을 넣을 재료, 가공 조건, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Dulux NZ — Paint touch up](https://www.dulux.co.nz/applicator/technical-advice/paint-touch-up/): 묶음 간 색 차이와 허용 범위, 광택·표면 결·은폐력 차이, 같은 도구로 덧칠, 면 전체 재도장.
 

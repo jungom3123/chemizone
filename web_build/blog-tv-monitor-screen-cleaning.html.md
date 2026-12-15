@@ -92,7 +92,7 @@ TV 화면에 아이 손자국이 찍혀 있습니다. 눈에 띄는 대로 유�
 
 두 제품은 LCD 공장의 세정 공정에 쓰는 산업용 제품입니다. 완성된 TV·모니터·노트북 화면을 닦는 가정용 세정제가 아니며, 집에서는 4번의 순서와 제품 설명서를 따라야 합니다. 세정할 대상, 오염 종류, 세정 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 공정에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Samsung Australia — How Should I Clean my Samsung TV Screen?](https://www.samsung.com/au/support/tv-audio-video/how-to-clean-tv-screen/) (2026): 쓰면 안 되는 세정제와 반사 방지 코팅 손상, 천에 물을 뿌려 닦는 순서, 물이 스며들 때의 위험.
 

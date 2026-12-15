@@ -81,7 +81,7 @@
 
 코팅이 있다고 관리가 필요 없어지는 것은 아닙니다. 먼지가 쌓이면 어떤 표면에서도 냄새가 날 수 있으므로, 송풍 건조와 필터 청소는 그대로 필요합니다. 또 항균 시험 결과와 탈취 성능은 서로 다른 항목입니다. 친수성·항균성·냄새를 각각 어떤 조건에서 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 열교환기 종류와 디핑·스프레이 같은 도포 방법은 [MCC·MCE와 코팅 방법 선택](http://www.chemizone.co.kr/blog-coating-methods.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [LG전자 고객지원 — [LG 에어컨 냄새] 갑자기 에어컨에서 불쾌한 냄새가 나요](https://www.lge.co.kr/support/solutions-1433234757142)
 

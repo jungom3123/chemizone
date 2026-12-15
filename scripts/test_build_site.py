@@ -209,7 +209,7 @@ class BuildPublicationTests(unittest.TestCase):
         self.assertEqual(list(values),['PRODUCT_CATEGORIES','PRODUCT_ALIASES','PRODUCTS_DATA','PRODUCT_DETAILS_URL'])
         self.assertEqual(values['PRODUCT_CATEGORIES'],categories)
         self.assertEqual(values['PRODUCT_ALIASES'],aliases)
-        keys=['id','grade','name','category','chemicalName','casNo','formula','packaging','application',
+        keys=['id','grade','name','category','chemicalName','ciName','aliases','casNo','formula','packaging','application',
               'color','series','process','swatches','summary','searchText','tags']
         fields={c['id']:{f['field'] for f in c.get('filters',[])} for c in categories}
         index=values['PRODUCTS_DATA']
@@ -228,7 +228,8 @@ class BuildPublicationTests(unittest.TestCase):
         details=json.loads((web/'js/products-details.json').read_text(encoding='utf-8'))
         self.assertEqual(details,{p['id']:p for p in products})
         soup=BeautifulSoup((web/'products.html').read_text(encoding='utf-8'),'html.parser')
-        self.assertEqual(len(soup.select('#products-grid > tr.product-row')),min(24,len(products)))
+        first=[p for p in products if p['category']==products[0]['category']][:24]
+        self.assertEqual([r['data-id'] for r in soup.select('#products-grid > tr.product-row')],[p['id'] for p in first])
         self.assertEqual(len(soup.select('.product-row')),len(products))
         for table in soup.select('table.catalog-table'):
             self.assertEqual(len(table.select('thead th')),6)
@@ -240,7 +241,8 @@ class BuildPublicationTests(unittest.TestCase):
         self.assertEqual(len(cells),len(with_swatches['swatches']))
         for cell,expected in zip(cells,with_swatches['swatches']):
             self.assertEqual(cell['title'],expected['label']+' '+expected['hex'])
-        self.assertTrue(row(with_swatches).select_one('a')['href'].startswith('contact.html?product='))
+        self.assertTrue(row(with_swatches).select_one('a')['href'].startswith('product-'))
+        self.assertTrue((web/row(with_swatches).select_one('a')['href']).is_file())
         without=next(p for p in products if not p.get('swatches') and not p.get('application'))
         self.assertEqual(row(without).select_one('td.swatch-cell').contents,[])
         self.assertEqual(row(without).select('td')[0].get_text(),'-')

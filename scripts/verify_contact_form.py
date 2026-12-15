@@ -204,8 +204,8 @@ def verify(browser, origin):
     page.goto(origin + "/contact.html")
     expect(page.locator("#inquiry-submit-btn")).to_be_disabled()
     # Playwright's text matcher deliberately skips noscript elements.
-    assert "JavaScript" in page.locator("noscript").text_content()
-    expect(page.locator("noscript p")).to_be_visible()
+    assert "JavaScript" in page.locator("noscript:not([data-font])").text_content()
+    expect(page.locator("noscript:not([data-font]) p")).to_be_visible()
     context.close()
 
 

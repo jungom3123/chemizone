@@ -87,7 +87,7 @@ LG전자의 시스템 에어컨 설치 설명서에는 해안 지역 설치 안�
 
 코팅이 있다고 관리가 필요 없어지는 것도 아닙니다. 소금이 쌓인 채 오래 두면 어떤 표면도 부담을 받으므로, 설치 위치와 물 세척은 그대로 중요합니다. 내식성을 포함해 코팅 성능을 어떤 조건에서 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 실내기 열교환기의 친수 코팅과 냄새 관리는 [에어컨에서 왜 쉰내가 날까요?](http://www.chemizone.co.kr/blog-aircon-smell.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 사용 환경, 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [ManualsLib — LG MULTI V Installation Manual: Installation Guide at the Seaside](https://www.manualslib.com/manual/1191304/Lg-Multi-V.html?page=96): LG전자 MULTI V 설치 설명서의 해안 지역 설치 안내.
 

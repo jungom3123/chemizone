@@ -92,7 +92,7 @@
 
 황제만 입던 색이 이제는 색 지수 번호와 사양서의 숫자로 고르는 산업 원료가 되었습니다. 목표 색상과 사용할 소재, 가공 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 등급을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Tyrian purple](https://en.wikipedia.org/wiki/Tyrian_purple): 원료 고둥, 기원전 1200년 무렵 페니키아, 12,000마리에 1.4g, 은값, 바래지 않는 성질, 황제 전용.
 

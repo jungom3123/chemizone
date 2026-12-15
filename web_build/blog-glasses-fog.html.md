@@ -93,7 +93,7 @@
 
 친수성을 접촉각으로 어떻게 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Dew point](https://en.wikipedia.org/wiki/Dew_point): 이슬점의 정의, 이슬점 아래에서 수증기가 물로 바뀜, 수증기가 많을수록 이슬점이 높음.
 

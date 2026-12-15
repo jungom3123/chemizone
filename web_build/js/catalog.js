@@ -336,11 +336,11 @@ globalThis.initProductCatalog = function initProductCatalog() {
                 escapeHTML(
                     state.category + ':' + filter.field + ':' + (index ? state[filtersOf(state.category)[0].field] : '')
                 ) +
-                '"><h4 class="filter-group-title" id="filter-title-' +
+                '"><h3 class="filter-group-title" id="filter-title-' +
                 filter.field +
                 '">' +
                 escapeHTML(filter.label) +
-                '</h4><ul class="filter-options" aria-labelledby="filter-title-' +
+                '</h3><ul class="filter-options" aria-labelledby="filter-title-' +
                 filter.field +
                 '">' +
                 filter.options

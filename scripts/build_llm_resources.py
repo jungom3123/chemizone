@@ -12,6 +12,7 @@ import re
 import xml.etree.ElementTree as ET
 from html import escape
 from build_product_catalog import cas_no, packaging
+from build_product_pages import page_name, structured_data, PREFIX as PRODUCT_PREFIX
 from catalog_categories import TREE, LEAVES, LABELS, matches, category_url
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +41,37 @@ def render_category_navigation(soup, products):
     navigation.append(BeautifulSoup(markup, 'html.parser'))
 
 
+# Mixtures (Biocle, Biocoat) have no single CAS No. or formula; catalog.js hides those columns for them.
+MIXTURE_CATEGORIES={'cleaner','coating'}
+
+
+def render_first_filters(soup, products):
+    """Mark the first category chosen and write its first filter group, as catalog.js does on arrival."""
+    category=TREE[0]
+    for button in soup.select('.filter-list .filter-btn'):
+        active=button['data-category']==category['id']
+        button['aria-pressed']=str(active).lower()
+        if active:
+            button['class']=button.get('class',[])+['active']
+    filters=category.get('filters',[])
+    box=soup.select_one('#catalog-filters')
+    box.clear()
+    if not filters:
+        return
+    flt=filters[0]
+    scope=[product for product in products if matches(product, category['id'])]
+    counts={option['id']:sum(option['id'] in product.get(flt['field'],[]) for product in scope) for option in flt['options']}
+    multi=len(filters)>1 and filters[1]['field']==flt['field']
+    options=''.join(f'<li><button type="button" class="filter-option" data-filter="{flt["field"]}" data-value="{escape(option["id"])}" '
+                    f'aria-pressed="false"><span class="filter-label">{escape(option["label"])}</span>'
+                    f'<span class="filter-count">{counts[option["id"]]}</span></button></li>'
+                    for option in flt['options'] if counts[option['id']])
+    box.append(BeautifulSoup(f'<div class="filter-group{" is-multi" if multi else ""}" data-filter="{flt["field"]}" '
+                             f'data-key="{escape(category["id"])}:{flt["field"]}:"><h3 class="filter-group-title" id="filter-title-{flt["field"]}">'
+                             f'{escape(flt["label"])}</h3><ul class="filter-options" aria-labelledby="filter-title-{flt["field"]}">{options}</ul></div>',
+                             'html.parser'))
+
+
 def product_row(product):
     def cell(value, cls=''):
         return (f'<td class="{cls}">' if cls else '<td>') + (escape(value) if value else '-') + '</td>'
@@ -47,7 +79,7 @@ def product_row(product):
     swatches = ''.join(f'<span class="swatch" style="background-color:{s["hex"]}" title="{escape(s["label"])} {s["hex"]}">'
                        f'<span class="sr-only">{escape(s["label"])} {s["hex"]}</span></span>' for s in product.get('swatches', []))
     return (f'<tr class="product-row" data-id="{escape(product["id"])}"><th class="product-grade" scope="row">'
-            f'<a class="product-detail-btn" href="contact.html?product={quote(product["grade"])}">{escape(product["grade"])}</a>'
+            f'<a class="product-detail-btn" href="{page_name(product)}">{escape(product["grade"])}</a>'
             + (f'<div class="content-tags">{tags}</div>' if tags else '') + '</th>'
             + cell(product.get('application', '')) + cell(cas_no(product), 'chemistry-cell') + cell(product.get('formula', ''), 'chemistry-cell') + cell(packaging(product))
             + '<td class="swatch-cell">' + (f'<div class="swatch-list">{swatches}</div>' if swatches else '') + '</td></tr>')
@@ -68,7 +100,8 @@ def render_home_categories(soup):
 def public_pages(web=None):
     WEB = web or globals()['WEB']
     return ['index.html','about.html','business.html','products.html','rnd.html','blog.html',
-            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html']
+            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html',
+            *sorted(path.name for path in WEB.glob(PRODUCT_PREFIX+'*.html'))]
 
 
 def plain(html):
@@ -128,6 +161,58 @@ def configured_origin(web=None):
     return url.scheme+'://'+url.netloc
 
 
+PIGMENTS = ['inorganic', 'organic']
+BUSINESS = ROOT / 'content/business/page.json'
+
+
+def series_counts(products, category):
+    """[(series label, count)] in the order the catalog filter lists them."""
+    flt = next((f for f in LEAVES[category].get('filters', []) if f['field'] == 'series'), None)
+    items = [p for p in products if p['category'] == category]
+    return [(o['label'], sum(o['id'] in p.get('series', []) for p in items)) for o in (flt['options'] if flt else [])]
+
+
+def pigment_lineup():
+    divisions = json.loads(BUSINESS.read_text(encoding='utf-8')).get('divisions', [])
+    division = next((d for d in divisions if d['id'] == 'pigment'), None)
+    return [row for row in (division['lineup']['rows'] if division else []) if '안료' in row[0]]
+
+
+def pigment_section(products, origin):
+    """A direct answer to "케미존 안료 제품은?" for assistants that read llms.txt."""
+    counts = {c: sum(p['category'] == c for p in products) for c in PIGMENTS}
+    lines = ['## 안료 제품', '',
+             f'케미존은 무기안료 {counts["inorganic"]}개와 유기안료 {counts["organic"]}개 품목의 사양을 공개 카탈로그에 게시합니다. '
+             '플라스틱·도료·잉크 착색용이며, 가격·재고·납기는 회사에 문의해 주세요.', '']
+    for category in PIGMENTS:
+        group = [p for p in products if p['category'] == category]
+        series = ', '.join(f'{label} {count}개' for label, count in series_counts(products, category))
+        examples = ', '.join(p['grade'] for p in group[:4])
+        lines.append(f'- [{LABELS[category]} {len(group)}개]({urljoin(origin, "catalog/"+category+".md")}): '
+                     f'계열별 {series}. 예: {examples}.')
+    for row in pigment_lineup():
+        brand = f' 취급 브랜드: {row[2]}.' if row[2].strip() not in ('', '-') else ''
+        lines.append(f'- {row[1]} ({row[0]}): {row[3]}. {row[4]}.{brand} '
+                     f'[비즈니스 페이지]({urljoin(origin, "business.html.md")})')
+    return lines + ['']
+
+
+def offer_catalog(products, origin):
+    """schema.org OfferCatalog of the public product groups, with series for groups that have them."""
+    groups = []
+    for category in TREE:
+        group = [p for p in products if matches(p, category['id'])]
+        entry = {'@type': 'OfferCatalog', 'name': category['label'], 'description': category.get('description', ''),
+                 'numberOfItems': len(group), 'url': urljoin(origin, category_url(category['id']))}
+        series = [(label, count) for label, count in series_counts(products, category['id']) if count] if category['id'] in LEAVES else []
+        if series:
+            entry['itemListElement'] = [{'@type': 'OfferCatalog', 'name': f'{category["label"]} {label}', 'numberOfItems': count}
+                                        for label, count in series]
+        groups.append(entry)
+    return {'@type': 'OfferCatalog', 'name': '케미존 제품 카탈로그', 'numberOfItems': len(products),
+            'url': urljoin(origin, 'products.html'), 'itemListElement': groups}
+
+
 def render(root, web, origin, products):
     WEB = web
     PAGES=public_pages(web)
@@ -136,6 +221,7 @@ def render(root, web, origin, products):
     assert all(p['category'] in CATEGORIES for p in products)
     (WEB/'catalog').mkdir(exist_ok=True)
     titles={}
+    by_page={page_name(p):p for p in products}
 
     for filename in PAGES+['404.html']:
         path=WEB/filename
@@ -187,8 +273,11 @@ def render(root, web, origin, products):
             existing.attrs.update(attrs)
 
         # Link previews: page-specific title and description, one shared 1200x630 image.
-        # All public URLs derive from a single deployment origin.
+        # Product pages bring their own image as a site-relative path. All public URLs derive from one origin.
         description=soup.head.find('meta',attrs={'name':'description'})
+        own_image=soup.head.find('meta',attrs={'property':'og:image'})
+        own_alt=soup.head.find('meta',attrs={'property':'og:image:alt'})
+        own=own_image and not urlsplit(own_image['content']).scheme and own_image['content']
         previews={
             'og:type':'article' if filename.startswith('blog-') else 'website',
             'og:site_name':'주식회사 케미존',
@@ -196,10 +285,10 @@ def render(root, web, origin, products):
             'og:title':soup.title.get_text(strip=True),
             'og:description':description['content'] if description else '',
             'og:url':canonical,
-            'og:image':urljoin(origin,'assets/og-image.jpg'),
+            'og:image':urljoin(origin,own or 'assets/og-image.jpg'),
             'og:image:width':'1200',
             'og:image:height':'630',
-            'og:image:alt':'케미존 로고가 부착된 건물 외관',
+            'og:image:alt':own_alt['content'] if own and own_alt else '케미존 로고가 부착된 건물 외관',
         }
         for key,value in previews.items():
             tag=soup.head.find('meta',attrs={'property':key})
@@ -227,6 +316,8 @@ def render(root, web, origin, products):
             structured.append({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
                 {'@type':'ListItem','position':index+1,'name':li.get_text(strip=True),
                  'item':urljoin(origin,li.a['href']) if li.a else canonical} for index,li in enumerate(crumbs)]})
+        if filename in by_page and not soup.select_one('script[type="application/ld+json"]'):
+            structured.append(structured_data(by_page[filename],canonical,urljoin(origin,own),description['content']))
         questions=soup.select('.faq-list details')
         if questions:
             structured.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[
@@ -236,6 +327,12 @@ def render(root, web, origin, products):
             tag=soup.new_tag('script',type='application/ld+json')
             tag.string=json.dumps(data,ensure_ascii=False)
             soup.head.append(tag)
+        if filename=='index.html':
+            for tag in soup.select('script[type="application/ld+json"]'):
+                data=json.loads(tag.string)
+                if data.get('@type')=='Organization':
+                    data['hasOfferCatalog']=offer_catalog(products,origin)
+                    tag.string=json.dumps(data,ensure_ascii=False)
         for tag in soup.select('script[type="application/ld+json"]'):
             tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
 
@@ -247,11 +344,25 @@ def render(root, web, origin, products):
             scroll=soup.select_one('.table-scroll')
             grid.clear()
             head=str(scroll.select_one('thead'))
-            rows=[product_row(product) for product in products]
-            grid.append(BeautifulSoup(''.join(rows[:24]),'html.parser'))
-            if len(rows)>24:
+            # The first page is what catalog.js shows on arrival (the first category), so the script keeps these rows
+            # instead of drawing new ones and the page neither moves nor repaints. Every other product follows for readers
+            # without JavaScript.
+            first=[product for product in products if matches(product, TREE[0]['id'])][:24]
+            shown={product['id'] for product in first}
+            grid.append(BeautifulSoup(''.join(product_row(product) for product in first),'html.parser'))
+            table=scroll.select_one('table.catalog-table')
+            categories={product['category'] for product in first}
+            if not any(product.get('swatches') and product['category'] in categories for product in products):
+                table['class']=table.get('class',[])+['no-swatches']
+            if categories and categories<=MIXTURE_CATEGORIES:
+                table['class']=table.get('class',[])+['no-chemistry']
+            rest=[product_row(product) for product in products if product['id'] not in shown]
+            if rest:
                 scroll.insert_after(BeautifulSoup('<noscript class="catalog-fallback"><div class="table-scroll"><table class="catalog-table">'
-                    +head+'<tbody>'+''.join(rows[24:])+'</tbody></table></div></noscript>','html.parser'))
+                    +head+'<tbody>'+''.join(rest)+'</tbody></table></div></noscript>','html.parser'))
+            render_first_filters(soup, products)
+            if len(first)<=24 and sum(matches(product, TREE[0]['id']) for product in products)<=24:
+                soup.select_one('#catalog-pagination')['hidden']=''
             soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
             for button in soup.select('.filter-btn'):
                 category=button['data-category']
@@ -297,6 +408,7 @@ def render(root, web, origin, products):
                 image=product.get('image') or product['id']+'.png'
                 if (WEB/'assets/catalog_image'/image).is_file():
                     lines += ['[제품 참고 이미지]('+urljoin(origin,'assets/catalog_image/'+quote(image))+')','']
+            lines += ['[제품 상세 페이지]('+urljoin(origin,page_name(product))+')','']
             lines += ['[이 제품 문의]('+urljoin(origin,'contact.html?product='+quote(product['grade']))+')','']
         (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8',newline='\n')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')
@@ -318,7 +430,7 @@ def render(root, web, origin, products):
         f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록.',
-        *category_links,'', '## 연구개발','',
+        *category_links,'', *pigment_section(products, origin), '## 연구개발','',
         f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 개발 방향.','',
         '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',

@@ -95,7 +95,7 @@
 
 같은 적외선 반사 검정 안료가 햇빛의 열을 줄이는 데 쓰이는 원리는 [여름에 검은 차는 왜 더 뜨거울까요?](http://www.chemizone.co.kr/blog-black-car-summer-heat.html) 글에서 다룹니다. 색을 입힐 재료, 쓰려는 용도, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Plastic recycling](https://en.wikipedia.org/wiki/Plastic_recycling): 색·종류별 선별의 필요성, 센서를 이용한 자동 선별, 근적외선 분광법과 검은색·짙은 색 플라스틱의 판독 문제.
 

@@ -100,7 +100,7 @@
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 방청제이며, 자동차 바닥에 뿌리는 방청 제품이 아닙니다. 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 물기를 밀어내는 방청 스프레이의 원리는 [방청 스프레이는 어떻게 물기를 밀어낼까요?](http://www.chemizone.co.kr/blog-water-displacing-rust-spray.html) 글에서 더 자세히 다룹니다. 부품의 재질과 세척 공정, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Road salt](https://en.wikipedia.org/wiki/Road_salt): 어는점 내림으로 얼음을 녹이는 원리, 보통 소금의 효과 범위(-6~-10℃), 염화칼슘의 녹이는 속도, 자동차·다리·철근 콘크리트 부식.
 

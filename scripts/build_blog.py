@@ -130,6 +130,24 @@ def tag_links(post):
     return '<div class="content-tags" aria-label="글 태그">'+''.join('<a class="content-tag" href="blog.html?tag='+quote(tag,safe='')+'">#'+escape(tag)+'</a>' for tag in post['keywords'])+'</div>'
 
 
+# Same markup app.js builds for the blog search; app.js swaps this copy for the working one.
+BLOG_SEARCH=('<div class="catalog-search-wrap blog-search"><label class="search-label" for="blog-search">글 검색</label><div class="search-input-wrap">'
+    '<span aria-hidden="true" class="search-icon icon icon-search"></span>'
+    '<input aria-autocomplete="list" aria-controls="blog-suggestions" aria-expanded="false" autocomplete="off" class="search-input"'
+    ' id="blog-search" placeholder="제목·내용·태그로 검색" role="combobox" type="search"/></div>'
+    '<ul aria-label="추천 검색어" hidden="" id="blog-suggestions" role="listbox"></ul></div>')
+
+
+def category_list(posts):
+    names=['',*dict.fromkeys(post['category'] for post in posts)]
+    items=''.join(
+        f'<li><button aria-pressed="{str(not name).lower()}" class="filter-btn{" active" if not name else ""}" data-category="{escape(name,quote=True)}" type="button">'
+        f'<span class="filter-label">{escape(name or "분류 전체보기")}</span>'
+        f'<span class="filter-count">{sum(1 for post in posts if post["category"]==name) if name else len(posts)}</span></button></li>'
+        for name in names)
+    return f'<ul class="filter-list blog-categories">{items}</ul>'
+
+
 def card(post,home=False):
     tag='h3' if home else 'h2'
     href=post['slug']+'.html'
@@ -173,6 +191,14 @@ def render(root, web, origin):
             container.append(BeautifulSoup(card(post,home),'html.parser'))
         if not posts:
             container.append(BeautifulSoup('<p class="blog-empty">등록된 글이 없습니다.</p>','html.parser'))
+        if not home and soup.select_one('.blog-categories'):
+            # Render the category list app.js would build, so the page does not move when the script runs.
+            soup.select_one('.blog-categories').replace_with(BeautifulSoup(category_list(posts),'html.parser'))
+            for node in soup.select('.blog-content > .blog-search, noscript[data-blog-search]'):
+                node.decompose()
+            container.insert_before(BeautifulSoup(BLOG_SEARCH,'html.parser'))
+            # The search box only works with JavaScript, so it is hidden without it.
+            soup.head.append(BeautifulSoup('<noscript data-blog-search=""><style>.blog-search{display:none}</style></noscript>','html.parser'))
         html=str(soup).strip()+'\n'
         if old.strip()!=html.strip():changed.append(filename)
         path.write_text(html,encoding='utf-8',newline='\n')

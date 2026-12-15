@@ -83,7 +83,7 @@ MCA는 Melamine Cyanurate의 약자로 멜라민과 시아누르산으로 이루
 
 제품 상담에서는 수지명과 보강재 종류, 가공 조건, 부품 두께, 목표 시험과 유지해야 할 물성을 함께 전달하는 것이 좋습니다. 케미존 [기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)를 통해 후보 등급과 확인할 사양을 논의하고, 실제 배합·성형 시편으로 필요한 성능을 검증해 보세요. 원료의 작용을 이해하고 완성품의 조건에 맞춰 시험하는 것이 난연제 선정의 기본입니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Clariant — Exolit AP 422 기술 자료](https://www.clariant.com/en/Solutions/Products/2014/03/18/16/31/Exolit-AP-422): APP와 팽창형 배합의 구성.
 

@@ -118,11 +118,13 @@ def lines(value):
 
 def image(item, cls, width, height, loading='lazy'):
     alt = escape(item['alt'])
+    # The first open panel's photo is the largest thing on screen: fetch it first, never lazily.
+    priority = ' fetchpriority="high"' if loading == 'eager' else ''
     return (f'<img class="{cls}" src="{item["src"]}" alt="{alt}" width="{width}" height="{height}" '
-            f'loading="{loading}" decoding="async"/>')
+            f'loading="{loading}" decoding="async"{priority}/>')
 
 
-def division_markup(d):
+def division_markup(d, first=False):
     key = d['id']
     parts = [f'<section class="business-panel" id="{key}" aria-labelledby="{key}-heading">',
              '<div class="business-panel-head">',
@@ -130,7 +132,7 @@ def division_markup(d):
              f'<span class="section-subtitle">{escape(d["englishTitle"])}</span>',
              f'<h2 id="{key}-heading">{escape(d["title"])}</h2>',
              f'<p>{lines(d["intro"])}</p></div>',
-             f'<figure class="business-panel-visual">{image(d["image"], "", 1200, 750)}</figure></div>']
+             f'<figure class="business-panel-visual">{image(d["image"], "", 1200, 750, "eager" if first else "lazy")}</figure></div>']
     if 'explainer' in d:
         e = d['explainer']
         steps = ''.join(f'<li><span class="process-step-number">{n:02d}</span>{escape(s)}</li>' for n, s in enumerate(e['steps'], 1))
@@ -183,7 +185,7 @@ def render(root, web):
                                       for d in shown), 'html.parser'))
     panels = soup.select_one('.business-panels')
     panels.clear()
-    panels.append(BeautifulSoup(''.join(division_markup(d) for d in shown), 'html.parser'))
+    panels.append(BeautifulSoup(''.join(division_markup(d, i == 0) for i, d in enumerate(shown)), 'html.parser'))
     path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
 
     path = web/'index.html'

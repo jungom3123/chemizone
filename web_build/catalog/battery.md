@@ -27,6 +27,8 @@ SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가
 | 생산 능력 | 연간 9,000톤 (60,000톤 증설 중) |
 | 규격 | 국가 표준 주도 규격 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-vc-vinylene-carbonate.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=VC)
 
 ## FEC
@@ -50,6 +52,8 @@ SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가
 | 생산 능력 | 연간 5,000톤 (15,000톤 증설 중) |
 | 규격 | 산업 표준 주도 규격 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-fec-fluoroethylene-carbonate.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=FEC)
 
 ## LiFSI
@@ -72,6 +76,8 @@ SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가
 | 양산 단계 | 양산 |
 | 생산 능력 | 연간 3,000톤 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-lifsi-lithium-bis-fluorosulfonyl-imide.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=LiFSI)
 
 ## LiDFOB
@@ -91,6 +97,8 @@ SEI 피막 형성으로 수명과 효율을 개선하는 대표 전해액 첨가
 | Chemical Name | Lithium Difluoro(oxalato)borate |
 | CAS No. | 409071-16-5 |
 | 양산 단계 | 양산 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-lidfob-lithium-difluoro-oxalato-borate.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=LiDFOB)
 
@@ -112,6 +120,8 @@ SEI 피막(음극 표면의 보호막)을 안정화하고 고온 저장 특성�
 | CAS No. | 244761-29-3 |
 | 양산 단계 | 양산 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-libob-lithium-bis-oxalato-borate.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=LiBOB)
 
 ## MMDS
@@ -131,6 +141,8 @@ SEI 피막(음극 표면의 보호막)을 안정화하고 고온 저장 특성�
 | Chemical Name | Methylene Methanedisulfonate |
 | CAS No. | 99591-74-9 |
 | 양산 단계 | 양산 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-mmds-methylene-methanedisulfonate.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=MMDS)
 
@@ -152,6 +164,8 @@ SEI 피막(음극 표면의 보호막)을 안정화하고 고온 저장 특성�
 | CAS No. | 10497-05-9 |
 | 양산 단계 | 양산 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-tmsp-tris-trimethylsilyl-phosphate.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=TMSP)
 
 ## LiTFSI
@@ -171,5 +185,7 @@ SEI 피막(음극 표면의 보호막)을 안정화하고 고온 저장 특성�
 | Chemical Name | Lithium Bis(trifluoromethanesulfonyl)imide |
 | CAS No. | 90076-65-6 |
 | 양산 단계 | 소량·맞춤 시제품 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-litfsi-lithium-bis-trifluoromethanesulfonyl-imide.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=LiTFSI)

@@ -93,7 +93,7 @@
 
 플라스틱이나 도료에 쓸 때 색조·분산·내산성을 어떤 순서로 살펴야 하는지는 [울트라마린 PB29 안료 선택 기준](http://www.chemizone.co.kr/blog-ultramarine-pigments.html) 글에서 더 자세히 다룹니다. 목표 색상과 사용할 소재, 사용 환경을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 후보 등급을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [WebExhibits, Pigments through the Ages — Ultramarine: Overview](https://www.webexhibits.org/pigments/indiv/overview/ultramarine.html)
 

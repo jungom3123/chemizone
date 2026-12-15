@@ -117,6 +117,9 @@ function initReveal() {
     );
 
     for (const target of targets) {
+        // Content already on screen when the page opens is shown as is; only what scrolls in rises.
+        if (target.getBoundingClientRect().top < innerHeight) continue;
+
         const position = [...target.parentElement.children].indexOf(target);
         target.style.setProperty('--reveal-delay', Math.min(position, 4) * 60 + 'ms');
         target.classList.add('reveal');
@@ -819,6 +822,8 @@ function initBlogTags() {
     // Kept for screen readers only; the visible count was removed.
     count.className = 'sr-only blog-tag-count';
     count.setAttribute('role', 'status');
+    // The build renders a copy of the search box so the list does not move; swap in this working one.
+    grid.parentElement.querySelector(':scope > .blog-search')?.remove();
     grid.before(wrap, count);
     const empty = document.createElement('p');
     empty.textContent = '조건에 맞는 글이 없습니다.';
@@ -826,6 +831,8 @@ function initBlogTags() {
     grid.after(empty);
 
     const filters = document.querySelector('.blog-categories');
+    // The build renders the same list without behaviour; replace it with working buttons.
+    filters?.replaceChildren();
 
     const buttons = ['', ...categories].map((name) => {
         const button = document.createElement('button');

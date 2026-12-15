@@ -66,6 +66,20 @@ def load_aliases(path,ids):
     return aliases
 
 
+def load_search_aliases(path, ids):
+    """Extra names visitors search by (abbreviations, Korean names), keyed by product ID."""
+    if not path.exists():return {}
+    aliases=json.loads(path.read_text(encoding='utf-8'))
+    for key,value in aliases.items():
+        if key not in ids:raise ValueError(f'Search alias for unknown product: {key}')
+        if not isinstance(value,list) or not all(isinstance(v,str) and v.strip() for v in value):raise ValueError(f'Search aliases must be a list of names: {key}')
+    return aliases
+
+
+def ci_name(p):
+    return p['specs'].get('C.I. Name') or p['specs'].get('C.I. No.') or p['specs'].get('Color Index No.') or ''
+
+
 def cas_no(p):
     return p.get('casNo') or p['specs'].get('CAS No.') or ''
 
@@ -81,9 +95,11 @@ def render(root, web):
     (web/'js/products-details.json').write_text(details, encoding='utf-8', newline='\n')
     digest = hashlib.sha256(details.encode('utf-8')).hexdigest()[:12]
     index = []
+    search_aliases = load_search_aliases(root/'content/catalog/search-aliases.json',{p['id'] for p in products})
     for product in products:
         plain = ' '.join(BeautifulSoup(product['description'],'html.parser').get_text(' ',strip=True).split())
         item = {key:product.get(key,'') for key in ['id','grade','name','category','chemicalName']}
+        item.update(ciName=ci_name(product), aliases=search_aliases.get(product['id'],[]))
         item.update(casNo=cas_no(product), formula=product.get('formula') or '', packaging=packaging(product),
                     application=product.get('application',''))
         defined={f['field'] for f in LEAVES[product['category']].get('filters',[])}

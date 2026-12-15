@@ -32,6 +32,8 @@ LG전자 Gold Fin 공급으로 검증된 표준 내식·친수 코팅제
 | 컬러 | 골드 |
 | 내식성 | SST 2,000h+ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-5608g.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-5608G)
 
 ## Biocoat-5800 Series
@@ -59,6 +61,8 @@ LG전자 Gold Fin 공급으로 검증된 표준 내식·친수 코팅제
 | 적용 부위 | 에어컨 실외기 & 실내기 열교환기 전 부품 |
 | 컬러 | 골드 · 그린 · 블루 · 블랙 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-5800.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-5800%20Series)
 
 ## Biocoat-3308W
@@ -85,6 +89,8 @@ LG전자 Gold Fin 공급으로 검증된 표준 내식·친수 코팅제
 | 구성 | 단일 도막: 내식·친수 기능층, 프라이머 불필요 |
 | 적용 부위 | 에어컨 실내기 열교환기 전용 |
 | 컬러 | 유백색 (Off-White) |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-3308w.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-3308W)
 
@@ -114,6 +120,8 @@ LG전자 Gold Fin 공급으로 검증된 표준 내식·친수 코팅제
 | 컬러 | 골드 · 그린 · 블루 · 블랙 |
 | 항균 | 99.9% |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-6000.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-6000%20Series)
 
 ## Biocoat-6100 Series
@@ -142,6 +150,8 @@ LG전자 Gold Fin 공급으로 검증된 표준 내식·친수 코팅제
 | 컬러 | 골드 · 그린 · 블루 · 블랙 |
 | 항균 | 99.9% |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-6100.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-6100%20Series)
 
 ## Biocoat-3308D
@@ -169,6 +179,8 @@ MCC(Micro Channel Condenser) 전용 유무기 하이브리드 고내식 코팅�
 | 적용 부위 | 에어컨 실외기 마이크로채널 콘덴서(MCC) |
 | 타입 | 유무기 복합 하이브리드 1-Coat |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-3308d.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-3308D)
 
 ## Biocoat-1300D
@@ -195,6 +207,8 @@ MCC(Micro Channel Condenser) 전용 유무기 하이브리드 고내식 코팅�
 | 구성 | 단일 도막: 유무기 하이브리드 고친수 초박막층 |
 | 적용 부위 | 에어컨 실내기 마이크로채널 에바포레이터(MCE) |
 | 타입 | 유무기 복합 하이브리드 1-Coat |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-1300d.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat-1300D)
 
@@ -249,6 +263,8 @@ Primer- 1080탱크는 스텐레스 강제(SUS 304)또는 폴리염화비닐, 폴
 | 건조조건 | 240~250℃ (PMT 기준) |
 | Primer- 1080 품질 보증 기간 | 제조 후 3개월 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-primer-1080.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat%20Primer-1080)
 
 ## Biocoat Primer-2080
@@ -301,6 +317,8 @@ Primer- 2080탱크는 스텐레스 강제(SUS 304)또는 폴리염화비닐, 폴
 | 도포량 | 3.8~4.5㎖/㎡ (Wet 도포량) |
 | 건조조건 | 240~250℃ (PMT 기준) |
 | Primer- 2080 품질 보증 기간 | 제조 후 3개월 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-primer-2080.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat%20Primer-2080)
 
@@ -355,6 +373,8 @@ Primer- 3733 탱크는 스텐레스 강제(SUS 304)또는 폴리염화비닐, �
 | 건조조건 | 240~250℃ (PMT 기준) |
 | Primer- 3733 품질 보증 기간 | 제조 후 3개월 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-primer-3733.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat%20Primer-3733)
 
 ## Biocoat Top-3080
@@ -386,6 +406,8 @@ Primer- 3733 탱크는 스텐레스 강제(SUS 304)또는 폴리염화비닐, �
 | 보관 조건 | 직사광선을 피하고, 액체온도가 40℃를 넘지 않게 유지하며, 동절기 동결에 주의하여 밀폐 후 옥내 보관해야 합니다. |
 | 품질 보증 기간 | 제조 후 3개월 |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-top-3080.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat%20Top-3080)
 
 ## Biocoat Top-3708
@@ -416,5 +438,7 @@ Primer- 3733 탱크는 스텐레스 강제(SUS 304)또는 폴리염화비닐, �
 | 피막중량 / 도포량 | 0.4~0.5 g/㎡ (Dry 중량) / 6~7 ㎖/㎡ (Wet 도포량) |
 | 보관 조건 | 직사광선을 피하고, 40℃ 이하로 온도를 유지하며, 동절기 동결을 피해 밀폐 옥내 보관해야 합니다. |
 | 품질 보증 기간 | 제조 후 3개월 이내 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocoat-top-3708.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=Biocoat%20Top-3708)

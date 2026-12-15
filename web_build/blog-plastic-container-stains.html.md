@@ -93,7 +93,7 @@
 
 용제 염료가 양초를 물들이는 원리는 [색깔 양초는 무엇으로 물들일까요?](http://www.chemizone.co.kr/blog-candle-dyes.html) 글에서 다룹니다. 물들일 플라스틱의 종류, 가공 온도, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Lycopene](https://en.wikipedia.org/wiki/Lycopene): 색소의 색과 녹는 성질, 카로티노이드 분류.
 

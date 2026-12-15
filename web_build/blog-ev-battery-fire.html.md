@@ -120,7 +120,7 @@ NTSB는 전기차 화재 4건을 조사했습니다. 그중 큰 충돌 사고로
 
 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점으로 이 소재들의 수급·통관·물류를 지원합니다. 검토 중인 전해액 조건과 필요한 자료(TDS·MSDS·CoA)를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 소재를 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [미국 연방교통안전위원회(NTSB) — Safety Risks to Emergency Responders from Lithium-Ion Battery Fires in Electric Vehicles](https://www.ntsb.gov/safety/safety-studies/Pages/HWY19SP002.aspx), Safety Report SR-20/01 (2020)
 

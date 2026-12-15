@@ -89,7 +89,7 @@
 
 목표 색상 시편, 수지 또는 바인더, 가공 온도와 사용 환경을 정리해 케미존 [기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)로 전달해 주세요. 분산이나 내산성은 실제 배합에서 확인할 항목이며, 공개 사양만으로 특정 표면 처리법이나 가공 개선 효과를 단정할 수는 없습니다. 원하는 색을 안정적으로 구현하려면 제품 자료와 실제 시편 평가를 함께 연결하는 것이 중요합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Vibrantz — Inorganic Pigments](https://vibrantz.com/expertise-and-solutions/organic-and-inorganic-pigments/inorganic-pigments): PB29의 분류와 조성.
 

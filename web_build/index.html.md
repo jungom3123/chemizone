@@ -2,11 +2,7 @@
 
 원문: [기초 소재부터 고기능 케미컬까지, 현장 맞춤형 화학 솔루션](http://www.chemizone.co.kr/index.html)
 
-![](http://www.chemizone.co.kr/assets/business/05-surface-header.webp)
-
 ![](http://www.chemizone.co.kr/assets/business/01-home-hero.webp)
-
-![](http://www.chemizone.co.kr/assets/business/07-battery-header.webp)
 
 ## 사업 분야
 

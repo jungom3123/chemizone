@@ -44,34 +44,6 @@ CONTRAST_JS = r"""async ([png, colours]) => {
     return lowest;
 }"""
 
-# Reads the pixel at each point of a photographed area and returns the lowest contrast between a dot and its four neighbours.
-DOT_CONTRAST_JS = r"""async ([png, dots, scale]) => {
-    const image = new Image();
-    image.src = 'data:image/png;base64,' + png;
-    await image.decode();
-    const canvas = document.createElement('canvas');
-    canvas.width = image.width;
-    canvas.height = image.height;
-    const context = canvas.getContext('2d');
-    context.drawImage(image, 0, 0);
-    const linear = (value) => (value / 255 <= 0.04045 ? value / 255 / 12.92 : ((value / 255 + 0.055) / 1.055) ** 2.4);
-    const at = (x, y) => {
-        const [r, g, b] = context.getImageData(Math.round(x * scale), Math.round(y * scale), 1, 1).data;
-        return 0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b);
-    };
-    const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
-    return dots.map(({ x, y, w, h }) => {
-        const centre = at(x + w / 2, y + h / 2);
-        const sides = [[-1, 0], [1, 0], [0, -1], [0, 1]].map(([dx, dy]) => {
-            const edge = (d, size) => (d < 0 ? -1 : d > 0 ? size : size / 2);
-            const first = at(x + edge(dx, w) + dx * 0.5, y + edge(dy, h) + dy * 0.5);
-            const second = at(x + edge(dx, w) + dx * 1.5, y + edge(dy, h) + dy * 1.5);
-            return Math.max(ratio(centre, first), ratio(centre, second));
-        });
-        return Math.min(...sides);
-    });
-}"""
-
 
 def lowest_contrast(page, box, texts):
     """Lowest WCAG contrast between the texts' colours and any pixel behind `box`, photographed with the texts hidden."""
@@ -84,20 +56,6 @@ def lowest_contrast(page, box, texts):
     return page.evaluate(CONTRAST_JS, [png, colours])
 
 
-def swipe(page, start, end, kind='touch'):
-    """Dispatch a sideways swipe on the home photos, from x=start to x=end."""
-    slides = page.locator('.hero-slides')
-    slides.dispatch_event('pointerdown', {'pointerType': kind, 'clientX': start, 'clientY': 300})
-    slides.dispatch_event('pointerup', {'pointerType': kind, 'clientX': end, 'clientY': 300})
-
-
-SHORT_TIMES = ':root{--motion-hold:300ms;--motion-slide:200ms}'
-WATCH_SLIDES = ("window.__slides = []; new MutationObserver(() => window.__slides.push("
-                "document.querySelector('.hero-slides').dataset.slide)).observe("
-                "document.querySelector('.hero-slides'), {attributes: true, attributeFilter: ['data-slide']})")
-CURRENT_DOTS = "[...document.querySelectorAll('.hero-slides-dot')].map((d, i) => d.classList.contains('is-current') ? i : -1).filter((i) => i >= 0)"
-
-
 def box_of(page, selector):
     return page.locator(selector).first.bounding_box()
 
@@ -106,157 +64,28 @@ def token(page, name):
     return page.evaluate(f"parseFloat(getComputedStyle(document.documentElement).getPropertyValue('{name}'))")
 
 
-def inside(inner, outer, slack=1):
-    return (inner['x'] >= outer['x'] - slack and inner['y'] >= outer['y'] - slack
-            and inner['x'] + inner['width'] <= outer['x'] + outer['width'] + slack
-            and inner['y'] + inner['height'] <= outer['y'] + outer['height'] + slack)
-
-
-def overlaps(a, b):
-    return not (a['x'] + a['width'] <= b['x'] or b['x'] + b['width'] <= a['x']
-                or a['y'] + a['height'] <= b['y'] or b['y'] + b['height'] <= a['y'])
-
-
 def check_home_hero(browser, page, origin):
-    """Home photos: markup, dots, pause button, swipe, reduced motion and the no-script state."""
+    """Home banner: one still photo behind (wide) or below (narrow) the headline, and no slider controls."""
     home = origin + '/index.html'
-    page.set_viewport_size({'width': 1440, 'height': 960})
-    page.goto(home)
-    expect(page.locator('.hero-slide')).to_have_count(3)
-    expect(page.locator('.hero-slides-dot')).to_have_count(3)
-    expect(page.locator('main h1')).to_have_count(1)
-    expect(page.locator('.hero-slides-dots')).to_have_attribute('aria-hidden', 'true')
-    assert page.locator('.hero-slides button').count() == 1, '1440: only the pause button may sit in the photos'
-    size = page.evaluate("getComputedStyle(document.querySelector('main h1')).fontSize")
-    assert float(size[:-2]) == token(page, '--size-hero'), f'1440: h1 size {size} differs from --size-hero'
-    toggle = page.locator('.hero-slides-toggle')
-    expect(page.locator('.hero-slides-controls')).to_be_visible()
-    expect(toggle).to_have_text('사진 멈춤')
-    assert page.evaluate(CURRENT_DOTS) == [0], '1440: first dot must be current'
-    toggle.click()
-    expect(toggle).to_have_text('사진 재생')
-    page.add_style_tag(content=SHORT_TIMES)
-    page.evaluate(WATCH_SLIDES)
-    page.wait_for_timeout(1200)
-    assert page.evaluate('window.__slides') == [], '1440: photos moved while paused'
-    toggle.focus()
-    page.keyboard.press('Enter')
-    expect(toggle).to_have_text('사진 멈춤')
-    page.wait_for_function('window.__slides.length >= 3')
-    assert page.evaluate('window.__slides.slice(0, 3)') == ['1', '2', '0'], '1440: photos must loop 1, 2, 0'
-    toggle.click()
-    expect(toggle).to_have_text('사진 재생')
-
     for width in [1440, 390, 320]:
         page.set_viewport_size({'width': width, 'height': 960})
         page.goto(home)
-        dots = [page.locator('.hero-slides-dot').nth(i).bounding_box() for i in range(3)]
-        dot, active, gap = token(page, '--size-dot'), token(page, '--size-dot-active'), token(page, '--space-dot-gap')
-        assert abs(dots[0]['width'] - active) <= 0.5, f'{width}: current dot width {dots[0]["width"]}'
-        for other in dots[1:]:
-            assert abs(other['width'] - dot) <= 0.5 and abs(other['height'] - dot) <= 0.5, f'{width}: dot size'
-        for left, right in zip(dots, dots[1:]):
-            assert abs(right['x'] - left['x'] - left['width'] - gap) <= 0.5, f'{width}: dot gap'
-        slides, controls = box_of(page, '.hero-slides'), box_of(page, '.hero-slides-controls')
-        group, button = box_of(page, '.hero-slides-dots'), box_of(page, '.hero-slides-toggle')
-        assert inside(controls, slides), f'{width}: controls leave the photos'
-        assert not overlaps(group, button), f'{width}: dots overlap the pause button'
+        expect(page.locator('main h1')).to_have_count(1)
+        expect(page.locator('.hero-visual img')).to_have_count(1)
+        assert page.locator('.hero-visual button, .hero-slides').count() == 0, f'{width}: slider leftovers in the banner'
+        page.wait_for_function("document.querySelector('.hero-visual img').complete")
+        photo, layout = box_of(page, '.hero-visual'), box_of(page, '.hero-layout')
         if width == 1440:
-            assert abs(group['x'] + group['width'] / 2 - slides['x'] - slides['width'] / 2) <= 1, '1440: dots not centred'
-            assert abs(button['x'] + button['width'] - controls['x'] - controls['width']) <= 1, '1440: button not at the right'
-            assert not overlaps(group, box_of(page, '.hero-title')), '1440: dots overlap the headline'
-        else:
-            gap_to_button = button['x'] - group['x'] - group['width']
-            assert 0 <= gap_to_button <= 13, f'{width}: dots must sit just left of the button ({gap_to_button})'
-            assert abs(button['x'] + button['width'] - controls['x'] - controls['width']) <= 1, f'{width}: button not at the right'
-            title, layout = box_of(page, '.hero-title'), box_of(page, '.hero-layout')
-            assert title['y'] + title['height'] <= slides['y'] + 1, f'{width}: headline must sit above the photos'
-            assert abs(slides['y'] + slides['height'] - layout['y'] - layout['height']) <= 1, f'{width}: gap below the photos'
-            assert not page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'), f'{width}: overflow'
-
-    page.set_viewport_size({'width': 390, 'height': 960})
-    page.goto(home)
-    page.locator('.hero-slides-toggle').click()
-    page.add_style_tag(content=SHORT_TIMES)
-    page.evaluate(WATCH_SLIDES)
-    expect(page.locator('.hero-slides')).to_have_css('touch-action', 'pan-y')
-    current = lambda: page.locator('.hero-slides').get_attribute('data-slide')
-    swipe(page, 300, 100)
-    assert current() == '1' and page.evaluate(CURRENT_DOTS) == [1], '390: swipe left must show photo 1'
-    expect(page.locator('.hero-slides-toggle')).to_have_text('사진 재생')
-    page.wait_for_timeout(1200)
-    assert current() == '1', '390: paused photos moved after a swipe'
-    swipe(page, 100, 300)
-    assert current() == '0', '390: swipe right must show photo 0'
-    swipe(page, 100, 300)
-    assert current() == '2', '390: swipe right from the first must show the last'
-    assert page.locator('.hero-slide').first.get_attribute('data-state') == 'returning', '390: photo 0 must leave to the right'
-    swipe(page, 200, 180)
-    swipe(page, 300, 100, 'mouse')
-    slides = page.locator('.hero-slides')
-    slides.dispatch_event('pointerdown', {'pointerType': 'touch', 'clientX': 300, 'clientY': 300})
-    slides.dispatch_event('pointercancel', {'pointerType': 'touch'})
-    slides.dispatch_event('pointerup', {'pointerType': 'touch', 'clientX': 100, 'clientY': 300})
-    assert current() == '2', '390: short, mouse and cancelled swipes must not change the photo'
-    page.add_style_tag(content=':root{--motion-hold:1500ms}')
-    page.locator('.hero-slides-toggle').click()
-    page.wait_for_timeout(1000)
-    swipe(page, 300, 100)
-    after = current()
-    page.wait_for_timeout(1000)
-    assert current() == after, '390: a swipe must restart the dwell time'
-    page.wait_for_function(f"document.querySelector('.hero-slides').dataset.slide !== '{after}'", timeout=3000)
-
-    page.emulate_media(reduced_motion='reduce')
-    try:
-        page.set_viewport_size({'width': 1440, 'height': 960})
-        page.goto(home)
-        expect(page.locator('.hero-slides-toggle')).to_be_hidden()
-        assert page.locator('.hero-slides-toggle').get_attribute('hidden') is not None, 'reduced: pause button needs hidden'
-        expect(page.locator('.hero-slides-controls')).to_be_visible()
-        expect(page.locator('.hero-slides-dots')).to_be_visible()
-        slides, group = box_of(page, '.hero-slides'), box_of(page, '.hero-slides-dots')
-        assert abs(group['x'] + group['width'] / 2 - slides['x'] - slides['width'] / 2) <= 1, 'reduced: dots not centred'
-        page.wait_for_timeout(300)
-        assert current() == '0', 'reduced: photos advanced on their own'
-        page.wait_for_function("[...document.querySelectorAll('.hero-slide img')].every((i) => i.complete && i.naturalWidth)")
-        still = ('none', 'matrix(1, 0, 0, 1, 0, 0)')
-        for index in range(3):
-            if index:
-                swipe(page, 300, 100)
-                page.evaluate('new Promise(requestAnimationFrame)')
-            assert current() == str(index), f'reduced: photo {index} not shown'
-            transform = page.locator('.hero-slide').nth(index).evaluate('e => getComputedStyle(e).transform')
-            assert transform in still, f'reduced: photo {index} still moving ({transform})'
+            size = page.evaluate("getComputedStyle(document.querySelector('main h1')).fontSize")
+            assert float(size[:-2]) == token(page, '--size-hero'), f'1440: h1 size {size} differs from --size-hero'
             contrast = lowest_contrast(page, page.locator('.hero-content'), [page.locator('.hero-title')])
-            assert contrast >= 4.5, f'reduced: headline contrast {contrast:.2f} on photo {index}'
-            print(f'  home hero photo {index}: lowest headline contrast {contrast:.2f}')
-            area = {'x': group['x'] - 4, 'y': group['y'] - 4, 'width': group['width'] + 8, 'height': group['height'] + 8}
-            png = base64.b64encode(page.screenshot(clip=area)).decode()
-            dots = [{**page.locator('.hero-slides-dot').nth(i).bounding_box()} for i in range(3)]
-            dots = [{'x': d['x'] - area['x'], 'y': d['y'] - area['y'], 'w': d['width'], 'h': d['height']} for d in dots]
-            for number, ratio in enumerate(page.evaluate(DOT_CONTRAST_JS, [png, dots, 1])):
-                assert ratio >= 3, f'reduced: dot {number} contrast {ratio:.2f} on photo {index}'
-        page.set_viewport_size({'width': 390, 'height': 960})
-        page.goto(home)
-        swipe(page, 300, 100)
-        page.evaluate('new Promise(requestAnimationFrame)')
-        assert current() == '1', 'reduced 390: swipe must show photo 1'
-        assert page.locator('.hero-slide').nth(1).evaluate('e => getComputedStyle(e).transform') in still
-        controls, group = box_of(page, '.hero-slides-controls'), box_of(page, '.hero-slides-dots')
-        assert abs(group['x'] + group['width'] - controls['x'] - controls['width']) <= 1, 'reduced 390: dots not at the right'
-    finally:
-        page.emulate_media(reduced_motion='no-preference')
-
-    context = browser.new_context(java_script_enabled=False, viewport={'width': 1440, 'height': 960})
-    try:
-        plain = context.new_page()
-        plain.route('https://**', lambda route: route.abort())
-        plain.goto(home)
-        expect(plain.locator('.hero-slides-controls')).to_be_hidden()
-        assert plain.locator('.hero-slide:visible').count() == 1, 'no script: only the first photo may show'
-    finally:
-        context.close()
+            assert contrast >= 4.5, f'1440: headline contrast {contrast:.2f} on the banner photo'
+            print(f'  home banner: lowest headline contrast {contrast:.2f}')
+        else:
+            title = box_of(page, '.hero-title')
+            assert title['y'] + title['height'] <= photo['y'] + 1, f'{width}: headline must sit above the photo'
+            assert abs(photo['y'] + photo['height'] - layout['y'] - layout['height']) <= 1, f'{width}: gap below the photo'
+            assert not page.evaluate('document.documentElement.scrollWidth > innerWidth + 1'), f'{width}: overflow'
 
 
 def resolved_colour(page, name):

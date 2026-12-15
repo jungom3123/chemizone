@@ -19,6 +19,54 @@ The KakaoBank reference describes the original visual source. Chemizone now uses
 
 Public categories are defined in `content/catalog/categories.json`: Biocle, Biocoat, 무기안료, 유기안료, 염료, 제지약품, 이차전지 소재, 난연제 / 방염제. Filters are defined in `filters` of the same file. Original product IDs and stored leaf categories remain unchanged. The homepage uses the user-provided Chemizone building image, documented in `docs/ui-assets.md`, with its complete framing preserved.
 
+## Checked rules
+
+`python scripts/audit_design.py` checks these rules in `web_build/css/style.css`, every `<style>` block and `style=""` attribute of every page, inline SVG colours, and the product descriptions the detail dialog and product pages insert. The build is in order when it reports 0 violations.
+
+1. Colour: the only accent colours are the brand reds `#C4312D` (`--color-brand`), `#A52825` (`--color-brand-hover`) and `#FFF3F2` (`--color-brand-soft`). Every other colour is a neutral grey with equal red, green and blue (white and black included). Error states use `--color-error` (= hover red) and `--color-error-surface` (= soft red). Exceptions: product swatches, which take their colour from product data, and the customer logos in `assets/customers`.
+2. Spacing: every `margin`, `padding` and `gap` value is `0`, `auto`, a token from the spacing scale below or a page token (`--space-section` and the other `--space-*` rows of the table), or a `calc()` of tokens with no literal length. Negative space is written `calc(-1 * var(--space-N))`.
+3. Type size: every `font-size` is a token from the type scale below or a `--size-*` token, `inherit`, `1em` or `100%`.
+4. Product descriptions in `content/catalog/products.json` carry no `style` attributes; the dialog and product pages style them through shared classes.
+
+### Spacing scale
+
+| Token | Value | Typical use |
+|---|---|---|
+| --space-1 | 1px | Hairline offsets next to borders |
+| --space-2 | 2px | Underline and focus offsets |
+| --space-4 | 4px | Space inside a compact control |
+| --space-6 | 6px | Tag and swatch gaps |
+| --space-8 | 8px | Icon to label, small gaps |
+| --space-12 | 12px | Control padding, list gaps |
+| --space-16 | 16px | Field padding, paragraph spacing |
+| --space-20 | 20px | Space between related blocks |
+| --space-24 | 24px | Mobile page gutter, card padding |
+| --space-28 | 28px | Space under a header block |
+| --space-32 | 32px | Desktop page gutter, group spacing |
+| --space-40 | 40px | Space between groups in a section |
+| --space-48 | 48px | Dialog padding, heading rows |
+| --space-56 | 56px | Large layout gaps |
+| --space-64 | 64px | Mobile contact bar height |
+| --space-72 | 72px | Large section gaps |
+| --space-80 | 80px | Largest layout gap |
+
+### Type scale
+
+| Token | Value | Typical use |
+|---|---|---|
+| --text-12 | 12px | Tags, captions |
+| --text-13 | 13px | Table cells on phones, helper text |
+| --text-14 | 14px | Table text, meta lines, breadcrumbs |
+| --text-15 | 15px | Buttons, links, compact lists |
+| --text-16 | 16px | Body text |
+| --text-17 | 17px | Article body text |
+| --text-18 | 18px | Summaries, emphasised lines |
+| --text-20 | 20px | Small headings |
+| --text-22 | 22px | Card headings on phones, footer logo |
+| --text-24 | 24px | Card headings |
+| --text-28 | 28px | Headings on phones |
+| --text-40 | 40px | Success symbol |
+
 ## Tokens
 
 Color swatch squares in the catalog take their colour from product data (`swatches` in `content/catalog/products.json`), so they are the one exception to the token-only colour rule.
@@ -43,7 +91,7 @@ Screen CSS takes spacing, type size, radius, blur, veil colour and slide timing 
 | --size-card | 24px | - | - | 22px | Item titles |
 | --radius-action | 3px | - | - | - | Buttons and fields |
 
-Add a token to this table before using a new spacing, size or radius value in screen CSS.
+Add a token to these tables before using a new spacing, size or radius value in screen CSS. Values between two steps use the nearer step.
 
 ## Motion
 

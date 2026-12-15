@@ -48,9 +48,23 @@ def colour_problems(value):
     return problems
 
 
+def parts(value):
+    """Split a CSS value on spaces outside brackets, so calc(-1 * var(--x)) stays whole."""
+    result, depth, current = [], 0, ''
+    for char in value:
+        depth += (char == '(') - (char == ')')
+        if char.isspace() and depth == 0:
+            if current:
+                result.append(current)
+            current = ''
+        else:
+            current += char
+    return result + ([current] if current else [])
+
+
 def spacing_ok(value):
     value = re.sub(r'!important', '', value).strip()
-    for part in re.split(r'\s+(?![^(]*\))', value):
+    for part in parts(value):
         if part in ('0', 'auto', 'inherit', 'initial', 'unset') or re.fullmatch(r'0(?:px|rem|em|%)?', part):
             continue
         if TOKEN.fullmatch(part) or (part.startswith('calc(') and not re.search(r'\d+(?:\.\d+)?(?:px|rem|em)', part)):

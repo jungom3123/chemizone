@@ -75,7 +75,7 @@ AI가 예측했다고 해서 곧바로 쓸 수 있는 소재가 되는 것은 �
 
 새 후보 물질이 아무리 빨리 나와도, 실제 셀에 넣어 평가하려면 규격이 일정한 원료가 필요합니다. 필요한 품목이 정해졌다면 [제품 찾기](http://www.chemizone.co.kr/products.html)에서 제품명이나 등급으로 검색하고, 기술자료(TDS·MSDS·CoA)가 필요하면 [케미존에 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
-#### 참고 자료
+### 참고 자료
 
 - [Google DeepMind — Millions of new materials discovered with deep learning](https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/) (2023)
 

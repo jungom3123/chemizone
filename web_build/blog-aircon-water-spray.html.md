@@ -83,7 +83,7 @@
 
 코팅이 있다고 관리가 필요 없어지는 것은 아닙니다. 필터가 막히거나 배수가 되지 않으면 어떤 표면에서도 물이 튈 수 있습니다. 친수성을 접촉각으로 어떻게 평가하는지는 [코팅 성능을 보는 6가지 기준](http://www.chemizone.co.kr/blog-coating-performance.html) 글에서, 열교환기 핀이 부식되는 환경과 내식 코팅은 [바닷가 집 에어컨은 왜 빨리 삭을까요?](http://www.chemizone.co.kr/blog-seaside-aircon-corrosion.html) 글에서 더 자세히 다룹니다. 열교환기의 종류와 요구 성능을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [HPAC Engineering — The Case of the Wet Filters](https://www.hpac.com/air-conditioning/article/20926058/the-case-of-the-wet-filters): Gerald J. Williams, 2008
 

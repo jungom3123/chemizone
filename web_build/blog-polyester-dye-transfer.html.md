@@ -87,7 +87,7 @@
 
 색이 물에 씻기지 않고 햇빛에 바래는 원리와 안료·염료의 차이는 [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html) 글에서 다룹니다. 물들일 섬유, 가공 온도, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Polyester](https://en.wikipedia.org/wiki/Polyester): 소수성, 폴리에스터에 쓰는 염료는 분산 염료.
 

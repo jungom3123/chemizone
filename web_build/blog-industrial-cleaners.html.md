@@ -95,7 +95,7 @@
 
 소재와 합금, 오염 종류, 사용 설비, 수세 유무와 후공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요. 실제 처리 조건에서 세정성과 소재 영향을 함께 비교하면 제품명이나 한 가지 물성만으로 선택할 때 놓치기 쉬운 공정 조건을 확인할 수 있습니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Alconox — The Aqueous Cleaning Handbook, 5th Edition](https://www.alconox.com/wp-content/uploads/2024/02/Aqueous-Cleaning-Handbook-5th-Edition-Online-Protected-20240223.pdf).
 

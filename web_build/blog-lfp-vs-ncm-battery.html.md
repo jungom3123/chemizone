@@ -115,7 +115,7 @@ LFP 배터리는 NCM 배터리보다 kWh당 가격이 거의 30% 쌉니다.[2](h
 
 첨가제 하나가 배터리의 성격을 바꾸는 것은 아닙니다. 배터리 성능은 양극과 음극, 전해액 조성, 셀 설계, 온도 관리가 함께 결정합니다. 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점으로 이 소재들의 수급·통관·물류를 지원합니다. 검토 중인 전해액 조건과 필요한 자료(TDS·MSDS·CoA)를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 소재를 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Battery University — BU-205: Types of Lithium-ion](https://batteryuniversity.com/article/bu-205-types-of-lithium-ion): 양극·음극 소재, 셀 전압, 충방전 수명, 열폭주 온도
 

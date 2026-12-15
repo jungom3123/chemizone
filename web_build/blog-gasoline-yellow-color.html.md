@@ -101,7 +101,7 @@
 
 물들일 기름이나 왁스의 종류, 원하는 색, 사용 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Gasoline](https://en.wikipedia.org/wiki/Gasoline): 원래 색이 없는 액체, 성분과 용도를 나타내는 염색, 호주의 노란색 휘발유.
 

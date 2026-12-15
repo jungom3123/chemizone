@@ -103,12 +103,12 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .rnd-project:last-child {padding-bottom:0}
 .rnd-project:first-of-type {border-top:0;padding-top:0}
 .rnd-project-heading {display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
-.rnd-project-heading h3 {font-size:28px}
+.rnd-project-heading h2 {font-size:28px}
 .rnd-project-copy > p {max-width:860px;line-height:1.85}
 .rnd-project-copy > p + p {margin-top:10px}
 @media (max-width:850px) {
  .rnd-project {padding-block:32px}
- .rnd-project-heading h3 {font-size:24px}
+ .rnd-project-heading h2 {font-size:24px}
 }
 @media (max-width:560px) {
  .rnd-project-heading {align-items:start;flex-direction:column}
@@ -305,7 +305,7 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .post-content th,.modal-table th {background:var(--color-bg-surface);font-weight:600}
 .post-content tr:last-child td,.modal-table tr:last-child > * {border-bottom:1px solid var(--border-color)}
 .post-citations {margin-top:48px;padding-top:24px;border-top:1px solid var(--border-color);color:var(--color-text-muted);font-size:13px;line-height:1.8;overflow-wrap:anywhere}
-.post-citations h4 {margin-bottom:12px}
+.post-citations h3 {margin-bottom:12px;font-size:16px;line-height:1.5}
 .post-citations ol {padding-left:20px}
 .post-citations a {text-decoration:underline}
 /* Inquiry fields and contact channels. */

@@ -99,7 +99,7 @@ def render(root, web):
         key = project['id']
         paragraphs = ''.join('<p>'+multiline(p.strip())+'</p>' for p in re.split(r'\n\s*\n', project['description']) if p.strip())
         markup = (f'<article class="rnd-project" id="{key}" aria-labelledby="{key}-heading"><div class="rnd-project-copy">'
-                  f'<div class="rnd-project-heading"><h3 id="{key}-heading">{escape(project["name"])}</h3></div>'
+                  f'<div class="rnd-project-heading"><h2 id="{key}-heading">{escape(project["name"])}</h2></div>'
                   + paragraphs + '</div></article>')
         container.append(BeautifulSoup(markup, 'html.parser'))
     if not data['projects']:

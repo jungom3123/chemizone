@@ -103,7 +103,7 @@
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 철문이나 난간에 쓰는 녹 제거제가 아닙니다. 도장 전 표면처리 공정 전체는 [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html) 글에서, 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 새 금속 제품에 기름을 발라 보내는 이유는 [새 공구와 무쇠 팬에는 왜 기름이 발라져 있을까요?](http://www.chemizone.co.kr/blog-new-tools-oil-coating.html) 글에서 더 자세히 다룹니다. 부품의 재질, 녹과 오염의 상태, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Rust](https://en.wikipedia.org/wiki/Rust): 겉녹이 부스러지기 쉽고 쇠를 보호하지 못하는 성질, 녹이 공기와 물을 통과시켜 아래 쇠가 계속 녹스는 것, 녹의 부피 팽창, 소금이 녹을 앞당기는 것.
 

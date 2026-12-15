@@ -96,7 +96,7 @@
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 싱크대나 냄비에 쓰는 세정제가 아닙니다. 녹슨 쇠를 칠하기 전에 거치는 순서는 [녹슨 철문, 바로 페인트를 칠해도 될까요?](http://www.chemizone.co.kr/blog-painting-over-rust.html) 글에서, 탈지부터 방청까지 이어지는 공정 전체는 [금속 표면처리 공정과 제품 선택](http://www.chemizone.co.kr/blog-metal-surface-treatment.html) 글에서 더 자세히 다룹니다. 부품의 재질, 오염의 종류, 세정 설비 방식을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [British Stainless Steel Association — Cleaning methods for stainless steel](https://bssa.org.uk/bssa_articles/cleaning-methods-for-stainless-steel/): 녹 자국이 대개 스테인리스 자체의 부식이 아니라 철 수세미의 쇳가루 때문이라는 것, 염소계 표백제의 얼룩과 구멍·희석·헹굼·밤새 담그지 않기, 소금과 소금·식초 혼합물, 크림 세정제와 옥살산 용액.
 

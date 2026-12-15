@@ -90,7 +90,7 @@
 
 세제가 기름때를 떼어 내는 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서, 녹이 생기는 이유는 [녹은 왜 생길까요?](http://www.chemizone.co.kr/blog-why-rust-forms.html) 글에서 다룹니다. 제거하려는 스케일의 종류, 소재, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
-#### 참고 자료
+### 참고 자료
 
 - [USGS Water Science School — Hardness of Water](https://www.usgs.gov/special-topics/water-science-school/science/hardness-water)
 

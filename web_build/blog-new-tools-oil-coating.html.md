@@ -101,7 +101,7 @@
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 가정의 공구나 조리 도구에 쓰는 제품이 아닙니다. 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서, 세정제가 기름때를 떼어 내는 원리는 [세척제는 어떻게 때를 지울까요?](http://www.chemizone.co.kr/blog-how-cleaners-remove-dirt.html) 글에서 더 자세히 다룹니다. 부품의 재질, 묻어 있는 기름의 종류, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [KNIPEX — Why are my pliers smeared with oil?](https://knowledge.knipex.com/en-us/my-pliers-are-completely-smeared-with-oil-0): 새 펜치의 기름은 출고 때 녹 방지를 위해 바른 것, 쓰기 전에 닦아 내도록 권장.
 

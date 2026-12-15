@@ -109,7 +109,7 @@
 
 카탈로그에는 이 세 제품의 품명과 C.I. 이름만 적혀 있습니다. 실제로 쓸 수 있는지는 잉크 종류와 인쇄 방식에 따라 달라지므로, 쓰려는 잉크 종류, 인쇄 방식, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — RGB color model](https://en.wikipedia.org/wiki/RGB_color_model): 빨강·초록·파랑 빛의 가산 혼합, 화면 장치, 감산 방식인 컬러 프린터.
 

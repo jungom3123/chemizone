@@ -94,7 +94,7 @@
 
 알루미늄 소재의 내식성과 친수성을 검토한다면 이 용도 구분을 제품 상담의 출발점으로 삼을 수 있습니다. 항균성, 냄새 저감이나 열교환효율 개선은 별도의 평가가 필요한 요구 항목이며, 공개 카탈로그만으로 해당 성능을 보장하지 않습니다. 소재, 현재 공정, 도포·건조 설비와 필요한 시험 기준을 정리해 [케미존 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)로 전달하면 적용 가능성과 검증 조건을 구체적으로 논의할 수 있습니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Nippon Paint Surf Chemicals — 기능성 피막 및 친수화 처리](https://www.nipponpaint-surf.com/products/functional_film/)
 

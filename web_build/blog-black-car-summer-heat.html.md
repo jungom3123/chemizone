@@ -98,7 +98,7 @@ LBNL 연구진은 색만 다르고 거의 같은 혼다 시빅 세단 두 대를
 
 햇빛은 물건을 뜨겁게 할 뿐 아니라 색도 바래게 합니다. 자외선이 색을 지우는 원리는 [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html) 글에서 다룹니다. 색을 입힐 재료, 사용 장소(실내·실외), 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Sunlight](https://en.wikipedia.org/wiki/Sunlight): 땅에 닿는 햇빛 에너지의 적외선·가시광·자외선 비율.
 

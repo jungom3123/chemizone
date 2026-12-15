@@ -95,7 +95,7 @@
 
 집에서 기계에 맞는 세제를 골라야 하듯, 현장에서도 세척 설비와 금속 종류에 맞는 세척제를 골라야 합니다. 고르는 기준은 [금속 부품 세척제 선택 기준](http://www.chemizone.co.kr/blog-industrial-cleaners.html) 글에서 더 자세히 다룹니다. 소재, 오염 종류, 세척 설비를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요.
 
-#### 참고 자료
+### 참고 자료
 
 - [This Old House — Why Dishwasher Soap Matters](https://www.thisoldhouse.com/plumbing/why-dishwasher-soap-matters)
 

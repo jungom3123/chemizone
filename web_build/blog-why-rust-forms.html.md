@@ -82,7 +82,7 @@
 
 현장에서 유성 방청유와 수용성 방청제를 고르는 기준, 결로와 포장까지 점검하는 방법은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서 더 자세히 다룹니다. 소재와 필요한 보호 기간, 후공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Chemguide — The rusting of iron](https://www.chemguide.co.uk/14to16/metals/rusting.html)
 

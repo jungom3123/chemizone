@@ -100,7 +100,7 @@ ppm은 100만분의 1을 뜻하며, 100ppm은 100mg/kg과 같은 농도입니다
 
 무기안료와 유기안료가 햇빛에 견디는 정도가 어떻게 다른지는 [햇빛에 간판과 옷 색은 왜 바랠까요?](http://www.chemizone.co.kr/blog-why-colors-fade.html) 글에서 다룹니다. 색을 입힐 재료, 사용 조건, 맞추어야 할 규제를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Chrome yellow](https://en.wikipedia.org/wiki/Chrome_yellow): 크롬산납 조성, 1800년대 초 합성, 낮은 가격, 2001년 생산량, 납과 6가 크롬, 낮은 용해도, 산화물 코팅.
 

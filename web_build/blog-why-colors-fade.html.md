@@ -87,7 +87,7 @@
 
 무기안료 한 종류를 고를 때 색조, 분산, 내산성, 가공 온도를 어떻게 읽는지는 [울트라마린 PB29 안료 선택 기준](http://www.chemizone.co.kr/blog-ultramarine-pigments.html) 글에서 더 자세히 다룹니다. 색을 입힐 재료, 사용 장소(실내·실외), 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Lightfastness](https://en.wikipedia.org/wiki/Lightfastness): 발색단, 자외선에 의한 결합 절단, 블루 울 스케일 1~8등급, 무기·유기 착색제 비교.
 

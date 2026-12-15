@@ -88,7 +88,7 @@ Spray는 코팅액을 분사하여 목표 표면에 도달시키는 방식입니
 
 MCC·MCE라는 적용 대상만으로 이 제품들의 침적·분사 적합성을 판단할 수는 없습니다. 조립된 열교환기 적용이나 다른 도포 방법은 별도 기술 검토와 시험이 필요합니다. 소재, 도면 또는 시료, 조립 순서, 설비 방식과 목표 성능을 준비해 [케미존 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)로 전달해 주세요. 공정에 맞는 제품 검토는 약제의 기능과 실제 도포 조건을 함께 확인하는 데서 시작합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Kaltra — 마이크로채널 열교환기의 친수성 코팅과 배수](https://www.kaltra.com/single-post/2022/09/12/hydrophilic-coating-microchannel-coil)
 

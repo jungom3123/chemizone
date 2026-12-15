@@ -95,7 +95,7 @@
 
 필요한 보호 기간, 소재, 세정 방식, 포장 조건과 후속 도장·용접·조립 공정을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주세요. 얇은 잔류 피막이라도 후공정 적합성은 실제 조건에서 확인해야 합니다. 세정에서 방청, 보관까지 이어지는 조건을 함께 검토하면 녹 문제의 재발 원인을 줄이는 데 도움이 됩니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [AMPP — What is Corrosion?](https://www.ampp.org/technical-research/what-is-corrosion)
 

@@ -93,7 +93,7 @@
 
 물에 녹지 않는 섬유를 물들이는 또 다른 염료는 [폴리에스터 운동복은 왜 다른 옷에 물이 들까요?](http://www.chemizone.co.kr/blog-polyester-dye-transfer.html) 글에서 다룹니다. 물들일 재료, 가공 온도, 원하는 색을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Paraffin wax](https://en.wikipedia.org/wiki/Paraffin_wax): 탄소 원자 20~40개의 탄화수소 혼합물, 물에 녹지 않음.
 

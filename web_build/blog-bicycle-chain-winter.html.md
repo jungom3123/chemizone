@@ -96,7 +96,7 @@
 
 이 제품들은 공장에서 부품을 만드는 과정에 쓰는 공정용 약품이며, 자전거 체인을 닦거나 보관하는 데 쓰는 제품이 아닙니다. 방청제의 종류와 고르는 기준은 [녹 발생 원인과 방청제 선택](http://www.chemizone.co.kr/blog-rust-preventive-oils.html) 글에서 더 자세히 다룹니다. 부품의 재질, 묻어 있는 기름의 종류, 다음 공정까지의 보관 조건을 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 제품을 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Wikipedia — Bicycle chain](https://en.wikipedia.org/wiki/Bicycle_chain): 체인의 재질(탄소강·합금강, 니켈 도금, 스테인리스강), 닦은 뒤에 기름을 치는 원칙, 액체 윤활유와 먼지, 먼지와 체인 수명, 자로 재는 교체 기준(254→256mm, 24칸 306mm), 톱니 마모와 비용.
 

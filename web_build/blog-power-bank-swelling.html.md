@@ -117,7 +117,7 @@
 
 케미존은 해외 전해액 첨가제 전문 제조사의 한국 공식 대리점으로 이 소재들의 수급·통관·물류를 지원합니다. 실제 배터리의 가스 발생은 전극, 전해액 조성, 제조 공정에 따라 달라지므로 첨가제 하나로 결정되지 않습니다. 검토 중인 전해액 조건과 필요한 자료(TDS·MSDS·CoA)를 정리해 [케미존에 기술 문의](http://www.chemizone.co.kr/contact.html?type=technical)해 주시면 조건에 맞는 소재를 함께 검토합니다.
 
-#### 참고 자료
+### 참고 자료
 
 - [Frontiers in Chemical Engineering — How Gas Generates in Pouch Cells and Affects Consumer Products](https://www.frontiersin.org/journals/chemical-engineering/articles/10.3389/fceng.2022.828375/full): R. Aalund, B. Endreddy, M. Pecht, Frontiers in Chemical Engineering 4, 828375 (2022)
 

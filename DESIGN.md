@@ -36,8 +36,8 @@ Screen CSS takes spacing, type size, radius, blur, veil colour and slide timing 
 | --size-lead | 20px | - | - | 18px | Business division introduction text |
 | --size-tab | 18px | 16px | - | 15px | Business tab label |
 | --size-tab-height | 64px | - | - | 52px | Business tab height |
-| --blur-photo | 12px | - | - | - | Blur of the photo behind a business introduction |
-| --color-veil | rgb(255 255 255 / .8) | - | - | - | White veil over that blurred photo |
+| --blur-photo | 4px | - | - | - | Blur of the photo behind a business introduction |
+| --color-veil | rgb(255 255 255 / .7) | - | - | - | White veil over that blurred photo |
 | --size-display | 42px | - | 36px | 32px | Page h1 |
 | --size-heading | 32px | - | - | 28px | Section h2 |
 | --size-card | 24px | - | - | 22px | Item titles |

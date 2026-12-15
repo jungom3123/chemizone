@@ -10,7 +10,7 @@
  --space-page-top:32px; --space-page-bottom:28px; --space-content-start:32px;
  --size-hero:64px; --size-display:42px; --size-heading:32px; --size-card:24px;
  --size-lead:20px; --size-tab:18px; --size-tab-height:64px;
- --blur-photo:12px; --color-veil:rgb(255 255 255 / .8);
+ --blur-photo:4px; --color-veil:rgb(255 255 255 / .7);
  --motion-fast:150ms; --motion-base:250ms; --motion-enter:400ms; --ease-out:cubic-bezier(.2,.7,.2,1);
 }
 * {box-sizing:border-box;margin:0;padding:0}

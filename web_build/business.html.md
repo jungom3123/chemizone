@@ -38,17 +38,23 @@ Surface Treatment
 
 - ![](http://www.chemizone.co.kr/assets/business/08-surface-cutting-degreasing.webp)
 
+Water-Soluble Cutting Fluids & Degreasers
+
 #### 수용성 절삭유 및 탈지제
 
 가공 공정용 수용성 절삭유, 부품 및 설비용 탈지·세척제
 
 - ![](http://www.chemizone.co.kr/assets/business/09-surface-conversion-rustproof.webp)
 
+Conversion Coatings & Rust Inhibitors
+
 #### 화성피막 및 방청제
 
 친환경 전처리 화성피막제, 공정 간·수출용 방청 솔루션
 
 - ![](http://www.chemizone.co.kr/assets/business/10-surface-functional-coating.webp)
+
+Anti-Corrosion & Hydrophilic Coatings
 
 #### 내식·친수 기능성 코팅제
 
@@ -130,17 +136,23 @@ Battery Materials
 
 - ![](http://www.chemizone.co.kr/assets/business/14-battery-binder-slurry.webp)
 
+Electrode Binders & Slurries
+
 #### 전극 바인더 · 슬러리
 
 고밀도 전극 구현과 활물질·도전재 분산 안정성을 높여 배터리 수명과 출력 특성을 개선하는 고분자 바인더·슬러리 솔루션
 
 - ![](http://www.chemizone.co.kr/assets/business/15-battery-electrolyte-additive.webp)
 
+Electrolyte Additives
+
 #### 전해액 기능성 첨가제
 
 고온 수명, 저온 출력, 계면 피막(SEI/CEI: 전극 표면 보호막) 안정성을 강화해 셀 안전성과 사이클 특성을 높이는 고순도 기능성 첨가제
 
 - ![](http://www.chemizone.co.kr/assets/business/16-battery-carbon-coating.webp)
+
+Current Collector Carbon Coatings
 
 #### 집전체 카본코팅제
 
@@ -169,17 +181,23 @@ Electronic Materials
 
 - ![](http://www.chemizone.co.kr/assets/business/19-electronics-precision-cleaner.webp)
 
+Ultra-Precision Cleaners
+
 #### 초정밀 세정제
 
 친환경 계면활성제 기반의 수용성·저기포·비부식 설계로 Glass 기판, LCD, Cell의 미세 오일과 불순물을 얼룩 없이 제거하는 초정밀 세정 솔루션
 
 - ![](http://www.chemizone.co.kr/assets/business/20-electronics-stripper-developer.webp)
 
+Strippers, Developers & Stabilizers
+
 #### 박리제 · 현상액 · 안정제
 
 물 희석형 유기계 PR 박리제와 FPCB용 박리·현상·안정제로 Al·Cu 기재 손상을 방지하고 우수한 해상도와 폐수 처리 용이성을 구현하는 공정 약품
 
 - ![](http://www.chemizone.co.kr/assets/business/21-electronics-solvent.webp)
+
+High-Purity Solvents & Raw Materials
 
 #### 고순도 전자급 용제 · 핵심 원료
 
@@ -210,17 +228,23 @@ Specialty Chemicals
 
 - ![](http://www.chemizone.co.kr/assets/business/22-chemicals-paper-water.webp)
 
+Papermaking & Water Treatment Chemicals
+
 #### 제지 · 수처리 약품
 
 지력증강제와 고분자 응집제 등 제지 공정 효율과 폐수·공정수 수질 관리를 지원하는 기능성 수용성 폴리머 솔루션
 
 - ![](http://www.chemizone.co.kr/assets/business/23-chemicals-flame-retardant.webp)
 
+Flame Retardants
+
 #### 방염제
 
 무기염계·수용성 수지계 등 적용 기재에 맞춘 방염·난연 솔루션으로 섬유, 목재 및 건축·산업 자재의 화재 안전성을 강화
 
 - ![](http://www.chemizone.co.kr/assets/business/24-chemicals-recycled-sourcing.webp)
+
+Recycled & Globally Sourced Materials
 
 #### 순환 · 글로벌 소싱 소재
 

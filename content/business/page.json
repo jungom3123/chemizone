@@ -37,6 +37,7 @@
       "areas": [
         {
           "title": "수용성 절삭유 및 탈지제",
+          "englishTitle": "Water-Soluble Cutting Fluids & Degreasers",
           "description": "가공 공정용 수용성 절삭유, 부품 및 설비용 탈지·세척제",
           "image": {
             "src": "assets/business/08-surface-cutting-degreasing.webp",
@@ -45,6 +46,7 @@
         },
         {
           "title": "화성피막 및 방청제",
+          "englishTitle": "Conversion Coatings & Rust Inhibitors",
           "description": "친환경 전처리 화성피막제, 공정 간·수출용 방청 솔루션",
           "image": {
             "src": "assets/business/09-surface-conversion-rustproof.webp",
@@ -53,6 +55,7 @@
         },
         {
           "title": "내식·친수 기능성 코팅제",
+          "englishTitle": "Anti-Corrosion & Hydrophilic Coatings",
           "description": "알루미늄 열교환기용 고내식·초친수 기능성 코팅 솔루션",
           "image": {
             "src": "assets/business/10-surface-functional-coating.webp",
@@ -248,6 +251,7 @@
       "areas": [
         {
           "title": "전극 바인더 · 슬러리",
+          "englishTitle": "Electrode Binders & Slurries",
           "description": "고밀도 전극 구현과 활물질·도전재 분산 안정성을 높여 배터리 수명과 출력 특성을 개선하는 고분자 바인더·슬러리 솔루션",
           "image": {
             "src": "assets/business/14-battery-binder-slurry.webp",
@@ -256,6 +260,7 @@
         },
         {
           "title": "전해액 기능성 첨가제",
+          "englishTitle": "Electrolyte Additives",
           "description": "고온 수명, 저온 출력, 계면 피막(SEI/CEI: 전극 표면 보호막) 안정성을 강화해 셀 안전성과 사이클 특성을 높이는 고순도 기능성 첨가제",
           "image": {
             "src": "assets/business/15-battery-electrolyte-additive.webp",
@@ -264,6 +269,7 @@
         },
         {
           "title": "집전체 카본코팅제",
+          "englishTitle": "Current Collector Carbon Coatings",
           "description": "알루미늄·동박 집전체의 계면 저항을 낮추고 활물질 밀착력을 높여 고출력·고안정성 전극 구현을 지원하는 기능성 코팅 솔루션",
           "image": {
             "src": "assets/business/16-battery-carbon-coating.webp",
@@ -333,6 +339,7 @@
       "areas": [
         {
           "title": "초정밀 세정제",
+          "englishTitle": "Ultra-Precision Cleaners",
           "description": "친환경 계면활성제 기반의 수용성·저기포·비부식 설계로 Glass 기판, LCD, Cell의 미세 오일과 불순물을 얼룩 없이 제거하는 초정밀 세정 솔루션",
           "image": {
             "src": "assets/business/19-electronics-precision-cleaner.webp",
@@ -341,6 +348,7 @@
         },
         {
           "title": "박리제 · 현상액 · 안정제",
+          "englishTitle": "Strippers, Developers & Stabilizers",
           "description": "물 희석형 유기계 PR 박리제와 FPCB용 박리·현상·안정제로 Al·Cu 기재 손상을 방지하고 우수한 해상도와 폐수 처리 용이성을 구현하는 공정 약품",
           "image": {
             "src": "assets/business/20-electronics-stripper-developer.webp",
@@ -349,6 +357,7 @@
         },
         {
           "title": "고순도 전자급 용제 · 핵심 원료",
+          "englishTitle": "High-Purity Solvents & Raw Materials",
           "description": "엄격한 순도·불순물 관리를 거친 고순도 극성 용제 및 아민 원료(DMSO, THF, HEP, EL, MEG)로 박리·세정·EBR(웨이퍼 가장자리 감광액 제거) 및 정밀 배합 공정을 지원",
           "image": {
             "src": "assets/business/21-electronics-solvent.webp",
@@ -433,6 +442,7 @@
       "areas": [
         {
           "title": "제지 · 수처리 약품",
+          "englishTitle": "Papermaking & Water Treatment Chemicals",
           "description": "지력증강제와 고분자 응집제 등 제지 공정 효율과 폐수·공정수 수질 관리를 지원하는 기능성 수용성 폴리머 솔루션",
           "image": {
             "src": "assets/business/22-chemicals-paper-water.webp",
@@ -441,6 +451,7 @@
         },
         {
           "title": "방염제",
+          "englishTitle": "Flame Retardants",
           "description": "무기염계·수용성 수지계 등 적용 기재에 맞춘 방염·난연 솔루션으로 섬유, 목재 및 건축·산업 자재의 화재 안전성을 강화",
           "image": {
             "src": "assets/business/23-chemicals-flame-retardant.webp",
@@ -449,6 +460,7 @@
         },
         {
           "title": "순환 · 글로벌 소싱 소재",
+          "englishTitle": "Recycled & Globally Sourced Materials",
           "description": "재생 플라스틱(PP·PS 등)과 글로벌 네트워크 기반의 산업용 원료를 물성 검증 후 안정적으로 공급하는 순환·소싱 소재 라인업",
           "image": {
             "src": "assets/business/24-chemicals-recycled-sourcing.webp",
@@ -522,6 +534,7 @@
       "areas": [
         {
           "title": "단관능 모노머",
+          "englishTitle": "Monofunctional Monomers",
           "description": "점도를 낮추는 반응성 희석제로 쓰이며, 기재 밀착성과 유연성을 조절합니다.",
           "image": {
             "src": "assets/business/18-chemicals-header.webp",
@@ -530,6 +543,7 @@
         },
         {
           "title": "2관능 모노머",
+          "englishTitle": "Difunctional Monomers",
           "description": "경화 속도와 도막 경도의 균형을 맞추는 범용 모노머입니다.",
           "image": {
             "src": "assets/business/18-chemicals-header.webp",
@@ -538,6 +552,7 @@
         },
         {
           "title": "3관능·다관능 모노머",
+          "englishTitle": "Trifunctional & Multifunctional Monomers",
           "description": "가교 밀도를 높여 경도와 내화학성, 내마모성을 강화합니다.",
           "image": {
             "src": "assets/business/18-chemicals-header.webp",

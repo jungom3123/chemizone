@@ -26,6 +26,17 @@
 - [이차전지 소재](http://www.chemizone.co.kr/catalog/battery.md): 8개 제품의 등급명, 설명 및 공개 사양.
 - [난연제 / 방염제](http://www.chemizone.co.kr/catalog/flame.md): 15개 제품의 등급명, 설명 및 공개 사양.
 
+## 안료 제품
+
+케미존은 무기안료 128개와 유기안료 102개 품목의 사양을 공개 카탈로그에 게시합니다. 플라스틱·도료·잉크 착색용이며, 가격·재고·납기는 회사에 문의해 주세요.
+
+- [무기안료 128개](http://www.chemizone.co.kr/catalog/inorganic.md): 계열별 복합 산화물 27개, 산화철 51개, 울트라마린 41개, 하이브리드 7개, 산화크롬 2개. 예: Ultramarine Blue, Yellow 5000, Co Blue 1199, Co Blue 1024.
+- [유기안료 102개](http://www.chemizone.co.kr/catalog/organic.md): 계열별 중국산 56개, 인도산 46개. 예: Fast Yellow G, Red R, Fast Yellow 10G, Red RB.
+- 울트라마린 블루 (PB29) (무기안료): 플라스틱 컴파운딩, 도료, 잉크. 뛰어난 내열성·내광성·내알칼리성과 선명한 청색 발색 및 황변 보정. 취급 브랜드: 바이브란츠(Vibrantz), 수달산(Sudarshan). [비즈니스 페이지](http://www.chemizone.co.kr/business.html.md)
+- 이산화티타늄 (TiO₂) (무기안료): 플라스틱, 도료, 마스터배치, 잉크. 높은 백색도, 은폐력, 내후성 및 우수한 분산 안정성. 취급 브랜드: 베네토(Venator). [비즈니스 페이지](http://www.chemizone.co.kr/business.html.md)
+- 티탄 옐로우 (무기안료): 엔지니어링 플라스틱, 내열 도료, 건축재. 고온 가공에서도 변색 없는 탁월한 내열·내후·내화학성. 취급 브랜드: 토마테크(Tomatec). [비즈니스 페이지](http://www.chemizone.co.kr/business.html.md)
+- 유기안료 시리즈 (아조·프탈로시아닌 등) (유기안료): 플라스틱, 도료, 잉크, 코팅. 높은 착색력과 선명한 색조 구현 및 다양한 기재에서의 분산성. [비즈니스 페이지](http://www.chemizone.co.kr/business.html.md)
+
 ## 연구개발
 
 - [연구개발](http://www.chemizone.co.kr/rnd.html.md): 연구개발 소개와 개발 부문별 개발 방향.

@@ -130,6 +130,58 @@ def configured_origin(web=None):
     return url.scheme+'://'+url.netloc
 
 
+PIGMENTS = ['inorganic', 'organic']
+BUSINESS = ROOT / 'content/business/page.json'
+
+
+def series_counts(products, category):
+    """[(series label, count)] in the order the catalog filter lists them."""
+    flt = next((f for f in LEAVES[category].get('filters', []) if f['field'] == 'series'), None)
+    items = [p for p in products if p['category'] == category]
+    return [(o['label'], sum(o['id'] in p.get('series', []) for p in items)) for o in (flt['options'] if flt else [])]
+
+
+def pigment_lineup():
+    divisions = json.loads(BUSINESS.read_text(encoding='utf-8')).get('divisions', [])
+    division = next((d for d in divisions if d['id'] == 'pigment'), None)
+    return [row for row in (division['lineup']['rows'] if division else []) if '안료' in row[0]]
+
+
+def pigment_section(products, origin):
+    """A direct answer to "케미존 안료 제품은?" for assistants that read llms.txt."""
+    counts = {c: sum(p['category'] == c for p in products) for c in PIGMENTS}
+    lines = ['## 안료 제품', '',
+             f'케미존은 무기안료 {counts["inorganic"]}개와 유기안료 {counts["organic"]}개 품목의 사양을 공개 카탈로그에 게시합니다. '
+             '플라스틱·도료·잉크 착색용이며, 가격·재고·납기는 회사에 문의해 주세요.', '']
+    for category in PIGMENTS:
+        group = [p for p in products if p['category'] == category]
+        series = ', '.join(f'{label} {count}개' for label, count in series_counts(products, category))
+        examples = ', '.join(p['grade'] for p in group[:4])
+        lines.append(f'- [{LABELS[category]} {len(group)}개]({urljoin(origin, "catalog/"+category+".md")}): '
+                     f'계열별 {series}. 예: {examples}.')
+    for row in pigment_lineup():
+        brand = f' 취급 브랜드: {row[2]}.' if row[2].strip() not in ('', '-') else ''
+        lines.append(f'- {row[1]} ({row[0]}): {row[3]}. {row[4]}.{brand} '
+                     f'[비즈니스 페이지]({urljoin(origin, "business.html.md")})')
+    return lines + ['']
+
+
+def offer_catalog(products, origin):
+    """schema.org OfferCatalog of the public product groups, with series for groups that have them."""
+    groups = []
+    for category in TREE:
+        group = [p for p in products if matches(p, category['id'])]
+        entry = {'@type': 'OfferCatalog', 'name': category['label'], 'description': category.get('description', ''),
+                 'numberOfItems': len(group), 'url': urljoin(origin, category_url(category['id']))}
+        series = [(label, count) for label, count in series_counts(products, category['id']) if count] if category['id'] in LEAVES else []
+        if series:
+            entry['itemListElement'] = [{'@type': 'OfferCatalog', 'name': f'{category["label"]} {label}', 'numberOfItems': count}
+                                        for label, count in series]
+        groups.append(entry)
+    return {'@type': 'OfferCatalog', 'name': '케미존 제품 카탈로그', 'numberOfItems': len(products),
+            'url': urljoin(origin, 'products.html'), 'itemListElement': groups}
+
+
 def render(root, web, origin, products):
     WEB = web
     PAGES=public_pages(web)
@@ -244,6 +296,12 @@ def render(root, web, origin, products):
             tag=soup.new_tag('script',type='application/ld+json')
             tag.string=json.dumps(data,ensure_ascii=False)
             soup.head.append(tag)
+        if filename=='index.html':
+            for tag in soup.select('script[type="application/ld+json"]'):
+                data=json.loads(tag.string)
+                if data.get('@type')=='Organization':
+                    data['hasOfferCatalog']=offer_catalog(products,origin)
+                    tag.string=json.dumps(data,ensure_ascii=False)
         for tag in soup.select('script[type="application/ld+json"]'):
             tag.string='\n'+json.dumps(replace_origin(json.loads(tag.string)),ensure_ascii=False,indent=2).replace('<','\\u003c')+'\n'
 
@@ -327,7 +385,7 @@ def render(root, web, origin, products):
         f'- [개인정보 처리방침]({urljoin(origin,"privacy.html.md")}): 문의 회신에 처리하는 개인정보와 문의처.','',
         '## 제품 카탈로그','',
         f'- [전체 제품 안내]({urljoin(origin,"products.html.md")}): {len(TREE)}개 상위 제품군의 공개 자료 목록.',
-        *category_links,'', '## 연구개발','',
+        *category_links,'', *pigment_section(products, origin), '## 연구개발','',
         f'- [연구개발]({urljoin(origin,"rnd.html.md")}): 연구개발 소개와 개발 부문별 개발 방향.','',
         '## 기술 블로그','',
         f'- [기술 블로그 목록]({urljoin(origin,"blog.html.md")}): 게시된 기술 글 목록.',

@@ -2,7 +2,8 @@
 
 원문: [기초 소재부터 고기능 케미컬까지, 현장 맞춤형 화학 솔루션](http://www.chemizone.co.kr/index.html)
 
-용인 제조공장 · 기업부설 R&D 센터 · 글로벌 무역 네트워크를 바탕으로 공급합니다.
+# 기초 소재부터 고기능 케미컬까지,
+현장 맞춤형 화학 솔루션
 
 ![](http://www.chemizone.co.kr/assets/business/01-home-hero.webp)
 
@@ -10,7 +11,7 @@
 
 [비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
 
-- ![기능성 코팅을 입힌 알루미늄 열교환기](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
+- ![장갑 낀 손으로 세척하는 정밀 가공 금속 부품](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
 
 표면처리 사업
 
@@ -20,7 +21,7 @@
 
 자세히 보기
 
-- ![파랑, 흰색, 노랑 안료 분말](http://www.chemizone.co.kr/assets/business/03-home-pigment.webp)
+- ![여러 색의 안료 분말 더미](http://www.chemizone.co.kr/assets/business/03-home-pigment.webp)
 
 안료 및 염료 사업
 
@@ -32,25 +33,13 @@
 
 - ![전극 코팅이 입혀진 동박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.webp)
 
-2차전지 사업
+이차전지 사업
 
 ### [첨단 산업을  더 정밀하게](http://www.chemizone.co.kr/business.html#battery)
 
 바인더·전해액 첨가제 등 배터리 핵심 소재
 
 자세히 보기
-
-- **기업부설 R&D 센터**
-
-금속 표면처리 전 공정의 배합 설계와 맞춤 개발
-
-- **용인 제조공장**
-
-자체 제조시설에서 세척제·방청제·코팅제 생산
-
-- **글로벌 무역 네트워크**
-
-약 30년 안료 무역 노하우와 글로벌 소싱 네트워크
 
 ## 어떤 제품이 필요하세요?
 

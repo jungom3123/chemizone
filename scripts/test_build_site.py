@@ -298,5 +298,25 @@ class FootnoteRuleTests(unittest.TestCase):
             with self.assertRaises(ValueError, msg=body):
                 self.check(body, sources)
 
+class BusinessHomeCardTests(unittest.TestCase):
+    def test_home_visible_hides_card_but_keeps_tab(self):
+        sys.path.insert(0, str(ROOT/'scripts'))
+        import build_business
+        data = json.loads((ROOT/'content/business/page.json').read_text(encoding='utf-8'))
+        result = build_business.validate(data)
+        shown = [d['id'] for d in result['divisions'] if d['visible']]
+        on_home = [d['id'] for d in result['divisions'] if d['visible'] and d['home']['visible']]
+        with TemporaryDirectory() as temp:
+            web = Path(temp)
+            for name in ['business.html', 'index.html']:
+                shutil.copy(ROOT/'web_build'/name, web/name)
+            build_business.render(ROOT, web)
+            self.assertEqual((web/'business.html').read_text(encoding='utf-8').count('class="business-tab"'), len(shown))
+            self.assertEqual((web/'index.html').read_text(encoding='utf-8').count('class="home-business-card"'), len(on_home))
+        self.assertLess(len(on_home), len(shown), 'content should keep at least one division off the home cards')
+        data['divisions'][0]['home']['visible'] = 'no'
+        with self.assertRaises(ValueError):
+            build_business.validate(data)
+
 if __name__ == '__main__':
     unittest.main()

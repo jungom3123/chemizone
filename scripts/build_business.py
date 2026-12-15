@@ -45,7 +45,7 @@ def validate(data):
     known = {item['id'] for item in TREE} | {child['id'] for item in TREE for child in item.get('children', [])}
     result = {'id': 'business', 'title': checked_text(data, 'title', 40),
               'description': checked_text(data, 'description', 300),
-              'divisions': [], 'strengths': []}
+              'divisions': []}
     ids = set(RESERVED)
     for item in checked_list(data, 'divisions', 8):
         if not isinstance(item, dict) or not isinstance(item.get('visible'), bool):
@@ -61,7 +61,11 @@ def validate(data):
         home = item.get('home')
         if not isinstance(home, dict):
             raise ValueError(f'{key}: 홈 카드 내용을 확인해 주세요.')
-        division['home'] = {'eyebrow': checked_text(home, 'eyebrow', 40), 'headline': checked_text(home, 'headline', 40),
+        # home.visible: false keeps a division off the home cards while its business tab stays shown.
+        if not isinstance(home.get('visible', True), bool):
+            raise ValueError(f'{key}: 홈 카드 공개 여부를 확인해 주세요.')
+        division['home'] = {'visible': home.get('visible', True),
+                            'eyebrow': checked_text(home, 'eyebrow', 40), 'headline': checked_text(home, 'headline', 40),
                             'description': checked_text(home, 'description', 80), 'image': checked_image(home)}
         explainer = item.get('explainer')
         if explainer is not None:
@@ -101,10 +105,6 @@ def validate(data):
         result['divisions'].append(division)
     if not any(d['visible'] for d in result['divisions']):
         raise ValueError('공개할 사업 분야가 한 개 이상 필요합니다.')
-    for item in checked_list(data, 'strengths', 4):
-        if not isinstance(item, dict):
-            raise ValueError('강점 항목의 형식을 확인해 주세요.')
-        result['strengths'].append({'title': checked_text(item, 'title', 30), 'description': checked_text(item, 'description', 120)})
     return result
 
 
@@ -190,11 +190,7 @@ def render(root, web):
     soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
     grid = soup.select_one('.home-business-grid')
     grid.clear()
-    grid.append(BeautifulSoup(''.join(home_card(d) for d in shown), 'html.parser'))
-    strip = soup.select_one('.home-strengths-list')
-    strip.clear()
-    strip.append(BeautifulSoup(''.join(f'<li><strong class="home-strength-title">{escape(s["title"])}</strong><p>{escape(s["description"])}</p></li>'
-                                       for s in data['strengths']), 'html.parser'))
+    grid.append(BeautifulSoup(''.join(home_card(d) for d in shown if d['home']['visible']), 'html.parser'))
     path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
     return data
 

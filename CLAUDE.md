@@ -28,6 +28,7 @@ npm test              # node scripts/test_catalog_search.cjs && node scripts/ver
 npm run lint:fix && npm run format && npm run check   # 자동 수정 순서. 두 번 실행해 변경이 없어야 함
 
 python scripts/verify_site.py   # 임시 복사본 + 임의 포트 서버에서 11단계 전체 검증
+python scripts/verify_site.py verify_ui package_cafe24   # 이름을 준 단계만 실행(build_site는 항상 먼저)
 python scripts/verify_ui.py     # 모든 페이지(404 포함) × 1440/390/320px UI만 검사
 python scripts/test_build_site.py   # 빌드 실패/복구 회귀 14개 (unittest)
 python -m unittest scripts.test_build_site.BuildPublicationTests.test_repeat_build_is_byte_identical   # 단일 테스트
@@ -40,6 +41,14 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 
 `verify_site.py`는 `build_site → test_build_site → test_catalog_search → verify_category_model → verify_blog → verify_contact_form → verify_catalog_cleanup → verify_llm_resources → test_catalog_browser → verify_ui → package_cafe24` 순서로 실행하며, 로그는 `production_artifacts/site-verification/`에 남는다. 실행 중 원본 파일을 편집하지 않는다. 개별 `verify_*.py` 중 일부(`verify_blog.py`, `verify_llm_resources.py`)는 작업 폴더의 출력을 직접 수정하거나 8765 포트 서버를 가정하므로, 단독 실행보다 `verify_site.py`를 쓴다.
 
+**메모리가 모자랄 때(2026-12-14 사용자 결정):** 이 PC는 메모리가 8GB라 전체 검증(약 9분, `test_build_site` 3.5분·`verify_ui` 3분)이 메모리 부족으로 중간에 꺼진 적이 있다. 전체 검증이 메모리 때문에 한 번 더 꺼지면 그때부터는 전체 대신 아래 묶음으로 나눠 하나씩 포그라운드로 돌린다(백그라운드 셸은 대기 중 메모리가 모자라면 시스템이 끈다). 모든 묶음이 통과해야 전체 통과로 본다. 돌리기 전에 필요 없는 Aside 탭·브라우저와 남은 검증 프로세스를 닫는다.
+
+1. `npm run check && npm test`
+2. `python scripts/verify_site.py test_build_site`
+3. `python scripts/verify_site.py verify_blog verify_contact_form verify_catalog_cleanup verify_llm_resources test_catalog_browser`
+4. `python scripts/verify_site.py verify_ui`
+5. `python scripts/verify_site.py package_cafe24`
+
 ## 아키텍처
 
 **원본 → 생성기 → 공개 출력** 한 방향 파이프라인이다. 생성 결과를 직접 고치면 다음 빌드에서 덮어쓴다.
@@ -49,7 +58,7 @@ python redesign-lab/serve.py --open   # 리디자인 비교 랩(로컬 전용) h
 | `content/blog/blog-*.json` (스키마 `post.schema.json`, 추가 필드 금지) | `web_build/blog-*.html`, `blog.html`, 홈 최신 글 3개 |
 | `content/catalog/products.json`, `categories.json`, `product-aliases.json`(합쳐서 없어진 제품 ID → 남은 ID) | `web_build/js/products_data.js`(검색 요약·필터 값·별칭, 압축), `products-details.json`(상세, 지연 로딩), `products.html` 정적 표 행 413개 |
 | `content/research/page.json` | `web_build/rnd.html` |
-| `content/business/page.json` (사업 분야별 `visible`로 공개·숨김, 표의 `hiddenColumns`로 열 숨김) | `web_build/business.html`, 홈 사업 카드·강점 줄 |
+| `content/business/page.json` (사업 분야별 `visible`로 공개·숨김, `home.visible: false`면 홈 카드에서만 뺌, 표의 `hiddenColumns`로 열 숨김) | `web_build/business.html`, 홈 사업 카드 |
 | `templates/pages/*.html`, `templates/partials/{header,footer}.html`, `templates/blog-post.html` | 모든 공개 HTML |
 | `web_build/css/style.css`, `web_build/js/{app,catalog,catalog-search}.js` | 직접 편집하는 유일한 web_build 파일 (해시 버전은 빌드가 붙임) |
 

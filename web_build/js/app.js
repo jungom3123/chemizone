@@ -176,6 +176,11 @@ function markReadingSection(toc) {
         heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))
     }));
 
+    const bar = document.createElement('span');
+
+    bar.className = 'toc-indicator';
+    toc.append(bar);
+
     let frame = 0;
 
     const mark = () => {
@@ -184,15 +189,31 @@ function markReadingSection(toc) {
         // Headings placed side by side share a top, so all of them are marked together.
         const reading = Math.max(...tops.filter((top) => top < 140));
 
+        const current = [];
+
         for (const [index, section] of sections.entries()) {
-            if (tops[index] === reading) section.link.setAttribute('aria-current', 'location');
-            else section.link.removeAttribute('aria-current');
+            if (tops[index] === reading) {
+                section.link.setAttribute('aria-current', 'location');
+                current.push(section.link);
+            } else section.link.removeAttribute('aria-current');
         }
+
+        // One bar covers every marked link; it slides because only its transform and height change.
+        bar.hidden = current.length === 0;
+
+        if (current.length === 0) return;
+        const top = current[0].getBoundingClientRect().top;
+
+        bar.style.transform = `translateY(${top - toc.getBoundingClientRect().top - toc.clientTop}px)`;
+        bar.style.height = `${current.at(-1).getBoundingClientRect().bottom - top}px`;
     };
 
-    addEventListener('scroll', () => {
+    const schedule = () => {
         frame ||= requestAnimationFrame(mark);
-    });
+    };
+
+    addEventListener('scroll', schedule);
+    addEventListener('resize', schedule);
     mark();
 }
 
@@ -204,23 +225,46 @@ function initBusinessTabs() {
     if (tabs.length < 2 || panels.length !== tabs.length) return;
     document.querySelector('.business-panels').classList.add('business-tabs-ready');
 
+    const nav = document.querySelector('.business-tabs-nav');
+    const indicator = document.createElement('span');
+
+    indicator.className = 'business-tabs-indicator';
+    nav.append(indicator);
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    let shown = -1;
+
+    // The white box behind the selected tab; measured again whenever the tab row reflows.
+    const place = () => {
+        const tab = tabs[shown].getBoundingClientRect();
+        const row = nav.getBoundingClientRect();
+
+        indicator.style.transform = `translate(${tab.left - row.left}px, ${tab.top - row.top}px)`;
+        indicator.style.width = `${tab.width}px`;
+        indicator.style.height = `${tab.height}px`;
+    };
+
     const show = (id, focus) => {
         const index = Math.max(
             0,
             panels.findIndex((panel) => panel.id === id)
         );
 
+        const moved = shown >= 0 && index !== shown && !still.matches;
+
         panels.forEach((panel, i) => {
             panel.hidden = i !== index;
+            delete panel.dataset.enter;
         });
+
+        if (moved) panels[index].dataset.enter = index > shown ? 'next' : 'prev';
         tabs.forEach((tab, i) => {
             if (i === index) tab.setAttribute('aria-current', 'true');
             else tab.removeAttribute('aria-current');
         });
+        shown = index;
+        place();
 
         if (focus) {
-            const nav = document.querySelector('.business-tabs-nav');
-
             if (nav.getBoundingClientRect().top < 0 || nav.getBoundingClientRect().top > 120) {
                 nav.scrollIntoView({ block: 'start' });
             }
@@ -237,6 +281,12 @@ function initBusinessTabs() {
 
     addEventListener('hashchange', () => show(decodeURIComponent(location.hash.slice(1)), true));
     show(decodeURIComponent(location.hash.slice(1)), false);
+    panels.forEach((panel) =>
+        panel.addEventListener('animationend', () => {
+            delete panel.dataset.enter;
+        })
+    );
+    new ResizeObserver(place).observe(nav);
 
     // The hash also scrolls to the panel; start at the top of the page instead.
     if (location.hash) requestAnimationFrame(() => scrollTo(0, 0));

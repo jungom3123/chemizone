@@ -8,7 +8,9 @@
  --color-error:#9d241d; --color-error-surface:#fff5f4;
  --radius-action:3px; --layout-max:1200px; --space-section:72px;
  --space-page-top:32px; --space-page-bottom:28px; --space-content-start:32px;
- --size-hero:90px; --size-display:42px; --size-heading:32px; --size-card:24px;
+ --size-hero:64px; --size-display:42px; --size-heading:32px; --size-card:24px;
+ --size-lead:20px; --size-tab:18px; --size-tab-height:64px;
+ --blur-photo:4px; --color-veil:rgb(255 255 255 / .7);
  --motion-fast:150ms; --motion-base:250ms; --motion-enter:400ms; --ease-out:cubic-bezier(.2,.7,.2,1);
 }
 * {box-sizing:border-box;margin:0;padding:0}
@@ -48,17 +50,24 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 .nav-menu {display:flex;align-items:center;list-style:none}
 .nav-item a {display:flex;align-items:center;height:62px;padding-inline:20px;font-size:14px;font-weight:600;line-height:21px;letter-spacing:-.01em;position:relative;white-space:nowrap}
 .nav-item a:hover {background:var(--color-bg-surface)}
-.nav-item.active a::after {content:'';position:absolute;bottom:5px;left:20px;right:20px;height:3px;background:var(--color-brand)}
+.nav-item.active a::after {content:'';position:absolute;bottom:5px;left:20px;right:20px;height:3px;background:var(--color-brand);view-transition-name:nav-indicator}
 .nav-toggle {display:none;width:44px;height:44px;border:0;background:transparent}
 .nav-toggle span {display:block;width:22px;height:2px;margin:5px auto;background:var(--color-primary)}
+/* Moving between pages slides the menu underline to its new place; the page itself swaps at once. */
+@media(prefers-reduced-motion:no-preference) {
+ @view-transition {navigation:auto}
+}
+html {view-transition-name:none}
+::view-transition-group(nav-indicator) {animation-duration:var(--motion-base);animation-timing-function:var(--ease-out)}
 /* Large Korean statement and material index define the home page. */
 /* The molecule image fills the hero behind the title; its light left side keeps the title readable. */
 .hero {position:relative;overflow:hidden;padding-block:48px;background:var(--color-bg-base)}
 .hero-layout {display:flex;align-items:center;min-height:420px}
 .hero-content {position:relative;z-index:1;width:100%;max-width:600px}
-.hero-title {font-size:clamp(36px,4vw,52px);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
+.hero-title {font-size:var(--size-hero);font-weight:800;line-height:1.3;letter-spacing:-.035em;max-width:520px}
+/* pan-y keeps vertical page scrolling with the browser and hands sideways swipes to app.js. */
 .hero-visual {position:absolute;inset:0;margin:0}
-.hero-visual img {display:block;width:100%;height:100%;object-fit:cover;object-position:right center;border-radius:0}
+.hero-visual img {display:block;width:100%;height:100%;object-fit:cover;object-position:right center}
 .hero-visual figcaption,.post-content figcaption {font-size:12px;line-height:1.6;color:var(--color-text-muted);margin-top:10px}
 .hero-visual figcaption a,.post-content a {text-decoration:underline;text-underline-offset:3px}
 .hero-materials {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;margin-top:36px}
@@ -113,6 +122,8 @@ main > .section:first-child {padding-top:var(--space-page-top)}
 }
 .about-layout {display:grid;gap:56px}
 .about-toc {display:none}
+/* Contents lists: one red bar marks the section being read and slides to the next; app.js places it. */
+.toc-indicator {display:none;position:absolute;top:0;left:0;width:2px;background:var(--color-brand);pointer-events:none;transition:transform var(--motion-base) var(--ease-out),height var(--motion-base) var(--ease-out)}
 .about-body > section + section {margin-top:var(--space-section);padding-top:var(--space-section);border-top:1px solid var(--border-color)}
 .about-body h2 {margin-bottom:28px}
 .about-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:start}
@@ -162,7 +173,8 @@ main > .section:first-child {padding-top:var(--space-page-top)}
  .about-toc ol {list-style:none;border-left:2px solid var(--border-color)}
  .about-toc a {display:block;margin-left:-2px;padding:8px 0 8px 14px;border-left:2px solid transparent;font-size:14px;line-height:1.5}
  .about-toc a:hover {color:var(--color-brand)}
- .about-toc a[aria-current] {border-left-color:var(--color-brand);color:var(--color-brand);font-weight:700}
+ .about-toc a[aria-current] {color:var(--color-brand);font-weight:700}
+ .about-toc .toc-indicator:not([hidden]) {display:block}
 }
 .contact-map-wrapper {height:280px;margin-top:24px;background:var(--border-color)}
 .contact-map-wrapper iframe {width:100%;height:100%;border:0}
@@ -395,21 +407,20 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .footer-bottom {border-top:1px solid var(--border-color);padding-top:24px;color:var(--color-text-secondary);font-size:12px;line-height:1.5}
 .sr-only {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:1100px) {
- :root {--size-hero:72px;--space-section:64px}
+ :root {--size-hero:56px;--size-tab:16px;--space-section:64px}
  .nav-item a {padding-inline:14px}
  .contact-grid,.catalog-layout,.blog-layout {gap:40px}
  .features-grid,.home-blog-grid {gap:28px}
  .categories-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:850px) {
- :root {--size-hero:60px;--size-display:36px}
+ :root {--size-hero:44px;--size-display:36px}
  .nav-container {min-height:72px}
  .nav-toggle {display:block}
  .nav-menu {display:none;position:absolute;top:100%;left:0;right:0;padding:12px 24px 20px;background:var(--color-bg-base);border-bottom:1px solid var(--border-color)}
  .nav-menu.is-open {display:flex;flex-direction:column;align-items:stretch}
  .nav-item a {height:52px;padding-inline:12px}
  .nav-item.active a::after {left:12px;right:auto;width:28px}
- .hero-title {font-size:44px}
  .hero-materials {margin-top:28px;grid-template-columns:repeat(3,minmax(0,1fr))}
  .contact-grid,.blog-layout,.catalog-layout {grid-template-columns:1fr}
  .catalog-sidebar {position:static}
@@ -430,11 +441,11 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  .blog-layout > aside {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
 }
 @media(max-width:560px) {
- :root {--size-hero:42px;--size-display:32px;--size-heading:28px;--size-card:22px;--space-section:56px;--space-page-top:24px;--space-page-bottom:24px;--space-content-start:24px}
+ :root {--size-hero:32px;--size-lead:18px;--size-tab:15px;--size-tab-height:52px;--size-display:32px;--size-heading:28px;--size-card:22px;--space-section:56px;--space-page-top:24px;--space-page-bottom:24px;--space-content-start:24px}
  .container {padding-inline:24px}
  .filter-list,.filter-options {margin-inline:-24px;padding-inline:24px;scroll-padding-inline:24px}
  .logo-img {width:140px}
- .hero-title {font-size:clamp(28px,7.8vw,38px);margin-bottom:20px}
+ .hero-title {margin-bottom:20px}
  .hero-materials {grid-template-columns:1fr 1fr;gap:10px}
  .hero-materials a {font-size:14px;padding:12px;min-height:60px}
  .about-hero .section-subtitle {font-size:13px;margin-bottom:8px}
@@ -540,12 +551,13 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(min-width:851px) {
  .blog-layout {grid-template-columns:minmax(0,1fr) 280px}
  .blog-layout > aside {position:sticky;top:104px;max-height:calc(100vh - 120px);overflow-y:auto}
- .blog-layout > aside .post-toc {margin:0 0 8px;padding:16px 0 24px;border-top:2px solid var(--color-primary);border-bottom:0}
+ .blog-layout > aside .post-toc {position:relative;margin:0 0 8px;padding:16px 0 24px;border-top:2px solid var(--color-primary);border-bottom:0}
  .blog-layout > aside .post-toc h2 {font-size:15px}
  .blog-layout > aside .post-toc ol {list-style:none;padding:0;border-left:2px solid var(--border-color)}
  .blog-layout > aside .post-toc a {display:block;margin-left:-2px;padding:8px 0 8px 12px;border-left:2px solid transparent;font-size:14px;line-height:1.5;text-decoration:none}
  .blog-layout > aside .post-toc a:hover {color:var(--color-brand)}
- .blog-layout > aside .post-toc a[aria-current] {border-left-color:var(--color-brand);color:var(--color-brand);font-weight:700}
+ .blog-layout > aside .post-toc a[aria-current] {color:var(--color-brand);font-weight:700}
+ .blog-layout > aside .post-toc .toc-indicator:not([hidden]) {display:block}
 }
 .post-content h2 {scroll-margin-top:100px}
 .post-header .content-tags {margin-top:16px}
@@ -569,9 +581,8 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(max-width:850px) {
  .hero {padding-block:32px}
  .hero-layout {flex-direction:column;align-items:stretch;min-height:0}
- /* Without the white fade the molecules would sit under the title, so the image moves below it. */
- .hero-visual {position:relative;inset:auto}
- .hero-visual img {aspect-ratio:3/2;height:auto}
+ /* Narrow screens have no white shade, so the photo moves below the headline. */
+ .hero-visual {position:relative;inset:auto;aspect-ratio:3/2}
  .contact-grid {grid-template-columns:1fr;gap:40px}
  .contact-info-wrap {display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
  .category-body {grid-template-columns:1fr 1fr auto;gap:16px}
@@ -631,10 +642,15 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
  body:not(.page-contact) .mobile-cta {display:block;position:fixed;inset:auto 0 0;z-index:90;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--color-bg-base);border-top:1px solid var(--border-color)}
  .mobile-cta .btn {width:100%}
 }
-/* Home: business banner, three business cards and the strengths strip. */
-.home-hero .hero-layout {min-height:460px}
-.home-hero .hero-title {max-width:600px}
-.hero-lead {margin-top:20px;max-width:520px;font-size:17px;line-height:1.6;color:var(--color-text-main)}
+/* Home: business banner and three business cards. */
+@media(min-width:851px) {
+ .home-hero .hero-layout {min-height:460px}
+ /* White shade behind the headline: solid up to 200px before the headline's right edge, clear 300px past it. */
+ .hero-content::before {content:'';position:absolute;z-index:-1;inset-block:-100vh;left:-100vw;right:-300px;background:linear-gradient(to left,transparent,var(--color-bg-base) 500px);pointer-events:none}
+}
+/* The headline keeps its two written lines on wide screens, so the block is as wide as its longer line. */
+.home-hero .hero-content {width:auto;max-width:none}
+.home-hero .hero-title {max-width:none}
 .home-business {border-top:1px solid var(--border-color)}
 .home-business-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none}
 .home-business-card {position:relative;display:flex;flex-direction:column;border:1px solid var(--border-color);border-radius:var(--radius-action);overflow:hidden;background:var(--color-bg-base);transition:border-color var(--motion-fast) var(--ease-out)}
@@ -652,29 +668,36 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .home-business-line {display:block}
 .home-business-more {display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:15px;font-weight:600}
 .home-business-card:hover .home-business-more {color:var(--color-brand)}
-.home-strengths {border-top:1px solid var(--border-color);background:var(--color-bg-surface)}
-.home-strengths-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none}
-.home-strengths-list li {padding:32px 24px;border-left:1px solid var(--border-color)}
-.home-strengths-list li:first-child {border-left:0;padding-left:0}
-.home-strength-title {display:block;margin-bottom:8px;font-size:18px;line-height:1.4}
-.home-strengths-list p {font-size:15px}
 /* Business page: tabs over one panel per division; without scripts every panel is shown. */
 .business-section {padding-top:0}
-.business-tabs-nav {position:sticky;top:81px;z-index:5;margin-bottom:40px;background:var(--color-bg-base);border-bottom:1px solid var(--border-color)}
-.business-tabs {display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none}
-.business-tabs::-webkit-scrollbar {display:none}
-.business-tab {display:flex;align-items:center;min-height:56px;padding:0 20px;font-size:16px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent;color:var(--color-text-muted)}
+.business-tabs-nav {position:sticky;top:81px;z-index:5;margin-bottom:var(--space-content-start);background:var(--color-bg-base)}
+/* Boxed tabs after the KRDS tab guide: equal columns fill the row, grey boxes with 1px white gaps, the selected tab is white and open at the bottom. */
+.business-tabs {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:1px;list-style:none}
+.business-tabs > li {display:flex;background:var(--border-color)}
+.business-tab {flex:1;display:flex;align-items:center;justify-content:center;min-height:var(--size-tab-height);position:relative;z-index:1;padding-inline:8px;border:1px solid transparent;border-bottom-width:0;font-size:var(--size-tab);font-weight:400;line-height:1.3;text-align:center;word-break:keep-all;color:var(--color-text-muted)}
 .business-tab:hover {color:var(--color-text-main);text-decoration:none}
-.business-tab[aria-current] {color:var(--color-text-main);border-bottom-color:var(--color-brand)}
+.business-tab[aria-current] {background:var(--color-bg-base);border-color:var(--border-color);color:var(--color-text-main);font-weight:700}
+/* With scripts the selected tab's white box is one element that slides between tabs; app.js places it. */
+.business-tabs-indicator {position:absolute;top:0;left:0;background:var(--color-bg-base);border:1px solid var(--border-color);border-bottom-width:0;pointer-events:none;transition:transform var(--motion-base) var(--ease-out),width var(--motion-base) var(--ease-out),height var(--motion-base) var(--ease-out)}
+.business-tabs-nav:has(.business-tabs-indicator) .business-tab[aria-current] {background:transparent;border-color:transparent}
 .business-panel {scroll-margin-top:160px}
 .business-panel + .business-panel {margin-top:72px;padding-top:72px;border-top:1px solid var(--border-color)}
 .business-tabs-ready .business-panel + .business-panel {margin-top:0;padding-top:0;border-top:0}
 .business-panel[hidden] {display:none}
-.business-panel-head {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+/* A newly chosen panel comes in 12px from the side the visitor moved towards; the line-up table stays still. */
+@keyframes business-enter-next {from {opacity:0;transform:translateX(12px)}}
+@keyframes business-enter-prev {from {opacity:0;transform:translateX(-12px)}}
+.business-panel[data-enter="next"] > :not(:has(.business-table-wrap)) {animation:business-enter-next var(--motion-enter) var(--ease-out)}
+.business-panel[data-enter="prev"] > :not(:has(.business-table-wrap)) {animation:business-enter-prev var(--motion-enter) var(--ease-out)}
+/* Division introduction: centred text over the division photo, blurred and veiled in white. */
+.business-panel-head {position:relative;display:grid;justify-items:center;padding:var(--space-section) var(--space-content-start);overflow:hidden;text-align:center;background:var(--color-bg-surface)}
+.business-panel-copy {position:relative;z-index:1;max-width:780px}
 .business-panel-copy h2 {margin-bottom:16px}
-.business-panel-copy p {line-height:1.8}
-.business-panel-visual {margin:0;aspect-ratio:16 / 10;overflow:hidden;border-radius:var(--radius-action);background:var(--color-bg-surface)}
-.business-panel-visual img {display:block;width:100%;height:100%;object-fit:cover}
+.business-panel-copy p {font-size:var(--size-lead);line-height:1.8;color:var(--color-text-main)}
+.business-panel-visual {position:absolute;inset:0;margin:0}
+/* The photo overshoots the band by twice the blur so its soft edge is clipped away. */
+.business-panel-visual img {position:absolute;top:calc(var(--blur-photo) * -2);left:calc(var(--blur-photo) * -2);width:calc(100% + var(--blur-photo) * 4);height:calc(100% + var(--blur-photo) * 4);max-width:none;object-fit:cover;filter:blur(var(--blur-photo))}
+.business-panel-visual::after {content:'';position:absolute;inset:0;background:var(--color-veil)}
 .business-block {margin-top:56px}
 .business-block > h3 {margin-bottom:20px}
 .business-explainer {padding:32px;background:var(--color-bg-surface);border-radius:var(--radius-action)}
@@ -701,31 +724,28 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 .business-table td {color:var(--color-text-muted)}
 .business-product-links {display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;list-style:none}
 @media(max-width:1100px) {
- .business-panel-head {gap:32px}
  .home-business-body h3 {font-size:22px}
 }
 @media(max-width:850px) {
  .home-business-grid,.business-area-grid {grid-template-columns:1fr}
  .home-business-card {flex-direction:row}
  .home-business-card figure {flex:0 0 38%;aspect-ratio:auto;min-height:200px}
- .home-strengths-list {grid-template-columns:1fr}
- .home-strengths-list li {padding:20px 0;border-left:0;border-top:1px solid var(--border-color)}
- .home-strengths-list li:first-child {border-top:0}
- .business-tabs-nav {top:73px;margin-inline:-32px;padding-inline:32px}
- .business-panel-head {grid-template-columns:1fr}
- .business-panel-visual {order:-1}
+ .business-tabs-nav {position:relative;top:auto}
+ /* Five tabs: three on the first row, two wider ones on the second, so both rows end at the edge. */
+ .business-tabs {grid-auto-flow:row;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .business-tabs > li {grid-column:span 2}
+ .business-tabs > li:nth-child(n+4) {grid-column:span 3}
+ .business-tab {border-bottom-width:1px}
+ .business-tabs-indicator {border-bottom-width:1px}
  .process-steps {grid-template-columns:repeat(2,minmax(0,1fr))}
  .process-steps li + li::before {display:none}
  .business-area {flex-direction:row}
  .business-area figure {flex:0 0 36%;aspect-ratio:auto}
 }
 @media(max-width:560px) {
- .hero-lead {font-size:15px}
  .home-business-card,.business-area {flex-direction:column}
  .home-business-card figure {flex:none;aspect-ratio:16 / 10;min-height:0}
  .business-area figure {flex:none;aspect-ratio:4 / 3}
- .business-tabs-nav {margin-inline:-24px;padding-inline:24px}
- .business-tab {padding:0 14px;font-size:15px}
  .business-explainer {padding:24px 20px}
  .process-steps {grid-template-columns:1fr}
  .business-block {margin-top:44px}

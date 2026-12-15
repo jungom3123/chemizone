@@ -23,7 +23,7 @@ Public categories are defined in `content/catalog/categories.json`: Biocle, Bioc
 
 Color swatch squares in the catalog take their colour from product data (`swatches` in `content/catalog/products.json`), so they are the one exception to the token-only colour rule.
 
-Screen CSS takes spacing, type size and radius from these `:root` variables in `web_build/css/style.css`. A dash keeps the value of the wider column.
+Screen CSS takes spacing, type size, radius, blur, veil colour and slide timing from these `:root` variables in `web_build/css/style.css`. A dash keeps the value of the wider column.
 
 | Token | Desktop | 1100px and below | 850px and below | 560px and below | Use |
 |---|---|---|---|---|---|
@@ -32,7 +32,12 @@ Screen CSS takes spacing, type size and radius from these `:root` variables in `
 | --space-page-bottom | 28px | - | - | 24px | Page introduction bottom |
 | --space-content-start | 32px | - | - | 24px | First content after the introduction |
 | --space-section | 72px | 64px | - | 56px | Between sections |
-| --size-hero | 90px | 72px | 60px | 42px | Hero display size |
+| --size-hero | 64px | 56px | 44px | 32px | Home headline |
+| --size-lead | 20px | - | - | 18px | Business division introduction text |
+| --size-tab | 18px | 16px | - | 15px | Business tab label |
+| --size-tab-height | 64px | - | - | 52px | Business tab height |
+| --blur-photo | 4px | - | - | - | Blur of the photo behind a business introduction |
+| --color-veil | rgb(255 255 255 / .7) | - | - | - | White veil over that blurred photo |
 | --size-display | 42px | - | 36px | 32px | Page h1 |
 | --size-heading | 32px | - | - | 28px | Section h2 |
 | --size-card | 24px | - | - | 22px | Item titles |
@@ -46,3 +51,5 @@ Add a token to this table before using a new spacing, size or radius value in sc
 - Durations come from three tokens: --motion-fast 150ms (hover, focus), --motion-base 250ms (menus, dialogs), --motion-enter 400ms (content entering the viewport). One easing token: --ease-out cubic-bezier(.2,.7,.2,1).
 - Entering content moves at most 12px and staggers by 60ms per item, five items at most.
 - Respect prefers-reduced-motion: reduce by removing every animation and transition. Content must be fully visible without JavaScript.
+- A selection indicator (header menu underline, business tab box, contents bar) slides from the previous item to the new one over --motion-base with --ease-out.
+- Switching a business tab brings the new panel in 12px from the side the visitor moved towards, over --motion-enter. The line-up table does not move.

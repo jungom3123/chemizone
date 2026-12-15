@@ -4,24 +4,8 @@
 
 ## 홈 대표 사진
 
-- 출처: 사용자가 2026-12-09 홈 배너 교체용으로 제공한 분자 구조 그림(1344×756 PNG).
-- 배포 파일: `web_build/assets/hero-molecules-640.webp`, `hero-molecules-1200.webp`.
-- 처리: 구도를 유지하고 640×360, 1200×675 WebP로 축소·압축. 색상 변경, 합성, 크롭 없음.
-- 흰색 흐림 효과 없이 그대로 보인다. 그림 왼쪽이 밝아 PC에서는 제목을 그림 위에 두고, 850px 이하에서는 제목 아래에 그림을 둔다.
-- 장식용 그림이라 대체 텍스트는 비워 둔다(`alt=""`).
-- 이전 건물 외관 사진(`chemizone-building-*.webp`)은 홈에서 빼면서 삭제했다.
-
-## 이전 참고 사진 (현재 홈에서 사용하지 않음)
-
-- 작품: [Indian pigments](https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg)
-- 사진가: Dan Brady
-- 피사체: 인도 고아 시장에 진열된 여러 색상의 안료 분말
-- 라이선스: [Creative Commons Attribution 2.0](https://creativecommons.org/licenses/by/2.0/)
-- 원본: https://upload.wikimedia.org/wikipedia/commons/f/fb/Indian_pigments.jpg
-- 배포 파일: `web_build/assets/pigments-640.webp`, `pigments-1200.webp`
-- 처리: 원본 4:3 비율과 전체 구도를 유지하고 640×480, 1200×900 WebP로 축소·압축. 색상 변경, 합성, 크롭 없음.
-- 표기: 사진 바로 아래에 촬영 대상, 작가, 원본 링크, 라이선스 링크, 크기 조정 사실을 표시.
-- 사용 범위: 안료 소재의 참고 사진. 케미존 제품, 시설, 생산·시험 현장 사진으로 표현하지 않음.
+- 2026-12-15부터 홈 배너는 `web_build/assets/business/01-home-hero.webp` 한 장이다(홈·비즈니스 사진은 `assets/business/`).
+- 예전 분자 구조 그림(`hero-molecules-640.webp`, `hero-molecules-1200.webp`)과 예전 안료 참고 사진(`pigments-640.webp`, `pigments-1200.webp`, Wikimedia Commons "Indian pigments", Dan Brady, CC BY 2.0)은 쓰지 않아 2026-12-15에 지웠다. 링크 미리보기 이미지는 분자 그림에서 잘라 만든 것을 그대로 둔다.
 
 ## 인터페이스 아이콘
 
@@ -36,7 +20,7 @@
 확인일: 2026-10-21
 
 - 파비콘: 브랜드 레드 `#C4312D` 바탕에 흰색 C 모양을 그린 임시 마크. 공식 심볼이 정해지면 교체한다. 배포 파일은 `web_build/favicon.ico`(16·32·48px), `web_build/assets/favicon.svg`, `web_build/assets/apple-touch-icon.png`(180×180, 투명 없음).
-- 링크 미리보기(OG): `web_build/assets/og-image.jpg`(1200×630). 홈 배너 `hero-molecules-1200.webp`(1200×675)에서 위 22px·아래 23px만 잘라 비율을 맞췄다(2026-12-10). 색상 변경·합성 없음.
+- 링크 미리보기(OG): `web_build/assets/og-image.jpg`(1200×630). 예전 홈 배너 `hero-molecules-1200.webp`(1200×675, 지금은 삭제)에서 위 22px·아래 23px만 잘라 비율을 맞췄다(2026-12-10). 색상 변경·합성 없음.
 - 생성기(`scripts/build_llm_resources.py`)가 공개 13페이지 모두에 아이콘 링크와 `og:*`·`twitter:card` 태그를 넣는다. 제목·설명은 페이지의 `<title>`과 검색 설명을 쓰며, 홈은 템플릿의 기존 OG 문구를 유지한다. 이미지 절대 주소는 빌드 기준 주소를 따른다.
 
 ## 기술 블로그 사진

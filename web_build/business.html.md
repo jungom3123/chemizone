@@ -40,9 +40,9 @@ Surface Treatment
 
 - ![](http://www.chemizone.co.kr/assets/business/08-surface-cutting-degreasing.webp)
 
-#### 수용성 탈지·세척제
+#### 수용성 절삭유 및 탈지제
 
-금속 부품용 수용성 탈지·세척제
+가공 공정용 수용성 절삭유, 부품 및 설비용 탈지·세척제
 
 - ![](http://www.chemizone.co.kr/assets/business/09-surface-conversion-rustproof.webp)
 

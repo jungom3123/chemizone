@@ -1,0 +1,41 @@
+# Black 3702
+
+원문: [Black 3702](http://www.chemizone.co.kr/product-black-3702.html)
+
+무기안료
+
+
+inorganic 안료 등급: Cu-Cr
+
+## 한눈에 보기
+
+| 제품 ID | black-3702 |
+| --- | --- |
+| 제품군 | 무기안료 |
+| 계열 | 복합 산화물 |
+| 색상 | 검정 |
+
+## 제품 사양
+
+| Composition | Cu-Cr |
+| --- | --- |
+| CAS No. | 68186-91-4* |
+| CIGN | Pigment Black 28 |
+| CI No | 77428 |
+| Density [g/ml] | 5.3 |
+| Bulking Value [ml/g] | 1.8 |
+| Oil Abs. [ml/100g] | 10.3 |
+| Ave. Particle Size [㎛] | 0.8 |
+
+## 색상 견본
+
+- Masstone #050308
+
+- Tint #5C6163
+
+## 화학 정보
+
+| CAS No. | 68186-91-4 |
+| --- | --- |
+
+[이 제품 문의하기](http://www.chemizone.co.kr/contact.html?product=Black%203702) [제품 목록에서 비교하기](http://www.chemizone.co.kr/products.html?product=black-3702)

@@ -9,6 +9,9 @@ from collections import Counter
 from bs4 import BeautifulSoup
 from quality_common import ROOT, WEB, pages, write_report
 
+# The catalog labels these categories by the company's own product line (Biocle, Biocoat).
+OWN_LINES = {'cleaner', 'coating'}
+
 
 def product_slug(product_id):
     """ASCII file name part for a product ID (Korean words in three flame-retardant IDs are dropped)."""
@@ -60,7 +63,9 @@ def main():
             checks['Product structured data missing'] = True
         else:
             record = found[0]
-            for field in ('name', 'sku', 'description', 'image', 'url', 'category', 'brand'):
+            # Brand only where the catalog names the product line; guessing a maker would be wrong data.
+            required = ('name', 'sku', 'description', 'image', 'url', 'category') + (('brand',) if product['category'] in OWN_LINES else ())
+            for field in required:
                 if not record.get(field):
                     checks[f'Product.{field} missing'] = True
             checks['Product.sku differs from ID'] = record.get('sku') != product['id']

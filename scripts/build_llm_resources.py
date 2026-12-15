@@ -12,6 +12,7 @@ import re
 import xml.etree.ElementTree as ET
 from html import escape
 from build_product_catalog import cas_no, packaging
+from build_product_pages import page_name, structured_data, PREFIX as PRODUCT_PREFIX
 from catalog_categories import TREE, LEAVES, LABELS, matches, category_url
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,7 +48,7 @@ def product_row(product):
     swatches = ''.join(f'<span class="swatch" style="background-color:{s["hex"]}" title="{escape(s["label"])} {s["hex"]}">'
                        f'<span class="sr-only">{escape(s["label"])} {s["hex"]}</span></span>' for s in product.get('swatches', []))
     return (f'<tr class="product-row" data-id="{escape(product["id"])}"><th class="product-grade" scope="row">'
-            f'<a class="product-detail-btn" href="contact.html?product={quote(product["grade"])}">{escape(product["grade"])}</a>'
+            f'<a class="product-detail-btn" href="{page_name(product)}">{escape(product["grade"])}</a>'
             + (f'<div class="content-tags">{tags}</div>' if tags else '') + '</th>'
             + cell(product.get('application', '')) + cell(cas_no(product), 'chemistry-cell') + cell(product.get('formula', ''), 'chemistry-cell') + cell(packaging(product))
             + '<td class="swatch-cell">' + (f'<div class="swatch-list">{swatches}</div>' if swatches else '') + '</td></tr>')
@@ -68,7 +69,8 @@ def render_home_categories(soup):
 def public_pages(web=None):
     WEB = web or globals()['WEB']
     return ['index.html','about.html','business.html','products.html','rnd.html','blog.html',
-            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html']
+            *sorted(path.name for path in WEB.glob('blog-*.html')),'contact.html','privacy.html',
+            *sorted(path.name for path in WEB.glob(PRODUCT_PREFIX+'*.html'))]
 
 
 def plain(html):
@@ -136,6 +138,7 @@ def render(root, web, origin, products):
     assert all(p['category'] in CATEGORIES for p in products)
     (WEB/'catalog').mkdir(exist_ok=True)
     titles={}
+    by_page={page_name(p):p for p in products}
 
     for filename in PAGES+['404.html']:
         path=WEB/filename
@@ -187,8 +190,11 @@ def render(root, web, origin, products):
             existing.attrs.update(attrs)
 
         # Link previews: page-specific title and description, one shared 1200x630 image.
-        # All public URLs derive from a single deployment origin.
+        # Product pages bring their own image as a site-relative path. All public URLs derive from one origin.
         description=soup.head.find('meta',attrs={'name':'description'})
+        own_image=soup.head.find('meta',attrs={'property':'og:image'})
+        own_alt=soup.head.find('meta',attrs={'property':'og:image:alt'})
+        own=own_image and not urlsplit(own_image['content']).scheme and own_image['content']
         previews={
             'og:type':'article' if filename.startswith('blog-') else 'website',
             'og:site_name':'주식회사 케미존',
@@ -196,10 +202,10 @@ def render(root, web, origin, products):
             'og:title':soup.title.get_text(strip=True),
             'og:description':description['content'] if description else '',
             'og:url':canonical,
-            'og:image':urljoin(origin,'assets/og-image.jpg'),
+            'og:image':urljoin(origin,own or 'assets/og-image.jpg'),
             'og:image:width':'1200',
             'og:image:height':'630',
-            'og:image:alt':'케미존 로고가 부착된 건물 외관',
+            'og:image:alt':own_alt['content'] if own and own_alt else '케미존 로고가 부착된 건물 외관',
         }
         for key,value in previews.items():
             tag=soup.head.find('meta',attrs={'property':key})
@@ -227,6 +233,8 @@ def render(root, web, origin, products):
             structured.append({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
                 {'@type':'ListItem','position':index+1,'name':li.get_text(strip=True),
                  'item':urljoin(origin,li.a['href']) if li.a else canonical} for index,li in enumerate(crumbs)]})
+        if filename in by_page and not soup.select_one('script[type="application/ld+json"]'):
+            structured.append(structured_data(by_page[filename],canonical,urljoin(origin,own),description['content']))
         questions=soup.select('.faq-list details')
         if questions:
             structured.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[
@@ -297,6 +305,7 @@ def render(root, web, origin, products):
                 image=product.get('image') or product['id']+'.png'
                 if (WEB/'assets/catalog_image'/image).is_file():
                     lines += ['[제품 참고 이미지]('+urljoin(origin,'assets/catalog_image/'+quote(image))+')','']
+            lines += ['[제품 상세 페이지]('+urljoin(origin,page_name(product))+')','']
             lines += ['[이 제품 문의]('+urljoin(origin,'contact.html?product='+quote(product['grade']))+')','']
         (WEB/'catalog'/f'{category}.md').write_text('\n'.join(lines),encoding='utf-8',newline='\n')
         category_links.append(f'- [{label}]({urljoin(origin,"catalog/"+category+".md")}): {len(group)}개 제품의 등급명, 설명 및 공개 사양.')

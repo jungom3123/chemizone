@@ -240,7 +240,8 @@ class BuildPublicationTests(unittest.TestCase):
         self.assertEqual(len(cells),len(with_swatches['swatches']))
         for cell,expected in zip(cells,with_swatches['swatches']):
             self.assertEqual(cell['title'],expected['label']+' '+expected['hex'])
-        self.assertTrue(row(with_swatches).select_one('a')['href'].startswith('contact.html?product='))
+        self.assertTrue(row(with_swatches).select_one('a')['href'].startswith('product-'))
+        self.assertTrue((web/row(with_swatches).select_one('a')['href']).is_file())
         without=next(p for p in products if not p.get('swatches') and not p.get('application'))
         self.assertEqual(row(without).select_one('td.swatch-cell').contents,[])
         self.assertEqual(row(without).select('td')[0].get_text(),'-')

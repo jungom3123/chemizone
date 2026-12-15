@@ -36,6 +36,8 @@ Chemfila FL-1191은 종이와 목재 표면에 발라 불이 잘 붙지 않게 �
 | 고형분 (110℃x2hr, %) | 40.5 ± 0.5 |
 | 점도 (Ford Cup #4) | 14-17 sec |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-fl-1191.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=FL-1191)
 
 ## FP-119
@@ -70,5 +72,7 @@ PVC졸을 이용한 비닐 벽지(PVC 방염 벽지)와 그 밖에 방염 성능
 | 비중 (25℃) | 2.4 - 5.7의 고상 혼합 물질 |
 | 고형분 | 100 |
 | 점도 | 해당 사항 없음 |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-fp-119.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=FP-119)

@@ -56,6 +56,8 @@ BIOCLE-63SB는 각종 SUS 및 동 소재 컴프레서 부품 탈지를 위한 �
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 40~60℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-63sb.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2063SB)
 
 ## BIOCLE - 20LD
@@ -98,6 +100,8 @@ BIOCLE-20LD는 초음파 세정 전용 액상 알칼리 세정제로, 삼성전�
 | 사용방법 | 초음파 |
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~65℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-20ld.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2020LD)
 
@@ -142,6 +146,8 @@ BIOCLE-842LD는 알루미늄 등 컴프레서 경금속 부품 세정에 특화�
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~80℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-842ld.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20842LD)
 
 ## BIOCLE - 340
@@ -170,6 +176,8 @@ BIOCLE-340은 수세 공정(Rinse Step)을 생략하는 무수세 세척 라인�
 | 비중 (25°C) | 1.02 ± 0.05 |
 | 권장 농도 | 2 ~ 5% |
 | 권장 사용 온도 | 50~65℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-340.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20340)
 
@@ -221,6 +229,8 @@ BIOCLE-878NR은 컴프레서 금속 부품의 공정 간 녹 방지를 위한 �
 | 사용용도(농도) | 2~3% |
 | 사용온도 | 50~60℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-878nr.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20878NR)
 
 ## BIOCLE - 341
@@ -254,6 +264,8 @@ BIOCLE-878NR은 컴프레서 금속 부품의 공정 간 녹 방지를 위한 �
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~65℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-341.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20341)
 
 ## BIOCLE - 42LD
@@ -286,6 +298,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용방법 | 초음파, 침적 |
 | 사용농도 | 1~5% |
 | 사용온도 | 상온~65℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-42ld.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2042LD)
 
@@ -322,6 +336,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~65℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-44sb.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2044SB)
 
 ## BIOCLE - 830LS
@@ -355,6 +371,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 상온~50℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-830ls.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20830LS)
 
 ## BIOCLE - 832LD
@@ -387,6 +405,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용방법 | 침지, 초음파 |
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~80℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-832ld.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20832LD)
 
@@ -428,6 +448,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용용도(농도) | 1~3% |
 | 사용온도 | 상온~60℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-87nr.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2087NR)
 
 ## BIOCLE - 221DC
@@ -460,6 +482,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용방법 | 초음파 |
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 상온~50℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-221dc.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20221DC)
 
@@ -494,6 +518,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용용도(농도) | 3~5% |
 | 사용온도 | 50~65℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-30ld.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%2030LD)
 
 ## BIOCLE - 860
@@ -526,6 +552,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용방법 | 침적 |
 | 사용용도(농도) | 15~20% |
 | 사용온도 | 50~60℃ |
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-860.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20860)
 
@@ -565,6 +593,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 | 사용용도(농도) | 원액사용 |
 | 사용온도 | 50~60℃ |
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-b52.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20B52)
 
 ## BIOCLE - 7D
@@ -597,6 +627,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 
 - 본조를 처리온도 까지 올립니다.
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-7d.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%207D)
 
 ## BIOCLE - G200
@@ -613,6 +645,8 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 
 ##### 사용방법
 
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-g200.html)
+
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20G200)
 
 ## BIOCLE - LC350S
@@ -628,5 +662,7 @@ BIOCLE - 42LD 는 무기, 유기화합물을 주성분으로 특수한 계면활
 고순도 저기포성 계면활성제 및 글리콜에테르를 주성분으로 하며 염소 및 황산 이온, 알카리 금속이온(K, Na)의 함량이 낮아 액정유리에 전혀 부식을 발생시키지 않습니다. 액정표면의 기름 성분, 지문, 수지 및 파티클 제거능력이 우수합니다. 부식성이 없으며 세척 후 재오염이 발생하지 않습니다.
 
 ##### 사용방법
+
+[제품 상세 페이지](http://www.chemizone.co.kr/product-biocle-lc350s.html)
 
 [이 제품 문의](http://www.chemizone.co.kr/contact.html?product=BIOCLE%20-%20LC350S)

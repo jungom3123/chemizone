@@ -49,7 +49,13 @@ for path in pages:
  for icon in soup.select('link[rel="icon"], link[rel="apple-touch-icon"]'): assert (web/icon['href']).is_file()
  assert len(soup.select('link[rel="icon"]'))==2 and soup.select_one('link[rel="apple-touch-icon"]')
  assert soup.select_one('meta[property="og:url"]')['content']==origin+'/'+path.name
- assert soup.select_one('meta[property="og:image"]')['content']==origin+'/assets/og-image.jpg'
+ image=soup.select_one('meta[property="og:image"]')['content']
+ # Product pages carry their own share image; every other page shares the building photo.
+ if path.name.startswith('product-'):
+  assert image.startswith(origin+'/assets/og/products/') and (web/image[len(origin)+1:]).is_file()
+  assert any(json.loads(t.string).get('@type')=='Product' for t in soup.select('script[type="application/ld+json"]'))
+ else:
+  assert image==origin+'/assets/og-image.jpg'
  assert soup.select_one('meta[property="og:title"]')['content'] and soup.select_one('meta[property="og:description"]')['content']
  for tag in soup.select('script[type="application/ld+json"]'):json.loads(tag.string)
 assert sum(len(re.findall(r'^제품 ID: ',p.read_text(encoding='utf-8'),re.M)) for p in web.glob('catalog/*.md'))==product_count
@@ -65,7 +71,7 @@ with sync_playwright() as p:
  page.goto(BASE+'/products.html',wait_until='networkidle')
  expect(page.locator('.product-row')).to_have_count(product_count)
  expect(page.locator('#catalog-noscript')).to_be_visible()
- assert page.locator('.product-row a').first.get_attribute('href').startswith('contact.html?product=')
+ assert page.locator('.product-row a').first.get_attribute('href').startswith('product-')
  context.close()
  page=browser.new_page(viewport={'width':390,'height':844})
  errors=[]

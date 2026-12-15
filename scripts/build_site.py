@@ -22,7 +22,7 @@ def render_shell(root, web):
     footer = (root/'templates/partials/footer.html').read_text(encoding='utf-8')
     for path in web.glob('*.html'):
         soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
-        current = 'blog' if path.stem.startswith('blog-') else path.stem
+        current = 'blog' if path.stem.startswith('blog-') else 'products' if path.stem.startswith('product-') else path.stem
         nav = BeautifulSoup(header, 'html.parser').header
         for link in nav.select('.nav-item a'):
             active = link.get('id') == 'nav-'+('home' if current == 'index' else current)
@@ -38,6 +38,7 @@ def render_shell(root, web):
         else: soup.body.append(new)
         if path.stem not in ('index', '404'):
             trail = [('index.html', '홈')] + ([('blog.html', '기술 블로그')] if path.stem.startswith('blog-') else [])
+            trail += [('products.html', '제품 소개')] if path.stem.startswith('product-') else []
             crumbs = ''.join(f'<li><a href="{href}">{label}</a></li>' for href, label in trail)
             crumbs += f'<li aria-current="page">{escape(soup.h1.get_text(" ", strip=True))}</li>'
             new = BeautifulSoup(f'<nav aria-label="현재 위치" class="breadcrumb"><ol class="container">{crumbs}</ol></nav>', 'html.parser').nav
@@ -103,6 +104,7 @@ def stage_site(root, site_url=None):
     """Yield a validated staged site. Caller holds the project lock and publishes it."""
     import build_blog as blog
     import build_product_catalog as catalog
+    import build_product_pages as product_pages
     import build_research as research
     import build_business as business
     import build_llm_resources as llm
@@ -130,6 +132,7 @@ def stage_site(root, site_url=None):
         research.render(root, web)
         business.render(root, web)
         products = catalog.render(root, web)
+        product_pages.render(root, web, products)
         render_shell(root, web)
         llm.render(root, web, origin, products)
         root_relative(web/'404.html')

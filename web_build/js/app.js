@@ -117,6 +117,9 @@ function initReveal() {
     );
 
     for (const target of targets) {
+        // Content already on screen when the page opens is shown as is; only what scrolls in rises.
+        if (target.getBoundingClientRect().top < innerHeight) continue;
+
         const position = [...target.parentElement.children].indexOf(target);
         target.style.setProperty('--reveal-delay', Math.min(position, 4) * 60 + 'ms');
         target.classList.add('reveal');

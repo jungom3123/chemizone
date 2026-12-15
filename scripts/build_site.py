@@ -15,7 +15,29 @@ from site_transaction import project_lock, recover_publication, publish
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ['index', 'about', 'business', 'products', 'rnd', 'blog', 'contact', 'privacy', '404']
-FONT = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css'
+# Pretendard is served from this site: an outside font host is one more connection before text appears.
+FONT = 'assets/fonts/pretendard/pretendardvariable-dynamic-subset.css'
+FONT_SOURCE = ROOT/'node_modules/pretendard/dist'
+
+
+def vendor_font(web, source=None):
+    """Copy the Pretendard web font (variable, split by character range) and its licence into the site."""
+    source = source or FONT_SOURCE
+    target = web/'assets/fonts/pretendard'
+    if not (source/'web/variable').is_dir():
+        if not (target/'pretendardvariable-dynamic-subset.css').is_file():
+            raise RuntimeError('Pretendard is missing: run npm ci')
+        return
+    target.mkdir(parents=True, exist_ok=True)
+    files = {path.name: path for path in (source/'web/variable/woff2-dynamic-subset').glob('*.woff2')}
+    for stale in target.glob('*.woff2'):
+        if stale.name not in files: stale.unlink()
+    for name, path in files.items():
+        if not (target/name).is_file() or (target/name).read_bytes() != path.read_bytes():
+            shutil.copyfile(path, target/name)
+    css = (source/'web/variable/pretendardvariable-dynamic-subset.css').read_text(encoding='utf-8')
+    (target/'pretendardvariable-dynamic-subset.css').write_text(css.replace('./woff2-dynamic-subset/', ''), encoding='utf-8', newline='\n')
+    shutil.copyfile(source/'LICENSE.txt', target/'LICENSE.txt')
 
 def render_shell(root, web):
     header = (root/'templates/partials/header.html').read_text(encoding='utf-8')
@@ -48,9 +70,17 @@ def render_shell(root, web):
         if not soup.select_one('.skip-link'):
             skip = soup.new_tag('a', href='#main-content', attrs={'class':'skip-link'})
             skip.string = '본문 바로가기'; soup.body.insert(0, skip)
-        if not soup.select_one('link[data-font]'):
-            soup.head.append(soup.new_tag('link', rel='preconnect', href='https://cdn.jsdelivr.net', crossorigin='anonymous'))
-            soup.head.append(soup.new_tag('link', rel='stylesheet', href=FONT, attrs={'data-font':'pretendard'}))
+        for old in soup.select('link[rel=preconnect][href="https://cdn.jsdelivr.net"]'):
+            old.decompose()
+        # The font stylesheet does not hold up the first paint: text shows in the system font and
+        # switches to Pretendard when it arrives. Without JavaScript the noscript copy applies it.
+        for old in soup.select('link[data-font], noscript[data-font]'):
+            old.decompose()
+        font = soup.new_tag('link', rel='stylesheet', href=FONT, media='print', onload="this.media='all'", attrs={'data-font':'pretendard'})
+        fallback = soup.new_tag('noscript', attrs={'data-font':'pretendard'})
+        fallback.append(soup.new_tag('link', rel='stylesheet', href=FONT))
+        soup.head.append(font)
+        soup.head.append(fallback)
         path.write_text(str(soup).strip()+'\n', encoding='utf-8', newline='\n')
 
 def root_relative(path):
@@ -126,6 +156,7 @@ def stage_site(root, site_url=None):
     with TemporaryDirectory(prefix='site-', dir=staging) as folder:
         web = Path(folder)/'web_build'
         shutil.copytree(previous, web)
+        vendor_font(web)
         for name in PAGES:
             shutil.copyfile(root/'templates/pages'/(name+'.html'), web/(name+'.html'))
         blog.render(root, web, origin)

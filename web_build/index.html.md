@@ -8,7 +8,7 @@
 
 [비즈니스 전체 보기](http://www.chemizone.co.kr/business.html)
 
-- ![기능성 코팅을 입힌 알루미늄 열교환기](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
+- ![장갑 낀 손으로 세척하는 정밀 가공 금속 부품](http://www.chemizone.co.kr/assets/business/02-home-surface.webp)
 
 표면처리 사업
 
@@ -18,7 +18,7 @@
 
 자세히 보기
 
-- ![파랑, 흰색, 노랑 안료 분말](http://www.chemizone.co.kr/assets/business/03-home-pigment.webp)
+- ![여러 색의 안료 분말 더미](http://www.chemizone.co.kr/assets/business/03-home-pigment.webp)
 
 안료 및 염료 사업
 

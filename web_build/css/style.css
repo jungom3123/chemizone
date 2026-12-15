@@ -646,9 +646,11 @@ textarea.form-control {min-height:160px;resize:vertical;line-height:1.6}
 @media(min-width:851px) {
  .home-hero .hero-layout {min-height:460px}
  /* White shade behind the headline: solid up to 200px before the headline's right edge, clear 300px past it. */
- .hero-content::before {content:'';position:absolute;z-index:-1;inset-block:-100vh;left:-100vw;right:-50%;background:linear-gradient(to left,transparent,var(--color-bg-base) 500px);pointer-events:none}
+ .hero-content::before {content:'';position:absolute;z-index:-1;inset-block:-100vh;left:-100vw;right:-300px;background:linear-gradient(to left,transparent,var(--color-bg-base) 500px);pointer-events:none}
 }
-.home-hero .hero-title {max-width:600px}
+/* The headline keeps its two written lines on wide screens, so the block is as wide as its longer line. */
+.home-hero .hero-content {width:auto;max-width:none}
+.home-hero .hero-title {max-width:none}
 .home-business {border-top:1px solid var(--border-color)}
 .home-business-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none}
 .home-business-card {position:relative;display:flex;flex-direction:column;border:1px solid var(--border-color);border-radius:var(--radius-action);overflow:hidden;background:var(--color-bg-base);transition:border-color var(--motion-fast) var(--ease-out)}

@@ -209,7 +209,7 @@ class BuildPublicationTests(unittest.TestCase):
         self.assertEqual(list(values),['PRODUCT_CATEGORIES','PRODUCT_ALIASES','PRODUCTS_DATA','PRODUCT_DETAILS_URL'])
         self.assertEqual(values['PRODUCT_CATEGORIES'],categories)
         self.assertEqual(values['PRODUCT_ALIASES'],aliases)
-        keys=['id','grade','name','category','chemicalName','casNo','formula','packaging','application',
+        keys=['id','grade','name','category','chemicalName','ciName','aliases','casNo','formula','packaging','application',
               'color','series','process','swatches','summary','searchText','tags']
         fields={c['id']:{f['field'] for f in c.get('filters',[])} for c in categories}
         index=values['PRODUCTS_DATA']

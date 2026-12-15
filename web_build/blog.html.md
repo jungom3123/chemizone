@@ -4,6 +4,12 @@
 
 ## 분류
 
+2026년 12월 14일 난연제 솔루션
+
+## [샌드위치 패널 화재는 왜 크게 번질까요?](http://www.chemizone.co.kr/blog-sandwich-panel-fire.html)
+
+철판 속 단열재가 타 들어가 끄기 어려운 이유와 유독 연기, 준불연·난연 등급의 뜻, 건물을 쓸 때 확인할 것을 알아봅니다.
+
 2026년 12월 11일 세척 및 방청 가이드
 
 ## [새 스테인리스 냄비, 왜 식용유로 먼저 닦으라고 할까요?](http://www.chemizone.co.kr/blog-stainless-pot-polishing-residue.html)

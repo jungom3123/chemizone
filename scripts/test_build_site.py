@@ -228,7 +228,8 @@ class BuildPublicationTests(unittest.TestCase):
         details=json.loads((web/'js/products-details.json').read_text(encoding='utf-8'))
         self.assertEqual(details,{p['id']:p for p in products})
         soup=BeautifulSoup((web/'products.html').read_text(encoding='utf-8'),'html.parser')
-        self.assertEqual(len(soup.select('#products-grid > tr.product-row')),min(24,len(products)))
+        first=[p for p in products if p['category']==products[0]['category']][:24]
+        self.assertEqual([r['data-id'] for r in soup.select('#products-grid > tr.product-row')],[p['id'] for p in first])
         self.assertEqual(len(soup.select('.product-row')),len(products))
         for table in soup.select('table.catalog-table'):
             self.assertEqual(len(table.select('thead th')),6)

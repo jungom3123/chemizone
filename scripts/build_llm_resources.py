@@ -41,6 +41,37 @@ def render_category_navigation(soup, products):
     navigation.append(BeautifulSoup(markup, 'html.parser'))
 
 
+# Mixtures (Biocle, Biocoat) have no single CAS No. or formula; catalog.js hides those columns for them.
+MIXTURE_CATEGORIES={'cleaner','coating'}
+
+
+def render_first_filters(soup, products):
+    """Mark the first category chosen and write its first filter group, as catalog.js does on arrival."""
+    category=TREE[0]
+    for button in soup.select('.filter-list .filter-btn'):
+        active=button['data-category']==category['id']
+        button['aria-pressed']=str(active).lower()
+        if active:
+            button['class']=button.get('class',[])+['active']
+    filters=category.get('filters',[])
+    box=soup.select_one('#catalog-filters')
+    box.clear()
+    if not filters:
+        return
+    flt=filters[0]
+    scope=[product for product in products if matches(product, category['id'])]
+    counts={option['id']:sum(option['id'] in product.get(flt['field'],[]) for product in scope) for option in flt['options']}
+    multi=len(filters)>1 and filters[1]['field']==flt['field']
+    options=''.join(f'<li><button type="button" class="filter-option" data-filter="{flt["field"]}" data-value="{escape(option["id"])}" '
+                    f'aria-pressed="false"><span class="filter-label">{escape(option["label"])}</span>'
+                    f'<span class="filter-count">{counts[option["id"]]}</span></button></li>'
+                    for option in flt['options'] if counts[option['id']])
+    box.append(BeautifulSoup(f'<div class="filter-group{" is-multi" if multi else ""}" data-filter="{flt["field"]}" '
+                             f'data-key="{escape(category["id"])}:{flt["field"]}:"><h3 class="filter-group-title" id="filter-title-{flt["field"]}">'
+                             f'{escape(flt["label"])}</h3><ul class="filter-options" aria-labelledby="filter-title-{flt["field"]}">{options}</ul></div>',
+                             'html.parser'))
+
+
 def product_row(product):
     def cell(value, cls=''):
         return (f'<td class="{cls}">' if cls else '<td>') + (escape(value) if value else '-') + '</td>'
@@ -313,11 +344,25 @@ def render(root, web, origin, products):
             scroll=soup.select_one('.table-scroll')
             grid.clear()
             head=str(scroll.select_one('thead'))
-            rows=[product_row(product) for product in products]
-            grid.append(BeautifulSoup(''.join(rows[:24]),'html.parser'))
-            if len(rows)>24:
+            # The first page is what catalog.js shows on arrival (the first category), so the script keeps these rows
+            # instead of drawing new ones and the page neither moves nor repaints. Every other product follows for readers
+            # without JavaScript.
+            first=[product for product in products if matches(product, TREE[0]['id'])][:24]
+            shown={product['id'] for product in first}
+            grid.append(BeautifulSoup(''.join(product_row(product) for product in first),'html.parser'))
+            table=scroll.select_one('table.catalog-table')
+            categories={product['category'] for product in first}
+            if not any(product.get('swatches') and product['category'] in categories for product in products):
+                table['class']=table.get('class',[])+['no-swatches']
+            if categories and categories<=MIXTURE_CATEGORIES:
+                table['class']=table.get('class',[])+['no-chemistry']
+            rest=[product_row(product) for product in products if product['id'] not in shown]
+            if rest:
                 scroll.insert_after(BeautifulSoup('<noscript class="catalog-fallback"><div class="table-scroll"><table class="catalog-table">'
-                    +head+'<tbody>'+''.join(rows[24:])+'</tbody></table></div></noscript>','html.parser'))
+                    +head+'<tbody>'+''.join(rest)+'</tbody></table></div></noscript>','html.parser'))
+            render_first_filters(soup, products)
+            if len(first)<=24 and sum(matches(product, TREE[0]['id']) for product in products)<=24:
+                soup.select_one('#catalog-pagination')['hidden']=''
             soup.select_one('#catalog-result-count').string=f'제품 {len(products)}개'
             for button in soup.select('.filter-btn'):
                 category=button['data-category']

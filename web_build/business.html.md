@@ -12,8 +12,6 @@
 
 - [기타화학소재](http://www.chemizone.co.kr/business.html#chemicals)
 
-- [기능성 모노머](http://www.chemizone.co.kr/business.html#monomer)
-
 Surface Treatment
 
 ## 표면처리
@@ -240,45 +238,6 @@ Specialty Chemicals
 - [제지약품 제품 보기](http://www.chemizone.co.kr/products.html?category=paper)
 
 - [난연제·방염제 제품 보기](http://www.chemizone.co.kr/products.html?category=flame)
-
-Functional Monomers
-
-## UV·EB 경화용 기능성 모노머
-
-케미존은 UV·EB 경화형 잉크, 코팅, 접착제의 원료로 쓰이는 아크릴레이트·메타크릴레이트 기능성 모노머를 공급합니다. 단관능부터 6관능까지 관능기 수와 점도, 유리전이온도(Tg)에 따라 공정에 맞는 품목을 고를 수 있습니다.
-
-![기능성 모노머 원료](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
-
-### 사업 영역
-
-- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
-
-#### 단관능 모노머
-
-점도를 낮추는 반응성 희석제로 쓰이며, 기재 밀착성과 유연성을 조절합니다.
-
-- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
-
-#### 2관능 모노머
-
-경화 속도와 도막 경도의 균형을 맞추는 범용 모노머입니다.
-
-- ![](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
-
-#### 3관능·다관능 모노머
-
-가교 밀도를 높여 경도와 내화학성, 내마모성을 강화합니다.
-
-### 기능성 모노머 주요 품목
-
-| 구분 | 대표 품목 | 점도 (cps, 25°C) | Tg (°C) |
-| --- | --- | --- | --- |
-| 단관능 아크릴레이트 | CTFA, TMCHA, OPPEA, TBCHA, BZA, PHEA, THFA, NP4EOA, NP8EOA, EOEOEA, SA | 2 ~ 200 | −56 ~ 65 |
-| 단관능 메타크릴레이트 | BZMA, SMA | 3 ~ 10 | 38 ~ 53 |
-| 2관능 아크릴레이트 | HDDA, NPG2PODA, TPGDA, DPGDA, BPA2EODA, BPA4EODA, BPA10EODA, BPA20EODA, TCDDA, PEG200DA, PEG400DA, PEG600DA | 5 ~ 1,800 | −41 ~ 102 |
-| 2관능 메타크릴레이트 | HDDMA, BDDMA, EGDMA, DEGDMA, TEGDMA, BPA2EODMA, BPA4EODMA, BPA10EODMA, PEG200DMA, PEG400DMA, PEG600DMA | 3 ~ 900 | −67 ~ 105 |
-| 3관능 | TMPTA, TMP3EOTA, TMP6EOTA, TMP9EOTA, TMP15EOTA, GPTA, PETA, TMP3POTA, TMPTMA | 35 ~ 550 | −31 ~ 65 |
-| 다관능 | DTMPTTA (4관능), DPHA (6관능) | 500 ~ 7,000 | 42 ~ 54 |
 
 ## 공정에 맞는 제품을 함께 찾습니다.
 

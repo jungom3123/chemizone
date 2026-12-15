@@ -500,7 +500,7 @@
     },
     {
       "id": "monomer",
-      "visible": true,
+      "visible": false,
       "tab": "기능성 모노머",
       "title": "UV·EB 경화용 기능성 모노머",
       "englishTitle": "Functional Monomers",

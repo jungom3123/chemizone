@@ -117,22 +117,22 @@ def settled(page, expression, arg, message):
 
 
 def check_business_tabs(page, origin):
-    """Business tabs: six equal boxed tabs fill each row, the selected one is white, wide screens stick the bar."""
-    rows_expected = {1440: 6, 768: 3, 390: 2, 320: 2}
+    """Business tabs: five boxed tabs fill each row (5 wide; 3 + 2 narrow), the selected one is white, wide screens stick the bar."""
+    rows_expected = {1440: [5], 768: [3, 2], 390: [3, 2], 320: [3, 2]}
     for width, per_row in rows_expected.items():
         where = f'{width}px business tabs'
         page.set_viewport_size({'width': width, 'height': 960})
         page.goto(origin + '/business.html')
         tabs = page.locator('a.business-tab')
         count = tabs.count()
-        assert count == page.locator('.business-panel').count() == 6, f'{where}: {count} tabs for the panels'
+        assert count == page.locator('.business-panel').count() == 5, f'{where}: {count} tabs for the panels'
         boxes = [tabs.nth(i).bounding_box() for i in range(count)]
-        assert all(abs(b['width'] - boxes[0]['width']) <= 1 and abs(b['height'] - boxes[0]['height']) <= 1
-                   for b in boxes), f'{where}: tab sizes differ'
         rows = {}
         for b in boxes:
             rows.setdefault(round(b['y']), []).append(b)
-        assert all(len(row) == per_row for row in rows.values()), f'{where}: expected {per_row} tabs per row'
+        assert [len(row) for row in rows.values()] == per_row, f'{where}: expected {per_row} tabs per row'
+        assert all(abs(b['width'] - row[0]['width']) <= 1 and abs(b['height'] - row[0]['height']) <= 1
+                   for row in rows.values() for b in row), f'{where}: tab sizes differ within a row'
         strip = box_of(page, 'ul.business-tabs')
         for row in rows.values():
             row.sort(key=lambda b: b['x'])
@@ -180,9 +180,9 @@ def check_business_intro(page, origin):
         page.set_viewport_size({'width': width, 'height': 960})
         page.goto(origin + '/business.html')
         tabs = page.locator('a.business-tab')
-        assert tabs.count() == 6, f'{width}px business intro: {tabs.count()} tabs'
+        assert tabs.count() == 5, f'{width}px business intro: {tabs.count()} tabs'
         lead = f"{token(page, '--size-lead'):g}px"
-        for index in range(6):
+        for index in range(5):
             tabs.nth(index).click()
             page.wait_for_function("() => !document.querySelector('.business-panel[data-enter]')", timeout=2000)
             panel = page.locator('.business-panel:visible')

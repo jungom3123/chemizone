@@ -34,7 +34,7 @@
 
 - ![전극 코팅이 입혀진 동박 롤](http://www.chemizone.co.kr/assets/business/04-home-battery.webp)
 
-2차전지 사업
+이차전지 사업
 
 ### [첨단 산업을  더 정밀하게](http://www.chemizone.co.kr/business.html#battery)
 

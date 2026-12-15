@@ -6,7 +6,7 @@
 
 - [안료 및 염료](http://www.chemizone.co.kr/business.html#pigment)
 
-- [2차전지](http://www.chemizone.co.kr/business.html#battery)
+- [이차전지](http://www.chemizone.co.kr/business.html#battery)
 
 - [전자소재](http://www.chemizone.co.kr/business.html#electronics)
 
@@ -16,9 +16,9 @@
 
 Surface Treatment
 
-## 표면처리 사업
+## 표면처리
 
-케미존은 기업부설 R&D 센터와 용인 자체 제조시설, 보유 특허 기술을 바탕으로 금속 표면처리 전 공정의 독자적인 배합 설계 및 생산 역량을 보유하고 있습니다. 세척·방청·화성피막 전처리부터 열교환기용 고내식·친수 기능성 코팅까지 폭넓은 기술 스펙트럼을 갖추었으며, 장기간 대형 제조 고객사와의 협업을 통해 검증된 품질 안정성과 현장 공정 대응력을 제공합니다.
+케미존은 R&D 센터와 용인 자체 제조시설, 보유 특허 기술을 바탕으로 금속 표면처리 전 공정의 독자적인 배합 설계 및 생산 역량을 보유하고 있습니다. 세척·방청·화성피막 전처리부터 열교환기용 고내식·친수 기능성 코팅까지 폭넓은 기술 스펙트럼을 갖추었으며, 장기간 대형 제조 고객사와의 협업을 통해 검증된 품질 안정성과 현장 공정 대응력을 제공합니다.
 
 ![금속 세정액 병과 세척한 알루미늄 부품](http://www.chemizone.co.kr/assets/business/05-surface-header.webp)
 
@@ -40,15 +40,15 @@ Surface Treatment
 
 - ![](http://www.chemizone.co.kr/assets/business/08-surface-cutting-degreasing.webp)
 
-#### 수용성 절삭유 및 탈지제
+#### 수용성 탈지·세척제
 
-가공 공정용 수용성 절삭유, 부품 및 설비용 탈지·세척제
+금속 부품용 수용성 탈지·세척제
 
 - ![](http://www.chemizone.co.kr/assets/business/09-surface-conversion-rustproof.webp)
 
 #### 화성피막 및 방청제
 
-친환경 무크롬 전처리 화성피막제, 공정 간·수출용 방청 솔루션
+친환경 전처리 화성피막제, 공정 간·수출용 방청 솔루션
 
 - ![](http://www.chemizone.co.kr/assets/business/10-surface-functional-coating.webp)
 
@@ -60,9 +60,9 @@ Surface Treatment
 
 | 제품군 | 액성 / 계열 | 적용 방식 · 공정 | 주요 기능 및 특징 |
 | --- | --- | --- | --- |
-| 절삭·연삭유 | 수용성 알칼리 | 절삭 · 연삭 · 성형 설비 | 우수한 냉각성과 윤활성으로 가공 정밀도 및 공구 수명을 높이고 공정 중 부식을 억제 |
+| 절삭·연삭유 세척제 | 수용성 알칼리 | 초음파, 스프레이(분사), 침적(딥핑) | 가공 후 부품에 남은 절삭유·연삭유·그리스를 제거하고 정밀 부품의 변색·에칭을 억제 |
 | 탈지제 (세척제) | 수용성 알칼리 · 중성 | 스프레이(분사), 침적(딥핑), 초음파, 설비·정비 세정 | 가공유·압연유 고속 제거 및 비철금속 변색·에칭 억제, 구리스·찌든 오일 등 설비·기계류 정비용 세정에도 폭넓게 활용 가능 |
-| 화성피막제 | 무크롬 · 3가크롬 · 지르코늄 | 스프레이, 침적, 롤코팅 | 금속 표면 치밀 피막 형성으로 후속 도장 밀착력과 내식성을 극대화하고 환경 규제에 대응 |
+| 화성피막제 | 3가크롬 · 지르코늄 | 스프레이, 침적, 롤코팅 | 금속 표면 치밀 피막 형성으로 후속 도장 밀착력과 내식성을 극대화하고 환경 규제에 대응 |
 | 방청제 | 수용성 · 유성 | 스프레이, 침적, 도포 | 공정 간 단기 보관부터 장기 해상 운송·출하까지 부식을 차단하고 설비·부품 방청 보호 대응 |
 | 기능성 코팅제 | 유기 타입 · 유·무기 타입 | 침적(딥핑), 롤코팅 | 알루미늄 열교환기용 고내식·초친수·항균 기능 부여 및 응축수 배수성과 열교환 효율 향상 |
 
@@ -72,9 +72,9 @@ Surface Treatment
 
 Pigments & Dyes
 
-## 안료 및 염료 사업
+## 안료 및 염료
 
-케미존은 약 30년간 축적한 안료 전문 무역 노하우와 글로벌 소싱 네트워크를 바탕으로 다양한 산업 분야에 안정적인 컬러 솔루션을 공급합니다. 무기안료, 유기안료, 염료 전반에 걸친 폭넓은 라인업과 품질 검증 체계를 갖추고 있으며, 국내 주요 컴파운딩 기업들과 오랜 기간 신뢰를 기반으로 공급 파트너십을 이어오고 있습니다.
+케미존은 25년 이상 축적한 안료 전문 무역 노하우와 글로벌 소싱 네트워크를 바탕으로 다양한 산업 분야에 안정적인 컬러 솔루션을 공급합니다. 무기안료, 유기안료, 염료 전반에 걸친 폭넓은 라인업과 품질 검증 체계를 갖추고 있으며, 국내 주요 컴파운딩 기업들과 오랜 기간 신뢰를 기반으로 공급 파트너십을 이어오고 있습니다.
 
 ![울트라마린 블루, 이산화티타늄, 티탄 옐로 안료 분말과 같은 색 플라스틱 펠릿](http://www.chemizone.co.kr/assets/business/06-pigment-header.webp)
 
@@ -122,7 +122,7 @@ Dyes
 
 Battery Materials
 
-## 2차전지 사업
+## 이차전지
 
 케미존은 표면처리 분야에서 축적한 고분자·합성수지 직접 생산 기술을 응용해 양극재 및 음극재용 바인더 솔루션을 자체 개발·양산할 수 있는 제조 역량을 보유하고 있습니다. 아울러 국내외 전문 배터리 소재사와의 긴밀한 파트너십을 바탕으로 전극 접착력과 분산성을 높이는 바인더·슬러리 소재부터 계면 안정성을 강화하는 전해액 기능성 첨가제, 집전체 카본코팅 솔루션까지 폭넓은 라인업으로 국내외 배터리 밸류체인의 성능과 공정 안정성을 지원합니다.
 
@@ -148,20 +148,20 @@ Battery Materials
 
 알루미늄·동박 집전체의 계면 저항을 낮추고 활물질 밀착력을 높여 고출력·고안정성 전극 구현을 지원하는 기능성 코팅 솔루션
 
-### 2차전지 주요 제품군 라인업
+### 이차전지 주요 제품군 라인업
 
 | 구분 | 품목 / 계열 | 주요 기능 및 특징 |
 | --- | --- | --- |
 | 양극 바인더 | Rubber-Modified PVDF | 고무화 개질로 유연성과 집전체 결착력을 높이고, 장기 보관 중 겔화 방지 및 후막/고로딩/고속 전극 공정에서 크랙 억제 |
-| 음극 바인더 | 수계 음극 바인더 (CMC · SBR 등) | 활물질·도전재 분산 안정성과 집전체 밀착력을 확보해 충·방전 시 전극 구조 유지 및 부피 팽창 완화 |
-| 전해액 첨가제 | VC · FEC | 전극 표면에 안정적인 보호 피막(SEI/CEI)을 형성해 가스 발생을 줄이고 고온 수명 및 셀 안전성 향상 |
+| 음극 바인더 | CMC, SBR 등 | 활물질·도전재 분산 안정성과 집전체 밀착력을 확보해 충·방전 시 전극 구조 유지 및 부피 팽창 완화 |
+| 전해액 첨가제 | VC, FEC 등 | 전극 표면에 안정적인 보호 피막(SEI/CEI)을 형성해 가스 발생을 줄이고 고온 수명 및 셀 안전성 향상 |
 | 집전체 코팅 | 카본코팅 집전체 솔루션 | 계면 접촉 저항 저감, 활물질 박리 방지 및 전지 내부 발열·부식 억제 |
 
-- [2차전지 소재 제품 보기](http://www.chemizone.co.kr/products.html?category=battery)
+- [이차전지 소재 제품 보기](http://www.chemizone.co.kr/products.html?category=battery)
 
 Electronic Materials
 
-## 전자소재 사업
+## 전자소재
 
 케미존은 자체 배합·제조 기술로 개발한 LCD·반도체·FPCB용 초정밀 세정제, 박리제, 현상액 라인업과 글로벌 네트워크를 통해 엄선한 고순도 전자급 용제·핵심 원료를 함께 공급합니다. 저기포·저부식·친환경 수계 세정 솔루션부터 고순도 공정 원료까지 폭넓은 포트폴리오로 디스플레이, 반도체, 정밀 전자부품 제조 현장의 수율 향상과 작업 환경 개선을 지원합니다.
 
@@ -196,13 +196,13 @@ Electronic Materials
 | 기능성 원료 | HEP (Hydroxyethylpiperazine) | PR 박리액(Stripper) 핵심 첨가 원료 |
 | 고순도 용제 | EL (Ethyl Lactate) | 반도체 EBR, 현상·린스, 정밀 세정 |
 | 고순도 용제 | MEG (Ethylene Glycol Monoethyl Ether) | 전자재료 배합 용제, 세정, 코팅 |
-| 초정밀 세정제 | Biocle-LCG / LC / G 시리즈 | Glass 기판, 초정밀 LCD, Cell 세정 |
+| 초정밀 세정제 | Biocle-LC / G 시리즈 | Glass 기판, 초정밀 LCD, Cell 세정 |
 | PR 박리제 | Biocle-LCG45 / LCG49 | 포토레지스트(PR) 유기계 박리 공정 |
 | FPCB 약품 | Biocle-409S / 120E / 105D | FPCB 박리, 안정, 현상 공정 |
 
 Specialty Chemicals
 
-## 기타화학소재 사업
+## 기타화학소재
 
 케미존은 자체 합성·배합 역량과 글로벌 소싱 네트워크를 결합해 산업 현장의 다양한 특수 요구에 대응하는 화학소재를 공급합니다. 합성수지·계면활성제·방염제·수처리 및 산업용 케미컬 등 폭넓은 품목을 바탕으로 고객 공정에 적합한 원료와 솔루션을 유연하고 안정적으로 제공합니다.
 
@@ -245,7 +245,7 @@ Functional Monomers
 
 ## UV·EB 경화용 기능성 모노머
 
-케미존 원료사업부는 UV·EB 경화형 잉크, 코팅, 접착제의 원료로 쓰이는 아크릴레이트·메타크릴레이트 기능성 모노머를 공급합니다. 단관능부터 6관능까지 관능기 수와 점도, 유리전이온도(Tg)에 따라 공정에 맞는 품목을 고를 수 있습니다.
+케미존은 UV·EB 경화형 잉크, 코팅, 접착제의 원료로 쓰이는 아크릴레이트·메타크릴레이트 기능성 모노머를 공급합니다. 단관능부터 6관능까지 관능기 수와 점도, 유리전이온도(Tg)에 따라 공정에 맞는 품목을 고를 수 있습니다.
 
 ![기능성 모노머 원료](http://www.chemizone.co.kr/assets/business/18-chemicals-header.webp)
 
@@ -271,14 +271,14 @@ Functional Monomers
 
 ### 기능성 모노머 주요 품목
 
-| 구분 | 대표 품목 |
-| --- | --- |
-| 단관능 아크릴레이트 | CTFA, TMCHA, OPPEA, TBCHA, BZA, PHEA, THFA, NP4EOA, NP8EOA, EOEOEA, SA |
-| 단관능 메타크릴레이트 | BZMA, SMA |
-| 2관능 아크릴레이트 | HDDA, NPG2PODA, TPGDA, DPGDA, BPA2EODA, BPA4EODA, BPA10EODA, BPA20EODA, TCDDA, PEG200DA, PEG400DA, PEG600DA |
-| 2관능 메타크릴레이트 | HDDMA, BDDMA, EGDMA, DEGDMA, TEGDMA, BPA2EODMA, BPA4EODMA, BPA10EODMA, PEG200DMA, PEG400DMA, PEG600DMA |
-| 3관능 | TMPTA, TMP3EOTA, TMP6EOTA, TMP9EOTA, TMP15EOTA, GPTA, PETA, TMP3POTA, TMPTMA |
-| 다관능 | DTMPTTA (4관능), DPHA (6관능) |
+| 구분 | 대표 품목 | 점도 (cps, 25°C) | Tg (°C) |
+| --- | --- | --- | --- |
+| 단관능 아크릴레이트 | CTFA, TMCHA, OPPEA, TBCHA, BZA, PHEA, THFA, NP4EOA, NP8EOA, EOEOEA, SA | 2 ~ 200 | −56 ~ 65 |
+| 단관능 메타크릴레이트 | BZMA, SMA | 3 ~ 10 | 38 ~ 53 |
+| 2관능 아크릴레이트 | HDDA, NPG2PODA, TPGDA, DPGDA, BPA2EODA, BPA4EODA, BPA10EODA, BPA20EODA, TCDDA, PEG200DA, PEG400DA, PEG600DA | 5 ~ 1,800 | −41 ~ 102 |
+| 2관능 메타크릴레이트 | HDDMA, BDDMA, EGDMA, DEGDMA, TEGDMA, BPA2EODMA, BPA4EODMA, BPA10EODMA, PEG200DMA, PEG400DMA, PEG600DMA | 3 ~ 900 | −67 ~ 105 |
+| 3관능 | TMPTA, TMP3EOTA, TMP6EOTA, TMP9EOTA, TMP15EOTA, GPTA, PETA, TMP3POTA, TMPTMA | 35 ~ 550 | −31 ~ 65 |
+| 다관능 | DTMPTTA (4관능), DPHA (6관능) | 500 ~ 7,000 | 42 ~ 54 |
 
 ## 공정에 맞는 제품을 함께 찾습니다.
 
